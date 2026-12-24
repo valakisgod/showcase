@@ -574,3 +574,6 @@
 
 ## ATELIER 02 / fabric library
 - Six fictional fabrics, weight filters, controlled fabric/color selection shared at Atelier root, original schematic SVG textures with 1–3x pattern scale, sample weight/softness/flexibility and USD/m, comparison of up to two fabrics. No actual inventory or laboratory measurements. Build/browser checks pending. Next: garment designer.
+
+## ATELIER 03 / garment designer
+- Controlled jacket design at root with 3 silhouettes, 3 collars, 3 sleeve styles, 3 button layouts and 3 pocket options; schematic SVG front/back reflects selections where visible, shared fabric color, reset and illustrative material/labor/options estimate. No production pattern, true 3D, physics or fit prediction. Build/browser checks pending. Next: measurement studio.
