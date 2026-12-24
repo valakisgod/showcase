@@ -465,3 +465,6 @@
 
 ## SAFFRON 03 / dish experience
 - Added native detail dialog with viewport-width synchronization, close/focus restoration, dish-specific optional extras, quantity 1–10, live localized total and local order-line capture. Ingredient descriptions are illustrative and incomplete for allergy decisions. Full cart management next; no actual ordering or persistence. Build and browser checks pending.
+
+## SAFFRON 04 / order atelier
+- Added expandable local cart, canonical dish/extras identity merging, distinct customization lines, quantity adjustments/removal, optional local note, subtotal and simulated review. No tax/delivery calculation, payment, submission or persistence. Cart remains session-local. Build/browser checks pending.
