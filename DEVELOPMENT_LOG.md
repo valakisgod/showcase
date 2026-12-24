@@ -632,3 +632,6 @@
 
 ## COUTURE 05 / private exhibition
 - Three schematic halls, shared current design and textile summary, light/zoom controls, front/back, optional six-second automatic hall/view sequence, pure view, opt-in generated ambient noise via Web Audio, hidden-tab stop and unmount cleanup. CSS reduced-motion transition override. No recorded music, real 3D or cloth rendering. Browser/audio lifecycle and build checks pending. Next personal concierge.
+
+## COUTURE 06 / personal concierge
+- Shared design and textile summary, five validated cm measurements with sample fill, occasion, illustrative 30/14-day lead times, three optional services, notes and itemized USD estimate. Signature-bound review, duplicate snapshot prevention, session-local dossier history with expand/cancel. No real order/payment, fit or delivery guarantee; no persistence. Build/browser checks pending. Next adaptive performance.
