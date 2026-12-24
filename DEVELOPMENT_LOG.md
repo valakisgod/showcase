@@ -86,3 +86,9 @@
 - Added Pulse.tsx and pulse.css, wired fitness registry and viewer. Bilingual sample workout, set tracking, deadline-based rest timer, completed session log and progress indicators.
 - Session-local state; no wearable integration, personalized coaching or persistent history. New CI and device tests pending.
 - Next: verify CI and build analytics dashboard.
+
+## 2026-12-24 — NEXORA prototype
+- PULSE CI succeeded (run 51614766259).
+- Added Nexora.tsx and nexora.css, wired analytics registry and viewer. Bilingual synthetic monthly dataset, period and metric filters, calculated KPI cards, CSS bar chart and monthly table.
+- No backend, live data or export. New CI and visual/device verification pending.
+- Next: verify CI and build clinic demo.
