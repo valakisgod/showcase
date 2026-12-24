@@ -239,3 +239,6 @@
 
 ## NEXORA 2.0 / analytics command center
 - PULSE CI #82 passed. Added selectable SVG line/area chart alongside existing bars, accessible series description, responsive KPI cards and table refinements. Existing period and metric filters preserved. Synthetic data only; no external chart library or live integration. New CI and visual/device checks pending.
+
+## VITALIS 2.0 / calm healthcare
+- NEXORA CI #84 passed. Added responsive healthcare hero with CSS/SVG medical illustration, clinician selection CTA, distinct symbolic specialty avatars and selected clinician styling, booking panel context. Preserved bilingual filters and simulated booking/cancellation. No real clinicians, appointments, photographs or dependencies. New CI and visual/device checks pending.
