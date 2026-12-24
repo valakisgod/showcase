@@ -307,3 +307,6 @@
 
 ## Design Lab 12 / RC-03 preparation
 - Asset guard CI passed. Prepared version 0.3.0-rc.3 and release acceptance checklist for 24 boards and 12 existing live demos. Gallery bilingual; artwork labels English. Actual browser/device validation, artwork localization and dependency lockfile remain outstanding. New CI pending; no merge or deployment performed.
+
+## UX Reconstruction 01
+- Owner screenshots show clipped artwork, nested scrollbars, cramped mobile hero and basic controls. Added fit-to-stage default for Design Viewer, compact controls, fixed flex layout, scrollable zoom and commission regions, and circular accessible close icons. Short viewport fallback permits scrolling. Responsive container-based demo layouts and micro design system next. Expansion target five increasing complexity tiers per industry; no intentional degradation of entry tier. Browser verification pending; main unchanged.
