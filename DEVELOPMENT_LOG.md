@@ -505,3 +505,6 @@
 
 ## VELVET 03 / atmosphere studio
 - Shared parent atmosphere state, three presets, independent light intensity, fabric and decor controls, live room-aware SVG illustration, sample USD decor fee and reset. No actual lighting hardware, photorealistic rendering or external assets. Next: tasting journey. Build/browser checks pending.
+
+## VELVET 04 / tasting journey
+- Added four-course shared tasting menu, eight fictional dishes, classic/vegetarian mode with incompatible choices replaced, live per-guest and party totals, original schematic plate art and parent-owned selection. No individual guest menus, complete allergen data or real ordering. Next: occasion designer. Build/browser checks pending.
