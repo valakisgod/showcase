@@ -206,3 +206,6 @@
 
 ## Visual Overhaul 2.0 — VOID Experience / phase 1
 - Approved C-led design with cinematic lighting and premium typography. Added CSS-only featured product stage, focus/hover accent and links to gallery cards. No new dependencies or image assets. Physical/visual tests pending; production remains unchanged.
+
+## VOID Motion / phase 2
+- Phase 1 CI #62 passed. Added staggered floating motion, breathing orbit, and bounded pointer tilt on Ultra fine-pointer devices. Motion follows existing adaptive quality and pause attributes, respects reduced motion and cleans up observers/listeners. CSS-only, no new dependencies. Static test added; physical FPS and visual tests pending. Gallery anchor navigation remains; direct demo opening is a later task.
