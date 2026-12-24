@@ -301,3 +301,6 @@
 
 ## Design Lab 10 / Commission brief
 - Viewer CI passed. Added two bilingual service options and local project brief composer with manually copyable text. No submission, contact collection, storage or backend. New CI pending; main unchanged.
+
+## Design Lab 11 / Performance audit guard
+- Commission CI passed. Added automated checks for 24 unique boards, six categories, bilingual metadata, SVG validity marker, 16 KiB per board and 128 KiB combined provisional limits, lazy loading and async decoding. Existing build budget remains active. Actual browser FPS, network and mobile validation pending; English labels inside boards remain a localization limitation. New CI pending; main unchanged.
