@@ -354,3 +354,6 @@
 
 ## UX Reconstruction 15 / SENTIENT Detail Edition
 - ATLAS fix CI #162 passed. Added mode symbols, conversation header and accessible clear control, reply mode labels, input character count, accessible task removal and empty task state, refined touch controls. Scripted offline responses only, session-local tasks, no AI connection. All 12 detail editions implemented; final CI and browser audit pending.
+
+## UX Reconstruction 16 / Quality audit
+- SENTIENT CI #164 passed. Verified micro.css import and all 12 registry IDs against product tokens and viewer routes. CI measured entry gzip 71,765 B, total JS/CSS gzip 119,584 B, visual assets raw 67,365 B, preview archive 149,723 B; budgets passed. Added source regression checks for product identity, container queries and design viewer fit. Actual browser/device interaction, overflow and FPS verification still pending; no claim of device acceptance.
