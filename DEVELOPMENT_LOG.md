@@ -462,3 +462,6 @@
 
 ## SAFFRON 02 / editorial menu
 - Added five fictional bilingual dishes across four categories, category filter, live count, localized USD prices, ingredient summaries, tags and lightweight procedural SVG dish illustrations. Shared Dish type/art for next detail phase. No actual food imagery, allergy certification or ordering yet. Build/browser checks pending.
+
+## SAFFRON 03 / dish experience
+- Added native detail dialog with viewport-width synchronization, close/focus restoration, dish-specific optional extras, quantity 1–10, live localized total and local order-line capture. Ingredient descriptions are illustrative and incomplete for allergy decisions. Full cart management next; no actual ordering or persistence. Build and browser checks pending.
