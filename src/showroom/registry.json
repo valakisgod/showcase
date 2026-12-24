@@ -33,6 +33,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "horizon",
+    "category": "web",
+    "en": "Map-led real estate",
+    "fa": "املاک و تحلیل محله",
+    "color": "#8eb8d9",
+    "status": "ready",
+    "brand": "HORIZON",
+    "industry": "estate",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "restaurant",
     "category": "web",
     "en": "Restaurant",

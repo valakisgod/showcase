@@ -399,3 +399,6 @@
 
 ## HORIZON 07 / smart viewing
 - Added three-step simulated viewing/consultation request, five upcoming dates, five time slots, local duplicate-slot prevention, review, confirmation, request history and cancellation. Requests survive detail dialog closure only during demo session. No contact collection, actual booking or server status. CI/browser checks pending.
+
+## HORIZON 08 / showroom integration
+- Registered HORIZON as estate PREMIUM, 14th overall demo, with lazy route, distinct micro tokens and original lightweight SVG exhibit. Existing dynamic registry counts and estate filter reused. No changes to performance budgets. CI and physical browser validation pending.
