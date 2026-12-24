@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';test('design viewer includes modal, zoom and cleanup',()=>{const s=readFileSync('src/design-lab/DesignViewer.tsx','utf8');for(const token of ['showModal','onCancel','ArrowRight','ArrowLeft','opener?.focus','Math.min(3','overflow'])assert.ok(s.includes(token),token);});

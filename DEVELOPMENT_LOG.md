@@ -295,3 +295,6 @@
 
 ## Design Lab 08 / Immersive gallery
 - Design systems CI passed. Consolidated six collections into a shared renderer, removed redundant category placeholders, added responsive editorial hero, category counts, stable work numbers, larger two-column boards and single-column mobile layout. Lazy SVG loading retained; subtle fine-pointer hover motion respects reduced motion. Static concept disclosure added. Viewer and ordering still pending. New CI and actual browser checks pending; main unchanged.
+
+## Design Lab 09 / Design viewer
+- Immersive gallery CI passed. Added native modal viewer, same-collection previous/next, RTL-aware arrow keys, 100–300% zoom with scrollable stage, Escape handling, body scroll lock and opener focus restoration. SVGs remain static; no new dependencies. Source regression test added. New CI and actual browser/mobile interaction checks pending; main unchanged.
