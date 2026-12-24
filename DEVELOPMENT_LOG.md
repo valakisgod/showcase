@@ -277,3 +277,6 @@
 
 ## Design Lab 02 / Mobile collection
 - Foundation CI #109 passed. Added four original lightweight SVG presentation boards ONYX, ORBIT, ECHO, MUSE with distinct palettes and static mobile UI compositions. Lazy image loading, bilingual captions and mobile category integration. English sample text inside artwork; not editable Figma files or functioning apps. New CI pending. Main unchanged.
+
+## Design Lab 03 / Web collection
+- Mobile collection CI passed. Added four original SVG web presentation boards FORMA, TERRA, VECTOR and NOIR, lazy-loaded in web category with bilingual captions. Static English artwork, no functioning websites or editable Figma source. New CI pending; main unchanged.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "forma",
+    "name": "FORMA",
+    "en": "Architecture studio",
+    "fa": "استودیو معماری"
+  },
+  {
+    "id": "terra",
+    "name": "TERRA",
+    "en": "Travel experience",
+    "fa": "گردشگری"
+  },
+  {
+    "id": "vector",
+    "name": "VECTOR",
+    "en": "Technology studio",
+    "fa": "استودیو فناوری"
+  },
+  {
+    "id": "noir",
+    "name": "NOIR",
+    "en": "Luxury retail",
+    "fa": "فروشگاه لوکس"
+  }
+]
