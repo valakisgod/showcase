@@ -218,3 +218,6 @@
 
 ## Premium Visual Assets / phase 5a
 - Immersive Showroom CI passed. Added 12 original lightweight SVG industry illustrations, local relative-base paths, lazy loading, async decoding and explicit dimensions. These are stylized vector backdrops, not photorealistic images or actual product screenshots. Existing CSS previews retained. No external assets. Visual/device checks pending; image byte budget not yet separately measured.
+
+## Visual asset build repair
+- CI #70: all 17 tests passed, TypeScript build failed TS2339 because ImportMeta.env lacked Vite declarations. Added src/vite-env.d.ts referencing vite/client. No test or budget thresholds relaxed. Build and budget awaiting rerun.
