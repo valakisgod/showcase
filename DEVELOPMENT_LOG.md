@@ -384,3 +384,6 @@
 
 ## HORIZON 02 / map engine
 - Added fictional shared property dataset and lightweight SVG schematic map with accessible HTML price pins, selected property, linked result buttons, 100–200% zoom, reset and focus controls. No external map SDK, geolocation or real coordinates. Search/filter integration, CI and browser testing pending.
+
+## HORIZON 03 / smart search
+- Added combined bilingual name search, neighborhood segmented controls, max price and min area native sliders with live values, minimum bedroom selection, reset, result count and empty state. Both schematic pins and result list use the same filtered dataset; focus disabled when selected property is filtered out. No new dependencies. Build/browser checks pending.
