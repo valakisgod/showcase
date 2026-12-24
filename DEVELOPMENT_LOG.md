@@ -514,3 +514,6 @@
 
 ## VELVET 06 / private concierge
 - Connected room, guest count, atmosphere, tasting and occasion to a live dossier and itemized USD estimate. Seven future local dates, three sample slots, capacity validation, signature-bound review and confirmation, session-local duplicate slot prevention and cancellation of current confirmed selection. No real booking, payment, transmission, tax or gratuity calculation. Previous confirmations are not exposed as a history UI. Next: showroom integration and quality gate. Build/browser checks pending.
+
+## VELVET 07 / showroom integration
+- Registered VELVET as restaurant ELITE, bilingual metadata, lazy demo route, product micro tokens, dedicated showroom styling and original lightweight SVG exhibit. 19 demos on branch, 18 merged. No new dependencies. Next: PR and CI quality gate; physical testing pending.
