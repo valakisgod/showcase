@@ -319,3 +319,6 @@
 
 ## UX Reconstruction 04 / EMBER Detail Edition
 - Micro CI passed. Replaced time dropdown with four accessible pressed-state slots, guest dropdown with bounded 1–6 stepper, added live selection summary, date-gated submit, refined warm reservation surface and mobile hero art-first layout. Native Gregorian date input retained for accessibility; simulation only, no availability or real booking. Browser validation pending.
+
+## UX Reconstruction 05 / AXIS Detail Edition
+- EMBER CI passed. Added segmented transaction and room filters, reset action, property spec chips with visible transaction type, refined responsive filter/card surfaces and accessible detail close icon. Existing area and budget controls, saved properties and simulated viewing preserved. Browser validation pending.
