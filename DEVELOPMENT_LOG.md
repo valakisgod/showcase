@@ -411,3 +411,6 @@
 
 ## OBSIDIAN 03 / tower explorer
 - Connected selected residence to floor/unit explorer with residence-specific floor and unit counts, direct accessible floor controls, illuminated selected floor, step controls, illustrative reserved/available status and computed sample unit prices/areas. Mobile tower scroll region limits vertical length. Selection resets on residence change. No real availability or 3D yet; build/browser checks pending.
+
+## OBSIDIAN 04 / interactive floor plans
+- Added six selectable conceptual rooms, furniture visibility toggle, selected room area and share, responsive blueprint and unit-linked area/label. Only available sample units display a plan. Shared schematic layout, not architectural construction documentation or unique measured plans. No external dependencies. CI/browser checks pending.
