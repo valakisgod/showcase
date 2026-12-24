@@ -61,3 +61,10 @@
 - Updated Fashion.tsx and fashion.css: category filters, product detail panel, color/size selection, variant-aware cart, localized labels and CSS garment silhouettes.
 - Product art remains illustrative CSS, not photography; cart is an inline panel, not a floating modal. No real checkout. New CI and visual/interaction verification pending.
 - Next: verify CI, improve product imagery and build next demo.
+
+## 2026-12-24 — AXIS prototype
+- ÉLAN refinement CI run 51603055494 succeeded.
+- Added Axis.tsx and axis.css, wired DemoViewer and marked estate ready in registry.
+- Bilingual fictional property search, transaction/area/room/price filters, saved items, detail panel and simulated viewing request. Price filter scoped to transaction type to avoid mixing rent and sale prices.
+- CSS architectural illustrations only; no photo gallery, backend or actual booking. State is session-local. New CI and browser testing pending.
+- Next: verify CI, improve visual assets, continue restaurant demo.
