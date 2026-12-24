@@ -146,3 +146,9 @@
 - Living scene now gates RAF sampling and CSS animation on intersection, document visibility and demo modal state; observers and modal flags cleaned on unmount. Global CSS pauses animations in hidden tabs. Added static lifecycle wiring test.
 - Does not measure heap or battery, nor pause all demo timers; browser/device verification and new CI pending.
 - Next: audit demo timers and motion lifecycle, then measure runtime performance.
+
+## 2026-12-24 — Performance Lab / Motion Optimizer
+- Resource Guardian CI passed (51619685360).
+- PULSE timer now schedules second-boundary updates against absolute deadline, suspends updates in hidden tabs and resyncs on visibility; completed countdown stays at zero. Added scoped observer for EMBER, AURA and SENTIENT decorative motion in dialog, with cleanup and lazy-mount handling. Static regression checks added.
+- Actual timer behavior, frame rates and battery savings need browser/device verification. New CI pending.
+- Next: runtime measurement and browser/device verification.
