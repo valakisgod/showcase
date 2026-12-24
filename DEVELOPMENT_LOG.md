@@ -610,3 +610,6 @@
 
 ## RUNWAY 05 / backstage
 - Shared gallery selection, four interactive schematic inspection hotspots and accessible alternative buttons, front/back, 1–3x illustrative fabric swatch, side-by-side look comparison and per-look session-local notes. Responsive stacking. Descriptions are conceptual, not verified garment construction or actual textile photography. Build/browser tests pending; next guest experience.
+
+## RUNWAY 06 / guest experience
+- Three fictional seat tiers, 18 schematic seats, three sample sessions, simulated unavailable seats and local duplicate prevention, tier-dependent schematic stage zoom, optional display name, signature-bound invitation review, local invitation history and cancellation. Sample USD pricing; no actual ticket, backstage access, payment, submission or persistence. Build/browser tests pending. Next showroom integration.
