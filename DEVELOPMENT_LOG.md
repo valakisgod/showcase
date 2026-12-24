@@ -236,3 +236,6 @@
 
 ## PULSE 2.0 / performance training
 - LEDGER CI #80 passed. Added responsive workout hero with calculated progress ring, numbered exercise cards and completed states, circular rest timer driven by existing deadline state. Preserved timer cleanup, workout logging and bilingual UI. No external dependencies or athlete photography. New CI and visual/device checks pending.
+
+## NEXORA 2.0 / analytics command center
+- PULSE CI #82 passed. Added selectable SVG line/area chart alongside existing bars, accessible series description, responsive KPI cards and table refinements. Existing period and metric filters preserved. Synthetic data only; no external chart library or live integration. New CI and visual/device checks pending.
