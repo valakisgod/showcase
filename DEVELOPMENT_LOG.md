@@ -450,3 +450,6 @@
 
 ## AETHER 08 / adaptive quality
 - Added AUTO/ULTRA/BALANCED/LITE selector, initial reduced-motion/save-data/device-memory/core heuristics, visible-tab RAF sampling and sustained sub-42 FPS downgrade after two 2-second windows. Manual override, reduced-motion CSS remains authoritative. Balanced shortens transitions; Lite removes camera motion, arrival animation and panel shadows. No automatic upgrades or guaranteed FPS; sampling and real device validation pending. All core controls remain available.
+
+## AETHER 09 / private experience
+- Added live lighting/finish dossier, three simulated experience types, five upcoming local days, four preferred time slots, and manually copyable local brief snapshot. No personal data collection, persistence, real availability or submission. Bilingual responsive controls. Build/browser checks pending.
