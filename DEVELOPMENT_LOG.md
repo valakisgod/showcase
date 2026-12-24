@@ -489,3 +489,6 @@
 
 ## PALATE 05 / dining composer
 - Lifted table, party and preorder state into Palate; connected map and menu to shared composer. Canonical configuration merging, quantity adjustments, removal, live table/zone/guest/portion summary and USD subtotal. Table changes preserve preorder. No real submission, tax/service calculation or persistence. Next: smart reservation review and confirmation. Build/browser checks pending.
+
+## PALATE 06 / smart reservation
+- Connected table, guest count and preorder to seven-day calendar, six fixed 90-minute sample slots, past-slot rejection, same-table/date/slot local conflict checks, review invalidation on selection changes, immutable booking snapshots and cancellation. No real availability, payment, submission or persistence. Existing preorder remains after confirmation for further editing. Next: showroom integration and quality gate; build/browser checks pending.
