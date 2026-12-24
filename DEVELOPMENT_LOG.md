@@ -402,3 +402,6 @@
 
 ## HORIZON 08 / showroom integration
 - Registered HORIZON as estate PREMIUM, 14th overall demo, with lazy route, distinct micro tokens and original lightweight SVG exhibit. Existing dynamic registry counts and estate filter reused. No changes to performance budgets. CI and physical browser validation pending.
+
+## OBSIDIAN 01 / ELITE foundation
+- Started expansion/obsidian from merged HORIZON. Bilingual black/stone/gold editorial identity, original schematic tower SVG, responsive container-based hero, accessible collection anchor. Planned collection, floor/unit explorer, interactive 2D plans, spatial presentation, private viewing, showroom integration and QA. Full cinematic tours reserved for AETHER. No external dependencies. Not yet registered or tested.
