@@ -289,3 +289,6 @@
 
 ## Design Lab 06 / Brand identity collection
 - Experimental CI passed. Added four original SVG identity boards ROAST, NEXUM, VELOUR, KINETIC with conceptual marks, palettes, typography samples and stationery mockups. Fictional concept names, not trademark-cleared or complete brand guidelines. Lazy images, bilingual captions, English artwork labels. New CI pending; main unchanged.
+
+## Design Lab 07 / Design systems collection
+- Brand collection CI passed. Added four original SVG boards ZENITH, CRYSTAL, FRAMEWORK and RIOT with palette tokens, typography, controls and cards. Static component studies, not implemented component libraries or Figma files. All 24 initial concept boards now committed across six categories, with lazy images and bilingual gallery captions; artwork labels English. New CI pending; main unchanged.
