@@ -369,3 +369,6 @@
 
 ## Expansion 04 / VERDANT details
 - Reused SVG artwork in native detail dialog, three direct gallery tabs, property-specific fictional amenities, price and specifications, accessible close/Escape and opener focus restoration. Responsive dialog container. Booking and integration pending; build/browser verification pending.
+
+## Expansion 05 / VERDANT private viewing
+- Added five upcoming local dates, six illustrative time slots, localized date labels, selection reset when day changes, disabled confirmation until time chosen, local confirmation and retry. No actual booking, contact collection, backend or availability checks. Showroom integration and CI/browser verification pending.
