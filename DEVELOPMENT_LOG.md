@@ -375,3 +375,6 @@
 
 ## Expansion 06 / showroom integration
 - Registered Verdant as Signature and Axis as Essential in estate industry, added estate collection filter, dynamic showroom count and exhibit count budget, lazy viewer route, original SVG exhibit and micro tokens. Other existing tier assignments intentionally unset. Existing byte budgets unchanged. CI and browser acceptance pending.
+
+## Expansion 07 / quality gate correction
+- CI run 51650493674: 23/26 passed, three legacy fixed-count tests failed at 13 vs 12; build not reached. Updated counts to registry-driven uniqueness and lazy-route coverage, retained minimum 13, added missing Verdant preview selector. Byte budgets unchanged. Rerun pending.
