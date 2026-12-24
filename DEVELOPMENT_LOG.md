@@ -616,3 +616,7 @@
 
 ## RUNWAY 07 / showroom integration
 - Registered bilingual RUNWAY fashion ELITE, lazy route, micro tokens, card styling and original schematic SVG exhibit. Branch 23/60, fashion 4/5; main 22/60. No new dependencies. Quality gate and physical/browser acceptance pending.
+
+## RUNWAY merge / COUTURE 01
+- RUNWAY PR #15 merged at 8fff385bcfaf106bd6b93eb21056fb235fd91de1 after Foundation CI #287 success. Main 23/60, fashion 4/5. Physical acceptance and deployment not verified.
+- COUTURE branch: original schematic gown SVG, dark champagne editorial entrance, bilingual copy, responsive container layout, reduced-motion-aware gentle drift and gallery anchor. Gallery placeholder only; not yet registered. No dependencies or real 3D. Next living gallery.
