@@ -550,3 +550,6 @@
 
 ## MAISON 01 / editorial entrance
 - Started fashion SIGNATURE on expansion/maison after AMBROSIA merge. Bilingual editorial split hero, original schematic olive coat SVG, ivory/charcoal/olive palette, responsive container layout, reduced-motion entrance. Roadmap: collection, product studio, look composer, shopping experience, showroom integration, quality gate. Not registered or tested yet; no real photography or commerce.
+
+## MAISON 02 / collection
+- Six fictional pieces in HERITAGE, ESSENCE and NOCTURNE; combined collection/type/color filters, local favorites and favorites-only filter, reset, per-card color previews with original SVG silhouettes, bilingual USD prices and responsive grid. Choosing a card swatch clears global color filter to show the selected variant. No real inventory, photography or persistence. Next: product studio. Build/browser checks pending.
