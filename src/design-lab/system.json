@@ -1,0 +1,26 @@
+[
+  {
+    "id": "zenith",
+    "name": "ZENITH",
+    "en": "Minimal design system",
+    "fa": "سیستم مینیمال"
+  },
+  {
+    "id": "crystal",
+    "name": "CRYSTAL",
+    "en": "Glass interface system",
+    "fa": "سیستم شیشه‌ای"
+  },
+  {
+    "id": "framework",
+    "name": "FRAMEWORK",
+    "en": "Enterprise design system",
+    "fa": "سیستم سازمانی"
+  },
+  {
+    "id": "riot",
+    "name": "RIOT",
+    "en": "Neobrutalist design system",
+    "fa": "سیستم نئوبروتالیسم"
+  }
+]

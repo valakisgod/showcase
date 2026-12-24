@@ -1,0 +1,26 @@
+[
+  {
+    "id": "phantom",
+    "name": "PHANTOM",
+    "en": "Holographic command interface",
+    "fa": "مرکز فرماندهی هولوگرافیک"
+  },
+  {
+    "id": "eclipse",
+    "name": "ECLIPSE",
+    "en": "Spatial glass workspace",
+    "fa": "فضای کاری شیشه‌ای"
+  },
+  {
+    "id": "singularity",
+    "name": "SINGULARITY",
+    "en": "AI core interface",
+    "fa": "رابط هسته هوش مصنوعی"
+  },
+  {
+    "id": "nebula",
+    "name": "NEBULA",
+    "en": "Space exploration interface",
+    "fa": "رابط اکتشاف فضایی"
+  }
+]

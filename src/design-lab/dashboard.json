@@ -1,0 +1,26 @@
+[
+  {
+    "id": "prism",
+    "name": "PRISM",
+    "en": "Business intelligence",
+    "fa": "هوش تجاری"
+  },
+  {
+    "id": "sentinel",
+    "name": "SENTINEL",
+    "en": "Infrastructure monitoring",
+    "fa": "پایش زیرساخت"
+  },
+  {
+    "id": "folio",
+    "name": "FOLIO",
+    "en": "Accounting workspace",
+    "fa": "حسابداری"
+  },
+  {
+    "id": "stride",
+    "name": "STRIDE",
+    "en": "Project management",
+    "fa": "مدیریت پروژه"
+  }
+]

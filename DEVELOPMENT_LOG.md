@@ -271,3 +271,39 @@
 
 ## Final Polish 04 / RC-02 preparation
 - CI #104 passed 19/19 tests, build and all budgets. Entry gzip 70,893 B; total JS/CSS gzip 108,176 B; visual assets raw 8,492 B; ZIP 118,226 B. Updated version to 0.2.0-rc.2, README and release checklist. Final CI, preview review, lockfile and physical device checks pending. No merge or deployment performed.
+
+## Design Lab 01 / foundation
+- RC-02 merged into main with owner approval; deployment not independently verified. Created separate design-lab branch with hash-based lazy route, bilingual navigation, six filterable category placeholders and 24 planned concepts. Existing live gallery remains separate. CSS schematic placeholders only, no completed visual designs or ordering backend. CI and actual load comparison pending.
+
+## Design Lab 02 / Mobile collection
+- Foundation CI #109 passed. Added four original lightweight SVG presentation boards ONYX, ORBIT, ECHO, MUSE with distinct palettes and static mobile UI compositions. Lazy image loading, bilingual captions and mobile category integration. English sample text inside artwork; not editable Figma files or functioning apps. New CI pending. Main unchanged.
+
+## Design Lab 03 / Web collection
+- Mobile collection CI passed. Added four original SVG web presentation boards FORMA, TERRA, VECTOR and NOIR, lazy-loaded in web category with bilingual captions. Static English artwork, no functioning websites or editable Figma source. New CI pending; main unchanged.
+
+## Design Lab 04 / Dashboard collection
+- Web collection CI passed. Added four original lightweight SVG dashboard boards PRISM, SENTINEL, FOLIO and STRIDE with synthetic metrics and distinct layouts (charts, service health, ledger, kanban). Lazy images and bilingual gallery captions; English static artwork, not live dashboards or editable Figma documents. New CI pending; main unchanged.
+
+## Design Lab 05 / Experimental collection
+- Dashboard collection CI passed. Added four original SVG concept boards PHANTOM, ECLIPSE, SINGULARITY and NEBULA, with holographic, glass, AI core and orbital visual themes. Static vector art, lazy images, bilingual captions, English artwork labels. No WebGL, external assets or real AI functionality. New CI pending; main unchanged.
+
+## Design Lab 06 / Brand identity collection
+- Experimental CI passed. Added four original SVG identity boards ROAST, NEXUM, VELOUR, KINETIC with conceptual marks, palettes, typography samples and stationery mockups. Fictional concept names, not trademark-cleared or complete brand guidelines. Lazy images, bilingual captions, English artwork labels. New CI pending; main unchanged.
+
+## Design Lab 07 / Design systems collection
+- Brand collection CI passed. Added four original SVG boards ZENITH, CRYSTAL, FRAMEWORK and RIOT with palette tokens, typography, controls and cards. Static component studies, not implemented component libraries or Figma files. All 24 initial concept boards now committed across six categories, with lazy images and bilingual gallery captions; artwork labels English. New CI pending; main unchanged.
+
+## Design Lab 08 / Immersive gallery
+- Design systems CI passed. Consolidated six collections into a shared renderer, removed redundant category placeholders, added responsive editorial hero, category counts, stable work numbers, larger two-column boards and single-column mobile layout. Lazy SVG loading retained; subtle fine-pointer hover motion respects reduced motion. Static concept disclosure added. Viewer and ordering still pending. New CI and actual browser checks pending; main unchanged.
+
+## Design Lab 09 / Design viewer
+- Immersive gallery CI passed. Added native modal viewer, same-collection previous/next, RTL-aware arrow keys, 100–300% zoom with scrollable stage, Escape handling, body scroll lock and opener focus restoration. SVGs remain static; no new dependencies. Source regression test added. New CI and actual browser/mobile interaction checks pending; main unchanged.
+
+## Design Lab 10 / Commission brief
+- Viewer CI passed. Added two bilingual service options and local project brief composer with manually copyable text. No submission, contact collection, storage or backend. New CI pending; main unchanged.
+
+## Design Lab 11 / Performance audit guard
+- Commission CI passed. Added automated checks for 24 unique boards, six categories, bilingual metadata, SVG validity marker, 16 KiB per board and 128 KiB combined provisional limits, lazy loading and async decoding. Existing build budget remains active. Actual browser FPS, network and mobile validation pending; English labels inside boards remain a localization limitation. New CI pending; main unchanged.
+
+## Design Lab 12 / RC-03 preparation
+- Asset guard CI passed. Prepared version 0.3.0-rc.3 and release acceptance checklist for 24 boards and 12 existing live demos. Gallery bilingual; artwork labels English. Actual browser/device validation, artwork localization and dependency lockfile remain outstanding. New CI pending; no merge or deployment performed.

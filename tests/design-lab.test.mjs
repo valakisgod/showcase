@@ -1,0 +1,1 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';test('design lab is a separate lazy route',()=>{const app=readFileSync('src/App.tsx','utf8');assert.match(app,/lazy\(\(\)=>import\('\.\/design-lab\/DesignLab'\)/);assert.match(app,/#design-lab/);assert.match(app,/lab\?<Suspense/)});
