@@ -134,3 +134,9 @@
 - Converted all twelve demo imports to React.lazy dynamic imports with bilingual Suspense fallback; added static integration test for registry, routes and lazy loading.
 - Intended to defer demo code and styles until selected; actual bundle sizes, network waterfall and device FPS not measured yet. New CI pending.
 - Next: inspect production bundle sizes and add measurable budgets; browser/device testing.
+
+## 2026-12-24 — Performance Lab / phase 2
+- Lazy-loading CI succeeded (run 51619033955).
+- Added gzip bundle measurement and CI budget gate: index JS/CSS 100 KiB, total JS/CSS 200 KiB, largest individual JS/CSS 100 KiB; requires entry JS and at least 13 assets. Initial provisional budgets, not measured device speed. Entry metric excludes any separately emitted shared dependencies and is not a full network waterfall.
+- CI will print per-file raw/gzip sizes and fail on exceeded budgets. First measurements pending.
+- Next: inspect CI results and audit animation lifecycle and actual device performance.
