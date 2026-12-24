@@ -502,3 +502,6 @@
 
 ## VELVET 02 / private rooms
 - Added RUBY, NOIR, IMPERIAL fictional private salons with distinct capacities, amenities, USD room fees, original schematic illustrations, selected-room floor layout and party controls. Parent owns room and guest state for subsequent stages. Selecting a room clamps party size to its capacity; later guest changes show incompatibility. No real availability or reservation. Next: atmosphere studio. Build and browser checks pending.
+
+## VELVET 03 / atmosphere studio
+- Shared parent atmosphere state, three presets, independent light intensity, fabric and decor controls, live room-aware SVG illustration, sample USD decor fee and reset. No actual lighting hardware, photorealistic rendering or external assets. Next: tasting journey. Build/browser checks pending.
