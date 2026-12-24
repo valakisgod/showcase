@@ -556,3 +556,6 @@
 
 ## MAISON 03 / product studio
 - Added per-piece native detail dialog sized to demo viewport, focus restoration, garment and schematic fabric views, color/size controls, fictional material and construction details, illustrative size table and care caveat. Selection is local to dialog; cart and look composer integration pending. No verified measurements, photography or inventory. Build/browser checks pending. Next: look composer.
+
+## MAISON 04 / look composer
+- Added three editable outfit presets, empty start, independent garment/color/size selection, remove controls, schematic moodboard and live USD total. Dress replaces top/bottom and vice versa. No virtual try-on, fit prediction, real inventory or persistence; cart integration pending. Build/browser checks pending. Next: shopping experience.
