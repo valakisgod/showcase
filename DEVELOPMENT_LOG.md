@@ -396,3 +396,6 @@
 
 ## HORIZON 06 / property intelligence panel
 - Added accessible native detail dialog with focus restoration, width tied to simulated demo viewport via ResizeObserver, three conceptual gallery views, overview/price/nearby controls, per-m² comparison against three-listing sample mean, explicitly fictional nearby distances. No floor plans, virtual tours or live data. CI and browser checks pending.
+
+## HORIZON 07 / smart viewing
+- Added three-step simulated viewing/consultation request, five upcoming dates, five time slots, local duplicate-slot prevention, review, confirmation, request history and cancellation. Requests survive detail dialog closure only during demo session. No contact collection, actual booking or server status. CI/browser checks pending.
