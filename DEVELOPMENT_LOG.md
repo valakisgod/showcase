@@ -32,3 +32,11 @@
 - CSS-only procedural scene, three quality tiers, reduced-motion/save-data hints, background-tab pause, and sustained low-frame-rate downgrade.
 - No external media or WebGL dependencies. Hardware concurrency is only a heuristic; actual device performance is unverified.
 - New CI pending; lockfile and device profiling remain outstanding. Next: verify CI and refine cinematic entrance.
+
+## 2026-12-24 — Cinematic Entrance prototype
+- Living Engine CI run 51599854288 completed successfully.
+- Added src/entrance/CinematicEntrance.tsx and entrance.css; updated App.tsx and added tests/entrance.test.mjs.
+- Responsive cinematic hero with bilingual copy, layered scene, subtle reveal, accessible gallery link and reduced-motion support.
+- CSS-only art direction chosen for this iteration; no video or actual 3D assets yet.
+- Two additional static smoke tests authored; new CI and visual/device verification pending. Lockfile still outstanding.
+- Next: verify CI, implement showroom gallery and demo registry.
