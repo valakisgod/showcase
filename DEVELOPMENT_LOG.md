@@ -203,3 +203,6 @@
 - PR #1 merged at 67d791b; user enabled Pages via GitHub Actions and reported successful publish workflow.
 - User reports all requested smoke checks working without problems: loading, animation, language switching, demo opening and mobile display mode. This is user-reported acceptance, not independent browser verification or physical-device benchmarking.
 - Remaining: measured device performance, dependency lockfile, and commercial contact/order features.
+
+## Visual Overhaul 2.0 — VOID Experience / phase 1
+- Approved C-led design with cinematic lighting and premium typography. Added CSS-only featured product stage, focus/hover accent and links to gallery cards. No new dependencies or image assets. Physical/visual tests pending; production remains unchanged.
