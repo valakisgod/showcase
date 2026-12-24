@@ -254,3 +254,6 @@
 
 ## ATLAS 2.0 / industrial inventory dashboard
 - AURA CI #92 passed. Added steel-blue palette, low-stock KPI and row accents, decorative stock meters (100-unit visual cap, not capacity), responsive inventory controls, accessible quantity button labels and movement styling. Existing bilingual search, filtering, quantity changes and item creation preserved. Fictional session-local data; no dependencies. New CI and visual/device checks pending.
+
+## SENTIENT 2.0 / intelligence workspace
+- ATLAS CI #94 passed. Added layered orbital core, simulation status, responsive conversation and mission panels, empty state and accessible task progress. Preserved scripted modes, message and task controls, bilingual UI and existing motion visibility handling. No actual AI model, server or external dependencies. All 12 redesigns committed; final CI and device/visual/performance checks pending. Main unchanged.
