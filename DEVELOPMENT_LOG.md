@@ -263,3 +263,5 @@
 
 ## Final Polish 02 / experience audit
 - Final Polish 01 CI #98 passed. Scoped global section/article layout to direct main children to avoid imposing shell height and flex layout on demo sections. Added sticky modal controls, selected viewport state styling, body scroll lock with restoration, opener focus restoration, input/select focus outlines and mobile viewport height. Extended offscreen animation selector to fashion hero art (verify actual selector in follow-up). No dependencies. New CI pending; browser keyboard, RTL and device checks still required.
+
+- Follow-up: verified actual ÉLAN animation selector in fashion.css and corrected offscreen observer to target `.fashion-editorial-art .fashion-silhouette`. CI pending.
