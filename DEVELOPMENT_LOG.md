@@ -604,3 +604,6 @@
 
 ## RUNWAY 03 / show director
 - Editable six-look cue sheet, add/remove/reorder, five duration presets, direct cue selection, play/pause/previous/next/restart, countdown and total progress, automatic advancement, completion state, hidden-tab pause and timeout cleanup. Edits reset playback; timer is approximate, not production show synchronization. Local schematic SVG only. Build/browser checks pending. Next lighting and camera.
+
+## RUNWAY 04 / lighting and camera
+- Added controlled stage presets Editorial/Midnight/Spotlight, five light colors, intensity 50–150%, three schematic view angles, zoom 80–150%, reset. Applied to director's active look without resetting playback. CSS brightness, shadow, skew and scale only; not real lighting or 3D camera. Hardened cue sheet layout with bounded 88px duration column and non-character-breaking labels after chat preview overflow report; actual browser layout not yet verified. Next backstage. Build/browser checks pending.
