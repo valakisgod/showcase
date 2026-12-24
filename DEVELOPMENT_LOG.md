@@ -372,3 +372,6 @@
 
 ## Expansion 05 / VERDANT private viewing
 - Added five upcoming local dates, six illustrative time slots, localized date labels, selection reset when day changes, disabled confirmation until time chosen, local confirmation and retry. No actual booking, contact collection, backend or availability checks. Showroom integration and CI/browser verification pending.
+
+## Expansion 06 / showroom integration
+- Registered Verdant as Signature and Axis as Essential in estate industry, added estate collection filter, dynamic showroom count and exhibit count budget, lazy viewer route, original SVG exhibit and micro tokens. Other existing tier assignments intentionally unset. Existing byte budgets unchanged. CI and browser acceptance pending.
