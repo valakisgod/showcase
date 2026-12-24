@@ -387,3 +387,6 @@
 
 ## HORIZON 03 / smart search
 - Added combined bilingual name search, neighborhood segmented controls, max price and min area native sliders with live values, minimum bedroom selection, reset, result count and empty state. Both schematic pins and result list use the same filtered dataset; focus disabled when selected property is filtered out. No new dependencies. Build/browser checks pending.
+
+## HORIZON 04 / linked experience
+- Added responsive property cards with distinct schematic SVG silhouettes, price per square meter, session-local favorites and saved-only filter, price/area sorting, shared selection and map recentering from both pins and cards. Existing combined filters preserved. No photography, persistent storage or real market data. Build and browser verification pending.
