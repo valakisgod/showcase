@@ -586,3 +586,6 @@
 
 ## ATELIER 06 / custom order
 - Session-local bespoke dossier with six valid measurements required, standard/priority sample lead times, optional note, itemized fabric/base labor/design/priority cost, signature-bound review and immutable confirmed snapshot, expandable history and cancellation. No real submission/payment/persistence, taxes or guaranteed lead time. Build/browser checks pending. Next: showroom integration.
+
+## ATELIER 07 / showroom integration
+- Registered ATELIER as fashion PREMIUM with bilingual metadata, lazy route, micro tokens, card styling and original schematic exhibit SVG. Restored missing ESSENTIAL tier metadata for existing ÉLAN. Branch 22/60, fashion 3/5; main 21/60. No dependencies added. Next quality gate. Physical/browser tests pending.

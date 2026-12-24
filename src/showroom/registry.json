@@ -8,7 +8,7 @@
     "status": "ready",
     "brand": "ÉLAN",
     "industry": "fashion",
-    "tier": ""
+    "tier": "ESSENTIAL"
   },
   {
     "id": "maison",
@@ -20,6 +20,17 @@
     "brand": "MAISON",
     "industry": "fashion",
     "tier": "SIGNATURE"
+  },
+  {
+    "id": "atelier",
+    "category": "web",
+    "en": "Bespoke garment design and tailoring studio",
+    "fa": "استودیوی طراحی و دوخت اختصاصی پوشاک",
+    "color": "#d2a27d",
+    "status": "ready",
+    "brand": "ATELIER",
+    "industry": "fashion",
+    "tier": "PREMIUM"
   },
   {
     "id": "estate",
