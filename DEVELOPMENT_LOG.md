@@ -378,3 +378,6 @@
 
 ## Expansion 07 / quality gate correction
 - CI run 51650493674: 23/26 passed, three legacy fixed-count tests failed at 13 vs 12; build not reached. Updated counts to registry-driven uniqueness and lazy-route coverage, retained minimum 13, added missing Verdant preview selector. Byte budgets unchanged. Rerun pending.
+
+## Expansion / HORIZON 01 foundation
+- VERDANT merged after successful CI run 51650788030; browser/device acceptance pending. Started expansion/horizon from merge e74b452. HORIZON Premium bilingual navy/steel visual foundation and original inline SVG skyline, responsive container layout, fictional-data disclosure. Planned schematic interactive map, linked search, neighborhood comparison and price analytics. No real map data or external services; no 3D tours at this tier. Integration and CI pending.
