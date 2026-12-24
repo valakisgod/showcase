@@ -227,3 +227,6 @@
 
 ## AXIS 2.0 / architectural editorial
 - ÉLAN CI #74 passed. Added split architectural hero, layered CSS building artwork, transaction labels, live result count and responsive filter surface. Existing search, filters, saved items and simulated viewing request preserved. Fictional property illustrations, not photographs; new CI and visual tests pending.
+
+## EMBER 2.0 / warm dining editorial
+- AXIS CI #76 passed. Added responsive editorial dining hero, CSS table scene with candle and cutlery, distinct plate illustrations, refined menu and reservation surfaces. Existing order and simulated booking preserved. No new dependencies, photographs or real reservations. New CI and visual/device checks pending.
