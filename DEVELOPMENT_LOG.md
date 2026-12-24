@@ -547,3 +547,21 @@
 
 ## AMBROSIA 10 / quality gate and merge
 - Foundation CI #253 (run 51667593503) completed successfully; PR #12 merged at a9fbb43448afa87ad8d6ea1c18cb2c9c50220f7f. Main now contains 20/60 demos; restaurant and real estate collections complete. Deployment and physical browser/device acceptance remain unverified. Next: fashion SIGNATURE.
+
+## MAISON 01 / editorial entrance
+- Started fashion SIGNATURE on expansion/maison after AMBROSIA merge. Bilingual editorial split hero, original schematic olive coat SVG, ivory/charcoal/olive palette, responsive container layout, reduced-motion entrance. Roadmap: collection, product studio, look composer, shopping experience, showroom integration, quality gate. Not registered or tested yet; no real photography or commerce.
+
+## MAISON 02 / collection
+- Six fictional pieces in HERITAGE, ESSENCE and NOCTURNE; combined collection/type/color filters, local favorites and favorites-only filter, reset, per-card color previews with original SVG silhouettes, bilingual USD prices and responsive grid. Choosing a card swatch clears global color filter to show the selected variant. No real inventory, photography or persistence. Next: product studio. Build/browser checks pending.
+
+## MAISON 03 / product studio
+- Added per-piece native detail dialog sized to demo viewport, focus restoration, garment and schematic fabric views, color/size controls, fictional material and construction details, illustrative size table and care caveat. Selection is local to dialog; cart and look composer integration pending. No verified measurements, photography or inventory. Build/browser checks pending. Next: look composer.
+
+## MAISON 04 / look composer
+- Added three editable outfit presets, empty start, independent garment/color/size selection, remove controls, schematic moodboard and live USD total. Dress replaces top/bottom and vice versa. No virtual try-on, fit prediction, real inventory or persistence; cart integration pending. Build/browser checks pending. Next: shopping experience.
+
+## MAISON 05 / shopping experience
+- Shared session cart from product studio and complete sized looks; variant-key merging, quantity 1–10, removal, sample standard/express delivery, live totals, signature-bound review and latest receipt snapshot. No real payment, inventory, shipping, tax or persistence. Build/browser checks pending. Next: showroom integration.
+
+## MAISON 06 / showroom integration
+- Registered MAISON as fashion SIGNATURE, bilingual metadata, lazy viewer route, micro tokens, original olive coat exhibit SVG and product-specific card styling. Branch contains 21/60 demos, fashion 2/5; main remains 20. No dependencies added. Next: quality gate PR and CI. Physical device and deployment checks pending.

@@ -11,6 +11,17 @@
     "tier": ""
   },
   {
+    "id": "maison",
+    "category": "web",
+    "en": "Curated boutique and outfit composer",
+    "fa": "بوتیک اختصاصی و استایل‌ساز",
+    "color": "#747a61",
+    "status": "ready",
+    "brand": "MAISON",
+    "industry": "fashion",
+    "tier": "SIGNATURE"
+  },
+  {
     "id": "estate",
     "category": "web",
     "en": "Real estate",
