@@ -292,3 +292,6 @@
 
 ## Design Lab 07 / Design systems collection
 - Brand collection CI passed. Added four original SVG boards ZENITH, CRYSTAL, FRAMEWORK and RIOT with palette tokens, typography, controls and cards. Static component studies, not implemented component libraries or Figma files. All 24 initial concept boards now committed across six categories, with lazy images and bilingual gallery captions; artwork labels English. New CI pending; main unchanged.
+
+## Design Lab 08 / Immersive gallery
+- Design systems CI passed. Consolidated six collections into a shared renderer, removed redundant category placeholders, added responsive editorial hero, category counts, stable work numbers, larger two-column boards and single-column mobile layout. Lazy SVG loading retained; subtle fine-pointer hover motion respects reduced motion. Static concept disclosure added. Viewer and ordering still pending. New CI and actual browser checks pending; main unchanged.
