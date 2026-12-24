@@ -331,3 +331,6 @@
 
 ## UX Reconstruction 08 / PULSE Detail Edition
 - LEDGER CI passed. Added large accessible set controls, segmented set completion track, direct rest duration presets, full-width start/session controls and rest-complete status. Preserved deadline timer and hidden-tab behavior. No audio/haptic or wearable integration. Browser validation pending.
+
+## UX Reconstruction 09 / NEXORA Detail Edition
+- PULSE CI passed. Added direct period controls, accessible metric groups, selectable monthly chart points with live value readout, highlighted bars and compact responsive chart controls. Preserved synthetic KPI calculations and report table; no live data or external chart library. Browser validation pending.
