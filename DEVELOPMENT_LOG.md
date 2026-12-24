@@ -170,3 +170,9 @@
 - Added CSS-only depth grid, ambient layer, refined orb, orbital rings, frame corners and bilingual signature. RTL mirrors principal composition; balanced/lite suppress selected decorative layers. Existing motion suspension preserved. No new dependencies or media.
 - New CI and visual/device verification pending; no claim of measured visual quality or FPS.
 - Next: reactive lighting with resource gating and reduced-motion support.
+
+## 2026-12-24 — Visual Evolution / Reactive Lighting
+- Cinematic Depth CI passed (run 51621335931).
+- Added pointer-reactive ambient light for active Ultra scene on fine mouse pointers only; coalesces updates to one RAF, no React state updates per move. Cleans listeners and pending frames on disable/unmount; reduced motion, coarse pointers, hidden tabs and lower quality retain static lighting. No new dependencies.
+- Static wiring test added. Gradient updates may incur paint cost; actual FPS and visual/device checks pending, new CI pending.
+- Next: lightweight transitions and showroom polish.
