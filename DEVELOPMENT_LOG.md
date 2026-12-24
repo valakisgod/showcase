@@ -25,3 +25,10 @@
 - Tests: two static smoke tests authored; CI execution pending. No runtime or mobile performance verification yet.
 - Dependencies pinned directly; lockfile still needed. Motion/Three.js intentionally deferred until visual engine work.
 - Next: verify CI, add lockfile, then implement LIVING ENGINE.
+
+## 2026-12-24 — Living Engine prototype
+- Foundation CI run 51599240914 completed successfully (tests and build workflow).
+- Added src/living/quality.ts, LivingScene.tsx and living.css; integrated scene into App.tsx.
+- CSS-only procedural scene, three quality tiers, reduced-motion/save-data hints, background-tab pause, and sustained low-frame-rate downgrade.
+- No external media or WebGL dependencies. Hardware concurrency is only a heuristic; actual device performance is unverified.
+- New CI pending; lockfile and device profiling remain outstanding. Next: verify CI and refine cinematic entrance.
