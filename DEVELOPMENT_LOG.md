@@ -526,3 +526,6 @@
 
 ## AMBROSIA 03 / sensory studio
 - Independent session-local world settings, light/warmth sliders, optional animated shimmer, reset and opt-in Web Audio filtered generated noise with volume and world-dependent filter. Stops on hidden tab/unmount; reduced motion respected. No recorded music or actual acoustic/lighting simulation. Audio and build/browser verification pending. Next: gastronomy atelier.
+
+## AMBROSIA 04 / gastronomy atelier
+- Parent-owned five required and two optional courses, fourteen fictional dishes, per-course plating style with schematic SVG preview, non-alcoholic pairing, live per-guest price and estimated duration. Fixed course sequence; shared menu, no real food service or complete allergen information. Next: evening director. Build/browser checks pending.
