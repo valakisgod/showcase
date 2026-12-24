@@ -417,3 +417,6 @@
 
 ## OBSIDIAN 05 / spatial experience
 - Added CSS perspective mode to the interactive blueprint, rotation/tilt/zoom controls and reset, preserved room selection and furniture toggle. Reduced-motion-aware transitions. Stylized 2.5D planar projection with visual depth, not a volumetric 3D model or walkthrough. No WebGL/dependencies. Build and device checks pending.
+
+## OBSIDIAN 06 / residence dossier
+- Added four direct detail views: architecture, selectable estate-specific finish swatches, amenities, and calculated illustrative valuation per square meter. Linked to selected available floor/unit. Bilingual responsive controls, CSS texture approximation, no real specifications or appraisal. CI/browser checks pending.
