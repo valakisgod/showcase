@@ -274,3 +274,6 @@
 
 ## Design Lab 01 / foundation
 - RC-02 merged into main with owner approval; deployment not independently verified. Created separate design-lab branch with hash-based lazy route, bilingual navigation, six filterable category placeholders and 24 planned concepts. Existing live gallery remains separate. CSS schematic placeholders only, no completed visual designs or ordering backend. CI and actual load comparison pending.
+
+## Design Lab 02 / Mobile collection
+- Foundation CI #109 passed. Added four original lightweight SVG presentation boards ONYX, ORBIT, ECHO, MUSE with distinct palettes and static mobile UI compositions. Lazy image loading, bilingual captions and mobile category integration. English sample text inside artwork; not editable Figma files or functioning apps. New CI pending. Main unchanged.

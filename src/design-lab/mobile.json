@@ -1,0 +1,26 @@
+[
+  {
+    "id": "onyx",
+    "name": "ONYX",
+    "en": "Private banking",
+    "fa": "بانکداری خصوصی"
+  },
+  {
+    "id": "orbit",
+    "name": "ORBIT",
+    "en": "Task management",
+    "fa": "مدیریت کارها"
+  },
+  {
+    "id": "echo",
+    "name": "ECHO",
+    "en": "Music discovery",
+    "fa": "کشف موسیقی"
+  },
+  {
+    "id": "muse",
+    "name": "MUSE",
+    "en": "Fashion boutique",
+    "fa": "بوتیک مد"
+  }
+]
