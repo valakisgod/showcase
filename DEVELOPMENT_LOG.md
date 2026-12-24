@@ -322,3 +322,6 @@
 
 ## UX Reconstruction 05 / AXIS Detail Edition
 - EMBER CI passed. Added segmented transaction and room filters, reset action, property spec chips with visible transaction type, refined responsive filter/card surfaces and accessible detail close icon. Existing area and budget controls, saved properties and simulated viewing preserved. Browser validation pending.
+
+## UX Reconstruction 06 / ELAN Detail Edition
+- AXIS CI passed. Added visible color swatches, quantity selector (1–10 per add), live line price, cart increment/decrement controls, circular accessible close icons and refined product panel surfaces. Existing variant-aware cart and fictional shopping behavior preserved. No payment or persistence; browser validation pending.
