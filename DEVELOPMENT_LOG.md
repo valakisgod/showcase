@@ -304,3 +304,6 @@
 
 ## Design Lab 11 / Performance audit guard
 - Commission CI passed. Added automated checks for 24 unique boards, six categories, bilingual metadata, SVG validity marker, 16 KiB per board and 128 KiB combined provisional limits, lazy loading and async decoding. Existing build budget remains active. Actual browser FPS, network and mobile validation pending; English labels inside boards remain a localization limitation. New CI pending; main unchanged.
+
+## Design Lab 12 / RC-03 preparation
+- Asset guard CI passed. Prepared version 0.3.0-rc.3 and release acceptance checklist for 24 boards and 12 existing live demos. Gallery bilingual; artwork labels English. Actual browser/device validation, artwork localization and dependency lockfile remain outstanding. New CI pending; no merge or deployment performed.
