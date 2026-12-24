@@ -1,0 +1,21 @@
+.demo-viewport{--micro-accent:#b99af1;--micro-radius:12px;--micro-focus:#b99af1}
+.demo-viewport[data-product=fashion]{--micro-accent:#9d7850;--micro-radius:6px;--micro-focus:#8a603c}
+.demo-viewport[data-product=estate]{--micro-accent:#70a9d8;--micro-radius:10px;--micro-focus:#70a9d8}
+.demo-viewport[data-product=restaurant]{--micro-accent:#d5aa71;--micro-radius:12px;--micro-focus:#d5aa71}
+.demo-viewport[data-product=finance]{--micro-accent:#64d5b0;--micro-focus:#64d5b0}
+.demo-viewport[data-product=fitness]{--micro-accent:#a3f45e;--micro-radius:8px;--micro-focus:#a3f45e}
+.demo-viewport[data-product=analytics]{--micro-accent:#70b5ff;--micro-focus:#70b5ff}
+.demo-viewport[data-product=clinic]{--micro-accent:#168779;--micro-focus:#168779}
+.demo-viewport[data-product=corporate]{--micro-accent:#a08b72;--micro-radius:4px;--micro-focus:#a08b72}
+.demo-viewport[data-product=booking]{--micro-accent:#b79aff;--micro-radius:16px}
+.demo-viewport[data-product=portfolio]{--micro-accent:#ef9cdb;--micro-radius:18px;--micro-focus:#ef9cdb}
+.demo-viewport[data-product=inventory]{--micro-accent:#79a9ce;--micro-radius:8px;--micro-focus:#79a9ce}
+.demo-viewport[data-product=assistant]{--micro-accent:#b99aff;--micro-radius:16px}
+.demo-viewport :is(input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea){border-radius:var(--micro-radius);min-height:44px;padding-block:10px;padding-inline:12px;accent-color:var(--micro-accent)}
+.demo-viewport :is(button,input,select,textarea):focus-visible{outline:2px solid var(--micro-focus);outline-offset:3px}
+.demo-viewport :is(input[type=checkbox],input[type=radio],input[type=range]){accent-color:var(--micro-accent)}
+.demo-viewport button{border-radius:var(--micro-radius);min-height:44px;touch-action:manipulation}
+.demo-viewport button:disabled{opacity:.55;cursor:not-allowed}
+.demo-viewport textarea{resize:vertical}
+@media(hover:hover) and (pointer:fine){.demo-viewport :is(input,select,textarea):hover:not(:disabled){border-color:var(--micro-accent)}.demo-viewport button:hover:not(:disabled){filter:brightness(1.08)}}
+@media(prefers-reduced-motion:no-preference){.demo-viewport button{transition:filter .15s,transform .15s,background-color .15s,border-color .15s}.demo-viewport button:active:not(:disabled){transform:translateY(1px)}}

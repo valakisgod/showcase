@@ -313,3 +313,6 @@
 
 ## UX Reconstruction 02 / Responsive Engine
 - Inspected all 12 demo stylesheets: width breakpoints used viewport media queries despite simulated mobile width. Converted width queries to named demo container queries and demo viewport font units to cqw; retained motion and pointer media queries. Added named container and heading wrap baseline. Browser/device validation pending. CI not yet available for prior commit; PR required. Main unchanged.
+
+## UX Reconstruction 03 / Micro Design System
+- Added shared lightweight control baseline with 12 product-specific accent and radius tokens, minimum 44px control height, focus rings, disabled states, native input accents, subtle press feedback and reduced-motion handling. Preserved native form behavior and existing product palettes. Individual control redesigns next; visual/device validation pending. Owner principle: beauty is in the details.
