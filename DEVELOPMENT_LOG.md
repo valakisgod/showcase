@@ -541,3 +541,6 @@
 
 ## AMBROSIA 08 / adaptive engine
 - Added AUTO/manual Ultra/Balanced/Lite visual quality, initial device heuristics, reduced-motion override, two consecutive 2-second sub-45 FPS windows trigger automatic downgrade, viewport intersection and hidden-tab sampling suspension, offscreen animation pause. Core functionality unchanged; audio remains separately opt-in. No measured physical-device FPS or guaranteed performance. Next: showroom integration and CI.
+
+## AMBROSIA 09 / showroom integration
+- Registered AMBROSIA as restaurant MASTERPIECE, bilingual metadata, lazy DemoViewer route, product micro tokens, card styling and original SVG exhibit. Branch now contains 20 interactive demos, restaurant 5/5; main remains 19 until merge. No dependencies added. Next: quality gate PR and CI; deployment and physical tests pending.
