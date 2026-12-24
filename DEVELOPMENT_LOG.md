@@ -328,3 +328,6 @@
 
 ## UX Reconstruction 07 / LEDGER Detail Edition
 - ELAN CI passed. Added segmented income/expense and category selection, prominent currency input, amount-gated submit, transaction filter buttons, directional transaction markers and accessible remove icons. Preserved synthetic ledger calculations, budget and native numeric validation. No bank connection or persistence; browser validation pending.
+
+## UX Reconstruction 08 / PULSE Detail Edition
+- LEDGER CI passed. Added large accessible set controls, segmented set completion track, direct rest duration presets, full-width start/session controls and rest-complete status. Preserved deadline timer and hidden-tab behavior. No audio/haptic or wearable integration. Browser validation pending.
