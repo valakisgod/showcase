@@ -381,3 +381,6 @@
 
 ## Expansion / HORIZON 01 foundation
 - VERDANT merged after successful CI run 51650788030; browser/device acceptance pending. Started expansion/horizon from merge e74b452. HORIZON Premium bilingual navy/steel visual foundation and original inline SVG skyline, responsive container layout, fictional-data disclosure. Planned schematic interactive map, linked search, neighborhood comparison and price analytics. No real map data or external services; no 3D tours at this tier. Integration and CI pending.
+
+## HORIZON 02 / map engine
+- Added fictional shared property dataset and lightweight SVG schematic map with accessible HTML price pins, selected property, linked result buttons, 100–200% zoom, reset and focus controls. No external map SDK, geolocation or real coordinates. Search/filter integration, CI and browser testing pending.
