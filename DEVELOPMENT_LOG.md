@@ -363,3 +363,6 @@
 
 ## Expansion 02 / VERDANT Property Card 2.0
 - Three fictional residences with original SVG exterior/interior/courtyard illustrations, per-card gallery navigation, accessible favorite toggles and favorites filter, responsive grid and localized USD prices. Session-local only; no real photography or backend. Comparison, details, booking and showroom integration pending; CI not yet verified.
+
+## Expansion 03 / VERDANT comparison
+- Added independent per-card comparison selection (maximum three), clear/remove controls, localized price, area, bedrooms and calculated price per square metre, lowest-price indicator. Responsive comparison cards; no recommendation or real market data. Build and browser verification pending; showroom integration pending.
