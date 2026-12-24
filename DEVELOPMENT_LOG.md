@@ -641,3 +641,6 @@
 
 ## COUTURE 08 / showroom integration
 - Registered COUTURE as fashion MASTERPIECE, bilingual card, lazy viewer route, micro-design tokens and original lightweight SVG exhibit. Registry now contains 24 demos, fashion five tiers on branch. No new dependencies. Main unchanged; quality gate and CI pending. Next open PR and verify tests/build/budget.
+
+## COUTURE 09 / quality gate and merge
+- Foundation CI #298 (51683321658) completed successfully. PR #16 merged into main at 6e619a750a03728a344dff5a1dcd5ae2cacac494. 24/60 interactive demos, fashion 5/5, estate 5/5, restaurant 5/5. Deployment and physical device/audio checks remain unverified. Next finance collection.
