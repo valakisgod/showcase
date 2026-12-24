@@ -29,3 +29,5 @@
 .demo-viewport[data-product=aether]{--micro-accent:#e3c9b9;--micro-radius:12px;--micro-focus:#e3c9b9}
 
 .demo-viewport[data-product=saffron]{--micro-accent:#92703a;--micro-radius:8px;--micro-focus:#53634d}
+
+.demo-viewport[data-product=palate]{--micro-accent:#b9d6ce;--micro-radius:8px;--micro-focus:#e7c58a}

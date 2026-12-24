@@ -492,3 +492,6 @@
 
 ## PALATE 06 / smart reservation
 - Connected table, guest count and preorder to seven-day calendar, six fixed 90-minute sample slots, past-slot rejection, same-table/date/slot local conflict checks, review invalidation on selection changes, immutable booking snapshots and cancellation. No real availability, payment, submission or persistence. Existing preorder remains after confirmation for further editing. Next: showroom integration and quality gate; build/browser checks pending.
+
+## PALATE 07 / showroom integration
+- Registered PALATE as restaurant PREMIUM, 18/60 interactive demos on branch. Added lazy viewer route, micro tokens, dedicated showroom preview and original lightweight SVG exhibit. No new dependencies. Next: quality gate, PR and CI verification; physical acceptance pending.
