@@ -80,3 +80,9 @@
 - Added Ledger.tsx and ledger.css; wired DemoViewer and finance registry entry.
 - Bilingual simulated income/expense ledger, editable budget, category progress charts, transaction creation/removal/filtering, USD demo amounts. No banking integration, persistence or real financial data.
 - New CI and visual/device tests pending. Next: verify CI and build fitness demo.
+
+## 2026-12-24 — PULSE prototype
+- LEDGER CI succeeded (run 51614321051).
+- Added Pulse.tsx and pulse.css, wired fitness registry and viewer. Bilingual sample workout, set tracking, deadline-based rest timer, completed session log and progress indicators.
+- Session-local state; no wearable integration, personalized coaching or persistent history. New CI and device tests pending.
+- Next: verify CI and build analytics dashboard.
