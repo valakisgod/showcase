@@ -471,3 +471,6 @@
 
 ## SAFFRON 05 / reservation flow
 - Added bilingual three-stage simulated reservation: seven local calendar days, six illustrative time slots, 1–8 guests, four occasions, review, confirmation and reset. Back navigation preserves selections. No table map (reserved for Premium), real availability, personal data collection, persistence or submission. Build/browser checks pending.
+
+## SAFFRON 06 / showroom integration
+- Assigned EMBER Essential and registered SAFFRON Signature under restaurant industry; added lazy viewer route, product micro tokens, distinct showroom preview and original SVG exhibit. Registry now has 17 demos, restaurant 2/5. No dependencies added. CI and actual device validation pending.
