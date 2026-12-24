@@ -511,3 +511,6 @@
 
 ## VELVET 05 / occasion designer
 - Parent-owned occasion state, four occasion types, 160-character personal message, live invitation preview, four optional priced services, selectable cake/gift surprise timing and derived event sequence/service subtotal. Music is a fictional service selection only, not playback. No real fulfillment or message transmission. Next: private concierge. Build/browser checks pending.
+
+## VELVET 06 / private concierge
+- Connected room, guest count, atmosphere, tasting and occasion to a live dossier and itemized USD estimate. Seven future local dates, three sample slots, capacity validation, signature-bound review and confirmation, session-local duplicate slot prevention and cancellation of current confirmed selection. No real booking, payment, transmission, tax or gratuity calculation. Previous confirmations are not exposed as a history UI. Next: showroom integration and quality gate. Build/browser checks pending.
