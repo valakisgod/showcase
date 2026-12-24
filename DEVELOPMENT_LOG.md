@@ -529,3 +529,6 @@
 
 ## AMBROSIA 04 / gastronomy atelier
 - Parent-owned five required and two optional courses, fourteen fictional dishes, per-course plating style with schematic SVG preview, non-alcoholic pairing, live per-guest price and estimated duration. Fixed course sequence; shared menu, no real food service or complete allergen information. Next: evening director. Build/browser checks pending.
+
+## AMBROSIA 05 / evening director
+- Parent-owned director settings, timeline derived from enabled atelier courses plus arrival/farewell, proposed start, per-scene breaks and lighting, one surprise marker and personal message, estimated finish with next-day indication. Removed surprise course warning; settings retained locally. Fixed course order; no actual equipment control or event execution. Next: personal concierge. Build/browser checks pending.
