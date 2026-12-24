@@ -477,3 +477,6 @@
 
 ## PALATE 01 / Premium foundation
 - SAFFRON PR #9 merged after CI #221 success; deployment/device acceptance pending. Started expansion/palate from merged main. Added bilingual editorial hero and original SVG dining-room illustration, responsive container layout, accessible CTA. No new dependencies. Next: interactive restaurant map, table experience, advanced menu, dining composer, smart reservation, integration and CI. Final SHOWCASE gallery/navigation review deferred until all samples complete, including direct tier switching inside demo viewer. Update this log at every stage for chat-independent recovery. No real reservations or availability; build/browser checks pending.
+
+## PALATE 02 / interactive restaurant map
+- Added three schematic zones and ten fictional tables (2–8 seats), guest stepper, zone filter, capacity and sample reserved-state gating, accessible table buttons, selection/clear and live suitable count. Selection clears when capacity or zone becomes incompatible. Responsive CSS container layout; no external map or real availability. Next: table experience and details. Build/browser checks pending.
