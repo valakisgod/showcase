@@ -271,3 +271,6 @@
 
 ## Final Polish 04 / RC-02 preparation
 - CI #104 passed 19/19 tests, build and all budgets. Entry gzip 70,893 B; total JS/CSS gzip 108,176 B; visual assets raw 8,492 B; ZIP 118,226 B. Updated version to 0.2.0-rc.2, README and release checklist. Final CI, preview review, lockfile and physical device checks pending. No merge or deployment performed.
+
+## Design Lab 01 / foundation
+- RC-02 merged into main with owner approval; deployment not independently verified. Created separate design-lab branch with hash-based lazy route, bilingual navigation, six filterable category placeholders and 24 planned concepts. Existing live gallery remains separate. CSS schematic placeholders only, no completed visual designs or ordering backend. CI and actual load comparison pending.
