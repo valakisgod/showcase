@@ -453,3 +453,6 @@
 
 ## AETHER 09 / private experience
 - Added live lighting/finish dossier, three simulated experience types, five upcoming local days, four preferred time slots, and manually copyable local brief snapshot. No personal data collection, persistence, real availability or submission. Bilingual responsive controls. Build/browser checks pending.
+
+## AETHER 10 / showroom integration
+- Registered AETHER as estate MASTERPIECE, fifth real-estate tier and sixteenth interactive demo. Added lazy viewer route, matching micro tokens, distinct device preview and original lightweight SVG exhibit. Verified registry insertion and route source. CI, browser/audio/device acceptance pending; not merged.

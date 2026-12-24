@@ -55,6 +55,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "aether",
+    "category": "web",
+    "en": "Cinematic architectural experience",
+    "fa": "تجربه سینمایی معماری",
+    "color": "#e3c9b9",
+    "status": "ready",
+    "brand": "AETHER",
+    "industry": "estate",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "restaurant",
     "category": "web",
     "en": "Restaurant",
