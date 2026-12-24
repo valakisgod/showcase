@@ -325,3 +325,6 @@
 
 ## UX Reconstruction 06 / ELAN Detail Edition
 - AXIS CI passed. Added visible color swatches, quantity selector (1–10 per add), live line price, cart increment/decrement controls, circular accessible close icons and refined product panel surfaces. Existing variant-aware cart and fictional shopping behavior preserved. No payment or persistence; browser validation pending.
+
+## UX Reconstruction 07 / LEDGER Detail Edition
+- ELAN CI passed. Added segmented income/expense and category selection, prominent currency input, amount-gated submit, transaction filter buttons, directional transaction markers and accessible remove icons. Preserved synthetic ledger calculations, budget and native numeric validation. No bank connection or persistence; browser validation pending.
