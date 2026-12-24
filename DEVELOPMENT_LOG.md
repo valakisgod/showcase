@@ -532,3 +532,6 @@
 
 ## AMBROSIA 05 / evening director
 - Parent-owned director settings, timeline derived from enabled atelier courses plus arrival/farewell, proposed start, per-scene breaks and lighting, one surprise marker and personal message, estimated finish with next-day indication. Removed surprise course warning; settings retained locally. Fixed course order; no actual equipment control or event execution. Next: personal concierge. Build/browser checks pending.
+
+## AMBROSIA 06 / personal concierge
+- Parent-owned party size and ten seat profiles, world capacity validation, interactive circular seating diagram, optional display names, one guest-of-honor marker, per-seat dietary preference and request notes. Inactive seat profiles retained for session; capacity mismatch explicitly flagged after world changes. Preferences do not alter shared menu or pricing, no allergy guarantee or real personal data submission. Next: grand dossier. Build/browser checks pending.
