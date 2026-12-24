@@ -508,3 +508,6 @@
 
 ## VELVET 04 / tasting journey
 - Added four-course shared tasting menu, eight fictional dishes, classic/vegetarian mode with incompatible choices replaced, live per-guest and party totals, original schematic plate art and parent-owned selection. No individual guest menus, complete allergen data or real ordering. Next: occasion designer. Build/browser checks pending.
+
+## VELVET 05 / occasion designer
+- Parent-owned occasion state, four occasion types, 160-character personal message, live invitation preview, four optional priced services, selectable cake/gift surprise timing and derived event sequence/service subtotal. Music is a fictional service selection only, not playback. No real fulfillment or message transmission. Next: private concierge. Build/browser checks pending.
