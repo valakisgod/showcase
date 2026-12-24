@@ -9,3 +9,5 @@
 .exhibit-visual{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;z-index:-1;pointer-events:none}.demo-art .demo-device{position:relative;background-clip:padding-box}.exhibit-index{background:#100b19b0;padding:4px 7px;border-radius:5px}
 
 .demo-card[data-demo=verdant] .demo-device{background:#f3f0e7;color:#354637}.demo-card[data-demo=verdant] i{background:#a5ad81;border-radius:4px}.demo-card[data-demo=verdant] i:first-child{grid-column:span 2;background:linear-gradient(145deg,#d7cdb9,#53634d)}
+
+.demo-card[data-demo=horizon] .demo-device{background:#192d3e;color:#b8def4}.demo-card[data-demo=horizon] i{background:#476273}.demo-card[data-demo=horizon] i:first-child{grid-column:span 2;background:repeating-linear-gradient(45deg,#29485d 0 9px,#5288a4 9px 12px)}

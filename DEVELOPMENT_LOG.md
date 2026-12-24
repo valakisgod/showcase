@@ -378,3 +378,27 @@
 
 ## Expansion 07 / quality gate correction
 - CI run 51650493674: 23/26 passed, three legacy fixed-count tests failed at 13 vs 12; build not reached. Updated counts to registry-driven uniqueness and lazy-route coverage, retained minimum 13, added missing Verdant preview selector. Byte budgets unchanged. Rerun pending.
+
+## Expansion / HORIZON 01 foundation
+- VERDANT merged after successful CI run 51650788030; browser/device acceptance pending. Started expansion/horizon from merge e74b452. HORIZON Premium bilingual navy/steel visual foundation and original inline SVG skyline, responsive container layout, fictional-data disclosure. Planned schematic interactive map, linked search, neighborhood comparison and price analytics. No real map data or external services; no 3D tours at this tier. Integration and CI pending.
+
+## HORIZON 02 / map engine
+- Added fictional shared property dataset and lightweight SVG schematic map with accessible HTML price pins, selected property, linked result buttons, 100–200% zoom, reset and focus controls. No external map SDK, geolocation or real coordinates. Search/filter integration, CI and browser testing pending.
+
+## HORIZON 03 / smart search
+- Added combined bilingual name search, neighborhood segmented controls, max price and min area native sliders with live values, minimum bedroom selection, reset, result count and empty state. Both schematic pins and result list use the same filtered dataset; focus disabled when selected property is filtered out. No new dependencies. Build/browser checks pending.
+
+## HORIZON 04 / linked experience
+- Added responsive property cards with distinct schematic SVG silhouettes, price per square meter, session-local favorites and saved-only filter, price/area sorting, shared selection and map recentering from both pins and cards. Existing combined filters preserved. No photography, persistent storage or real market data. Build and browser verification pending.
+
+## HORIZON 05 / neighborhood intelligence
+- Added bilingual selectable neighborhood comparison, three illustrative score metrics, accessible CSS meter bars, calculated mean listing price and mean per-square-meter price from shared fictional dataset, sample counts and minimum-two selection guidance. Scores explicitly hypothetical; one listing per neighborhood, not market statistics. No external data or dependencies. CI/browser verification pending.
+
+## HORIZON 06 / property intelligence panel
+- Added accessible native detail dialog with focus restoration, width tied to simulated demo viewport via ResizeObserver, three conceptual gallery views, overview/price/nearby controls, per-m² comparison against three-listing sample mean, explicitly fictional nearby distances. No floor plans, virtual tours or live data. CI and browser checks pending.
+
+## HORIZON 07 / smart viewing
+- Added three-step simulated viewing/consultation request, five upcoming dates, five time slots, local duplicate-slot prevention, review, confirmation, request history and cancellation. Requests survive detail dialog closure only during demo session. No contact collection, actual booking or server status. CI/browser checks pending.
+
+## HORIZON 08 / showroom integration
+- Registered HORIZON as estate PREMIUM, 14th overall demo, with lazy route, distinct micro tokens and original lightweight SVG exhibit. Existing dynamic registry counts and estate filter reused. No changes to performance budgets. CI and physical browser validation pending.

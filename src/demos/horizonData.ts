@@ -1,0 +1,1 @@
+export const horizonHomes=[{id:'marina',en:'Marina Residence',fa:'اقامتگاه مارینا',price:420000,area:165,rooms:3,zone:'marina',x:90,y:65},{id:'north',en:'North Point',fa:'نورث پوینت',price:285000,area:120,rooms:2,zone:'north',x:235,y:45},{id:'park',en:'Park Avenue',fa:'پارک اونیو',price:610000,area:240,rooms:4,zone:'park',x:215,y:165}];

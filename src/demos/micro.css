@@ -21,3 +21,5 @@
 @media(prefers-reduced-motion:no-preference){.demo-viewport button{transition:filter .15s,transform .15s,background-color .15s,border-color .15s}.demo-viewport button:active:not(:disabled){transform:translateY(1px)}}
 
 .demo-viewport[data-product=verdant]{--micro-accent:#53634d;--micro-radius:8px;--micro-focus:#53634d}
+
+.demo-viewport[data-product=horizon]{--micro-accent:#a6c8e5;--micro-radius:10px;--micro-focus:#b8def4}
