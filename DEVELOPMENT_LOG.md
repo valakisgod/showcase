@@ -456,3 +456,6 @@
 
 ## AETHER 10 / showroom integration
 - Registered AETHER as estate MASTERPIECE, fifth real-estate tier and sixteenth interactive demo. Added lazy viewer route, matching micro tokens, distinct device preview and original lightweight SVG exhibit. Verified registry insertion and route source. CI, browser/audio/device acceptance pending; not merged.
+
+## SAFFRON 01 / Signature foundation
+- AETHER PR #8 merged after CI #212 passed; deployment/device acceptance pending. Started expansion/saffron from merged main. Added bilingual editorial restaurant hero, original inline illustrated dish, responsive container layout and menu anchor. Fictional concept, no external assets or dependencies. Menu interactions, integration and CI pending.
