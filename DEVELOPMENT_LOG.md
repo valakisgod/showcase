@@ -251,3 +251,6 @@
 
 ## AURA 2.0 / living creative gallery
 - TEMPO CI #90 passed. Added layered pink/violet abstract hero, responsive asymmetric gallery, project category labels and detail artwork, reduced-motion-aware hover. Existing bilingual filtering, details and simulated collaboration preserved. CSS art only, no external dependencies. New CI and visual/device checks pending.
+
+## ATLAS 2.0 / industrial inventory dashboard
+- AURA CI #92 passed. Added steel-blue palette, low-stock KPI and row accents, decorative stock meters (100-unit visual cap, not capacity), responsive inventory controls, accessible quantity button labels and movement styling. Existing bilingual search, filtering, quantity changes and item creation preserved. Fictional session-local data; no dependencies. New CI and visual/device checks pending.
