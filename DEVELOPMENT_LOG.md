@@ -116,3 +116,9 @@
 - Added Aura.tsx and aura.css, wired portfolio registry and viewer. Bilingual creative portfolio, category filters, project detail panel, CSS abstract art and reduced-motion-aware hero, simulated collaboration inquiry.
 - Fictional creator and projects; no actual inquiry transmission. New CI and visual/device verification pending.
 - Next: verify CI and build inventory demo.
+
+## 2026-12-24 — ATLAS prototype
+- AURA CI succeeded (run 51617329946).
+- Added Atlas.tsx and atlas.css, wired inventory registry and viewer. Bilingual inventory KPIs, SKU/name search, low-stock filter, item creation, unit adjustments, recent movements and calculated stock value.
+- Fictional session-local data, low-stock threshold below 10, USD valuation; no backend, barcode integration or persistent audit trail. New CI and visual/device verification pending.
+- Next: verify CI and build AI assistant demo.
