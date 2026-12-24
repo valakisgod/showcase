@@ -307,3 +307,53 @@
 
 ## Design Lab 12 / RC-03 preparation
 - Asset guard CI passed. Prepared version 0.3.0-rc.3 and release acceptance checklist for 24 boards and 12 existing live demos. Gallery bilingual; artwork labels English. Actual browser/device validation, artwork localization and dependency lockfile remain outstanding. New CI pending; no merge or deployment performed.
+
+## UX Reconstruction 01
+- Owner screenshots show clipped artwork, nested scrollbars, cramped mobile hero and basic controls. Added fit-to-stage default for Design Viewer, compact controls, fixed flex layout, scrollable zoom and commission regions, and circular accessible close icons. Short viewport fallback permits scrolling. Responsive container-based demo layouts and micro design system next. Expansion target five increasing complexity tiers per industry; no intentional degradation of entry tier. Browser verification pending; main unchanged.
+
+## UX Reconstruction 02 / Responsive Engine
+- Inspected all 12 demo stylesheets: width breakpoints used viewport media queries despite simulated mobile width. Converted width queries to named demo container queries and demo viewport font units to cqw; retained motion and pointer media queries. Added named container and heading wrap baseline. Browser/device validation pending. CI not yet available for prior commit; PR required. Main unchanged.
+
+## UX Reconstruction 03 / Micro Design System
+- Added shared lightweight control baseline with 12 product-specific accent and radius tokens, minimum 44px control height, focus rings, disabled states, native input accents, subtle press feedback and reduced-motion handling. Preserved native form behavior and existing product palettes. Individual control redesigns next; visual/device validation pending. Owner principle: beauty is in the details.
+
+## UX Reconstruction 04 / EMBER Detail Edition
+- Micro CI passed. Replaced time dropdown with four accessible pressed-state slots, guest dropdown with bounded 1–6 stepper, added live selection summary, date-gated submit, refined warm reservation surface and mobile hero art-first layout. Native Gregorian date input retained for accessibility; simulation only, no availability or real booking. Browser validation pending.
+
+## UX Reconstruction 05 / AXIS Detail Edition
+- EMBER CI passed. Added segmented transaction and room filters, reset action, property spec chips with visible transaction type, refined responsive filter/card surfaces and accessible detail close icon. Existing area and budget controls, saved properties and simulated viewing preserved. Browser validation pending.
+
+## UX Reconstruction 06 / ELAN Detail Edition
+- AXIS CI passed. Added visible color swatches, quantity selector (1–10 per add), live line price, cart increment/decrement controls, circular accessible close icons and refined product panel surfaces. Existing variant-aware cart and fictional shopping behavior preserved. No payment or persistence; browser validation pending.
+
+## UX Reconstruction 07 / LEDGER Detail Edition
+- ELAN CI passed. Added segmented income/expense and category selection, prominent currency input, amount-gated submit, transaction filter buttons, directional transaction markers and accessible remove icons. Preserved synthetic ledger calculations, budget and native numeric validation. No bank connection or persistence; browser validation pending.
+
+## UX Reconstruction 08 / PULSE Detail Edition
+- LEDGER CI passed. Added large accessible set controls, segmented set completion track, direct rest duration presets, full-width start/session controls and rest-complete status. Preserved deadline timer and hidden-tab behavior. No audio/haptic or wearable integration. Browser validation pending.
+
+## UX Reconstruction 09 / NEXORA Detail Edition
+- PULSE CI passed. Added direct period controls, accessible metric groups, selectable monthly chart points with live value readout, highlighted bars and compact responsive chart controls. Preserved synthetic KPI calculations and report table; no live data or external chart library. Browser validation pending.
+
+## UX Reconstruction 10 / VITALIS Detail Edition
+- NEXORA CI passed. Added direct specialty filters, selected clinician feedback, accessible time-slot buttons with unavailable slots disabled, appointment summary and date-gated confirmation. Preserved local duplicate prevention and cancellation. Native Gregorian date input; no real appointments or backend. Browser validation pending.
+
+## UX Reconstruction 11 / MONOLITH Detail Edition
+- VITALIS CI passed. Added numbered industry and project scope selection panels, live project scope brief, full-width inquiry CTA and compact mobile controls. Preserved fictional corporate content and local inquiry simulation; no transmission or backend. Browser validation pending.
+
+## UX Reconstruction 12 / TEMPO Detail Edition
+- MONOLITH CI passed. Refined day tiles with weekday/month labels, grouped time slots into morning and afternoon, added available-slot count and selection progress in review, larger touch controls. Preserved duration-aware overlap prevention and cancellation. Session-local simulated bookings only; browser validation pending.
+
+## UX Reconstruction 13 / AURA Detail Edition
+- TEMPO CI passed. Refined gallery filters, enlarged project artwork, accessible circular close control, previous/next navigation within filtered works, and full-width collaboration CTA. Preserved fictional portfolio and local inquiry simulation; no transmission or new assets. Browser validation pending.
+
+## UX Reconstruction 14 / ATLAS Detail Edition
+- AURA CI passed. Added low-stock toggle with count, search reset and result status, larger grouped quantity controls, initial stock value preview, validated add-item CTA and empty movement state. Preserved local inventory and movement calculations. No backend or persistent audit trail; browser validation pending.
+
+- CI #160: 23 tests passed, TypeScript build failed on missing JSX closing brace in empty movement state. Corrected brace; rerun pending.
+
+## UX Reconstruction 15 / SENTIENT Detail Edition
+- ATLAS fix CI #162 passed. Added mode symbols, conversation header and accessible clear control, reply mode labels, input character count, accessible task removal and empty task state, refined touch controls. Scripted offline responses only, session-local tasks, no AI connection. All 12 detail editions implemented; final CI and browser audit pending.
+
+## UX Reconstruction 16 / Quality audit
+- SENTIENT CI #164 passed. Verified micro.css import and all 12 registry IDs against product tokens and viewer routes. CI measured entry gzip 71,765 B, total JS/CSS gzip 119,584 B, visual assets raw 67,365 B, preview archive 149,723 B; budgets passed. Added source regression checks for product identity, container queries and design viewer fit. Actual browser/device interaction, overflow and FPS verification still pending; no claim of device acceptance.
