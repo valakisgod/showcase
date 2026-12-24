@@ -346,3 +346,6 @@
 
 ## UX Reconstruction 13 / AURA Detail Edition
 - TEMPO CI passed. Refined gallery filters, enlarged project artwork, accessible circular close control, previous/next navigation within filtered works, and full-width collaboration CTA. Preserved fictional portfolio and local inquiry simulation; no transmission or new assets. Browser validation pending.
+
+## UX Reconstruction 14 / ATLAS Detail Edition
+- AURA CI passed. Added low-stock toggle with count, search reset and result status, larger grouped quantity controls, initial stock value preview, validated add-item CTA and empty movement state. Preserved local inventory and movement calculations. No backend or persistent audit trail; browser validation pending.
