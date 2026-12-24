@@ -74,3 +74,9 @@
 - Added Ember.tsx and ember.css; wired DemoViewer and restaurant registry entry.
 - Bilingual fictional menu, category filters, simulated order quantities/totals and date/time/guest reservation simulation. No actual availability or booking, no payment or backend. CSS plate illustrations, Gregorian date input and local session state.
 - New CI and visual/device testing pending. Next: verify CI and build personal finance demo.
+
+## 2026-12-24 — LEDGER prototype
+- Previous EMBER CI completed successfully (run 51613165502).
+- Added Ledger.tsx and ledger.css; wired DemoViewer and finance registry entry.
+- Bilingual simulated income/expense ledger, editable budget, category progress charts, transaction creation/removal/filtering, USD demo amounts. No banking integration, persistence or real financial data.
+- New CI and visual/device tests pending. Next: verify CI and build fitness demo.
