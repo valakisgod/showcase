@@ -193,3 +193,8 @@
 - Premium Showroom CI passed (run 51623282198).
 - Added CSS studio mark, scoped shell header and bilingual signature footer with concept-demo disclosure; aligned showroom controls and RTL text spacing. Existing individual demo palettes preserved. No new dependencies or media.
 - Static identity test added. New CI, actual visual/device testing and production deployment pending. Next: production readiness review and preview testing.
+
+## 2026-12-24 — Production / Release candidate preparation
+- Visual Identity CI passed (run 51623755378).
+- Added site metadata, local SVG favicon, main-only GitHub Pages publishing workflow with test/build/budget gates, and release checklist.
+- GitHub Pages chosen as proposed static hosting; not enabled or deployed by this change. PR remains unmerged; new CI, device testing, dependency lockfile and deployment verification pending.
