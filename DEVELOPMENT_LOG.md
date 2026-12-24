@@ -441,3 +441,6 @@
 
 ## AETHER 05 / interior customization
 - Added IVORY, NOIR, EARTH coordinated finish presets, independent wall/floor/furniture swatches and reset. Shared session-local finish state across living and suite illustrations. Bilingual accessible controls, no new dependencies. Color-based conceptual finishes, not photoreal materials or geometry changes. Build/browser checks pending.
+
+## AETHER 06 / floating interface
+- Added exclusive camera/light/interior popover panels, compact dock, contextual disabled controls and reversible pure-view mode. One panel at a time; no added dependencies. Compact panels can scroll when needed. Build and actual viewport/accessibility checks pending.
