@@ -260,3 +260,6 @@
 
 ## Final Polish 01 / release guards and navigation
 - SENTIENT CI #96 passed: all 12 redesigns have successful CI. Extended bundle guard to recursively count raw image/video/font assets (provisional 512 KiB total, 128 KiB per file) and require all 12 exhibit SVGs. Removed duplicate theme-color meta; verified preview script already exists. Fixed filtered showroom navigation by waiting for React commit before scrolling and focusing target; modified clicks retain native anchor behavior. New CI pending; actual browser/device validation and lockfile still pending. Main unchanged.
+
+## Final Polish 02 / experience audit
+- Final Polish 01 CI #98 passed. Scoped global section/article layout to direct main children to avoid imposing shell height and flex layout on demo sections. Added sticky modal controls, selected viewport state styling, body scroll lock with restoration, opener focus restoration, input/select focus outlines and mobile viewport height. Extended offscreen animation selector to fashion hero art (verify actual selector in follow-up). No dependencies. New CI pending; browser keyboard, RTL and device checks still required.
