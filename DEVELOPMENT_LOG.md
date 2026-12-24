@@ -426,3 +426,33 @@
 
 ## OBSIDIAN 08 / showroom integration
 - Registered OBSIDIAN as estate ELITE, 15th demo overall. Lazy route, distinct micro tokens, original lightweight SVG and showroom styling. Existing registry-driven category filter and budget retained. CI and physical browser validation pending.
+
+## AETHER 01 / cinematic foundation
+- Created Masterpiece branch after OBSIDIAN CI #199 passed and merged. Original layered SVG architectural arrival scene, bilingual cinematic overlay, reversible CSS camera push-in, responsive layout and reduced-motion behavior. No external media or dependencies. This is a conceptual 2D scene, not a real 3D tour; scene navigation, lighting, interiors and adaptive quality remain planned. Not registered or tested yet.
+
+## AETHER 02 / scene director
+- Five named scene states, direct selection and bounded previous/next navigation, shared camera scale/translation presets, responsive controls and reduced-motion override. Currently all states reframe the original arrival illustration; distinct interior/exterior scene artwork is not yet implemented. No new dependencies. Build/browser checks pending.
+
+## AETHER 03 / interactive lighting
+- Added hourly 00–23 lighting slider and morning/sunset/night presets. Calculated sky gradient, illustrative sun/moon position, window light intensity and water highlights. Bilingual controls, shared scene state, no external assets. Stylized lighting rather than physically accurate solar simulation; distinct scene art and validation pending.
+
+## AETHER 04 / illustrated virtual tour
+- Added distinct original SVG courtyard, living room, suite and terrace scenes alongside arrival. Shared lighting colors and interior light intensity, scene selection and reduced-motion-aware arrival transition. Conceptual illustrated tour, not navigable volumetric 3D. No external assets. Build and device validation pending.
+
+## AETHER 05 / interior customization
+- Added IVORY, NOIR, EARTH coordinated finish presets, independent wall/floor/furniture swatches and reset. Shared session-local finish state across living and suite illustrations. Bilingual accessible controls, no new dependencies. Color-based conceptual finishes, not photoreal materials or geometry changes. Build/browser checks pending.
+
+## AETHER 06 / floating interface
+- Added exclusive camera/light/interior popover panels, compact dock, contextual disabled controls and reversible pure-view mode. One panel at a time; no added dependencies. Compact panels can scroll when needed. Build and actual viewport/accessibility checks pending.
+
+## AETHER 07 / ambient sound
+- Optional user-initiated Web Audio filtered procedural noise with scene-specific low-pass frequencies, volume, mute, hidden-tab gain suppression and audio context cleanup on unmount. No downloaded audio, no autoplay. Stylized ambience rather than recorded water/wind or music; audio quality and browser compatibility pending validation.
+
+## AETHER 08 / adaptive quality
+- Added AUTO/ULTRA/BALANCED/LITE selector, initial reduced-motion/save-data/device-memory/core heuristics, visible-tab RAF sampling and sustained sub-42 FPS downgrade after two 2-second windows. Manual override, reduced-motion CSS remains authoritative. Balanced shortens transitions; Lite removes camera motion, arrival animation and panel shadows. No automatic upgrades or guaranteed FPS; sampling and real device validation pending. All core controls remain available.
+
+## AETHER 09 / private experience
+- Added live lighting/finish dossier, three simulated experience types, five upcoming local days, four preferred time slots, and manually copyable local brief snapshot. No personal data collection, persistence, real availability or submission. Bilingual responsive controls. Build/browser checks pending.
+
+## AETHER 10 / showroom integration
+- Registered AETHER as estate MASTERPIECE, fifth real-estate tier and sixteenth interactive demo. Added lazy viewer route, matching micro tokens, distinct device preview and original lightweight SVG exhibit. Verified registry insertion and route source. CI, browser/audio/device acceptance pending; not merged.

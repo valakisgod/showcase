@@ -13,3 +13,5 @@
 .demo-card[data-demo=horizon] .demo-device{background:#192d3e;color:#b8def4}.demo-card[data-demo=horizon] i{background:#476273}.demo-card[data-demo=horizon] i:first-child{grid-column:span 2;background:repeating-linear-gradient(45deg,#29485d 0 9px,#5288a4 9px 12px)}
 
 .demo-card[data-demo=obsidian] .demo-device{background:#171819;color:#c6ae80}.demo-card[data-demo=obsidian] i{background:#494238}.demo-card[data-demo=obsidian] i:first-child{grid-column:span 2;background:linear-gradient(120deg,#171819,#c6ae80)}
+
+.demo-card[data-demo=aether] .demo-device{background:#171625;color:#e3c9b9}.demo-card[data-demo=aether] i{background:#554450}.demo-card[data-demo=aether] i:first-child{grid-column:span 3;background:linear-gradient(155deg,#171625,#ad8589 50%,#646579)}

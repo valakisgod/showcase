@@ -25,3 +25,5 @@
 .demo-viewport[data-product=horizon]{--micro-accent:#a6c8e5;--micro-radius:10px;--micro-focus:#b8def4}
 
 .demo-viewport[data-product=obsidian]{--micro-accent:#c6ae80;--micro-radius:4px;--micro-focus:#e1cfaa}
+
+.demo-viewport[data-product=aether]{--micro-accent:#e3c9b9;--micro-radius:12px;--micro-focus:#e3c9b9}
