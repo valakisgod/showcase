@@ -158,3 +158,9 @@
 - Added opt-in lazy-loaded diagnostics via ?debug=1: approximate RAF FPS, scene quality/pause state, navigation load time, recorded resource count/transfer, pause/resume and hidden-tab cleanup. No telemetry transmission. Static wiring tests added.
 - Debug flag is not authentication; panel is absent by default, not private. RAF sampling has overhead and transfer metrics can undercount cached/restricted resources. No actual device measurements yet; new CI pending.
 - Next: verify CI, prepare device/browser test and deployment preview.
+
+## 2026-12-24 — Performance Lab / Device Compatibility preparation
+- Runtime Profiler CI passed (run 51620882474).
+- CI now packages verified production dist as showcase-preview artifact (7-day retention); added device test matrix and trusted LAN preview instructions in docs/DEVICE_TEST.md.
+- No public deployment, browser automation or physical device verification performed in this step. Artifact availability depends on new CI success.
+- Next: verify artifact CI, execute device checks, then Visual Evolution.
