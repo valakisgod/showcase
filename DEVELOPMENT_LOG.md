@@ -212,3 +212,6 @@
 
 ## Cinematic Navigation / phase 3
 - Previous motion CI passed. Added native smooth anchor navigation, arrival highlight and reduced-motion fallback. Featured links reset showroom filters so destination cards can render. No dependencies; browser timing of filtered anchor navigation still requires verification. Production unchanged.
+
+## Immersive Showroom / phase 4
+- Navigation CI #66 passed. Upgraded all 12 exhibit cards with stable registry numbering, product-colored borders, perspective device displays and illuminated platform rings. Responsive 3/2/1 column layout; hover/focus effects and reduced-motion fallback. Existing filters and demo viewer preserved. No new media or dependencies. Visual/device checks pending.
