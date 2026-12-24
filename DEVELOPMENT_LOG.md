@@ -18,3 +18,10 @@
 - Roadmap: Foundation → Living Engine → Cinematic Entrance → Showroom → Demo Factory → Performance Lab → Production.
 - Tests: none run; documentation only.
 - Next: scaffold Foundation, add build/test CI, and verify initial build before proceeding.
+
+## 2026-12-24 — Foundation scaffold
+- Added React/TypeScript/Vite scaffold, responsive bilingual placeholder, basic accessibility, relative Pages asset base and CI.
+- Files: package.json, index.html, tsconfig.json, vite.config.ts, src/main.tsx, src/App.tsx, src/styles.css, tests/foundation.test.mjs, .github/workflows/ci.yml.
+- Tests: two static smoke tests authored; CI execution pending. No runtime or mobile performance verification yet.
+- Dependencies pinned directly; lockfile still needed. Motion/Three.js intentionally deferred until visual engine work.
+- Next: verify CI, add lockfile, then implement LIVING ENGINE.
