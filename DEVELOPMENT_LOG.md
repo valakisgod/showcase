@@ -638,3 +638,6 @@
 
 ## COUTURE 07 / adaptive performance
 - Auto/Ultra/Balanced/Lite quality selector, reduced-motion override, initial device/save-data heuristics, two consecutive 2-second visible RAF windows below 45 FPS trigger one-level downgrade. Observer pauses offscreen hero animation; exhibition stops autoplay/audio offscreen and hidden. RAF/listener/observer cleanup. Hardened audio context shutdown and stale resume rejection handling. Core interactions remain available in all modes. Actual device FPS/audio behavior and build pending; no performance guarantee. Next showroom integration.
+
+## COUTURE 08 / showroom integration
+- Registered COUTURE as fashion MASTERPIECE, bilingual card, lazy viewer route, micro-design tokens and original lightweight SVG exhibit. Registry now contains 24 demos, fashion five tiers on branch. No new dependencies. Main unchanged; quality gate and CI pending. Next open PR and verify tests/build/budget.

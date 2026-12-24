@@ -44,6 +44,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "couture",
+    "category": "web",
+    "en": "Cinematic couture house and bespoke design",
+    "fa": "خانه مد سینمایی و طراحی اختصاصی لباس",
+    "color": "#d4bda1",
+    "status": "ready",
+    "brand": "COUTURE",
+    "industry": "fashion",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "estate",
     "category": "web",
     "en": "Real estate",
