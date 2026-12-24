@@ -245,3 +245,6 @@
 
 ## MONOLITH 2.0 / architectural editorial
 - VITALIS CI #86 passed. Added layered CSS architectural structures, stone/charcoal palette, editorial hero, numbered capability panels and refined concept project cards with reduced-motion-aware hover. Preserved bilingual service tabs and simulated inquiry. No photography, real company or external dependencies. New CI and visual/device checks pending.
+
+## TEMPO 2.0 / scheduling experience
+- MONOLITH CI #88 passed. Added responsive clock illustration, selection progress indicators, compact calendar and time grid, live selection summary and booking markers. Existing bilingual duration, overlap prevention and cancellation preserved. No real reservations, dependencies or persistence. New CI and visual/device checks pending.
