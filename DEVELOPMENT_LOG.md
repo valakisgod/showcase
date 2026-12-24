@@ -495,3 +495,7 @@
 
 ## PALATE 07 / showroom integration
 - Registered PALATE as restaurant PREMIUM, 18/60 interactive demos on branch. Added lazy viewer route, micro tokens, dedicated showroom preview and original lightweight SVG exhibit. No new dependencies. Next: quality gate, PR and CI verification; physical acceptance pending.
+
+## VELVET 01 / elite foundation
+- PALATE PR #10 merged at 61088bda5137f48539aaef28d7cb76e0d3bf6fbd after CI #231 success. Physical acceptance and deployment verification pending.
+- Started VELVET, restaurant ELITE, branch expansion/velvet. Bilingual private dining entrance, burgundy/champagne palette, original inline SVG salon, container-responsive layout, reduced-motion-aware entrance. No external media or dependencies. Next: private rooms, atmosphere studio, tasting journey, occasion designer, concierge, integration, quality gate. Not yet registered or tested.
