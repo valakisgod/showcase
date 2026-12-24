@@ -595,3 +595,6 @@
 
 ## ATELIER 08 / quality gate
 - Foundation CI passed; PR #14 merged at 95245785970ea0d3736b63fdc707d03316126f99. Main now 22/60, fashion 3/5. Deployment and physical acceptance pending. Next RUNWAY ELITE.
+
+## RUNWAY 01 / cinematic entrance
+- Started expansion/runway from merged ATELIER main. Bilingual dark silver/lavender entrance, original schematic SVG runway, responsive container layout, reduced-motion-aware entrance and local scroll CTA. Not registered yet; build/browser checks pending. Planned: collection, show director, lighting/camera, backstage details, guest experience, integration and quality gate. No real fashion show or true 3D.
