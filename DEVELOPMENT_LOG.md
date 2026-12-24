@@ -122,3 +122,9 @@
 - Added Atlas.tsx and atlas.css, wired inventory registry and viewer. Bilingual inventory KPIs, SKU/name search, low-stock filter, item creation, unit adjustments, recent movements and calculated stock value.
 - Fictional session-local data, low-stock threshold below 10, USD valuation; no backend, barcode integration or persistent audit trail. New CI and visual/device verification pending.
 - Next: verify CI and build AI assistant demo.
+
+## 2026-12-24 — SENTIENT prototype
+- ATLAS CI succeeded (run 51617874033).
+- Added bilingual Sentient.tsx and sentient.css, wired assistant registry and viewer. Three scripted modes, chat history and clearing, task creation/completion/removal, CSS animated core with reduced motion.
+- No real AI, API, backend or persistence. All 12 initial demos implemented; SENTIENT CI and visual/device verification pending.
+- Next: verify CI, integration and performance audit, then visual polish and deployment.
