@@ -188,3 +188,8 @@
 - Added distinct brand names and CSS miniature artwork for all 12 demos, bilingual category descriptions, improved card hierarchy and full-width demo CTA. Art is schematic, not screenshots; no image assets or new dependencies. Existing filters and demo routing retained.
 - Static brand/selector coverage test added; CI and visual/device checks pending.
 - Next: Visual Identity consistency and final review.
+
+## 2026-12-24 — Visual Evolution / Visual Identity
+- Premium Showroom CI passed (run 51623282198).
+- Added CSS studio mark, scoped shell header and bilingual signature footer with concept-demo disclosure; aligned showroom controls and RTL text spacing. Existing individual demo palettes preserved. No new dependencies or media.
+- Static identity test added. New CI, actual visual/device testing and production deployment pending. Next: production readiness review and preview testing.
