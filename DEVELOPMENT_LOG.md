@@ -280,3 +280,6 @@
 
 ## Design Lab 03 / Web collection
 - Mobile collection CI passed. Added four original SVG web presentation boards FORMA, TERRA, VECTOR and NOIR, lazy-loaded in web category with bilingual captions. Static English artwork, no functioning websites or editable Figma source. New CI pending; main unchanged.
+
+## Design Lab 04 / Dashboard collection
+- Web collection CI passed. Added four original lightweight SVG dashboard boards PRISM, SENTINEL, FOLIO and STRIDE with synthetic metrics and distinct layouts (charts, service health, ledger, kanban). Lazy images and bilingual gallery captions; English static artwork, not live dashboards or editable Figma documents. New CI pending; main unchanged.
