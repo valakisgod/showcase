@@ -547,3 +547,6 @@
 
 ## AMBROSIA 10 / quality gate and merge
 - Foundation CI #253 (run 51667593503) completed successfully; PR #12 merged at a9fbb43448afa87ad8d6ea1c18cb2c9c50220f7f. Main now contains 20/60 demos; restaurant and real estate collections complete. Deployment and physical browser/device acceptance remain unverified. Next: fashion SIGNATURE.
+
+## MAISON 01 / editorial entrance
+- Started fashion SIGNATURE on expansion/maison after AMBROSIA merge. Bilingual editorial split hero, original schematic olive coat SVG, ivory/charcoal/olive palette, responsive container layout, reduced-motion entrance. Roadmap: collection, product studio, look composer, shopping experience, showroom integration, quality gate. Not registered or tested yet; no real photography or commerce.
