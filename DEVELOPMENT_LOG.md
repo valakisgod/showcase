@@ -360,3 +360,6 @@
 
 ## Expansion 01 / VERDANT foundation
 - Signature tier, independent olive/ivory architectural identity, bilingual responsive hero and original lightweight SVG concept illustration. Tier progression includes controls, interactions and functionality, not only styling. Component not yet exposed in showroom; property gallery, comparison and booking simulation pending. No new dependencies. Main unchanged; build verification pending.
+
+## Expansion 02 / VERDANT Property Card 2.0
+- Three fictional residences with original SVG exterior/interior/courtyard illustrations, per-card gallery navigation, accessible favorite toggles and favorites filter, responsive grid and localized USD prices. Session-local only; no real photography or backend. Comparison, details, booking and showroom integration pending; CI not yet verified.
