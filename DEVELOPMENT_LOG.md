@@ -366,3 +366,6 @@
 
 ## Expansion 03 / VERDANT comparison
 - Added independent per-card comparison selection (maximum three), clear/remove controls, localized price, area, bedrooms and calculated price per square metre, lowest-price indicator. Responsive comparison cards; no recommendation or real market data. Build and browser verification pending; showroom integration pending.
+
+## Expansion 04 / VERDANT details
+- Reused SVG artwork in native detail dialog, three direct gallery tabs, property-specific fictional amenities, price and specifications, accessible close/Escape and opener focus restoration. Responsive dialog container. Booking and integration pending; build/browser verification pending.
