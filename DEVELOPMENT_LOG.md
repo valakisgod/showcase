@@ -629,3 +629,6 @@
 
 ## COUTURE 04 / material laboratory
 - Six fictional textile options, independent controlled selections for bodice/lower/overlay (overlay disabled when absent), 1–5x vector swatches, illustrative shine/opacity/weight indices, 50–150% lab light, two-material comparison and sample USD estimate. Shared current design preview changes overall brightness; textile selection changes swatches and layer summary, not garment rendering or physics. No real textile measurements or quotes. Build/browser checks pending. Next private exhibition.
+
+## COUTURE 05 / private exhibition
+- Three schematic halls, shared current design and textile summary, light/zoom controls, front/back, optional six-second automatic hall/view sequence, pure view, opt-in generated ambient noise via Web Audio, hidden-tab stop and unmount cleanup. CSS reduced-motion transition override. No recorded music, real 3D or cloth rendering. Browser/audio lifecycle and build checks pending. Next personal concierge.
