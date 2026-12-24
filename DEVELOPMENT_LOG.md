@@ -233,3 +233,6 @@
 
 ## LEDGER 2.0 / fintech dashboard
 - EMBER CI #78 passed. Added responsive budget and expense panels, calculated expense-to-income ring (capped visually at 100%, accessible label reports actual ratio), refined balance and transaction surfaces. Existing transaction and budget controls retained. No banking integration or external dependencies. New CI and visual tests pending.
+
+## PULSE 2.0 / performance training
+- LEDGER CI #80 passed. Added responsive workout hero with calculated progress ring, numbered exercise cards and completed states, circular rest timer driven by existing deadline state. Preserved timer cleanup, workout logging and bilingual UI. No external dependencies or athlete photography. New CI and visual/device checks pending.
