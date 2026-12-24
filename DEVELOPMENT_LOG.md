@@ -209,3 +209,6 @@
 
 ## VOID Motion / phase 2
 - Phase 1 CI #62 passed. Added staggered floating motion, breathing orbit, and bounded pointer tilt on Ultra fine-pointer devices. Motion follows existing adaptive quality and pause attributes, respects reduced motion and cleans up observers/listeners. CSS-only, no new dependencies. Static test added; physical FPS and visual tests pending. Gallery anchor navigation remains; direct demo opening is a later task.
+
+## Cinematic Navigation / phase 3
+- Previous motion CI passed. Added native smooth anchor navigation, arrival highlight and reduced-motion fallback. Featured links reset showroom filters so destination cards can render. No dependencies; browser timing of filtered anchor navigation still requires verification. Production unchanged.
