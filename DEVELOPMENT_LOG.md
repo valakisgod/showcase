@@ -444,3 +444,6 @@
 
 ## AETHER 06 / floating interface
 - Added exclusive camera/light/interior popover panels, compact dock, contextual disabled controls and reversible pure-view mode. One panel at a time; no added dependencies. Compact panels can scroll when needed. Build and actual viewport/accessibility checks pending.
+
+## AETHER 07 / ambient sound
+- Optional user-initiated Web Audio filtered procedural noise with scene-specific low-pass frequencies, volume, mute, hidden-tab gain suppression and audio context cleanup on unmount. No downloaded audio, no autoplay. Stylized ambience rather than recorded water/wind or music; audio quality and browser compatibility pending validation.
