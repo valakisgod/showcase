@@ -499,3 +499,6 @@
 ## VELVET 01 / elite foundation
 - PALATE PR #10 merged at 61088bda5137f48539aaef28d7cb76e0d3bf6fbd after CI #231 success. Physical acceptance and deployment verification pending.
 - Started VELVET, restaurant ELITE, branch expansion/velvet. Bilingual private dining entrance, burgundy/champagne palette, original inline SVG salon, container-responsive layout, reduced-motion-aware entrance. No external media or dependencies. Next: private rooms, atmosphere studio, tasting journey, occasion designer, concierge, integration, quality gate. Not yet registered or tested.
+
+## VELVET 02 / private rooms
+- Added RUBY, NOIR, IMPERIAL fictional private salons with distinct capacities, amenities, USD room fees, original schematic illustrations, selected-room floor layout and party controls. Parent owns room and guest state for subsequent stages. Selecting a room clamps party size to its capacity; later guest changes show incompatibility. No real availability or reservation. Next: atmosphere studio. Build and browser checks pending.
