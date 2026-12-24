@@ -517,3 +517,30 @@
 
 ## VELVET 07 / showroom integration
 - Registered VELVET as restaurant ELITE, bilingual metadata, lazy demo route, product micro tokens, dedicated showroom styling and original lightweight SVG exhibit. 19 demos on branch, 18 merged. No new dependencies. Next: PR and CI quality gate; physical testing pending.
+
+## AMBROSIA 01 / cinematic arrival
+- VELVET PR #11 merged after Foundation CI #241 success (ddd5ba9); physical and deployment acceptance pending. Started restaurant MASTERPIECE on expansion/ambrosia. Original SVG waterfront pavilion, bilingual cinematic entrance, responsive CSS and reduced motion. No external media or new dependencies. Planned worlds, sensory studio, gastronomy atelier, evening director, guest concierge, dossier, adaptive engine, integration and CI. Not registered yet; build/browser checks pending.
+
+## AMBROSIA 02 / living worlds
+- Added parent-owned world selection, three original SVG environments (Eclipse, Eden, Abyss), distinct architecture, palette, fictional capacities and USD venue fees, responsive selectable previews and accessible pressed states. Static schematic scenes, not actual 3D or real venues. Next: sensory studio. Build/browser checks pending.
+
+## AMBROSIA 03 / sensory studio
+- Independent session-local world settings, light/warmth sliders, optional animated shimmer, reset and opt-in Web Audio filtered generated noise with volume and world-dependent filter. Stops on hidden tab/unmount; reduced motion respected. No recorded music or actual acoustic/lighting simulation. Audio and build/browser verification pending. Next: gastronomy atelier.
+
+## AMBROSIA 04 / gastronomy atelier
+- Parent-owned five required and two optional courses, fourteen fictional dishes, per-course plating style with schematic SVG preview, non-alcoholic pairing, live per-guest price and estimated duration. Fixed course sequence; shared menu, no real food service or complete allergen information. Next: evening director. Build/browser checks pending.
+
+## AMBROSIA 05 / evening director
+- Parent-owned director settings, timeline derived from enabled atelier courses plus arrival/farewell, proposed start, per-scene breaks and lighting, one surprise marker and personal message, estimated finish with next-day indication. Removed surprise course warning; settings retained locally. Fixed course order; no actual equipment control or event execution. Next: personal concierge. Build/browser checks pending.
+
+## AMBROSIA 06 / personal concierge
+- Parent-owned party size and ten seat profiles, world capacity validation, interactive circular seating diagram, optional display names, one guest-of-honor marker, per-seat dietary preference and request notes. Inactive seat profiles retained for session; capacity mismatch explicitly flagged after world changes. Preferences do not alter shared menu or pricing, no allergy guarantee or real personal data submission. Next: grand dossier. Build/browser checks pending.
+
+## AMBROSIA 07 / grand dossier
+- Consolidated world, sensory, atelier, director and guest state into a bilingual review with date, capacity, future time and surprise validation; itemized venue/menu totals, signature-bound confirmation, immutable session snapshots and cancellation. Conservative one dossier per world/date rule (not actual availability). No backend, payment, tax or gratuity. History shows partial snapshot details. Build/browser checks pending. Next: adaptive engine.
+
+## AMBROSIA 08 / adaptive engine
+- Added AUTO/manual Ultra/Balanced/Lite visual quality, initial device heuristics, reduced-motion override, two consecutive 2-second sub-45 FPS windows trigger automatic downgrade, viewport intersection and hidden-tab sampling suspension, offscreen animation pause. Core functionality unchanged; audio remains separately opt-in. No measured physical-device FPS or guaranteed performance. Next: showroom integration and CI.
+
+## AMBROSIA 09 / showroom integration
+- Registered AMBROSIA as restaurant MASTERPIECE, bilingual metadata, lazy DemoViewer route, product micro tokens, card styling and original SVG exhibit. Branch now contains 20 interactive demos, restaurant 5/5; main remains 19 until merge. No dependencies added. Next: quality gate PR and CI; deployment and physical tests pending.

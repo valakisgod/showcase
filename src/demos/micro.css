@@ -33,3 +33,5 @@
 .demo-viewport[data-product=palate]{--micro-accent:#b9d6ce;--micro-radius:8px;--micro-focus:#e7c58a}
 
 .demo-viewport[data-product=velvet]{--micro-accent:#c6ab87;--micro-radius:6px;--micro-focus:#e1cfb5}
+
+.demo-viewport[data-product=ambrosia]{--micro-accent:#d7b783;--micro-radius:6px;--micro-focus:#eee0c8}

@@ -110,6 +110,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "ambrosia",
+    "category": "web",
+    "en": "Cinematic private dining worlds",
+    "fa": "جهان‌های سینمایی ضیافت اختصاصی",
+    "color": "#d7b783",
+    "status": "ready",
+    "brand": "AMBROSIA",
+    "industry": "restaurant",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "finance",
     "category": "app",
     "en": "Personal finance",
