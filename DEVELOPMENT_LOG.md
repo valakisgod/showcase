@@ -224,3 +224,6 @@
 
 ## ÉLAN editorial redesign / phase 1
 - CI #72 passed 17 tests, build and bundle guard (entry gzip 70,171 bytes; total JS/CSS gzip 98,662 bytes). Added editorial hero, responsive premium product cards and selected-tone visual preview while preserving cart/filter/size flows. CSS silhouettes remain, no photography. New build and visual/device checks pending.
+
+## AXIS 2.0 / architectural editorial
+- ÉLAN CI #74 passed. Added split architectural hero, layered CSS building artwork, transaction labels, live result count and responsive filter surface. Existing search, filters, saved items and simulated viewing request preserved. Fictional property illustrations, not photographs; new CI and visual tests pending.
