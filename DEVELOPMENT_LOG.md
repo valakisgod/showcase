@@ -474,3 +474,6 @@
 
 ## SAFFRON 06 / showroom integration
 - Assigned EMBER Essential and registered SAFFRON Signature under restaurant industry; added lazy viewer route, product micro tokens, distinct showroom preview and original SVG exhibit. Registry now has 17 demos, restaurant 2/5. No dependencies added. CI and actual device validation pending.
+
+## PALATE 01 / Premium foundation
+- SAFFRON PR #9 merged after CI #221 success; deployment/device acceptance pending. Started expansion/palate from merged main. Added bilingual editorial hero and original SVG dining-room illustration, responsive container layout, accessible CTA. No new dependencies. Next: interactive restaurant map, table experience, advanced menu, dining composer, smart reservation, integration and CI. Final SHOWCASE gallery/navigation review deferred until all samples complete, including direct tier switching inside demo viewer. Update this log at every stage for chat-independent recovery. No real reservations or availability; build/browser checks pending.
