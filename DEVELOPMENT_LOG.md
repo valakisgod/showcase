@@ -402,3 +402,27 @@
 
 ## HORIZON 08 / showroom integration
 - Registered HORIZON as estate PREMIUM, 14th overall demo, with lazy route, distinct micro tokens and original lightweight SVG exhibit. Existing dynamic registry counts and estate filter reused. No changes to performance budgets. CI and physical browser validation pending.
+
+## OBSIDIAN 01 / ELITE foundation
+- Started expansion/obsidian from merged HORIZON. Bilingual black/stone/gold editorial identity, original schematic tower SVG, responsive container-based hero, accessible collection anchor. Planned collection, floor/unit explorer, interactive 2D plans, spatial presentation, private viewing, showroom integration and QA. Full cinematic tours reserved for AETHER. No external dependencies. Not yet registered or tested.
+
+## OBSIDIAN 02 / private collection
+- Three fictional residences with distinct original schematic architecture, shared typed-inferred dataset, localized prices, selected residence and session-local shortlist with filter. Responsive cards and accessible selection controls. Selection currently local to collection; next step lift into shared tower explorer. No photography, persistence or real listings. Build/browser checks pending.
+
+## OBSIDIAN 03 / tower explorer
+- Connected selected residence to floor/unit explorer with residence-specific floor and unit counts, direct accessible floor controls, illuminated selected floor, step controls, illustrative reserved/available status and computed sample unit prices/areas. Mobile tower scroll region limits vertical length. Selection resets on residence change. No real availability or 3D yet; build/browser checks pending.
+
+## OBSIDIAN 04 / interactive floor plans
+- Added six selectable conceptual rooms, furniture visibility toggle, selected room area and share, responsive blueprint and unit-linked area/label. Only available sample units display a plan. Shared schematic layout, not architectural construction documentation or unique measured plans. No external dependencies. CI/browser checks pending.
+
+## OBSIDIAN 05 / spatial experience
+- Added CSS perspective mode to the interactive blueprint, rotation/tilt/zoom controls and reset, preserved room selection and furniture toggle. Reduced-motion-aware transitions. Stylized 2.5D planar projection with visual depth, not a volumetric 3D model or walkthrough. No WebGL/dependencies. Build and device checks pending.
+
+## OBSIDIAN 06 / residence dossier
+- Added four direct detail views: architecture, selectable estate-specific finish swatches, amenities, and calculated illustrative valuation per square meter. Linked to selected available floor/unit. Bilingual responsive controls, CSS texture approximation, no real specifications or appraisal. CI/browser checks pending.
+
+## OBSIDIAN 07 / private concierge
+- Four-stage local invitation composer: viewing type, next-five-day date/time selection, optional services, review and demo confirmation. Linked to available selected unit. No contact collection, actual booking, availability check, transmission or persistence. CI/browser checks pending.
+
+## OBSIDIAN 08 / showroom integration
+- Registered OBSIDIAN as estate ELITE, 15th demo overall. Lazy route, distinct micro tokens, original lightweight SVG and showroom styling. Existing registry-driven category filter and budget retained. CI and physical browser validation pending.
