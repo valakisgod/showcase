@@ -2,3 +2,6 @@
 html[data-page-hidden=true] *,html[data-page-hidden=true] *::before,html[data-page-hidden=true] *::after{animation-play-state:paused!important}
 
 [data-motion-offscreen=true]{animation-play-state:paused!important}
+
+/* Short, interruptible motion; no delayed interaction. */
+.demo-viewer[open]{animation:demo-arrive .22s cubic-bezier(.2,.8,.2,1) both}.demo-viewer::backdrop{background:#090610bb}.demo-viewer[open]::backdrop{animation:backdrop-arrive .18s ease-out both}@keyframes demo-arrive{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}@keyframes backdrop-arrive{from{opacity:0}to{opacity:1}}button,a{transition:background-color .15s ease,border-color .15s ease,color .15s ease}html[data-page-hidden=true] .demo-viewer::backdrop{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.demo-viewer[open],.demo-viewer[open]::backdrop{animation:none}button,a{transition:none}}

@@ -176,3 +176,9 @@
 - Added pointer-reactive ambient light for active Ultra scene on fine mouse pointers only; coalesces updates to one RAF, no React state updates per move. Cleans listeners and pending frames on disable/unmount; reduced motion, coarse pointers, hidden tabs and lower quality retain static lighting. No new dependencies.
 - Static wiring test added. Gradient updates may incur paint cost; actual FPS and visual/device checks pending, new CI pending.
 - Next: lightweight transitions and showroom polish.
+
+## 2026-12-24 — Visual Evolution / Liquid Transitions
+- Reactive Lighting CI passed (run 51621696764).
+- Added short CSS dialog/backdrop entrance, newly mounted showroom card entrance, fine-pointer hover motion and button color transitions. Reduced-motion overrides, no delayed interaction, no new dependencies. Closing remains immediate; no animated exit or layout morph. Existing cards retained by React keys do not replay entrance on filter change.
+- Static wiring test added. New CI and actual visual/device checks pending.
+- Next: Premium Showroom.
