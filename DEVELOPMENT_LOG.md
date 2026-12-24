@@ -230,3 +230,6 @@
 
 ## EMBER 2.0 / warm dining editorial
 - AXIS CI #76 passed. Added responsive editorial dining hero, CSS table scene with candle and cutlery, distinct plate illustrations, refined menu and reservation surfaces. Existing order and simulated booking preserved. No new dependencies, photographs or real reservations. New CI and visual/device checks pending.
+
+## LEDGER 2.0 / fintech dashboard
+- EMBER CI #78 passed. Added responsive budget and expense panels, calculated expense-to-income ring (capped visually at 100%, accessible label reports actual ratio), refined balance and transaction surfaces. Existing transaction and budget controls retained. No banking integration or external dependencies. New CI and visual tests pending.
