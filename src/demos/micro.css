@@ -23,3 +23,5 @@
 .demo-viewport[data-product=verdant]{--micro-accent:#53634d;--micro-radius:8px;--micro-focus:#53634d}
 
 .demo-viewport[data-product=horizon]{--micro-accent:#a6c8e5;--micro-radius:10px;--micro-focus:#b8def4}
+
+.demo-viewport[data-product=obsidian]{--micro-accent:#c6ae80;--micro-radius:4px;--micro-focus:#e1cfaa}

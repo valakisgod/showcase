@@ -44,6 +44,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "obsidian",
+    "category": "web",
+    "en": "Private luxury residences",
+    "fa": "اقامتگاه‌های خصوصی لوکس",
+    "color": "#c6ae80",
+    "status": "ready",
+    "brand": "OBSIDIAN",
+    "industry": "estate",
+    "tier": "ELITE"
+  },
+  {
     "id": "restaurant",
     "category": "web",
     "en": "Restaurant",

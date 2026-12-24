@@ -423,3 +423,6 @@
 
 ## OBSIDIAN 07 / private concierge
 - Four-stage local invitation composer: viewing type, next-five-day date/time selection, optional services, review and demo confirmation. Linked to available selected unit. No contact collection, actual booking, availability check, transmission or persistence. CI/browser checks pending.
+
+## OBSIDIAN 08 / showroom integration
+- Registered OBSIDIAN as estate ELITE, 15th demo overall. Lazy route, distinct micro tokens, original lightweight SVG and showroom styling. Existing registry-driven category filter and budget retained. CI and physical browser validation pending.
