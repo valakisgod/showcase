@@ -480,3 +480,6 @@
 
 ## PALATE 02 / interactive restaurant map
 - Added three schematic zones and ten fictional tables (2–8 seats), guest stepper, zone filter, capacity and sample reserved-state gating, accessible table buttons, selection/clear and live suitable count. Selection clears when capacity or zone becomes incompatible. Responsive CSS container layout; no external map or real availability. Next: table experience and details. Build/browser checks pending.
+
+## PALATE 03 / table experience
+- Added selection-linked inline detail panel with zone-specific schematic atmosphere, toggle between space and seating layout, capacity and party count, illustrative lighting and ambience. Layout highlights party seats, not individual seat assignments. No photographs, true 3D or real seating guarantees. Responsive container layout. Next: advanced menu. Build/browser checks pending.
