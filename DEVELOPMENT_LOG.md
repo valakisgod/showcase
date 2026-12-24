@@ -390,3 +390,6 @@
 
 ## HORIZON 04 / linked experience
 - Added responsive property cards with distinct schematic SVG silhouettes, price per square meter, session-local favorites and saved-only filter, price/area sorting, shared selection and map recentering from both pins and cards. Existing combined filters preserved. No photography, persistent storage or real market data. Build and browser verification pending.
+
+## HORIZON 05 / neighborhood intelligence
+- Added bilingual selectable neighborhood comparison, three illustrative score metrics, accessible CSS meter bars, calculated mean listing price and mean per-square-meter price from shared fictional dataset, sample counts and minimum-two selection guidance. Scores explicitly hypothetical; one listing per neighborhood, not market statistics. No external data or dependencies. CI/browser verification pending.
