@@ -523,3 +523,6 @@
 
 ## AMBROSIA 02 / living worlds
 - Added parent-owned world selection, three original SVG environments (Eclipse, Eden, Abyss), distinct architecture, palette, fictional capacities and USD venue fees, responsive selectable previews and accessible pressed states. Static schematic scenes, not actual 3D or real venues. Next: sensory studio. Build/browser checks pending.
+
+## AMBROSIA 03 / sensory studio
+- Independent session-local world settings, light/warmth sliders, optional animated shimmer, reset and opt-in Web Audio filtered generated noise with volume and world-dependent filter. Stops on hidden tab/unmount; reduced motion respected. No recorded music or actual acoustic/lighting simulation. Audio and build/browser verification pending. Next: gastronomy atelier.
