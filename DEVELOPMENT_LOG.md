@@ -414,3 +414,6 @@
 
 ## OBSIDIAN 04 / interactive floor plans
 - Added six selectable conceptual rooms, furniture visibility toggle, selected room area and share, responsive blueprint and unit-linked area/label. Only available sample units display a plan. Shared schematic layout, not architectural construction documentation or unique measured plans. No external dependencies. CI/browser checks pending.
+
+## OBSIDIAN 05 / spatial experience
+- Added CSS perspective mode to the interactive blueprint, rotation/tilt/zoom controls and reset, preserved room selection and furniture toggle. Reduced-motion-aware transitions. Stylized 2.5D planar projection with visual depth, not a volumetric 3D model or walkthrough. No WebGL/dependencies. Build and device checks pending.
