@@ -486,3 +486,6 @@
 
 ## PALATE 04 / advanced menu
 - Added three bilingual fictional dishes with dish-specific option groups, portion size, applicable doneness, sides, sauces and finish, quantity 1–10, live localized USD total, original SVG illustrations and typed preorder callback for next composer phase. Current standalone menu counts selected portions; actual shared cart integration next. No real order submission, payment, complete allergen data or persistence. Build/browser checks pending.
+
+## PALATE 05 / dining composer
+- Lifted table, party and preorder state into Palate; connected map and menu to shared composer. Canonical configuration merging, quantity adjustments, removal, live table/zone/guest/portion summary and USD subtotal. Table changes preserve preorder. No real submission, tax/service calculation or persistence. Next: smart reservation review and confirmation. Build/browser checks pending.
