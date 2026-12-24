@@ -567,4 +567,7 @@
 - Registered MAISON as fashion SIGNATURE, bilingual metadata, lazy viewer route, micro tokens, original olive coat exhibit SVG and product-specific card styling. Branch contains 21/60 demos, fashion 2/5; main remains 20. No dependencies added. Next: quality gate PR and CI. Physical device and deployment checks pending.
 
 ## MAISON 07 / quality gate
-- Foundation CI #263 (51669362518) completed successfully; PR #13 merged at aaf4b781cce8c320e4ac260b5a3bee68bba5e77b. Main now 21/60, fashion 2/5. Deployment and physical acceptance pending. Next: ATELIER PREMIUM.
+- Foundation CI #263 passed; PR #13 merged at aaf4b781cce8c320e4ac260b5a3bee68bba5e77b. Main 21/60; physical acceptance pending.
+
+## ATELIER 01 / tailoring studio
+- Started fashion PREMIUM on expansion/atelier. Bilingual dark copper/cream editorial hero with original schematic tailoring pattern SVG, responsive container layout, reduced motion. Roadmap fabric library, garment designer, measurements, preview, custom order, integration and quality gate. Not registered or tested yet. No real tailoring service.
