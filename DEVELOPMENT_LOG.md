@@ -357,3 +357,6 @@
 
 ## UX Reconstruction 16 / Quality audit
 - SENTIENT CI #164 passed. Verified micro.css import and all 12 registry IDs against product tokens and viewer routes. CI measured entry gzip 71,765 B, total JS/CSS gzip 119,584 B, visual assets raw 67,365 B, preview archive 149,723 B; budgets passed. Added source regression checks for product identity, container queries and design viewer fit. Actual browser/device interaction, overflow and FPS verification still pending; no claim of device acceptance.
+
+## Expansion 01 / VERDANT foundation
+- Signature tier, independent olive/ivory architectural identity, bilingual responsive hero and original lightweight SVG concept illustration. Tier progression includes controls, interactions and functionality, not only styling. Component not yet exposed in showroom; property gallery, comparison and booking simulation pending. No new dependencies. Main unchanged; build verification pending.
