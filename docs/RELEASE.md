@@ -8,3 +8,7 @@
 - Verify deployed URL, assets, language switching, demo loading and ?debug=1. No backend, payments, real bookings or AI service.
 - Rollback: revert problematic main commit and rerun publication.
 - Outstanding: reproducible dependency lockfile, physical device results, visual review and live deployment confirmation.
+
+## RC-02 / VOID EXPERIENCE
+
+All twelve demos redesigned. CI #104 on bf37e9d passed 19/19 tests, build, budgets and artifact upload. Measured entry gzip 70,893 bytes; total JS/CSS gzip 108,176 bytes; visual assets raw 8,492 bytes; largest visual 757 bytes; preview ZIP upload 118,226 bytes. These are build metrics, not network or FPS measurements. Final release metadata commit requires CI again. Preview approval and physical/browser checks remain outstanding. Dependency lockfile remains outstanding; npm install is not fully reproducible. Main remains RC-01 until approved merge.

@@ -268,3 +268,6 @@
 
 ## Final Polish 03 / responsive and language audit
 - Experience Audit CI #102 passed. Added guarded local language preference, language switch metadata, scoped form sizing and text wrapping, RTL heading spacing, narrow viewport modal padding and VOID core sizing. Added static regression checks and expanded device test matrix. These are source-level safeguards, not measured browser compatibility. New CI pending; lockfile and physical tests outstanding. Main unchanged.
+
+## Final Polish 04 / RC-02 preparation
+- CI #104 passed 19/19 tests, build and all budgets. Entry gzip 70,893 B; total JS/CSS gzip 108,176 B; visual assets raw 8,492 B; ZIP 118,226 B. Updated version to 0.2.0-rc.2, README and release checklist. Final CI, preview review, lockfile and physical device checks pending. No merge or deployment performed.
