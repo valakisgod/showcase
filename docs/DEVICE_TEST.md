@@ -22,3 +22,9 @@ Node 22 recommended. Run npm install, npm test, npm run build, npm run budget, t
 | HP | Pending | — | — | — | Pending |
 | Galaxy A16 | Pending | — | — | — | Pending |
 | Redmi 10 | Pending | — | — | — | Pending |
+
+## RC-02 language and narrow viewport checks
+
+- Verify language selection survives reload (when browser storage is available), and root lang/dir change together.
+- At 320/360/390 CSS pixels, inspect all three VOID links, seven TEMPO days, ATLAS quantity controls, NEXORA scrollable table and SENTIENT forms. Check that page/dialog do not overflow horizontally; local chart/table scrolling is acceptable.
+- Test keyboard focus return after closing each demo and filtered showroom navigation. Check long Persian labels and long user-entered values. Record actual results rather than treating source checks as device passes.

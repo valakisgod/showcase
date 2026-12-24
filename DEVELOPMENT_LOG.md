@@ -203,3 +203,71 @@
 - PR #1 merged at 67d791b; user enabled Pages via GitHub Actions and reported successful publish workflow.
 - User reports all requested smoke checks working without problems: loading, animation, language switching, demo opening and mobile display mode. This is user-reported acceptance, not independent browser verification or physical-device benchmarking.
 - Remaining: measured device performance, dependency lockfile, and commercial contact/order features.
+
+## Visual Overhaul 2.0 — VOID Experience / phase 1
+- Approved C-led design with cinematic lighting and premium typography. Added CSS-only featured product stage, focus/hover accent and links to gallery cards. No new dependencies or image assets. Physical/visual tests pending; production remains unchanged.
+
+## VOID Motion / phase 2
+- Phase 1 CI #62 passed. Added staggered floating motion, breathing orbit, and bounded pointer tilt on Ultra fine-pointer devices. Motion follows existing adaptive quality and pause attributes, respects reduced motion and cleans up observers/listeners. CSS-only, no new dependencies. Static test added; physical FPS and visual tests pending. Gallery anchor navigation remains; direct demo opening is a later task.
+
+## Cinematic Navigation / phase 3
+- Previous motion CI passed. Added native smooth anchor navigation, arrival highlight and reduced-motion fallback. Featured links reset showroom filters so destination cards can render. No dependencies; browser timing of filtered anchor navigation still requires verification. Production unchanged.
+
+## Immersive Showroom / phase 4
+- Navigation CI #66 passed. Upgraded all 12 exhibit cards with stable registry numbering, product-colored borders, perspective device displays and illuminated platform rings. Responsive 3/2/1 column layout; hover/focus effects and reduced-motion fallback. Existing filters and demo viewer preserved. No new media or dependencies. Visual/device checks pending.
+
+## Premium Visual Assets / phase 5a
+- Immersive Showroom CI passed. Added 12 original lightweight SVG industry illustrations, local relative-base paths, lazy loading, async decoding and explicit dimensions. These are stylized vector backdrops, not photorealistic images or actual product screenshots. Existing CSS previews retained. No external assets. Visual/device checks pending; image byte budget not yet separately measured.
+
+## Visual asset build repair
+- CI #70: all 17 tests passed, TypeScript build failed TS2339 because ImportMeta.env lacked Vite declarations. Added src/vite-env.d.ts referencing vite/client. No test or budget thresholds relaxed. Build and budget awaiting rerun.
+
+## ÉLAN editorial redesign / phase 1
+- CI #72 passed 17 tests, build and bundle guard (entry gzip 70,171 bytes; total JS/CSS gzip 98,662 bytes). Added editorial hero, responsive premium product cards and selected-tone visual preview while preserving cart/filter/size flows. CSS silhouettes remain, no photography. New build and visual/device checks pending.
+
+## AXIS 2.0 / architectural editorial
+- ÉLAN CI #74 passed. Added split architectural hero, layered CSS building artwork, transaction labels, live result count and responsive filter surface. Existing search, filters, saved items and simulated viewing request preserved. Fictional property illustrations, not photographs; new CI and visual tests pending.
+
+## EMBER 2.0 / warm dining editorial
+- AXIS CI #76 passed. Added responsive editorial dining hero, CSS table scene with candle and cutlery, distinct plate illustrations, refined menu and reservation surfaces. Existing order and simulated booking preserved. No new dependencies, photographs or real reservations. New CI and visual/device checks pending.
+
+## LEDGER 2.0 / fintech dashboard
+- EMBER CI #78 passed. Added responsive budget and expense panels, calculated expense-to-income ring (capped visually at 100%, accessible label reports actual ratio), refined balance and transaction surfaces. Existing transaction and budget controls retained. No banking integration or external dependencies. New CI and visual tests pending.
+
+## PULSE 2.0 / performance training
+- LEDGER CI #80 passed. Added responsive workout hero with calculated progress ring, numbered exercise cards and completed states, circular rest timer driven by existing deadline state. Preserved timer cleanup, workout logging and bilingual UI. No external dependencies or athlete photography. New CI and visual/device checks pending.
+
+## NEXORA 2.0 / analytics command center
+- PULSE CI #82 passed. Added selectable SVG line/area chart alongside existing bars, accessible series description, responsive KPI cards and table refinements. Existing period and metric filters preserved. Synthetic data only; no external chart library or live integration. New CI and visual/device checks pending.
+
+## VITALIS 2.0 / calm healthcare
+- NEXORA CI #84 passed. Added responsive healthcare hero with CSS/SVG medical illustration, clinician selection CTA, distinct symbolic specialty avatars and selected clinician styling, booking panel context. Preserved bilingual filters and simulated booking/cancellation. No real clinicians, appointments, photographs or dependencies. New CI and visual/device checks pending.
+
+## MONOLITH 2.0 / architectural editorial
+- VITALIS CI #86 passed. Added layered CSS architectural structures, stone/charcoal palette, editorial hero, numbered capability panels and refined concept project cards with reduced-motion-aware hover. Preserved bilingual service tabs and simulated inquiry. No photography, real company or external dependencies. New CI and visual/device checks pending.
+
+## TEMPO 2.0 / scheduling experience
+- MONOLITH CI #88 passed. Added responsive clock illustration, selection progress indicators, compact calendar and time grid, live selection summary and booking markers. Existing bilingual duration, overlap prevention and cancellation preserved. No real reservations, dependencies or persistence. New CI and visual/device checks pending.
+
+## AURA 2.0 / living creative gallery
+- TEMPO CI #90 passed. Added layered pink/violet abstract hero, responsive asymmetric gallery, project category labels and detail artwork, reduced-motion-aware hover. Existing bilingual filtering, details and simulated collaboration preserved. CSS art only, no external dependencies. New CI and visual/device checks pending.
+
+## ATLAS 2.0 / industrial inventory dashboard
+- AURA CI #92 passed. Added steel-blue palette, low-stock KPI and row accents, decorative stock meters (100-unit visual cap, not capacity), responsive inventory controls, accessible quantity button labels and movement styling. Existing bilingual search, filtering, quantity changes and item creation preserved. Fictional session-local data; no dependencies. New CI and visual/device checks pending.
+
+## SENTIENT 2.0 / intelligence workspace
+- ATLAS CI #94 passed. Added layered orbital core, simulation status, responsive conversation and mission panels, empty state and accessible task progress. Preserved scripted modes, message and task controls, bilingual UI and existing motion visibility handling. No actual AI model, server or external dependencies. All 12 redesigns committed; final CI and device/visual/performance checks pending. Main unchanged.
+
+## Final Polish 01 / release guards and navigation
+- SENTIENT CI #96 passed: all 12 redesigns have successful CI. Extended bundle guard to recursively count raw image/video/font assets (provisional 512 KiB total, 128 KiB per file) and require all 12 exhibit SVGs. Removed duplicate theme-color meta; verified preview script already exists. Fixed filtered showroom navigation by waiting for React commit before scrolling and focusing target; modified clicks retain native anchor behavior. New CI pending; actual browser/device validation and lockfile still pending. Main unchanged.
+
+## Final Polish 02 / experience audit
+- Final Polish 01 CI #98 passed. Scoped global section/article layout to direct main children to avoid imposing shell height and flex layout on demo sections. Added sticky modal controls, selected viewport state styling, body scroll lock with restoration, opener focus restoration, input/select focus outlines and mobile viewport height. Extended offscreen animation selector to fashion hero art (verify actual selector in follow-up). No dependencies. New CI pending; browser keyboard, RTL and device checks still required.
+
+- Follow-up: verified actual ÉLAN animation selector in fashion.css and corrected offscreen observer to target `.fashion-editorial-art .fashion-silhouette`. CI pending.
+
+## Final Polish 03 / responsive and language audit
+- Experience Audit CI #102 passed. Added guarded local language preference, language switch metadata, scoped form sizing and text wrapping, RTL heading spacing, narrow viewport modal padding and VOID core sizing. Added static regression checks and expanded device test matrix. These are source-level safeguards, not measured browser compatibility. New CI pending; lockfile and physical tests outstanding. Main unchanged.
+
+## Final Polish 04 / RC-02 preparation
+- CI #104 passed 19/19 tests, build and all budgets. Entry gzip 70,893 B; total JS/CSS gzip 108,176 B; visual assets raw 8,492 B; ZIP 118,226 B. Updated version to 0.2.0-rc.2, README and release checklist. Final CI, preview review, lockfile and physical device checks pending. No merge or deployment performed.
