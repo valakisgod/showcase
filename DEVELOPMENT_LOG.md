@@ -128,3 +128,9 @@
 - Added bilingual Sentient.tsx and sentient.css, wired assistant registry and viewer. Three scripted modes, chat history and clearing, task creation/completion/removal, CSS animated core with reduced motion.
 - No real AI, API, backend or persistence. All 12 initial demos implemented; SENTIENT CI and visual/device verification pending.
 - Next: verify CI, integration and performance audit, then visual polish and deployment.
+
+## 2026-12-24 — Performance Lab / phase 1
+- SENTIENT CI succeeded (run 51618593292).
+- Converted all twelve demo imports to React.lazy dynamic imports with bilingual Suspense fallback; added static integration test for registry, routes and lazy loading.
+- Intended to defer demo code and styles until selected; actual bundle sizes, network waterfall and device FPS not measured yet. New CI pending.
+- Next: inspect production bundle sizes and add measurable budgets; browser/device testing.

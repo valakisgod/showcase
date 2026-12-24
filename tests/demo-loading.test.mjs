@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+const viewer=readFileSync(new URL('../src/demos/DemoViewer.tsx',import.meta.url),'utf8');const registry=JSON.parse(readFileSync(new URL('../src/showroom/registry.json',import.meta.url),'utf8'));
+test('all twelve ready demos have lazy imports and viewer routes',()=>{assert.equal(registry.length,12);assert.equal([...viewer.matchAll(/lazy\(\(\)=>import\(/g)].length,12);for(const d of registry){assert.equal(d.status,'ready');assert.ok(viewer.includes("id==='"+d.id+"'"),d.id)}assert.ok(viewer.includes('<Suspense fallback='))});
