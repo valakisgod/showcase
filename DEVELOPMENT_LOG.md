@@ -215,3 +215,6 @@
 
 ## Immersive Showroom / phase 4
 - Navigation CI #66 passed. Upgraded all 12 exhibit cards with stable registry numbering, product-colored borders, perspective device displays and illuminated platform rings. Responsive 3/2/1 column layout; hover/focus effects and reduced-motion fallback. Existing filters and demo viewer preserved. No new media or dependencies. Visual/device checks pending.
+
+## Premium Visual Assets / phase 5a
+- Immersive Showroom CI passed. Added 12 original lightweight SVG industry illustrations, local relative-base paths, lazy loading, async decoding and explicit dimensions. These are stylized vector backdrops, not photorealistic images or actual product screenshots. Existing CSS previews retained. No external assets. Visual/device checks pending; image byte budget not yet separately measured.
