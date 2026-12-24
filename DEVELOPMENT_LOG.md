@@ -110,3 +110,9 @@
 - Added Tempo.tsx and tempo.css, wired booking registry and viewer. Bilingual service durations, next-seven-day selector, half-hour slots, overlapping appointment prevention and cancellation.
 - Session-local demo only, no backend or actual reservations. New CI and visual/device verification pending.
 - Next: verify CI and build personal portfolio.
+
+## 2026-12-24 — AURA prototype
+- TEMPO CI succeeded (run 51617093652).
+- Added Aura.tsx and aura.css, wired portfolio registry and viewer. Bilingual creative portfolio, category filters, project detail panel, CSS abstract art and reduced-motion-aware hero, simulated collaboration inquiry.
+- Fictional creator and projects; no actual inquiry transmission. New CI and visual/device verification pending.
+- Next: verify CI and build inventory demo.
