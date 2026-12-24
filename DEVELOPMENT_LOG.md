@@ -626,3 +626,6 @@
 
 ## COUTURE 03 / haute couture studio
 - Shared controlled design seeded from gallery selection; silhouette, volume, sleeves, neckline, independent bodice/lower colors, overlay and ornament options. Live schematic SVG layers, front/back seam toggle, original comparison, up to six session-local version snapshots and reset. Gallery selection resets current design; saved versions remain. No actual cloth physics, fitting or production patterns. Build/browser checks pending. Next material laboratory.
+
+## COUTURE 04 / material laboratory
+- Six fictional textile options, independent controlled selections for bodice/lower/overlay (overlay disabled when absent), 1–5x vector swatches, illustrative shine/opacity/weight indices, 50–150% lab light, two-material comparison and sample USD estimate. Shared current design preview changes overall brightness; textile selection changes swatches and layer summary, not garment rendering or physics. No real textile measurements or quotes. Build/browser checks pending. Next private exhibition.
