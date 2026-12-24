@@ -635,3 +635,6 @@
 
 ## COUTURE 06 / personal concierge
 - Shared design and textile summary, five validated cm measurements with sample fill, occasion, illustrative 30/14-day lead times, three optional services, notes and itemized USD estimate. Signature-bound review, duplicate snapshot prevention, session-local dossier history with expand/cancel. No real order/payment, fit or delivery guarantee; no persistence. Build/browser checks pending. Next adaptive performance.
+
+## COUTURE 07 / adaptive performance
+- Auto/Ultra/Balanced/Lite quality selector, reduced-motion override, initial device/save-data heuristics, two consecutive 2-second visible RAF windows below 45 FPS trigger one-level downgrade. Observer pauses offscreen hero animation; exhibition stops autoplay/audio offscreen and hidden. RAF/listener/observer cleanup. Hardened audio context shutdown and stale resume rejection handling. Core interactions remain available in all modes. Actual device FPS/audio behavior and build pending; no performance guarantee. Next showroom integration.
