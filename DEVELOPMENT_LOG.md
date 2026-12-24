@@ -535,3 +535,6 @@
 
 ## AMBROSIA 06 / personal concierge
 - Parent-owned party size and ten seat profiles, world capacity validation, interactive circular seating diagram, optional display names, one guest-of-honor marker, per-seat dietary preference and request notes. Inactive seat profiles retained for session; capacity mismatch explicitly flagged after world changes. Preferences do not alter shared menu or pricing, no allergy guarantee or real personal data submission. Next: grand dossier. Build/browser checks pending.
+
+## AMBROSIA 07 / grand dossier
+- Consolidated world, sensory, atelier, director and guest state into a bilingual review with date, capacity, future time and surprise validation; itemized venue/menu totals, signature-bound confirmation, immutable session snapshots and cancellation. Conservative one dossier per world/date rule (not actual availability). No backend, payment, tax or gratuity. History shows partial snapshot details. Build/browser checks pending. Next: adaptive engine.
