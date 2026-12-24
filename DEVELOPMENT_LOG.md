@@ -447,3 +447,6 @@
 
 ## AETHER 07 / ambient sound
 - Optional user-initiated Web Audio filtered procedural noise with scene-specific low-pass frequencies, volume, mute, hidden-tab gain suppression and audio context cleanup on unmount. No downloaded audio, no autoplay. Stylized ambience rather than recorded water/wind or music; audio quality and browser compatibility pending validation.
+
+## AETHER 08 / adaptive quality
+- Added AUTO/ULTRA/BALANCED/LITE selector, initial reduced-motion/save-data/device-memory/core heuristics, visible-tab RAF sampling and sustained sub-42 FPS downgrade after two 2-second windows. Manual override, reduced-motion CSS remains authoritative. Balanced shortens transitions; Lite removes camera motion, arrival animation and panel shadows. No automatic upgrades or guaranteed FPS; sampling and real device validation pending. All core controls remain available.
