@@ -601,3 +601,6 @@
 
 ## RUNWAY 02 / collection gallery
 - Six fictional looks across NOIR, CHROME and ETHER, original parametric SVG garment silhouettes, shared selected look state for future director, front/back schematic view, collection filters, session-local favorites and empty state. Responsive grid and bilingual names/fabrics. No photos, physical garment simulation or persistence. Build/browser tests pending. Next show director.
+
+## RUNWAY 03 / show director
+- Editable six-look cue sheet, add/remove/reorder, five duration presets, direct cue selection, play/pause/previous/next/restart, countdown and total progress, automatic advancement, completion state, hidden-tab pause and timeout cleanup. Edits reset playback; timer is approximate, not production show synchronization. Local schematic SVG only. Build/browser checks pending. Next lighting and camera.
