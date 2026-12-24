@@ -405,3 +405,6 @@
 
 ## OBSIDIAN 01 / ELITE foundation
 - Started expansion/obsidian from merged HORIZON. Bilingual black/stone/gold editorial identity, original schematic tower SVG, responsive container-based hero, accessible collection anchor. Planned collection, floor/unit explorer, interactive 2D plans, spatial presentation, private viewing, showroom integration and QA. Full cinematic tours reserved for AETHER. No external dependencies. Not yet registered or tested.
+
+## OBSIDIAN 02 / private collection
+- Three fictional residences with distinct original schematic architecture, shared typed-inferred dataset, localized prices, selected residence and session-local shortlist with filter. Responsive cards and accessible selection controls. Selection currently local to collection; next step lift into shared tower explorer. No photography, persistence or real listings. Build/browser checks pending.
