@@ -92,3 +92,9 @@
 - Added Nexora.tsx and nexora.css, wired analytics registry and viewer. Bilingual synthetic monthly dataset, period and metric filters, calculated KPI cards, CSS bar chart and monthly table.
 - No backend, live data or export. New CI and visual/device verification pending.
 - Next: verify CI and build clinic demo.
+
+## 2026-12-24 — VITALIS prototype
+- NEXORA CI succeeded (run 51615326499).
+- Added Vitalis.tsx and vitalis.css, wired clinic registry and viewer. Bilingual fictional clinician directory, specialty filter, simulated date/time booking, local duplicate-slot prevention and cancellation.
+- No real medical services, patient data, backend or persistent bookings. Gregorian date input and symbolic avatars. New CI and visual/device verification pending.
+- Next: verify CI and build corporate website.
