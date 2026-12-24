@@ -182,3 +182,9 @@
 - Added short CSS dialog/backdrop entrance, newly mounted showroom card entrance, fine-pointer hover motion and button color transitions. Reduced-motion overrides, no delayed interaction, no new dependencies. Closing remains immediate; no animated exit or layout morph. Existing cards retained by React keys do not replay entrance on filter change.
 - Static wiring test added. New CI and actual visual/device checks pending.
 - Next: Premium Showroom.
+
+## 2026-12-24 — Visual Evolution / Premium Showroom
+- Liquid Transitions CI passed (51622051268).
+- Added distinct brand names and CSS miniature artwork for all 12 demos, bilingual category descriptions, improved card hierarchy and full-width demo CTA. Art is schematic, not screenshots; no image assets or new dependencies. Existing filters and demo routing retained.
+- Static brand/selector coverage test added; CI and visual/device checks pending.
+- Next: Visual Identity consistency and final review.

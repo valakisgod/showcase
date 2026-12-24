@@ -5,7 +5,8 @@
     "en": "Fashion store",
     "fa": "فروشگاه پوشاک",
     "color": "#a98b69",
-    "status": "ready"
+    "status": "ready",
+    "brand": "ÉLAN"
   },
   {
     "id": "estate",
@@ -13,7 +14,8 @@
     "en": "Real estate",
     "fa": "املاک",
     "color": "#6f9eaa",
-    "status": "ready"
+    "status": "ready",
+    "brand": "AXIS"
   },
   {
     "id": "restaurant",
@@ -21,7 +23,8 @@
     "en": "Restaurant",
     "fa": "رستوران",
     "color": "#c17c53",
-    "status": "ready"
+    "status": "ready",
+    "brand": "EMBER"
   },
   {
     "id": "finance",
@@ -29,7 +32,8 @@
     "en": "Personal finance",
     "fa": "مدیریت مالی",
     "color": "#8b72dc",
-    "status": "ready"
+    "status": "ready",
+    "brand": "LEDGER"
   },
   {
     "id": "fitness",
@@ -37,7 +41,8 @@
     "en": "Fitness",
     "fa": "بدنسازی",
     "color": "#a1b85c",
-    "status": "ready"
+    "status": "ready",
+    "brand": "PULSE"
   },
   {
     "id": "analytics",
@@ -45,7 +50,8 @@
     "en": "Analytics",
     "fa": "داشبورد مدیریتی",
     "color": "#6797dc",
-    "status": "ready"
+    "status": "ready",
+    "brand": "NEXORA"
   },
   {
     "id": "clinic",
@@ -53,7 +59,8 @@
     "en": "Clinic",
     "fa": "کلینیک",
     "color": "#77b9ac",
-    "status": "ready"
+    "status": "ready",
+    "brand": "VITALIS"
   },
   {
     "id": "corporate",
@@ -61,7 +68,8 @@
     "en": "Corporate",
     "fa": "سایت شرکتی",
     "color": "#9ca8bd",
-    "status": "ready"
+    "status": "ready",
+    "brand": "MONOLITH"
   },
   {
     "id": "booking",
@@ -69,7 +77,8 @@
     "en": "Booking",
     "fa": "نوبت‌دهی",
     "color": "#bd83b6",
-    "status": "ready"
+    "status": "ready",
+    "brand": "TEMPO"
   },
   {
     "id": "portfolio",
@@ -77,7 +86,8 @@
     "en": "Portfolio",
     "fa": "سایت شخصی",
     "color": "#cb8d75",
-    "status": "ready"
+    "status": "ready",
+    "brand": "AURA"
   },
   {
     "id": "inventory",
@@ -85,7 +95,8 @@
     "en": "Inventory",
     "fa": "مدیریت انبار",
     "color": "#bba26c",
-    "status": "ready"
+    "status": "ready",
+    "brand": "ATLAS"
   },
   {
     "id": "assistant",
@@ -93,6 +104,7 @@
     "en": "AI assistant",
     "fa": "دستیار هوش مصنوعی",
     "color": "#8b7aff",
-    "status": "ready"
+    "status": "ready",
+    "brand": "SENTIENT"
   }
 ]
