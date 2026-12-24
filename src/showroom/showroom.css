@@ -17,3 +17,5 @@
 .demo-card[data-demo=aether] .demo-device{background:#171625;color:#e3c9b9}.demo-card[data-demo=aether] i{background:#554450}.demo-card[data-demo=aether] i:first-child{grid-column:span 3;background:linear-gradient(155deg,#171625,#ad8589 50%,#646579)}
 
 .demo-card[data-demo=saffron] .demo-device{background:#f5eddf;color:#30382c}.demo-card[data-demo=saffron] i{background:#c6a05d;border-radius:6px}.demo-card[data-demo=saffron] i:first-child{grid-column:span 3;background:radial-gradient(circle,#d9a13b 0 24%,#f5eddf 25% 39%,#ad8751 40% 42%,#30382c 43%)}
+
+.demo-card[data-demo=palate] .demo-device{background:#172026;color:#b9d6ce}.demo-card[data-demo=palate] i{background:#607773;border-radius:6px}.demo-card[data-demo=palate] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#263638 0 12px,#b9d6ce 12px 15px)}

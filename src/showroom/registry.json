@@ -88,6 +88,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "palate",
+    "category": "web",
+    "en": "Interactive dining experience",
+    "fa": "رستوران با تجربه تعاملی",
+    "color": "#b9d6ce",
+    "status": "ready",
+    "brand": "PALATE",
+    "industry": "restaurant",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "finance",
     "category": "app",
     "en": "Personal finance",

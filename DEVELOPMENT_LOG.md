@@ -474,3 +474,24 @@
 
 ## SAFFRON 06 / showroom integration
 - Assigned EMBER Essential and registered SAFFRON Signature under restaurant industry; added lazy viewer route, product micro tokens, distinct showroom preview and original SVG exhibit. Registry now has 17 demos, restaurant 2/5. No dependencies added. CI and actual device validation pending.
+
+## PALATE 01 / Premium foundation
+- SAFFRON PR #9 merged after CI #221 success; deployment/device acceptance pending. Started expansion/palate from merged main. Added bilingual editorial hero and original SVG dining-room illustration, responsive container layout, accessible CTA. No new dependencies. Next: interactive restaurant map, table experience, advanced menu, dining composer, smart reservation, integration and CI. Final SHOWCASE gallery/navigation review deferred until all samples complete, including direct tier switching inside demo viewer. Update this log at every stage for chat-independent recovery. No real reservations or availability; build/browser checks pending.
+
+## PALATE 02 / interactive restaurant map
+- Added three schematic zones and ten fictional tables (2–8 seats), guest stepper, zone filter, capacity and sample reserved-state gating, accessible table buttons, selection/clear and live suitable count. Selection clears when capacity or zone becomes incompatible. Responsive CSS container layout; no external map or real availability. Next: table experience and details. Build/browser checks pending.
+
+## PALATE 03 / table experience
+- Added selection-linked inline detail panel with zone-specific schematic atmosphere, toggle between space and seating layout, capacity and party count, illustrative lighting and ambience. Layout highlights party seats, not individual seat assignments. No photographs, true 3D or real seating guarantees. Responsive container layout. Next: advanced menu. Build/browser checks pending.
+
+## PALATE 04 / advanced menu
+- Added three bilingual fictional dishes with dish-specific option groups, portion size, applicable doneness, sides, sauces and finish, quantity 1–10, live localized USD total, original SVG illustrations and typed preorder callback for next composer phase. Current standalone menu counts selected portions; actual shared cart integration next. No real order submission, payment, complete allergen data or persistence. Build/browser checks pending.
+
+## PALATE 05 / dining composer
+- Lifted table, party and preorder state into Palate; connected map and menu to shared composer. Canonical configuration merging, quantity adjustments, removal, live table/zone/guest/portion summary and USD subtotal. Table changes preserve preorder. No real submission, tax/service calculation or persistence. Next: smart reservation review and confirmation. Build/browser checks pending.
+
+## PALATE 06 / smart reservation
+- Connected table, guest count and preorder to seven-day calendar, six fixed 90-minute sample slots, past-slot rejection, same-table/date/slot local conflict checks, review invalidation on selection changes, immutable booking snapshots and cancellation. No real availability, payment, submission or persistence. Existing preorder remains after confirmation for further editing. Next: showroom integration and quality gate; build/browser checks pending.
+
+## PALATE 07 / showroom integration
+- Registered PALATE as restaurant PREMIUM, 18/60 interactive demos on branch. Added lazy viewer route, micro tokens, dedicated showroom preview and original lightweight SVG exhibit. No new dependencies. Next: quality gate, PR and CI verification; physical acceptance pending.
