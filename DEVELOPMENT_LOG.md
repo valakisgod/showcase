@@ -595,3 +595,24 @@
 
 ## ATELIER 08 / quality gate
 - Foundation CI passed; PR #14 merged at 95245785970ea0d3736b63fdc707d03316126f99. Main now 22/60, fashion 3/5. Deployment and physical acceptance pending. Next RUNWAY ELITE.
+
+## RUNWAY 01 / cinematic entrance
+- Started expansion/runway from merged ATELIER main. Bilingual dark silver/lavender entrance, original schematic SVG runway, responsive container layout, reduced-motion-aware entrance and local scroll CTA. Not registered yet; build/browser checks pending. Planned: collection, show director, lighting/camera, backstage details, guest experience, integration and quality gate. No real fashion show or true 3D.
+
+## RUNWAY 02 / collection gallery
+- Six fictional looks across NOIR, CHROME and ETHER, original parametric SVG garment silhouettes, shared selected look state for future director, front/back schematic view, collection filters, session-local favorites and empty state. Responsive grid and bilingual names/fabrics. No photos, physical garment simulation or persistence. Build/browser tests pending. Next show director.
+
+## RUNWAY 03 / show director
+- Editable six-look cue sheet, add/remove/reorder, five duration presets, direct cue selection, play/pause/previous/next/restart, countdown and total progress, automatic advancement, completion state, hidden-tab pause and timeout cleanup. Edits reset playback; timer is approximate, not production show synchronization. Local schematic SVG only. Build/browser checks pending. Next lighting and camera.
+
+## RUNWAY 04 / lighting and camera
+- Added controlled stage presets Editorial/Midnight/Spotlight, five light colors, intensity 50–150%, three schematic view angles, zoom 80–150%, reset. Applied to director's active look without resetting playback. CSS brightness, shadow, skew and scale only; not real lighting or 3D camera. Hardened cue sheet layout with bounded 88px duration column and non-character-breaking labels after chat preview overflow report; actual browser layout not yet verified. Next backstage. Build/browser checks pending.
+
+## RUNWAY 05 / backstage
+- Shared gallery selection, four interactive schematic inspection hotspots and accessible alternative buttons, front/back, 1–3x illustrative fabric swatch, side-by-side look comparison and per-look session-local notes. Responsive stacking. Descriptions are conceptual, not verified garment construction or actual textile photography. Build/browser tests pending; next guest experience.
+
+## RUNWAY 06 / guest experience
+- Three fictional seat tiers, 18 schematic seats, three sample sessions, simulated unavailable seats and local duplicate prevention, tier-dependent schematic stage zoom, optional display name, signature-bound invitation review, local invitation history and cancellation. Sample USD pricing; no actual ticket, backstage access, payment, submission or persistence. Build/browser tests pending. Next showroom integration.
+
+## RUNWAY 07 / showroom integration
+- Registered bilingual RUNWAY fashion ELITE, lazy route, micro tokens, card styling and original schematic SVG exhibit. Branch 23/60, fashion 4/5; main 22/60. No new dependencies. Quality gate and physical/browser acceptance pending.
