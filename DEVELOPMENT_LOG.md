@@ -248,3 +248,6 @@
 
 ## TEMPO 2.0 / scheduling experience
 - MONOLITH CI #88 passed. Added responsive clock illustration, selection progress indicators, compact calendar and time grid, live selection summary and booking markers. Existing bilingual duration, overlap prevention and cancellation preserved. No real reservations, dependencies or persistence. New CI and visual/device checks pending.
+
+## AURA 2.0 / living creative gallery
+- TEMPO CI #90 passed. Added layered pink/violet abstract hero, responsive asymmetric gallery, project category labels and detail artwork, reduced-motion-aware hover. Existing bilingual filtering, details and simulated collaboration preserved. CSS art only, no external dependencies. New CI and visual/device checks pending.
