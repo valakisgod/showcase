@@ -18,3 +18,183 @@
 - Roadmap: Foundation → Living Engine → Cinematic Entrance → Showroom → Demo Factory → Performance Lab → Production.
 - Tests: none run; documentation only.
 - Next: scaffold Foundation, add build/test CI, and verify initial build before proceeding.
+
+## 2026-12-24 — Foundation scaffold
+- Added React/TypeScript/Vite scaffold, responsive bilingual placeholder, basic accessibility, relative Pages asset base and CI.
+- Files: package.json, index.html, tsconfig.json, vite.config.ts, src/main.tsx, src/App.tsx, src/styles.css, tests/foundation.test.mjs, .github/workflows/ci.yml.
+- Tests: two static smoke tests authored; CI execution pending. No runtime or mobile performance verification yet.
+- Dependencies pinned directly; lockfile still needed. Motion/Three.js intentionally deferred until visual engine work.
+- Next: verify CI, add lockfile, then implement LIVING ENGINE.
+
+## 2026-12-24 — Living Engine prototype
+- Foundation CI run 51599240914 completed successfully (tests and build workflow).
+- Added src/living/quality.ts, LivingScene.tsx and living.css; integrated scene into App.tsx.
+- CSS-only procedural scene, three quality tiers, reduced-motion/save-data hints, background-tab pause, and sustained low-frame-rate downgrade.
+- No external media or WebGL dependencies. Hardware concurrency is only a heuristic; actual device performance is unverified.
+- New CI pending; lockfile and device profiling remain outstanding. Next: verify CI and refine cinematic entrance.
+
+## 2026-12-24 — Cinematic Entrance prototype
+- Living Engine CI run 51599854288 completed successfully.
+- Added src/entrance/CinematicEntrance.tsx and entrance.css; updated App.tsx and added tests/entrance.test.mjs.
+- Responsive cinematic hero with bilingual copy, layered scene, subtle reveal, accessible gallery link and reduced-motion support.
+- CSS-only art direction chosen for this iteration; no video or actual 3D assets yet.
+- Two additional static smoke tests authored; new CI and visual/device verification pending. Lockfile still outstanding.
+- Next: verify CI, implement showroom gallery and demo registry.
+
+## 2026-12-24 — Showroom registry and gallery
+- Cinematic Entrance CI run 51601498807 completed successfully.
+- Added src/showroom/registry.json, Showroom.tsx, showroom.css and tests/showroom.test.mjs; integrated gallery in App.tsx.
+- Twelve bilingual planned demo entries, category filters, responsive cards and lightweight CSS placeholders. No fake live demo links; all entries explicitly planned.
+- New CI pending; no browser/device verification yet. Lockfile outstanding.
+- Next: verify CI, implement Demo Factory and first working demo.
+
+## 2026-12-24 — Demo Factory / ÉLAN prototype
+- Showroom CI run 51601861326 succeeded.
+- Owner requirement: ALL demos and shared UI must support Persian (FA) and English (EN), including RTL/LTR; treat this as mandatory for future changes.
+- Added DemoViewer, Fashion and fashion.css; registry marks fashion ready, showroom opens demo with desktop/mobile width toggle and accessible dialog.
+- ÉLAN prototype has bilingual products, simulated cart add/remove/clear and totals. Abstract CSS product placeholders, USD demo prices, no real payments or backend.
+- Updated registry smoke test; new CI pending. Browser/device testing, product imagery, lockfile and deployment remain outstanding.
+
+## 2026-12-24 — ÉLAN refinement
+- Previous Demo Factory CI run 51602435431 completed successfully.
+- Mandatory bilingual FA/EN and RTL/LTR support for every SHOWCASE demo; independent visual identity per demo.
+- Updated Fashion.tsx and fashion.css: category filters, product detail panel, color/size selection, variant-aware cart, localized labels and CSS garment silhouettes.
+- Product art remains illustrative CSS, not photography; cart is an inline panel, not a floating modal. No real checkout. New CI and visual/interaction verification pending.
+- Next: verify CI, improve product imagery and build next demo.
+
+## 2026-12-24 — AXIS prototype
+- ÉLAN refinement CI run 51603055494 succeeded.
+- Added Axis.tsx and axis.css, wired DemoViewer and marked estate ready in registry.
+- Bilingual fictional property search, transaction/area/room/price filters, saved items, detail panel and simulated viewing request. Price filter scoped to transaction type to avoid mixing rent and sale prices.
+- CSS architectural illustrations only; no photo gallery, backend or actual booking. State is session-local. New CI and browser testing pending.
+- Next: verify CI, improve visual assets, continue restaurant demo.
+
+## 2026-12-24 — EMBER prototype
+- AXIS CI run 51612627817 succeeded.
+- Added Ember.tsx and ember.css; wired DemoViewer and restaurant registry entry.
+- Bilingual fictional menu, category filters, simulated order quantities/totals and date/time/guest reservation simulation. No actual availability or booking, no payment or backend. CSS plate illustrations, Gregorian date input and local session state.
+- New CI and visual/device testing pending. Next: verify CI and build personal finance demo.
+
+## 2026-12-24 — LEDGER prototype
+- Previous EMBER CI completed successfully (run 51613165502).
+- Added Ledger.tsx and ledger.css; wired DemoViewer and finance registry entry.
+- Bilingual simulated income/expense ledger, editable budget, category progress charts, transaction creation/removal/filtering, USD demo amounts. No banking integration, persistence or real financial data.
+- New CI and visual/device tests pending. Next: verify CI and build fitness demo.
+
+## 2026-12-24 — PULSE prototype
+- LEDGER CI succeeded (run 51614321051).
+- Added Pulse.tsx and pulse.css, wired fitness registry and viewer. Bilingual sample workout, set tracking, deadline-based rest timer, completed session log and progress indicators.
+- Session-local state; no wearable integration, personalized coaching or persistent history. New CI and device tests pending.
+- Next: verify CI and build analytics dashboard.
+
+## 2026-12-24 — NEXORA prototype
+- PULSE CI succeeded (run 51614766259).
+- Added Nexora.tsx and nexora.css, wired analytics registry and viewer. Bilingual synthetic monthly dataset, period and metric filters, calculated KPI cards, CSS bar chart and monthly table.
+- No backend, live data or export. New CI and visual/device verification pending.
+- Next: verify CI and build clinic demo.
+
+## 2026-12-24 — VITALIS prototype
+- NEXORA CI succeeded (run 51615326499).
+- Added Vitalis.tsx and vitalis.css, wired clinic registry and viewer. Bilingual fictional clinician directory, specialty filter, simulated date/time booking, local duplicate-slot prevention and cancellation.
+- No real medical services, patient data, backend or persistent bookings. Gregorian date input and symbolic avatars. New CI and visual/device verification pending.
+- Next: verify CI and build corporate website.
+
+## 2026-12-24 — MONOLITH prototype
+- VITALIS CI succeeded (run 51615910218).
+- Added Monolith.tsx and monolith.css, wired corporate registry and viewer. Bilingual corporate landing, interactive service tabs, concept projects and simulated inquiry form.
+- Fictional company and projects, CSS architectural art, no real inquiry transmission or backend. New CI and visual/device verification pending.
+- Next: verify CI and build booking demo.
+
+## 2026-12-24 — TEMPO prototype
+- MONOLITH CI succeeded (run 51616245538).
+- Added Tempo.tsx and tempo.css, wired booking registry and viewer. Bilingual service durations, next-seven-day selector, half-hour slots, overlapping appointment prevention and cancellation.
+- Session-local demo only, no backend or actual reservations. New CI and visual/device verification pending.
+- Next: verify CI and build personal portfolio.
+
+## 2026-12-24 — AURA prototype
+- TEMPO CI succeeded (run 51617093652).
+- Added Aura.tsx and aura.css, wired portfolio registry and viewer. Bilingual creative portfolio, category filters, project detail panel, CSS abstract art and reduced-motion-aware hero, simulated collaboration inquiry.
+- Fictional creator and projects; no actual inquiry transmission. New CI and visual/device verification pending.
+- Next: verify CI and build inventory demo.
+
+## 2026-12-24 — ATLAS prototype
+- AURA CI succeeded (run 51617329946).
+- Added Atlas.tsx and atlas.css, wired inventory registry and viewer. Bilingual inventory KPIs, SKU/name search, low-stock filter, item creation, unit adjustments, recent movements and calculated stock value.
+- Fictional session-local data, low-stock threshold below 10, USD valuation; no backend, barcode integration or persistent audit trail. New CI and visual/device verification pending.
+- Next: verify CI and build AI assistant demo.
+
+## 2026-12-24 — SENTIENT prototype
+- ATLAS CI succeeded (run 51617874033).
+- Added bilingual Sentient.tsx and sentient.css, wired assistant registry and viewer. Three scripted modes, chat history and clearing, task creation/completion/removal, CSS animated core with reduced motion.
+- No real AI, API, backend or persistence. All 12 initial demos implemented; SENTIENT CI and visual/device verification pending.
+- Next: verify CI, integration and performance audit, then visual polish and deployment.
+
+## 2026-12-24 — Performance Lab / phase 1
+- SENTIENT CI succeeded (run 51618593292).
+- Converted all twelve demo imports to React.lazy dynamic imports with bilingual Suspense fallback; added static integration test for registry, routes and lazy loading.
+- Intended to defer demo code and styles until selected; actual bundle sizes, network waterfall and device FPS not measured yet. New CI pending.
+- Next: inspect production bundle sizes and add measurable budgets; browser/device testing.
+
+## 2026-12-24 — Performance Lab / phase 2
+- Lazy-loading CI succeeded (run 51619033955).
+- Added gzip bundle measurement and CI budget gate: index JS/CSS 100 KiB, total JS/CSS 200 KiB, largest individual JS/CSS 100 KiB; requires entry JS and at least 13 assets. Initial provisional budgets, not measured device speed. Entry metric excludes any separately emitted shared dependencies and is not a full network waterfall.
+- CI will print per-file raw/gzip sizes and fail on exceeded budgets. First measurements pending.
+- Next: inspect CI results and audit animation lifecycle and actual device performance.
+
+## 2026-12-24 — Performance Lab / Resource Guardian
+- Bundle budget CI passed (run 51619190302); exact sizes not retrieved.
+- Living scene now gates RAF sampling and CSS animation on intersection, document visibility and demo modal state; observers and modal flags cleaned on unmount. Global CSS pauses animations in hidden tabs. Added static lifecycle wiring test.
+- Does not measure heap or battery, nor pause all demo timers; browser/device verification and new CI pending.
+- Next: audit demo timers and motion lifecycle, then measure runtime performance.
+
+## 2026-12-24 — Performance Lab / Motion Optimizer
+- Resource Guardian CI passed (51619685360).
+- PULSE timer now schedules second-boundary updates against absolute deadline, suspends updates in hidden tabs and resyncs on visibility; completed countdown stays at zero. Added scoped observer for EMBER, AURA and SENTIENT decorative motion in dialog, with cleanup and lazy-mount handling. Static regression checks added.
+- Actual timer behavior, frame rates and battery savings need browser/device verification. New CI pending.
+- Next: runtime measurement and browser/device verification.
+
+## 2026-12-24 — Performance Lab / Runtime Profiler
+- Motion Optimizer CI passed (run 51620609761).
+- Added opt-in lazy-loaded diagnostics via ?debug=1: approximate RAF FPS, scene quality/pause state, navigation load time, recorded resource count/transfer, pause/resume and hidden-tab cleanup. No telemetry transmission. Static wiring tests added.
+- Debug flag is not authentication; panel is absent by default, not private. RAF sampling has overhead and transfer metrics can undercount cached/restricted resources. No actual device measurements yet; new CI pending.
+- Next: verify CI, prepare device/browser test and deployment preview.
+
+## 2026-12-24 — Performance Lab / Device Compatibility preparation
+- Runtime Profiler CI passed (run 51620882474).
+- CI now packages verified production dist as showcase-preview artifact (7-day retention); added device test matrix and trusted LAN preview instructions in docs/DEVICE_TEST.md.
+- No public deployment, browser automation or physical device verification performed in this step. Artifact availability depends on new CI success.
+- Next: verify artifact CI, execute device checks, then Visual Evolution.
+
+## 2026-12-24 — Visual Evolution / Cinematic Depth
+- Preview packaging CI passed (51621115358); physical device tests remain pending.
+- Added CSS-only depth grid, ambient layer, refined orb, orbital rings, frame corners and bilingual signature. RTL mirrors principal composition; balanced/lite suppress selected decorative layers. Existing motion suspension preserved. No new dependencies or media.
+- New CI and visual/device verification pending; no claim of measured visual quality or FPS.
+- Next: reactive lighting with resource gating and reduced-motion support.
+
+## 2026-12-24 — Visual Evolution / Reactive Lighting
+- Cinematic Depth CI passed (run 51621335931).
+- Added pointer-reactive ambient light for active Ultra scene on fine mouse pointers only; coalesces updates to one RAF, no React state updates per move. Cleans listeners and pending frames on disable/unmount; reduced motion, coarse pointers, hidden tabs and lower quality retain static lighting. No new dependencies.
+- Static wiring test added. Gradient updates may incur paint cost; actual FPS and visual/device checks pending, new CI pending.
+- Next: lightweight transitions and showroom polish.
+
+## 2026-12-24 — Visual Evolution / Liquid Transitions
+- Reactive Lighting CI passed (run 51621696764).
+- Added short CSS dialog/backdrop entrance, newly mounted showroom card entrance, fine-pointer hover motion and button color transitions. Reduced-motion overrides, no delayed interaction, no new dependencies. Closing remains immediate; no animated exit or layout morph. Existing cards retained by React keys do not replay entrance on filter change.
+- Static wiring test added. New CI and actual visual/device checks pending.
+- Next: Premium Showroom.
+
+## 2026-12-24 — Visual Evolution / Premium Showroom
+- Liquid Transitions CI passed (51622051268).
+- Added distinct brand names and CSS miniature artwork for all 12 demos, bilingual category descriptions, improved card hierarchy and full-width demo CTA. Art is schematic, not screenshots; no image assets or new dependencies. Existing filters and demo routing retained.
+- Static brand/selector coverage test added; CI and visual/device checks pending.
+- Next: Visual Identity consistency and final review.
+
+## 2026-12-24 — Visual Evolution / Visual Identity
+- Premium Showroom CI passed (run 51623282198).
+- Added CSS studio mark, scoped shell header and bilingual signature footer with concept-demo disclosure; aligned showroom controls and RTL text spacing. Existing individual demo palettes preserved. No new dependencies or media.
+- Static identity test added. New CI, actual visual/device testing and production deployment pending. Next: production readiness review and preview testing.
+
+## 2026-12-24 — Production / Release candidate preparation
+- Visual Identity CI passed (run 51623755378).
+- Added site metadata, local SVG favicon, main-only GitHub Pages publishing workflow with test/build/budget gates, and release checklist.
+- GitHub Pages chosen as proposed static hosting; not enabled or deployed by this change. PR remains unmerged; new CI, device testing, dependency lockfile and deployment verification pending.
