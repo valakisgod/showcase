@@ -316,3 +316,6 @@
 
 ## UX Reconstruction 03 / Micro Design System
 - Added shared lightweight control baseline with 12 product-specific accent and radius tokens, minimum 44px control height, focus rings, disabled states, native input accents, subtle press feedback and reduced-motion handling. Preserved native form behavior and existing product palettes. Individual control redesigns next; visual/device validation pending. Owner principle: beauty is in the details.
+
+## UX Reconstruction 04 / EMBER Detail Edition
+- Micro CI passed. Replaced time dropdown with four accessible pressed-state slots, guest dropdown with bounded 1–6 stepper, added live selection summary, date-gated submit, refined warm reservation surface and mobile hero art-first layout. Native Gregorian date input retained for accessibility; simulation only, no availability or real booking. Browser validation pending.
