@@ -583,3 +583,6 @@
 
 ## ATELIER 05 / design preview
 - Shared garment/fabric preview with front/back, base-versus-custom comparison using current fabric, brightness 60–140%, three surrounding stage backgrounds, scrollable 100–200% zoom, reset and measurement completion/ease summary. Measurements do not reshape schematic art; background affects surrounding frame only. No true 3D, virtual try-on or physical lighting simulation. Build/browser checks pending. Next: custom order.
+
+## ATELIER 06 / custom order
+- Session-local bespoke dossier with six valid measurements required, standard/priority sample lead times, optional note, itemized fabric/base labor/design/priority cost, signature-bound review and immutable confirmed snapshot, expandable history and cancellation. No real submission/payment/persistence, taxes or guaranteed lead time. Build/browser checks pending. Next: showroom integration.
