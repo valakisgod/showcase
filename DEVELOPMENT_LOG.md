@@ -607,3 +607,6 @@
 
 ## RUNWAY 04 / lighting and camera
 - Added controlled stage presets Editorial/Midnight/Spotlight, five light colors, intensity 50–150%, three schematic view angles, zoom 80–150%, reset. Applied to director's active look without resetting playback. CSS brightness, shadow, skew and scale only; not real lighting or 3D camera. Hardened cue sheet layout with bounded 88px duration column and non-character-breaking labels after chat preview overflow report; actual browser layout not yet verified. Next backstage. Build/browser checks pending.
+
+## RUNWAY 05 / backstage
+- Shared gallery selection, four interactive schematic inspection hotspots and accessible alternative buttons, front/back, 1–3x illustrative fabric swatch, side-by-side look comparison and per-look session-local notes. Responsive stacking. Descriptions are conceptual, not verified garment construction or actual textile photography. Build/browser tests pending; next guest experience.
