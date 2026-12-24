@@ -54,3 +54,10 @@
 - Added DemoViewer, Fashion and fashion.css; registry marks fashion ready, showroom opens demo with desktop/mobile width toggle and accessible dialog.
 - ÉLAN prototype has bilingual products, simulated cart add/remove/clear and totals. Abstract CSS product placeholders, USD demo prices, no real payments or backend.
 - Updated registry smoke test; new CI pending. Browser/device testing, product imagery, lockfile and deployment remain outstanding.
+
+## 2026-12-24 — ÉLAN refinement
+- Previous Demo Factory CI run 51602435431 completed successfully.
+- Mandatory bilingual FA/EN and RTL/LTR support for every SHOWCASE demo; independent visual identity per demo.
+- Updated Fashion.tsx and fashion.css: category filters, product detail panel, color/size selection, variant-aware cart, localized labels and CSS garment silhouettes.
+- Product art remains illustrative CSS, not photography; cart is an inline panel, not a floating modal. No real checkout. New CI and visual/interaction verification pending.
+- Next: verify CI, improve product imagery and build next demo.
