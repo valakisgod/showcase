@@ -432,3 +432,6 @@
 
 ## AETHER 02 / scene director
 - Five named scene states, direct selection and bounded previous/next navigation, shared camera scale/translation presets, responsive controls and reduced-motion override. Currently all states reframe the original arrival illustration; distinct interior/exterior scene artwork is not yet implemented. No new dependencies. Build/browser checks pending.
+
+## AETHER 03 / interactive lighting
+- Added hourly 00–23 lighting slider and morning/sunset/night presets. Calculated sky gradient, illustrative sun/moon position, window light intensity and water highlights. Bilingual controls, shared scene state, no external assets. Stylized lighting rather than physically accurate solar simulation; distinct scene art and validation pending.
