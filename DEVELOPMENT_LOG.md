@@ -468,3 +468,6 @@
 
 ## SAFFRON 04 / order atelier
 - Added expandable local cart, canonical dish/extras identity merging, distinct customization lines, quantity adjustments/removal, optional local note, subtotal and simulated review. No tax/delivery calculation, payment, submission or persistence. Cart remains session-local. Build/browser checks pending.
+
+## SAFFRON 05 / reservation flow
+- Added bilingual three-stage simulated reservation: seven local calendar days, six illustrative time slots, 1–8 guests, four occasions, review, confirmation and reset. Back navigation preserves selections. No table map (reserved for Premium), real availability, personal data collection, persistence or submission. Build/browser checks pending.
