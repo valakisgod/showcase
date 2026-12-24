@@ -562,3 +562,6 @@
 
 ## MAISON 05 / shopping experience
 - Shared session cart from product studio and complete sized looks; variant-key merging, quantity 1–10, removal, sample standard/express delivery, live totals, signature-bound review and latest receipt snapshot. No real payment, inventory, shipping, tax or persistence. Build/browser checks pending. Next: showroom integration.
+
+## MAISON 06 / showroom integration
+- Registered MAISON as fashion SIGNATURE, bilingual metadata, lazy viewer route, micro tokens, original olive coat exhibit SVG and product-specific card styling. Branch contains 21/60 demos, fashion 2/5; main remains 20. No dependencies added. Next: quality gate PR and CI. Physical device and deployment checks pending.
