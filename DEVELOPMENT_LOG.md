@@ -623,3 +623,6 @@
 
 ## COUTURE 02 / living gallery
 - Six original schematic vector creations across three collections, shared selection, collection and favorites filters, per-creation palette and lighting, illustrative -45 to +45 degree horizontal projection, reset and session-local favorites. Responsive gallery and bilingual labels. Not a real rotating 3D model or garment simulation. Studio integration next; build and browser checks pending.
+
+## COUTURE 03 / haute couture studio
+- Shared controlled design seeded from gallery selection; silhouette, volume, sleeves, neckline, independent bodice/lower colors, overlay and ornament options. Live schematic SVG layers, front/back seam toggle, original comparison, up to six session-local version snapshots and reset. Gallery selection resets current design; saved versions remain. No actual cloth physics, fitting or production patterns. Build/browser checks pending. Next material laboratory.
