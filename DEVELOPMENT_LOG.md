@@ -517,3 +517,6 @@
 
 ## VELVET 07 / showroom integration
 - Registered VELVET as restaurant ELITE, bilingual metadata, lazy demo route, product micro tokens, dedicated showroom styling and original lightweight SVG exhibit. 19 demos on branch, 18 merged. No new dependencies. Next: PR and CI quality gate; physical testing pending.
+
+## AMBROSIA 01 / cinematic arrival
+- VELVET PR #11 merged after Foundation CI #241 success (ddd5ba9); physical and deployment acceptance pending. Started restaurant MASTERPIECE on expansion/ambrosia. Original SVG waterfront pavilion, bilingual cinematic entrance, responsive CSS and reduced motion. No external media or new dependencies. Planned worlds, sensory studio, gastronomy atelier, evening director, guest concierge, dossier, adaptive engine, integration and CI. Not registered yet; build/browser checks pending.
