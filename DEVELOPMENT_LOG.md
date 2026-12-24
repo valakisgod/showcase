@@ -343,3 +343,6 @@
 
 ## UX Reconstruction 12 / TEMPO Detail Edition
 - MONOLITH CI passed. Refined day tiles with weekday/month labels, grouped time slots into morning and afternoon, added available-slot count and selection progress in review, larger touch controls. Preserved duration-aware overlap prevention and cancellation. Session-local simulated bookings only; browser validation pending.
+
+## UX Reconstruction 13 / AURA Detail Edition
+- TEMPO CI passed. Refined gallery filters, enlarged project artwork, accessible circular close control, previous/next navigation within filtered works, and full-width collaboration CTA. Preserved fictional portfolio and local inquiry simulation; no transmission or new assets. Browser validation pending.
