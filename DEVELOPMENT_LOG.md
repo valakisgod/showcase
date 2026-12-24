@@ -242,3 +242,6 @@
 
 ## VITALIS 2.0 / calm healthcare
 - NEXORA CI #84 passed. Added responsive healthcare hero with CSS/SVG medical illustration, clinician selection CTA, distinct symbolic specialty avatars and selected clinician styling, booking panel context. Preserved bilingual filters and simulated booking/cancellation. No real clinicians, appointments, photographs or dependencies. New CI and visual/device checks pending.
+
+## MONOLITH 2.0 / architectural editorial
+- VITALIS CI #86 passed. Added layered CSS architectural structures, stone/charcoal palette, editorial hero, numbered capability panels and refined concept project cards with reduced-motion-aware hover. Preserved bilingual service tabs and simulated inquiry. No photography, real company or external dependencies. New CI and visual/device checks pending.
