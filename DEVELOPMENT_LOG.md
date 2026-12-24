@@ -459,3 +459,6 @@
 
 ## SAFFRON 01 / Signature foundation
 - AETHER PR #8 merged after CI #212 passed; deployment/device acceptance pending. Started expansion/saffron from merged main. Added bilingual editorial restaurant hero, original inline illustrated dish, responsive container layout and menu anchor. Fictional concept, no external assets or dependencies. Menu interactions, integration and CI pending.
+
+## SAFFRON 02 / editorial menu
+- Added five fictional bilingual dishes across four categories, category filter, live count, localized USD prices, ingredient summaries, tags and lightweight procedural SVG dish illustrations. Shared Dish type/art for next detail phase. No actual food imagery, allergy certification or ordering yet. Build/browser checks pending.
