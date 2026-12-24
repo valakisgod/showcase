@@ -357,3 +357,24 @@
 
 ## UX Reconstruction 16 / Quality audit
 - SENTIENT CI #164 passed. Verified micro.css import and all 12 registry IDs against product tokens and viewer routes. CI measured entry gzip 71,765 B, total JS/CSS gzip 119,584 B, visual assets raw 67,365 B, preview archive 149,723 B; budgets passed. Added source regression checks for product identity, container queries and design viewer fit. Actual browser/device interaction, overflow and FPS verification still pending; no claim of device acceptance.
+
+## Expansion 01 / VERDANT foundation
+- Signature tier, independent olive/ivory architectural identity, bilingual responsive hero and original lightweight SVG concept illustration. Tier progression includes controls, interactions and functionality, not only styling. Component not yet exposed in showroom; property gallery, comparison and booking simulation pending. No new dependencies. Main unchanged; build verification pending.
+
+## Expansion 02 / VERDANT Property Card 2.0
+- Three fictional residences with original SVG exterior/interior/courtyard illustrations, per-card gallery navigation, accessible favorite toggles and favorites filter, responsive grid and localized USD prices. Session-local only; no real photography or backend. Comparison, details, booking and showroom integration pending; CI not yet verified.
+
+## Expansion 03 / VERDANT comparison
+- Added independent per-card comparison selection (maximum three), clear/remove controls, localized price, area, bedrooms and calculated price per square metre, lowest-price indicator. Responsive comparison cards; no recommendation or real market data. Build and browser verification pending; showroom integration pending.
+
+## Expansion 04 / VERDANT details
+- Reused SVG artwork in native detail dialog, three direct gallery tabs, property-specific fictional amenities, price and specifications, accessible close/Escape and opener focus restoration. Responsive dialog container. Booking and integration pending; build/browser verification pending.
+
+## Expansion 05 / VERDANT private viewing
+- Added five upcoming local dates, six illustrative time slots, localized date labels, selection reset when day changes, disabled confirmation until time chosen, local confirmation and retry. No actual booking, contact collection, backend or availability checks. Showroom integration and CI/browser verification pending.
+
+## Expansion 06 / showroom integration
+- Registered Verdant as Signature and Axis as Essential in estate industry, added estate collection filter, dynamic showroom count and exhibit count budget, lazy viewer route, original SVG exhibit and micro tokens. Other existing tier assignments intentionally unset. Existing byte budgets unchanged. CI and browser acceptance pending.
+
+## Expansion 07 / quality gate correction
+- CI run 51650493674: 23/26 passed, three legacy fixed-count tests failed at 13 vs 12; build not reached. Updated counts to registry-driven uniqueness and lazy-route coverage, retained minimum 13, added missing Verdant preview selector. Byte budgets unchanged. Rerun pending.

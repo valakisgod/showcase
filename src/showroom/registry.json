@@ -6,7 +6,9 @@
     "fa": "فروشگاه پوشاک",
     "color": "#a98b69",
     "status": "ready",
-    "brand": "ÉLAN"
+    "brand": "ÉLAN",
+    "industry": "fashion",
+    "tier": ""
   },
   {
     "id": "estate",
@@ -15,7 +17,20 @@
     "fa": "املاک",
     "color": "#6f9eaa",
     "status": "ready",
-    "brand": "AXIS"
+    "brand": "AXIS",
+    "industry": "estate",
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "verdant",
+    "category": "web",
+    "en": "Architectural real estate",
+    "fa": "املاک معماری‌محور",
+    "color": "#a5ad81",
+    "status": "ready",
+    "brand": "VERDANT",
+    "industry": "estate",
+    "tier": "SIGNATURE"
   },
   {
     "id": "restaurant",
@@ -24,7 +39,9 @@
     "fa": "رستوران",
     "color": "#c17c53",
     "status": "ready",
-    "brand": "EMBER"
+    "brand": "EMBER",
+    "industry": "restaurant",
+    "tier": ""
   },
   {
     "id": "finance",
@@ -33,7 +50,9 @@
     "fa": "مدیریت مالی",
     "color": "#8b72dc",
     "status": "ready",
-    "brand": "LEDGER"
+    "brand": "LEDGER",
+    "industry": "finance",
+    "tier": ""
   },
   {
     "id": "fitness",
@@ -42,7 +61,9 @@
     "fa": "بدنسازی",
     "color": "#a1b85c",
     "status": "ready",
-    "brand": "PULSE"
+    "brand": "PULSE",
+    "industry": "fitness",
+    "tier": ""
   },
   {
     "id": "analytics",
@@ -51,7 +72,9 @@
     "fa": "داشبورد مدیریتی",
     "color": "#6797dc",
     "status": "ready",
-    "brand": "NEXORA"
+    "brand": "NEXORA",
+    "industry": "analytics",
+    "tier": ""
   },
   {
     "id": "clinic",
@@ -60,7 +83,9 @@
     "fa": "کلینیک",
     "color": "#77b9ac",
     "status": "ready",
-    "brand": "VITALIS"
+    "brand": "VITALIS",
+    "industry": "clinic",
+    "tier": ""
   },
   {
     "id": "corporate",
@@ -69,7 +94,9 @@
     "fa": "سایت شرکتی",
     "color": "#9ca8bd",
     "status": "ready",
-    "brand": "MONOLITH"
+    "brand": "MONOLITH",
+    "industry": "corporate",
+    "tier": ""
   },
   {
     "id": "booking",
@@ -78,7 +105,9 @@
     "fa": "نوبت‌دهی",
     "color": "#bd83b6",
     "status": "ready",
-    "brand": "TEMPO"
+    "brand": "TEMPO",
+    "industry": "booking",
+    "tier": ""
   },
   {
     "id": "portfolio",
@@ -87,7 +116,9 @@
     "fa": "سایت شخصی",
     "color": "#cb8d75",
     "status": "ready",
-    "brand": "AURA"
+    "brand": "AURA",
+    "industry": "portfolio",
+    "tier": ""
   },
   {
     "id": "inventory",
@@ -96,7 +127,9 @@
     "fa": "مدیریت انبار",
     "color": "#bba26c",
     "status": "ready",
-    "brand": "ATLAS"
+    "brand": "ATLAS",
+    "industry": "inventory",
+    "tier": ""
   },
   {
     "id": "assistant",
@@ -105,6 +138,8 @@
     "fa": "دستیار هوش مصنوعی",
     "color": "#8b7aff",
     "status": "ready",
-    "brand": "SENTIENT"
+    "brand": "SENTIENT",
+    "industry": "assistant",
+    "tier": ""
   }
 ]
