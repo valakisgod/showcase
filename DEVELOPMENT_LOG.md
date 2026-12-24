@@ -598,3 +598,6 @@
 
 ## RUNWAY 01 / cinematic entrance
 - Started expansion/runway from merged ATELIER main. Bilingual dark silver/lavender entrance, original schematic SVG runway, responsive container layout, reduced-motion-aware entrance and local scroll CTA. Not registered yet; build/browser checks pending. Planned: collection, show director, lighting/camera, backstage details, guest experience, integration and quality gate. No real fashion show or true 3D.
+
+## RUNWAY 02 / collection gallery
+- Six fictional looks across NOIR, CHROME and ETHER, original parametric SVG garment silhouettes, shared selected look state for future director, front/back schematic view, collection filters, session-local favorites and empty state. Responsive grid and bilingual names/fabrics. No photos, physical garment simulation or persistence. Build/browser tests pending. Next show director.
