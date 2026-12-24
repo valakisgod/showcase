@@ -286,3 +286,6 @@
 
 ## Design Lab 05 / Experimental collection
 - Dashboard collection CI passed. Added four original SVG concept boards PHANTOM, ECLIPSE, SINGULARITY and NEBULA, with holographic, glass, AI core and orbital visual themes. Static vector art, lazy images, bilingual captions, English artwork labels. No WebGL, external assets or real AI functionality. New CI pending; main unchanged.
+
+## Design Lab 06 / Brand identity collection
+- Experimental CI passed. Added four original SVG identity boards ROAST, NEXUM, VELOUR, KINETIC with conceptual marks, palettes, typography samples and stationery mockups. Fictional concept names, not trademark-cleared or complete brand guidelines. Lazy images, bilingual captions, English artwork labels. New CI pending; main unchanged.

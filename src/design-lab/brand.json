@@ -1,0 +1,26 @@
+[
+  {
+    "id": "roast",
+    "name": "ROAST",
+    "en": "Specialty coffee",
+    "fa": "قهوه تخصصی"
+  },
+  {
+    "id": "nexum",
+    "name": "NEXUM",
+    "en": "Technology brand",
+    "fa": "برند فناوری"
+  },
+  {
+    "id": "velour",
+    "name": "VELOUR",
+    "en": "Fine fragrance",
+    "fa": "عطر لوکس"
+  },
+  {
+    "id": "kinetic",
+    "name": "KINETIC",
+    "en": "Sportswear",
+    "fa": "پوشاک ورزشی"
+  }
+]
