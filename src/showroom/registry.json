@@ -99,6 +99,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "velvet",
+    "category": "web",
+    "en": "Bespoke private dining",
+    "fa": "طراحی ضیافت اختصاصی",
+    "color": "#c6ab87",
+    "status": "ready",
+    "brand": "VELVET",
+    "industry": "restaurant",
+    "tier": "ELITE"
+  },
+  {
     "id": "finance",
     "category": "app",
     "en": "Personal finance",

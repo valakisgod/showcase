@@ -495,3 +495,25 @@
 
 ## PALATE 07 / showroom integration
 - Registered PALATE as restaurant PREMIUM, 18/60 interactive demos on branch. Added lazy viewer route, micro tokens, dedicated showroom preview and original lightweight SVG exhibit. No new dependencies. Next: quality gate, PR and CI verification; physical acceptance pending.
+
+## VELVET 01 / elite foundation
+- PALATE PR #10 merged at 61088bda5137f48539aaef28d7cb76e0d3bf6fbd after CI #231 success. Physical acceptance and deployment verification pending.
+- Started VELVET, restaurant ELITE, branch expansion/velvet. Bilingual private dining entrance, burgundy/champagne palette, original inline SVG salon, container-responsive layout, reduced-motion-aware entrance. No external media or dependencies. Next: private rooms, atmosphere studio, tasting journey, occasion designer, concierge, integration, quality gate. Not yet registered or tested.
+
+## VELVET 02 / private rooms
+- Added RUBY, NOIR, IMPERIAL fictional private salons with distinct capacities, amenities, USD room fees, original schematic illustrations, selected-room floor layout and party controls. Parent owns room and guest state for subsequent stages. Selecting a room clamps party size to its capacity; later guest changes show incompatibility. No real availability or reservation. Next: atmosphere studio. Build and browser checks pending.
+
+## VELVET 03 / atmosphere studio
+- Shared parent atmosphere state, three presets, independent light intensity, fabric and decor controls, live room-aware SVG illustration, sample USD decor fee and reset. No actual lighting hardware, photorealistic rendering or external assets. Next: tasting journey. Build/browser checks pending.
+
+## VELVET 04 / tasting journey
+- Added four-course shared tasting menu, eight fictional dishes, classic/vegetarian mode with incompatible choices replaced, live per-guest and party totals, original schematic plate art and parent-owned selection. No individual guest menus, complete allergen data or real ordering. Next: occasion designer. Build/browser checks pending.
+
+## VELVET 05 / occasion designer
+- Parent-owned occasion state, four occasion types, 160-character personal message, live invitation preview, four optional priced services, selectable cake/gift surprise timing and derived event sequence/service subtotal. Music is a fictional service selection only, not playback. No real fulfillment or message transmission. Next: private concierge. Build/browser checks pending.
+
+## VELVET 06 / private concierge
+- Connected room, guest count, atmosphere, tasting and occasion to a live dossier and itemized USD estimate. Seven future local dates, three sample slots, capacity validation, signature-bound review and confirmation, session-local duplicate slot prevention and cancellation of current confirmed selection. No real booking, payment, transmission, tax or gratuity calculation. Previous confirmations are not exposed as a history UI. Next: showroom integration and quality gate. Build/browser checks pending.
+
+## VELVET 07 / showroom integration
+- Registered VELVET as restaurant ELITE, bilingual metadata, lazy demo route, product micro tokens, dedicated showroom styling and original lightweight SVG exhibit. 19 demos on branch, 18 merged. No new dependencies. Next: PR and CI quality gate; physical testing pending.
