@@ -298,3 +298,6 @@
 
 ## Design Lab 09 / Design viewer
 - Immersive gallery CI passed. Added native modal viewer, same-collection previous/next, RTL-aware arrow keys, 100–300% zoom with scrollable stage, Escape handling, body scroll lock and opener focus restoration. SVGs remain static; no new dependencies. Source regression test added. New CI and actual browser/mobile interaction checks pending; main unchanged.
+
+## Design Lab 10 / Commission brief
+- Viewer CI passed. Added two bilingual service options and local project brief composer with manually copyable text. No submission, contact collection, storage or backend. New CI pending; main unchanged.
