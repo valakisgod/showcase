@@ -571,3 +571,6 @@
 
 ## ATELIER 01 / tailoring studio
 - Started fashion PREMIUM on expansion/atelier. Bilingual dark copper/cream editorial hero with original schematic tailoring pattern SVG, responsive container layout, reduced motion. Roadmap fabric library, garment designer, measurements, preview, custom order, integration and quality gate. Not registered or tested yet. No real tailoring service.
+
+## ATELIER 02 / fabric library
+- Six fictional fabrics, weight filters, controlled fabric/color selection shared at Atelier root, original schematic SVG textures with 1–3x pattern scale, sample weight/softness/flexibility and USD/m, comparison of up to two fabrics. No actual inventory or laboratory measurements. Build/browser checks pending. Next: garment designer.
