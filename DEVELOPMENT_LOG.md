@@ -435,3 +435,6 @@
 
 ## AETHER 03 / interactive lighting
 - Added hourly 00–23 lighting slider and morning/sunset/night presets. Calculated sky gradient, illustrative sun/moon position, window light intensity and water highlights. Bilingual controls, shared scene state, no external assets. Stylized lighting rather than physically accurate solar simulation; distinct scene art and validation pending.
+
+## AETHER 04 / illustrated virtual tour
+- Added distinct original SVG courtyard, living room, suite and terrace scenes alongside arrival. Shared lighting colors and interior light intensity, scene selection and reduced-motion-aware arrival transition. Conceptual illustrated tour, not navigable volumetric 3D. No external assets. Build and device validation pending.
