@@ -616,3 +616,28 @@
 
 ## RUNWAY 07 / showroom integration
 - Registered bilingual RUNWAY fashion ELITE, lazy route, micro tokens, card styling and original schematic SVG exhibit. Branch 23/60, fashion 4/5; main 22/60. No new dependencies. Quality gate and physical/browser acceptance pending.
+
+## RUNWAY merge / COUTURE 01
+- RUNWAY PR #15 merged at 8fff385bcfaf106bd6b93eb21056fb235fd91de1 after Foundation CI #287 success. Main 23/60, fashion 4/5. Physical acceptance and deployment not verified.
+- COUTURE branch: original schematic gown SVG, dark champagne editorial entrance, bilingual copy, responsive container layout, reduced-motion-aware gentle drift and gallery anchor. Gallery placeholder only; not yet registered. No dependencies or real 3D. Next living gallery.
+
+## COUTURE 02 / living gallery
+- Six original schematic vector creations across three collections, shared selection, collection and favorites filters, per-creation palette and lighting, illustrative -45 to +45 degree horizontal projection, reset and session-local favorites. Responsive gallery and bilingual labels. Not a real rotating 3D model or garment simulation. Studio integration next; build and browser checks pending.
+
+## COUTURE 03 / haute couture studio
+- Shared controlled design seeded from gallery selection; silhouette, volume, sleeves, neckline, independent bodice/lower colors, overlay and ornament options. Live schematic SVG layers, front/back seam toggle, original comparison, up to six session-local version snapshots and reset. Gallery selection resets current design; saved versions remain. No actual cloth physics, fitting or production patterns. Build/browser checks pending. Next material laboratory.
+
+## COUTURE 04 / material laboratory
+- Six fictional textile options, independent controlled selections for bodice/lower/overlay (overlay disabled when absent), 1–5x vector swatches, illustrative shine/opacity/weight indices, 50–150% lab light, two-material comparison and sample USD estimate. Shared current design preview changes overall brightness; textile selection changes swatches and layer summary, not garment rendering or physics. No real textile measurements or quotes. Build/browser checks pending. Next private exhibition.
+
+## COUTURE 05 / private exhibition
+- Three schematic halls, shared current design and textile summary, light/zoom controls, front/back, optional six-second automatic hall/view sequence, pure view, opt-in generated ambient noise via Web Audio, hidden-tab stop and unmount cleanup. CSS reduced-motion transition override. No recorded music, real 3D or cloth rendering. Browser/audio lifecycle and build checks pending. Next personal concierge.
+
+## COUTURE 06 / personal concierge
+- Shared design and textile summary, five validated cm measurements with sample fill, occasion, illustrative 30/14-day lead times, three optional services, notes and itemized USD estimate. Signature-bound review, duplicate snapshot prevention, session-local dossier history with expand/cancel. No real order/payment, fit or delivery guarantee; no persistence. Build/browser checks pending. Next adaptive performance.
+
+## COUTURE 07 / adaptive performance
+- Auto/Ultra/Balanced/Lite quality selector, reduced-motion override, initial device/save-data heuristics, two consecutive 2-second visible RAF windows below 45 FPS trigger one-level downgrade. Observer pauses offscreen hero animation; exhibition stops autoplay/audio offscreen and hidden. RAF/listener/observer cleanup. Hardened audio context shutdown and stale resume rejection handling. Core interactions remain available in all modes. Actual device FPS/audio behavior and build pending; no performance guarantee. Next showroom integration.
+
+## COUTURE 08 / showroom integration
+- Registered COUTURE as fashion MASTERPIECE, bilingual card, lazy viewer route, micro-design tokens and original lightweight SVG exhibit. Registry now contains 24 demos, fashion five tiers on branch. No new dependencies. Main unchanged; quality gate and CI pending. Next open PR and verify tests/build/budget.
