@@ -577,3 +577,6 @@
 
 ## ATELIER 03 / garment designer
 - Controlled jacket design at root with 3 silhouettes, 3 collars, 3 sleeve styles, 3 button layouts and 3 pocket options; schematic SVG front/back reflects selections where visible, shared fabric color, reset and illustrative material/labor/options estimate. No production pattern, true 3D, physics or fit prediction. Build/browser checks pending. Next: measurement studio.
+
+## ATELIER 04 / measurement studio
+- Six interactive body/garment measurement points with bilingual instructions, cm/in conversion, sample/reset controls, illustrative range validation, completion progress and three ease choices with sample chest estimate. Controlled root state; no persistence, body scanning, fit guarantee or production pattern. Build/browser checks pending; next design preview.
