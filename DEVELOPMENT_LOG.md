@@ -310,3 +310,6 @@
 
 ## UX Reconstruction 01
 - Owner screenshots show clipped artwork, nested scrollbars, cramped mobile hero and basic controls. Added fit-to-stage default for Design Viewer, compact controls, fixed flex layout, scrollable zoom and commission regions, and circular accessible close icons. Short viewport fallback permits scrolling. Responsive container-based demo layouts and micro design system next. Expansion target five increasing complexity tiers per industry; no intentional degradation of entry tier. Browser verification pending; main unchanged.
+
+## UX Reconstruction 02 / Responsive Engine
+- Inspected all 12 demo stylesheets: width breakpoints used viewport media queries despite simulated mobile width. Converted width queries to named demo container queries and demo viewport font units to cqw; retained motion and pointer media queries. Added named container and heading wrap baseline. Browser/device validation pending. CI not yet available for prior commit; PR required. Main unchanged.
