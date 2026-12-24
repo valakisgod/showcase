@@ -559,3 +559,6 @@
 
 ## MAISON 04 / look composer
 - Added three editable outfit presets, empty start, independent garment/color/size selection, remove controls, schematic moodboard and live USD total. Dress replaces top/bottom and vice versa. No virtual try-on, fit prediction, real inventory or persistence; cart integration pending. Build/browser checks pending. Next: shopping experience.
+
+## MAISON 05 / shopping experience
+- Shared session cart from product studio and complete sized looks; variant-key merging, quantity 1–10, removal, sample standard/express delivery, live totals, signature-bound review and latest receipt snapshot. No real payment, inventory, shipping, tax or persistence. Build/browser checks pending. Next: showroom integration.
