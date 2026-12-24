@@ -538,3 +538,6 @@
 
 ## AMBROSIA 07 / grand dossier
 - Consolidated world, sensory, atelier, director and guest state into a bilingual review with date, capacity, future time and surprise validation; itemized venue/menu totals, signature-bound confirmation, immutable session snapshots and cancellation. Conservative one dossier per world/date rule (not actual availability). No backend, payment, tax or gratuity. History shows partial snapshot details. Build/browser checks pending. Next: adaptive engine.
+
+## AMBROSIA 08 / adaptive engine
+- Added AUTO/manual Ultra/Balanced/Lite visual quality, initial device heuristics, reduced-motion override, two consecutive 2-second sub-45 FPS windows trigger automatic downgrade, viewport intersection and hidden-tab sampling suspension, offscreen animation pause. Core functionality unchanged; audio remains separately opt-in. No measured physical-device FPS or guaranteed performance. Next: showroom integration and CI.
