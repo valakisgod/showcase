@@ -544,3 +544,6 @@
 
 ## AMBROSIA 09 / showroom integration
 - Registered AMBROSIA as restaurant MASTERPIECE, bilingual metadata, lazy DemoViewer route, product micro tokens, card styling and original SVG exhibit. Branch now contains 20 interactive demos, restaurant 5/5; main remains 19 until merge. No dependencies added. Next: quality gate PR and CI; deployment and physical tests pending.
+
+## AMBROSIA 10 / quality gate and merge
+- Foundation CI #253 (run 51667593503) completed successfully; PR #12 merged at a9fbb43448afa87ad8d6ea1c18cb2c9c50220f7f. Main now contains 20/60 demos; restaurant and real estate collections complete. Deployment and physical browser/device acceptance remain unverified. Next: fashion SIGNATURE.
