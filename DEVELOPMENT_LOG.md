@@ -408,3 +408,6 @@
 
 ## OBSIDIAN 02 / private collection
 - Three fictional residences with distinct original schematic architecture, shared typed-inferred dataset, localized prices, selected residence and session-local shortlist with filter. Responsive cards and accessible selection controls. Selection currently local to collection; next step lift into shared tower explorer. No photography, persistence or real listings. Build/browser checks pending.
+
+## OBSIDIAN 03 / tower explorer
+- Connected selected residence to floor/unit explorer with residence-specific floor and unit counts, direct accessible floor controls, illuminated selected floor, step controls, illustrative reserved/available status and computed sample unit prices/areas. Mobile tower scroll region limits vertical length. Selection resets on residence change. No real availability or 3D yet; build/browser checks pending.
