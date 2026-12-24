@@ -40,3 +40,10 @@
 - CSS-only art direction chosen for this iteration; no video or actual 3D assets yet.
 - Two additional static smoke tests authored; new CI and visual/device verification pending. Lockfile still outstanding.
 - Next: verify CI, implement showroom gallery and demo registry.
+
+## 2026-12-24 — Showroom registry and gallery
+- Cinematic Entrance CI run 51601498807 completed successfully.
+- Added src/showroom/registry.json, Showroom.tsx, showroom.css and tests/showroom.test.mjs; integrated gallery in App.tsx.
+- Twelve bilingual planned demo entries, category filters, responsive cards and lightweight CSS placeholders. No fake live demo links; all entries explicitly planned.
+- New CI pending; no browser/device verification yet. Lockfile outstanding.
+- Next: verify CI, implement Demo Factory and first working demo.

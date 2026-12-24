@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fashion",
+    "category": "web",
+    "en": "Fashion store",
+    "fa": "فروشگاه پوشاک",
+    "color": "#a98b69",
+    "status": "planned"
+  },
+  {
+    "id": "estate",
+    "category": "web",
+    "en": "Real estate",
+    "fa": "املاک",
+    "color": "#6f9eaa",
+    "status": "planned"
+  },
+  {
+    "id": "restaurant",
+    "category": "web",
+    "en": "Restaurant",
+    "fa": "رستوران",
+    "color": "#c17c53",
+    "status": "planned"
+  },
+  {
+    "id": "finance",
+    "category": "app",
+    "en": "Personal finance",
+    "fa": "مدیریت مالی",
+    "color": "#8b72dc",
+    "status": "planned"
+  },
+  {
+    "id": "fitness",
+    "category": "app",
+    "en": "Fitness",
+    "fa": "بدنسازی",
+    "color": "#a1b85c",
+    "status": "planned"
+  },
+  {
+    "id": "analytics",
+    "category": "dashboard",
+    "en": "Analytics",
+    "fa": "داشبورد مدیریتی",
+    "color": "#6797dc",
+    "status": "planned"
+  },
+  {
+    "id": "clinic",
+    "category": "web",
+    "en": "Clinic",
+    "fa": "کلینیک",
+    "color": "#77b9ac",
+    "status": "planned"
+  },
+  {
+    "id": "corporate",
+    "category": "web",
+    "en": "Corporate",
+    "fa": "سایت شرکتی",
+    "color": "#9ca8bd",
+    "status": "planned"
+  },
+  {
+    "id": "booking",
+    "category": "app",
+    "en": "Booking",
+    "fa": "نوبت‌دهی",
+    "color": "#bd83b6",
+    "status": "planned"
+  },
+  {
+    "id": "portfolio",
+    "category": "web",
+    "en": "Portfolio",
+    "fa": "سایت شخصی",
+    "color": "#cb8d75",
+    "status": "planned"
+  },
+  {
+    "id": "inventory",
+    "category": "dashboard",
+    "en": "Inventory",
+    "fa": "مدیریت انبار",
+    "color": "#bba26c",
+    "status": "planned"
+  },
+  {
+    "id": "assistant",
+    "category": "app",
+    "en": "AI assistant",
+    "fa": "دستیار هوش مصنوعی",
+    "color": "#8b7aff",
+    "status": "planned"
+  }
+]
