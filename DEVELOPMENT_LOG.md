@@ -438,3 +438,6 @@
 
 ## AETHER 04 / illustrated virtual tour
 - Added distinct original SVG courtyard, living room, suite and terrace scenes alongside arrival. Shared lighting colors and interior light intensity, scene selection and reduced-motion-aware arrival transition. Conceptual illustrated tour, not navigable volumetric 3D. No external assets. Build and device validation pending.
+
+## AETHER 05 / interior customization
+- Added IVORY, NOIR, EARTH coordinated finish presets, independent wall/floor/furniture swatches and reset. Shared session-local finish state across living and suite illustrations. Bilingual accessible controls, no new dependencies. Color-based conceptual finishes, not photoreal materials or geometry changes. Build/browser checks pending.
