@@ -520,3 +520,6 @@
 
 ## AMBROSIA 01 / cinematic arrival
 - VELVET PR #11 merged after Foundation CI #241 success (ddd5ba9); physical and deployment acceptance pending. Started restaurant MASTERPIECE on expansion/ambrosia. Original SVG waterfront pavilion, bilingual cinematic entrance, responsive CSS and reduced motion. No external media or new dependencies. Planned worlds, sensory studio, gastronomy atelier, evening director, guest concierge, dossier, adaptive engine, integration and CI. Not registered yet; build/browser checks pending.
+
+## AMBROSIA 02 / living worlds
+- Added parent-owned world selection, three original SVG environments (Eclipse, Eden, Abyss), distinct architecture, palette, fictional capacities and USD venue fees, responsive selectable previews and accessible pressed states. Static schematic scenes, not actual 3D or real venues. Next: sensory studio. Build/browser checks pending.
