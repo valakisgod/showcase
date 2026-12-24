@@ -592,3 +592,6 @@
 
 ## Performance Guardian 3.0 / ATELIER quality gate repair
 - CI #274 tests/build passed; old aggregate cap failed (208886/204800 bytes), entry 73861 bytes. Replaced fixed aggregate cap with explicit 100 KiB initial static dependency closure, 16 KiB incremental static closure per lazy demo and auxiliary route, 100 KiB individual chunk cap, aggregate 100 + 16 per registered demo + 32 KiB auxiliary allowance. Vite manifest enabled; missing lazy route or eager demo fails. Existing visual caps unchanged. These are compressed build estimates, not measured network/FPS; aggregate allowance intentionally grows with catalog. CI rerun pending; no merge yet.
+
+## ATELIER 08 / quality gate
+- Foundation CI passed; PR #14 merged at 95245785970ea0d3736b63fdc707d03316126f99. Main now 22/60, fashion 3/5. Deployment and physical acceptance pending. Next RUNWAY ELITE.
