@@ -553,3 +553,6 @@
 
 ## MAISON 02 / collection
 - Six fictional pieces in HERITAGE, ESSENCE and NOCTURNE; combined collection/type/color filters, local favorites and favorites-only filter, reset, per-card color previews with original SVG silhouettes, bilingual USD prices and responsive grid. Choosing a card swatch clears global color filter to show the selected variant. No real inventory, photography or persistence. Next: product studio. Build/browser checks pending.
+
+## MAISON 03 / product studio
+- Added per-piece native detail dialog sized to demo viewport, focus restoration, garment and schematic fabric views, color/size controls, fictional material and construction details, illustrative size table and care caveat. Selection is local to dialog; cart and look composer integration pending. No verified measurements, photography or inventory. Build/browser checks pending. Next: look composer.
