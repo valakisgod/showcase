@@ -140,3 +140,9 @@
 - Added gzip bundle measurement and CI budget gate: index JS/CSS 100 KiB, total JS/CSS 200 KiB, largest individual JS/CSS 100 KiB; requires entry JS and at least 13 assets. Initial provisional budgets, not measured device speed. Entry metric excludes any separately emitted shared dependencies and is not a full network waterfall.
 - CI will print per-file raw/gzip sizes and fail on exceeded budgets. First measurements pending.
 - Next: inspect CI results and audit animation lifecycle and actual device performance.
+
+## 2026-12-24 — Performance Lab / Resource Guardian
+- Bundle budget CI passed (run 51619190302); exact sizes not retrieved.
+- Living scene now gates RAF sampling and CSS animation on intersection, document visibility and demo modal state; observers and modal flags cleaned on unmount. Global CSS pauses animations in hidden tabs. Added static lifecycle wiring test.
+- Does not measure heap or battery, nor pause all demo timers; browser/device verification and new CI pending.
+- Next: audit demo timers and motion lifecycle, then measure runtime performance.
