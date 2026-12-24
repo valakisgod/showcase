@@ -580,3 +580,6 @@
 
 ## ATELIER 04 / measurement studio
 - Six interactive body/garment measurement points with bilingual instructions, cm/in conversion, sample/reset controls, illustrative range validation, completion progress and three ease choices with sample chest estimate. Controlled root state; no persistence, body scanning, fit guarantee or production pattern. Build/browser checks pending; next design preview.
+
+## ATELIER 05 / design preview
+- Shared garment/fabric preview with front/back, base-versus-custom comparison using current fabric, brightness 60–140%, three surrounding stage backgrounds, scrollable 100–200% zoom, reset and measurement completion/ease summary. Measurements do not reshape schematic art; background affects surrounding frame only. No true 3D, virtual try-on or physical lighting simulation. Build/browser checks pending. Next: custom order.
