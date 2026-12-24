@@ -334,3 +334,6 @@
 
 ## UX Reconstruction 09 / NEXORA Detail Edition
 - PULSE CI passed. Added direct period controls, accessible metric groups, selectable monthly chart points with live value readout, highlighted bars and compact responsive chart controls. Preserved synthetic KPI calculations and report table; no live data or external chart library. Browser validation pending.
+
+## UX Reconstruction 10 / VITALIS Detail Edition
+- NEXORA CI passed. Added direct specialty filters, selected clinician feedback, accessible time-slot buttons with unavailable slots disabled, appointment summary and date-gated confirmation. Preserved local duplicate prevention and cancellation. Native Gregorian date input; no real appointments or backend. Browser validation pending.
