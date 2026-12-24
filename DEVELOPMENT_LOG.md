@@ -257,3 +257,6 @@
 
 ## SENTIENT 2.0 / intelligence workspace
 - ATLAS CI #94 passed. Added layered orbital core, simulation status, responsive conversation and mission panels, empty state and accessible task progress. Preserved scripted modes, message and task controls, bilingual UI and existing motion visibility handling. No actual AI model, server or external dependencies. All 12 redesigns committed; final CI and device/visual/performance checks pending. Main unchanged.
+
+## Final Polish 01 / release guards and navigation
+- SENTIENT CI #96 passed: all 12 redesigns have successful CI. Extended bundle guard to recursively count raw image/video/font assets (provisional 512 KiB total, 128 KiB per file) and require all 12 exhibit SVGs. Removed duplicate theme-color meta; verified preview script already exists. Fixed filtered showroom navigation by waiting for React commit before scrolling and focusing target; modified clicks retain native anchor behavior. New CI pending; actual browser/device validation and lockfile still pending. Main unchanged.
