@@ -429,3 +429,6 @@
 
 ## AETHER 01 / cinematic foundation
 - Created Masterpiece branch after OBSIDIAN CI #199 passed and merged. Original layered SVG architectural arrival scene, bilingual cinematic overlay, reversible CSS camera push-in, responsive layout and reduced-motion behavior. No external media or dependencies. This is a conceptual 2D scene, not a real 3D tour; scene navigation, lighting, interiors and adaptive quality remain planned. Not registered or tested yet.
+
+## AETHER 02 / scene director
+- Five named scene states, direct selection and bounded previous/next navigation, shared camera scale/translation presets, responsive controls and reduced-motion override. Currently all states reframe the original arrival illustration; distinct interior/exterior scene artwork is not yet implemented. No new dependencies. Build/browser checks pending.
