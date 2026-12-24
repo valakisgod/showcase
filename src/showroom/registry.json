@@ -74,7 +74,18 @@
     "status": "ready",
     "brand": "EMBER",
     "industry": "restaurant",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "saffron",
+    "category": "web",
+    "en": "Editorial restaurant experience",
+    "fa": "رستوران با منوی اختصاصی",
+    "color": "#c6a05d",
+    "status": "ready",
+    "brand": "SAFFRON",
+    "industry": "restaurant",
+    "tier": "SIGNATURE"
   },
   {
     "id": "finance",

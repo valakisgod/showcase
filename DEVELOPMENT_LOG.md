@@ -456,3 +456,21 @@
 
 ## AETHER 10 / showroom integration
 - Registered AETHER as estate MASTERPIECE, fifth real-estate tier and sixteenth interactive demo. Added lazy viewer route, matching micro tokens, distinct device preview and original lightweight SVG exhibit. Verified registry insertion and route source. CI, browser/audio/device acceptance pending; not merged.
+
+## SAFFRON 01 / Signature foundation
+- AETHER PR #8 merged after CI #212 passed; deployment/device acceptance pending. Started expansion/saffron from merged main. Added bilingual editorial restaurant hero, original inline illustrated dish, responsive container layout and menu anchor. Fictional concept, no external assets or dependencies. Menu interactions, integration and CI pending.
+
+## SAFFRON 02 / editorial menu
+- Added five fictional bilingual dishes across four categories, category filter, live count, localized USD prices, ingredient summaries, tags and lightweight procedural SVG dish illustrations. Shared Dish type/art for next detail phase. No actual food imagery, allergy certification or ordering yet. Build/browser checks pending.
+
+## SAFFRON 03 / dish experience
+- Added native detail dialog with viewport-width synchronization, close/focus restoration, dish-specific optional extras, quantity 1–10, live localized total and local order-line capture. Ingredient descriptions are illustrative and incomplete for allergy decisions. Full cart management next; no actual ordering or persistence. Build and browser checks pending.
+
+## SAFFRON 04 / order atelier
+- Added expandable local cart, canonical dish/extras identity merging, distinct customization lines, quantity adjustments/removal, optional local note, subtotal and simulated review. No tax/delivery calculation, payment, submission or persistence. Cart remains session-local. Build/browser checks pending.
+
+## SAFFRON 05 / reservation flow
+- Added bilingual three-stage simulated reservation: seven local calendar days, six illustrative time slots, 1–8 guests, four occasions, review, confirmation and reset. Back navigation preserves selections. No table map (reserved for Premium), real availability, personal data collection, persistence or submission. Build/browser checks pending.
+
+## SAFFRON 06 / showroom integration
+- Assigned EMBER Essential and registered SAFFRON Signature under restaurant industry; added lazy viewer route, product micro tokens, distinct showroom preview and original SVG exhibit. Registry now has 17 demos, restaurant 2/5. No dependencies added. CI and actual device validation pending.
