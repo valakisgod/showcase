@@ -349,3 +349,5 @@
 
 ## UX Reconstruction 14 / ATLAS Detail Edition
 - AURA CI passed. Added low-stock toggle with count, search reset and result status, larger grouped quantity controls, initial stock value preview, validated add-item CTA and empty movement state. Preserved local inventory and movement calculations. No backend or persistent audit trail; browser validation pending.
+
+- CI #160: 23 tests passed, TypeScript build failed on missing JSX closing brace in empty movement state. Corrected brace; rerun pending.
