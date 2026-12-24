@@ -221,3 +221,6 @@
 
 ## Visual asset build repair
 - CI #70: all 17 tests passed, TypeScript build failed TS2339 because ImportMeta.env lacked Vite declarations. Added src/vite-env.d.ts referencing vite/client. No test or budget thresholds relaxed. Build and budget awaiting rerun.
+
+## ÉLAN editorial redesign / phase 1
+- CI #72 passed 17 tests, build and bundle guard (entry gzip 70,171 bytes; total JS/CSS gzip 98,662 bytes). Added editorial hero, responsive premium product cards and selected-tone visual preview while preserving cart/filter/size flows. CSS silhouettes remain, no photography. New build and visual/device checks pending.
