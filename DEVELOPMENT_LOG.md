@@ -393,3 +393,6 @@
 
 ## HORIZON 05 / neighborhood intelligence
 - Added bilingual selectable neighborhood comparison, three illustrative score metrics, accessible CSS meter bars, calculated mean listing price and mean per-square-meter price from shared fictional dataset, sample counts and minimum-two selection guidance. Scores explicitly hypothetical; one listing per neighborhood, not market statistics. No external data or dependencies. CI/browser verification pending.
+
+## HORIZON 06 / property intelligence panel
+- Added accessible native detail dialog with focus restoration, width tied to simulated demo viewport via ResizeObserver, three conceptual gallery views, overview/price/nearby controls, per-m² comparison against three-listing sample mean, explicitly fictional nearby distances. No floor plans, virtual tours or live data. CI and browser checks pending.
