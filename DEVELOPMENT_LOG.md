@@ -164,3 +164,9 @@
 - CI now packages verified production dist as showcase-preview artifact (7-day retention); added device test matrix and trusted LAN preview instructions in docs/DEVICE_TEST.md.
 - No public deployment, browser automation or physical device verification performed in this step. Artifact availability depends on new CI success.
 - Next: verify artifact CI, execute device checks, then Visual Evolution.
+
+## 2026-12-24 — Visual Evolution / Cinematic Depth
+- Preview packaging CI passed (51621115358); physical device tests remain pending.
+- Added CSS-only depth grid, ambient layer, refined orb, orbital rings, frame corners and bilingual signature. RTL mirrors principal composition; balanced/lite suppress selected decorative layers. Existing motion suspension preserved. No new dependencies or media.
+- New CI and visual/device verification pending; no claim of measured visual quality or FPS.
+- Next: reactive lighting with resource gating and reduced-motion support.
