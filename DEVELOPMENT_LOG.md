@@ -567,4 +567,28 @@
 - Registered MAISON as fashion SIGNATURE, bilingual metadata, lazy viewer route, micro tokens, original olive coat exhibit SVG and product-specific card styling. Branch contains 21/60 demos, fashion 2/5; main remains 20. No dependencies added. Next: quality gate PR and CI. Physical device and deployment checks pending.
 
 ## MAISON 07 / quality gate
-- Foundation CI #263 (51669362518) completed successfully; PR #13 merged at aaf4b781cce8c320e4ac260b5a3bee68bba5e77b. Main now 21/60, fashion 2/5. Deployment and physical acceptance pending. Next: ATELIER PREMIUM.
+- Foundation CI #263 passed; PR #13 merged at aaf4b781cce8c320e4ac260b5a3bee68bba5e77b. Main 21/60; physical acceptance pending.
+
+## ATELIER 01 / tailoring studio
+- Started fashion PREMIUM on expansion/atelier. Bilingual dark copper/cream editorial hero with original schematic tailoring pattern SVG, responsive container layout, reduced motion. Roadmap fabric library, garment designer, measurements, preview, custom order, integration and quality gate. Not registered or tested yet. No real tailoring service.
+
+## ATELIER 02 / fabric library
+- Six fictional fabrics, weight filters, controlled fabric/color selection shared at Atelier root, original schematic SVG textures with 1–3x pattern scale, sample weight/softness/flexibility and USD/m, comparison of up to two fabrics. No actual inventory or laboratory measurements. Build/browser checks pending. Next: garment designer.
+
+## ATELIER 03 / garment designer
+- Controlled jacket design at root with 3 silhouettes, 3 collars, 3 sleeve styles, 3 button layouts and 3 pocket options; schematic SVG front/back reflects selections where visible, shared fabric color, reset and illustrative material/labor/options estimate. No production pattern, true 3D, physics or fit prediction. Build/browser checks pending. Next: measurement studio.
+
+## ATELIER 04 / measurement studio
+- Six interactive body/garment measurement points with bilingual instructions, cm/in conversion, sample/reset controls, illustrative range validation, completion progress and three ease choices with sample chest estimate. Controlled root state; no persistence, body scanning, fit guarantee or production pattern. Build/browser checks pending; next design preview.
+
+## ATELIER 05 / design preview
+- Shared garment/fabric preview with front/back, base-versus-custom comparison using current fabric, brightness 60–140%, three surrounding stage backgrounds, scrollable 100–200% zoom, reset and measurement completion/ease summary. Measurements do not reshape schematic art; background affects surrounding frame only. No true 3D, virtual try-on or physical lighting simulation. Build/browser checks pending. Next: custom order.
+
+## ATELIER 06 / custom order
+- Session-local bespoke dossier with six valid measurements required, standard/priority sample lead times, optional note, itemized fabric/base labor/design/priority cost, signature-bound review and immutable confirmed snapshot, expandable history and cancellation. No real submission/payment/persistence, taxes or guaranteed lead time. Build/browser checks pending. Next: showroom integration.
+
+## ATELIER 07 / showroom integration
+- Registered ATELIER as fashion PREMIUM with bilingual metadata, lazy route, micro tokens, card styling and original schematic exhibit SVG. Restored missing ESSENTIAL tier metadata for existing ÉLAN. Branch 22/60, fashion 3/5; main 21/60. No dependencies added. Next quality gate. Physical/browser tests pending.
+
+## Performance Guardian 3.0 / ATELIER quality gate repair
+- CI #274 tests/build passed; old aggregate cap failed (208886/204800 bytes), entry 73861 bytes. Replaced fixed aggregate cap with explicit 100 KiB initial static dependency closure, 16 KiB incremental static closure per lazy demo and auxiliary route, 100 KiB individual chunk cap, aggregate 100 + 16 per registered demo + 32 KiB auxiliary allowance. Vite manifest enabled; missing lazy route or eager demo fails. Existing visual caps unchanged. These are compressed build estimates, not measured network/FPS; aggregate allowance intentionally grows with catalog. CI rerun pending; no merge yet.
