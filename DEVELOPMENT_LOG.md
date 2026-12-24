@@ -152,3 +152,9 @@
 - PULSE timer now schedules second-boundary updates against absolute deadline, suspends updates in hidden tabs and resyncs on visibility; completed countdown stays at zero. Added scoped observer for EMBER, AURA and SENTIENT decorative motion in dialog, with cleanup and lazy-mount handling. Static regression checks added.
 - Actual timer behavior, frame rates and battery savings need browser/device verification. New CI pending.
 - Next: runtime measurement and browser/device verification.
+
+## 2026-12-24 — Performance Lab / Runtime Profiler
+- Motion Optimizer CI passed (run 51620609761).
+- Added opt-in lazy-loaded diagnostics via ?debug=1: approximate RAF FPS, scene quality/pause state, navigation load time, recorded resource count/transfer, pause/resume and hidden-tab cleanup. No telemetry transmission. Static wiring tests added.
+- Debug flag is not authentication; panel is absent by default, not private. RAF sampling has overhead and transfer metrics can undercount cached/restricted resources. No actual device measurements yet; new CI pending.
+- Next: verify CI, prepare device/browser test and deployment preview.
