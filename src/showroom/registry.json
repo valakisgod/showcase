@@ -33,6 +33,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "runway",
+    "category": "web",
+    "en": "Interactive fashion show and guest experience",
+    "fa": "نمایشگاه تعاملی مد و تجربه اختصاصی مهمان",
+    "color": "#b6a4d0",
+    "status": "ready",
+    "brand": "RUNWAY",
+    "industry": "fashion",
+    "tier": "ELITE"
+  },
+  {
     "id": "estate",
     "category": "web",
     "en": "Real estate",

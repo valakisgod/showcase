@@ -613,3 +613,6 @@
 
 ## RUNWAY 06 / guest experience
 - Three fictional seat tiers, 18 schematic seats, three sample sessions, simulated unavailable seats and local duplicate prevention, tier-dependent schematic stage zoom, optional display name, signature-bound invitation review, local invitation history and cancellation. Sample USD pricing; no actual ticket, backstage access, payment, submission or persistence. Build/browser tests pending. Next showroom integration.
+
+## RUNWAY 07 / showroom integration
+- Registered bilingual RUNWAY fashion ELITE, lazy route, micro tokens, card styling and original schematic SVG exhibit. Branch 23/60, fashion 4/5; main 22/60. No new dependencies. Quality gate and physical/browser acceptance pending.

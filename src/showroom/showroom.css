@@ -27,3 +27,5 @@
 .demo-card[data-demo=maison] .demo-device{background:#f3efe6;color:#555b46}.demo-card[data-demo=maison] i{background:#d8d1c1;border:1px solid #b5aa98;border-radius:4px}.demo-card[data-demo=maison] i:first-child{grid-column:span 3;background:linear-gradient(110deg,#d8d1c1 45%,#555b46 45%,#747a61 75%,#c6bdab 75%);border-radius:24px 24px 4px 4px}
 
 .demo-card[data-demo=atelier] .demo-device{background:#211e1c;color:#d2a27d}.demo-card[data-demo=atelier] i{background:#584132;border:1px solid #77604e;border-radius:4px}.demo-card[data-demo=atelier] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#302a26 0 12px,#77604e 12px 13px)}
+
+.demo-card[data-demo=runway] .demo-device{background:#141219;color:#b6a4d0}.demo-card[data-demo=runway] i{background:#352d40;border:1px solid #55485e;border-radius:4px}.demo-card[data-demo=runway] i:first-child{grid-column:span 3;background:conic-gradient(from 145deg at 50% 0%,#55485e 0deg,#b6a4d0 70deg,#141219 71deg);border-radius:4px}

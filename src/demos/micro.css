@@ -39,3 +39,5 @@
 .demo-viewport[data-product=maison]{--micro-accent:#747a61;--micro-radius:6px;--micro-focus:#85704b}
 
 .demo-viewport[data-product=atelier]{--micro-accent:#d2a27d;--micro-radius:6px;--micro-focus:#f0e5d7}
+
+.demo-viewport[data-product=runway]{--micro-accent:#b6a4d0;--micro-radius:6px;--micro-focus:#e1d9ff}
