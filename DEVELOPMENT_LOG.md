@@ -68,3 +68,9 @@
 - Bilingual fictional property search, transaction/area/room/price filters, saved items, detail panel and simulated viewing request. Price filter scoped to transaction type to avoid mixing rent and sale prices.
 - CSS architectural illustrations only; no photo gallery, backend or actual booking. State is session-local. New CI and browser testing pending.
 - Next: verify CI, improve visual assets, continue restaurant demo.
+
+## 2026-12-24 — EMBER prototype
+- AXIS CI run 51612627817 succeeded.
+- Added Ember.tsx and ember.css; wired DemoViewer and restaurant registry entry.
+- Bilingual fictional menu, category filters, simulated order quantities/totals and date/time/guest reservation simulation. No actual availability or booking, no payment or backend. CSS plate illustrations, Gregorian date input and local session state.
+- New CI and visual/device testing pending. Next: verify CI and build personal finance demo.
