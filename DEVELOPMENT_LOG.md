@@ -420,3 +420,6 @@
 
 ## OBSIDIAN 06 / residence dossier
 - Added four direct detail views: architecture, selectable estate-specific finish swatches, amenities, and calculated illustrative valuation per square meter. Linked to selected available floor/unit. Bilingual responsive controls, CSS texture approximation, no real specifications or appraisal. CI/browser checks pending.
+
+## OBSIDIAN 07 / private concierge
+- Four-stage local invitation composer: viewing type, next-five-day date/time selection, optional services, review and demo confirmation. Linked to available selected unit. No contact collection, actual booking, availability check, transmission or persistence. CI/browser checks pending.
