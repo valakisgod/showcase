@@ -426,3 +426,6 @@
 
 ## OBSIDIAN 08 / showroom integration
 - Registered OBSIDIAN as estate ELITE, 15th demo overall. Lazy route, distinct micro tokens, original lightweight SVG and showroom styling. Existing registry-driven category filter and budget retained. CI and physical browser validation pending.
+
+## AETHER 01 / cinematic foundation
+- Created Masterpiece branch after OBSIDIAN CI #199 passed and merged. Original layered SVG architectural arrival scene, bilingual cinematic overlay, reversible CSS camera push-in, responsive layout and reduced-motion behavior. No external media or dependencies. This is a conceptual 2D scene, not a real 3D tour; scene navigation, lighting, interiors and adaptive quality remain planned. Not registered or tested yet.
