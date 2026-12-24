@@ -47,3 +47,10 @@
 - Twelve bilingual planned demo entries, category filters, responsive cards and lightweight CSS placeholders. No fake live demo links; all entries explicitly planned.
 - New CI pending; no browser/device verification yet. Lockfile outstanding.
 - Next: verify CI, implement Demo Factory and first working demo.
+
+## 2026-12-24 — Demo Factory / ÉLAN prototype
+- Showroom CI run 51601861326 succeeded.
+- Owner requirement: ALL demos and shared UI must support Persian (FA) and English (EN), including RTL/LTR; treat this as mandatory for future changes.
+- Added DemoViewer, Fashion and fashion.css; registry marks fashion ready, showroom opens demo with desktop/mobile width toggle and accessible dialog.
+- ÉLAN prototype has bilingual products, simulated cart add/remove/clear and totals. Abstract CSS product placeholders, USD demo prices, no real payments or backend.
+- Updated registry smoke test; new CI pending. Browser/device testing, product imagery, lockfile and deployment remain outstanding.
