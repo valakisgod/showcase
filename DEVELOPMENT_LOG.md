@@ -198,3 +198,8 @@
 - Visual Identity CI passed (run 51623755378).
 - Added site metadata, local SVG favicon, main-only GitHub Pages publishing workflow with test/build/budget gates, and release checklist.
 - GitHub Pages chosen as proposed static hosting; not enabled or deployed by this change. PR remains unmerged; new CI, device testing, dependency lockfile and deployment verification pending.
+
+## 2026-12-24 — RC-01 public preview / user acceptance
+- PR #1 merged at 67d791b; user enabled Pages via GitHub Actions and reported successful publish workflow.
+- User reports all requested smoke checks working without problems: loading, animation, language switching, demo opening and mobile display mode. This is user-reported acceptance, not independent browser verification or physical-device benchmarking.
+- Remaining: measured device performance, dependency lockfile, and commercial contact/order features.
