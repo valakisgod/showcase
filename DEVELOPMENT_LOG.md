@@ -283,3 +283,6 @@
 
 ## Design Lab 04 / Dashboard collection
 - Web collection CI passed. Added four original lightweight SVG dashboard boards PRISM, SENTINEL, FOLIO and STRIDE with synthetic metrics and distinct layouts (charts, service health, ledger, kanban). Lazy images and bilingual gallery captions; English static artwork, not live dashboards or editable Figma documents. New CI pending; main unchanged.
+
+## Design Lab 05 / Experimental collection
+- Dashboard collection CI passed. Added four original SVG concept boards PHANTOM, ECLIPSE, SINGULARITY and NEBULA, with holographic, glass, AI core and orbital visual themes. Static vector art, lazy images, bilingual captions, English artwork labels. No WebGL, external assets or real AI functionality. New CI pending; main unchanged.
