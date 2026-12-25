@@ -7,3 +7,7 @@ Purpose: cinematic architectural tour and personalized property experience. Ente
 ## جزئیات تکمیلی / Additional mechanics
 در AUTO کیفیت اولیه از اطلاعات دستگاه و ترجیح کاهش حرکت تعیین می‌شود؛ دو بازه دوثانیه‌ای زیر ۴۲ فریم بر ثانیه باعث کاهش کیفیت می‌شود. پایش در صفحه پنهان متوقف است؛ انتخاب دستی کیفیت مستقل از AUTO است و این hook کاهش حرکت را بر حالت دستی تحمیل نمی‌کند.
 AUTO initializes from device hints and reduced-motion preference; two 2-second windows below 42 FPS trigger downgrade. Monitoring stops when hidden; manual quality is independent of AUTO and this hook does not force reduced motion on manual modes.
+
+## رفتار تکمیلی / Further verified behavior
+تصویرسازی داخلی SVG است؛ رنگ دیوار، کف و پارچه در صحنه‌های داخلی به عناصر مجزا اعمال می‌شود، نه مدل سه‌بعدی واقعی.
+Interior illustrations are SVG; wall, floor and fabric colors apply to separate elements in interior scenes, not a real 3D model.
