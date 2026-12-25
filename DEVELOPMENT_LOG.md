@@ -1365,3 +1365,6 @@ Added five independent session-only checkpoints per mission, deep-copy task/even
 
 ### Stage 10 Observatory
 Added read-only live diagnostics in recovery workspace: minimum remaining compute assuming running tasks succeed, signed budget headroom, cost of attempts beyond first, exhausted retry limits, pending agent policy blockers and unmet dependencies. Uses actual mission state and bilingual labels; no automatic changes or predictive AI. Extra attempt cost is not total failed-attempt cost. Approved appearance and seal unchanged. CI and browser verification pending.
+
+### Stage 10 Final Experience audit
+Isolated selected agent per mission, retaining shared selection between Nexus and Workflow. Checkpoint restore resets Chronicle cursor/filter via per-mission replay epoch; stale expected engine remains guarded. No redesign or seal change. Stage 10 implementation ready for guide preparation; comprehensive localization, automated tests and browser validation remain release gates. No claim of passing CI.
