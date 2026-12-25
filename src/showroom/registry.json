@@ -363,6 +363,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "synapse",
+    "category": "dashboard",
+    "en": "Multi-center clinical network and resource coordination",
+    "fa": "مدیریت شبکه چندمرکزی و هماهنگی منابع",
+    "color": "#b4a1e5",
+    "status": "ready",
+    "brand": "SYNAPSE",
+    "industry": "clinic",
+    "tier": "ELITE"
+  },
+  {
     "id": "corporate",
     "category": "web",
     "en": "Corporate",
