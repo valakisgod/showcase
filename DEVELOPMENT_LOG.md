@@ -915,3 +915,5 @@
 - Analytics review: OMNIS, ORACLE, PRISM and VECTOR bilingual guides drafted; VECTOR selected additionally because table search and bar normalization require explanation. NEXORA reviewed, no dedicated guide currently required (straightforward KPI/chart controls). OMNIS guide based on implementation history and reviewed forecast source; full module source cross-check still pending. Other families pending. No UI changes.
 
 - Fitness initial review: PULSE, FORGE, KINETIC, APEX, OLYMPUS entry components inspected. Four bilingual guides drafted; FORGE additionally selected for planned vs actual logging. PULSE currently does not require separate guide; planned reps/seconds already labeled. Detailed imported module cross-check pending for four guides. Total initial review 10/36, drafts 8. Next finance. No UI changes.
+
+- Finance initial review: all five entry components inspected. MINT, CAPITAL, FORTUNE and TITAN bilingual guide drafts registered; LEDGER currently needs no separate guide. Imported module cross-check pending; guides intentionally avoid unverified detailed controls. Total initial review 15/36, drafts 12. Next restaurant. No UI changes.
