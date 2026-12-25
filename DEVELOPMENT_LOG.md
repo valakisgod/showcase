@@ -1053,3 +1053,5 @@
 
 ## CORTEX / SIGNATURE
 - Created expansion/cortex from merged NEXUS STOCK main. Implemented bilingual local template workspace, three modes, bounded prompt, per-request checklist progress and 20-entry session history with clear action. Scoped CSS and bilingual guide added. No AI API or external actions. Registry, lazy route, cover, identity, guide index and CI pending.
+
+- CORTEX integrated after SENTIENT (ESSENTIAL): registry, lazy route, original SVG cover, scoped identity selectors and guide index. Candidate 44/60. CI and device acceptance pending.
