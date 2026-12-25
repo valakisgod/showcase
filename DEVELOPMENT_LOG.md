@@ -690,3 +690,32 @@
 
 ## CAPITAL 07 / quality gate
 - Compared branch against main: 27 commits ahead, zero behind before this entry; 12 changed files, no package changes. Reviewed forecast and budget integration and viewer registration. Open PR for existing Foundation CI (test, build, bundle budget as configured); no claim of passing before results. Physical mobile and interactive browser acceptance remain pending.
+
+- CAPITAL PR #18 Foundation CI success (51769303288); merged into main d316acdf52c617e041030bcec20476507034850b. Main 26/60. Physical/browser acceptance pending.
+
+## FORTUNE 00 / scope
+- Finance ELITE, sample 27. Proposed graphite/platinum identity, fictional multi-asset portfolio, editable holdings, allocation analysis, concentration and drawdown stress simulations, rebalancing sandbox, bilingual reporting and lazy showroom integration. No live trading, banking or investment recommendations. Next design foundation.
+
+## FORTUNE 01 / wealth terminal
+- Graphite/platinum responsive bilingual dashboard with five fictional asset classes, computed portfolio value/cost/unrealized gain, SVG allocation, value/gain toggle and selected asset details. No historical performance series invented in implementation. Static holdings until Asset Vault; no dependencies, no live market data. Build/browser checks and showroom registration pending. Next editable holdings.
+
+## FORTUNE 02 / asset vault
+- Shared session-local holdings with bilingual names, six asset classes, editable current value and cost, add/edit/cancel and explicit delete confirmation. Bounded nonnegative amounts, 50 holding cap, stable generated IDs, empty/zero portfolio guards, live dashboard totals and selection fallback. No persistence or live trading. Build/browser checks pending. Next allocation engine.
+
+## FORTUNE 03 / allocation engine
+- Live aggregation of holdings by six asset classes, largest allocation, HHI (0–10000 scale), effective class count (inverse HHI), editable concentration threshold and target weights with 100% validation, actual/target bars and percentage-point deviations. Empty portfolio guarded. Targets illustrative, session-local and independent of market risk; no recommendations. No dependencies. Build/browser tests pending. Next Risk Lab.
+
+## FORTUNE 04 / risk lab
+- Live class-level one-step stress test, three illustrative presets and custom shocks from -100% to +100%, original/stressed values, absolute and percentage changes, paired bars and largest loss contribution. No mutation of holdings, zero-value guard, bilingual controls, no new dependencies. No probability, correlation, liquidity, tax or transaction-cost modeling. Build/browser tests pending. Next rebalancing sandbox.
+
+## FORTUNE 05 / rebalance engine
+- Lifted allocation targets to shared parent state; live hypothetical class-level redistribution with positive portfolio and 100% target validation, integer-cent largest-remainder allocation, conserved total and one-way turnover. No holdings mutation or trading; excludes fees, taxes and liquidity. Existing styles reused. Build/browser tests pending. Next wealth intelligence.
+
+## FORTUNE 06 / wealth intelligence
+- Lifted stress shocks to parent state and added bilingual live descriptive report across holdings, allocation targets and risk shocks. Portfolio value, unrealized gain, cost-relative return, effective classes, stressed value, stress contribution and approximate turnover; invalid targets and zero denominators guarded. Turnover report approximate versus cent-rounded rebalance. Existing styles reused; no dependencies or historical/probabilistic claims. Build/browser tests pending. Next showroom integration.
+
+## FORTUNE 07 / showroom integration
+- Registered finance ELITE sample 27 with bilingual metadata, lazy viewer route, original lightweight SVG exhibit and platinum micro/card styles. Branch 27/60, finance 4/5; main 26/60. No new dependencies. Build, bundle budget and physical/browser acceptance pending. Next quality gate.
+
+## FORTUNE 08 / quality gate
+- Compared against main: 30 commits ahead, zero behind, 13 changed files, no package changes. Opening PR for Foundation CI (build, tests and bundle budget); results and interactive browser/physical mobile acceptance pending. Merge only after successful CI.
