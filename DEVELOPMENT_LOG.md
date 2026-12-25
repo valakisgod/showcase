@@ -716,3 +716,6 @@
 
 ## FORTUNE 07 / showroom integration
 - Registered finance ELITE sample 27 with bilingual metadata, lazy viewer route, original lightweight SVG exhibit and platinum micro/card styles. Branch 27/60, finance 4/5; main 26/60. No new dependencies. Build, bundle budget and physical/browser acceptance pending. Next quality gate.
+
+## FORTUNE 08 / quality gate
+- Compared against main: 30 commits ahead, zero behind, 13 changed files, no package changes. Opening PR for Foundation CI (build, tests and bundle budget); results and interactive browser/physical mobile acceptance pending. Merge only after successful CI.
