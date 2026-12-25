@@ -1311,3 +1311,6 @@ Unified seven operational workspaces with persistent mounted panels, shared live
 
 ## LEVIATHAN / Stage 10 Bilingual Guide
 Added docs/exhibits/leviathan.md and indexed it in the exhibit guide directory. FA/EN instructions cover all seven workspaces, conservation, capacity reservations, hypothetical forecast/crisis assumptions, greedy optimization, snapshots, CSV and session-only limitations. Documentation only; no UI guide integration. Registry and CI next.
+
+## LEVIATHAN / Stage 11 Integration
+Registered exhibit 059 in inventory MASTERPIECE, lazy viewer route, automatic tier seal, vector cover and selector hooks. Added model tests for conservation, invalid dispatch, forecast, alternate paths, optimizer capacity and snapshot independence. CI and manual browser/device review pending.
