@@ -1197,3 +1197,6 @@ Owner approved sovereign command concept. Created independent expansion/dominion
 
 ## DOMINION / Stage 02 Sovereign Command Center
 Added bilingual scoped command UI, five model-derived KPIs, six-sector SVG topology, selected division controls and allocation inspector. Navy/champagne palette, animated orbit and selected signal with visibility/reduced-motion handling. Native sector buttons below SVG for keyboard access. Capital remains read-only until allocation stage. Registry, CI and browser acceptance pending; no new dependencies.
+
+## DOMINION / Stage 03 Capital Allocation
+Added source/destination and bounded transfer preview, paired allocation bars, coupled KPI before/after comparison, exposure warning and explicit confirmation. Shared command model updates only on confirm; 50 local events retained, eight displayed. Total capital conserved by existing pure transfer function. Responsive bilingual workspace, no dependencies. CI and browser acceptance pending.
