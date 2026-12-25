@@ -840,3 +840,6 @@
 ## OLYMPUS 01 / athlete digital twin
 - APEX PR #24 merged after Foundation CI success (51783977312). Main 31/60. OLYMPUS branch starts from fbd40e4a85d24d9cd9f8899e7f8d5ebdd65ea6d2.
 - Original SVG front/rear body atlas, six selectable regions with keyboard-accessible companion buttons, manual session-local grouped set/repetition/external weight records and calculated external volume. Reduced-motion-aware scan, responsive bilingual UI. Illustrative atlas, not medical simulation. No dependencies; route and CI pending. Next performance nexus.
+
+## OLYMPUS 02 / performance nexus
+- Shared atlas records drive total sets, repetitions and external volume, six-axis normalized radar, proportional region shares and selected-region comparison. Missing records distinguished from zero in text; radar treats missing as zero for plotting. No physiological scoring, no dependencies. CI/browser pending. Next training architect.
