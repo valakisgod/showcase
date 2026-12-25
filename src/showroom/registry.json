@@ -470,6 +470,17 @@
     "status": "ready",
     "brand": "SENTIENT",
     "industry": "assistant",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "cortex",
+    "category": "app",
+    "en": "Intelligent workspace and workflow templates",
+    "fa": "فضای کاری هوشمند و الگوهای عملیاتی",
+    "color": "#a8bfff",
+    "status": "ready",
+    "brand": "CORTEX",
+    "industry": "assistant",
+    "tier": "SIGNATURE"
   }
 ]
