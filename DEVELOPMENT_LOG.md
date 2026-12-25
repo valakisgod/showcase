@@ -765,3 +765,7 @@
 
 ## PULSE 04 / quality gate initiated
 - Reset completed sets for a movement when its rep/time target changes; guard empty plans and session submission, capture timestamp outside state updater. CI and browser/device acceptance pending. Existing sample upgrade, no count increment.
+
+- PULSE PR #21 CI passed; merged 08348b20fc41bedd13e0383f11286c674b3cbe03. Main 28/60, fitness ESSENTIAL upgraded. Browser/device acceptance pending.
+## FORGE 00 / scope
+- Fitness SIGNATURE, sample 29. Copper/industrial identity, bilingual workout builder, exercise library, editable sets/reps/weights, session log and personal records based on logged data. Session-local, no dependencies, lazy route. Next workout builder.
