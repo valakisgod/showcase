@@ -1,0 +1,7 @@
+export const centers=[{id:'north',en:'North Center',fa:'مرکز شمال',color:'#b4a1e5'},{id:'west',en:'West Center',fa:'مرکز غرب',color:'#82c7d5'},{id:'east',en:'East Center',fa:'مرکز شرق',color:'#d9b78c'}] as const;
+export const departments=[{id:'general',en:'General medicine',fa:'پزشکی عمومی'},{id:'cardiology',en:'Cardiology',fa:'قلب و عروق'},{id:'dermatology',en:'Dermatology',fa:'پوست'},{id:'orthopedics',en:'Orthopedics',fa:'ارتوپدی'}] as const;
+export const slots=['09:00','09:30','10:00','10:30','11:00','11:30','12:00','12:30'];
+export const staff=centers.flatMap(c=>departments.map(d=>({id:c.id+'-'+d.id,center:c.id,department:d.id})));
+export type NetworkVisit={id:string;staff:string;time:string;status:'scheduled'|'waiting'|'active'|'done'|'cancelled'};
+export function seedNetwork():NetworkVisit[]{return staff.flatMap((s,i)=>Array.from({length:2+i%4},(_,j)=>({id:'N-'+(100+i*8+j),staff:s.id,time:slots[j],status:(j===0?'done':j===1?'waiting':'scheduled') as NetworkVisit['status']})))}
+export function networkMetrics(visits:NetworkVisit[],center='all'){const members=staff.filter(s=>center==='all'||s.center===center);const ids=new Set(members.map(s=>s.id));const rows=visits.filter(v=>ids.has(v.staff));const booked=rows.filter(v=>v.status!=='cancelled').length;const capacity=members.length*slots.length;return {staff:members.length,capacity,booked,free:capacity-booked,waiting:rows.filter(v=>v.status==='waiting').length,done:rows.filter(v=>v.status==='done').length,utilization:capacity?booked/capacity*100:0}}
