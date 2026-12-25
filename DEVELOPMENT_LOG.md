@@ -1257,3 +1257,6 @@ Started 058 MASTERPIECE portfolio from merged AION main. Four original artwork c
 
 ## NOCTURNE / Stage 02 Living Artworks
 Added four distinct procedural SVG artworks, shared composition-driven renderer, independent layer visibility, palette, angle, depth and lighting inputs, unique gradient IDs, artwork-specific motion, offscreen/page-hidden pause and reduced-motion handling. Bilingual gallery shell with artwork selection. Controls and final integration pending; visual/CI verification pending.
+
+## NOCTURNE / Stage 03 Immersion Chamber
+Added dedicated in-view cinematic chamber with artwork-specific atmosphere, larger canvas, minimal controls, previous/next, motion toggle, arrow-key navigation and Escape handling. No nested native dialog or OS fullscreen. Reduced-motion transition. Selecting another artwork resets its composition to defaults; per-work editing and editions are later stages. Browser/keyboard interaction and CI pending.
