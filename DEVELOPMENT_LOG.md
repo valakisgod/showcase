@@ -885,3 +885,6 @@
 
 ## OMNIS MASTERPIECE / Stage 01 DATA FORGE
 - ORACLE PR 29 merged after successful Foundation CI 51793970851. Main 35 exhibits. OMNIS branch adds shared typed synthetic dataset (108 rows), bounded editing, filter and aggregation helpers, missing-month handling, descriptive KPI and z-score anomaly helpers, bilingual data editor with search, add/edit/delete, confirmed restore and 500-row cap. Session-local; no dependencies. Module not mounted yet; next intelligence core and shared shell. CI and device acceptance pending.
+
+## OMNIS / Stage 02 INTELLIGENCE CORE
+- Shared state shell mounts DATA FORGE and INTELLIGENCE CORE with persistent hidden panels; global market/segment/3-6-12 month filters, eight descriptive KPIs, equal-length prior-period absolute deltas, signed monthly bars and month drilldown. Missing records and undefined ratios distinguished. Responsive base CSS, bilingual controls, no dependencies. Not yet registered in showroom; CI/browser acceptance pending. Next DIMENSION ENGINE.
