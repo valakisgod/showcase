@@ -539,6 +539,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "nocturne",
+    "category": "web",
+    "en": "Interactive art studio, curated exhibitions and cinematic journeys",
+    "fa": "استودیوی هنر تعاملی، چیدمان نمایشگاه و سفر سینمایی",
+    "color": "#c6a37c",
+    "status": "ready",
+    "brand": "NOCTURNE",
+    "industry": "portfolio",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "inventory",
     "category": "dashboard",
     "en": "Inventory",
