@@ -759,3 +759,6 @@
 
 ## PULSE 02 / session summary
 - Added dismissible completed-session summary, exercise/set counts, separate planned repetitions and timed seconds, dated recent session records and cumulative logged sets/reps. Metrics reflect prescribed targets, not sensor measurements. Session-local 100-record retention; build/browser tests pending. Next showroom integration.
+
+## PULSE 03 / showroom integration
+- Updated existing fitness registry entry to ESSENTIAL, bilingual workout tracking description, lime accent, original lightweight pulse SVG and matching showroom/control tokens. Existing lazy route retained; no additional sample count or dependencies. Build/browser tests pending. Next quality gate.
