@@ -1151,3 +1151,6 @@ Removed superseded hidden hero markup, refined compact controls, topology labels
 
 ## BLACKOUT FIX — stage 1
 Source audit found no React error boundaries around root, lazy demos or Design Lab. Added scoped bilingual recovery and console diagnostics, preserving lazy imports. Root cause of intermittent blank screen remains unconfirmed; CI, failure injection and device reproduction pending. No new dependencies.
+
+### BLACKOUT FIX stage 2
+Guarded native dialog open, restored previous scroll and demo-open state on failure and cleanup, synchronized unexpected native close, and prevented hidden-page animation pause at the invisible modal entrance frame. These are defensive changes, not a confirmed reproduction of the reported blackout. CI and browser regression pending.
