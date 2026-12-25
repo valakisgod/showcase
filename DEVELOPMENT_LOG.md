@@ -830,3 +830,6 @@
 
 ## APEX 06 / elite command center
 - Live planned sets, recorded week count, recorded-week completion, recorded load and session coverage. Shared week selector and five-module navigation with mounted hidden panels preserving calendar filters and scenario settings. Responsive bilingual layout, no dependencies. CI/browser pending. Next showroom integration.
+
+## APEX 07 / showroom integration
+- Original lightweight alpine SVG cover, bilingual ELITE registry entry after KINETIC, lazy viewer route, dedicated micro tokens and showroom fallback preview selector. Branch catalog 31/60; main remains 30/60 until merge. No dependencies. CI/build/budget and browser acceptance pending. Next quality gate.
