@@ -836,3 +836,31 @@
 
 ## APEX 08 / quality gate
 - Source review: confirm deletion of weeks with actual/load records, named container queries and narrow-width overflow guards. Registry, lazy route and dedicated showroom selector present. Open PR for automated Foundation CI; physical mobile and browser acceptance remain pending.
+
+## OLYMPUS 01 / athlete digital twin
+- APEX PR #24 merged after Foundation CI success (51783977312). Main 31/60. OLYMPUS branch starts from fbd40e4a85d24d9cd9f8899e7f8d5ebdd65ea6d2.
+- Original SVG front/rear body atlas, six selectable regions with keyboard-accessible companion buttons, manual session-local grouped set/repetition/external weight records and calculated external volume. Reduced-motion-aware scan, responsive bilingual UI. Illustrative atlas, not medical simulation. No dependencies; route and CI pending. Next performance nexus.
+
+## OLYMPUS 02 / performance nexus
+- Shared atlas records drive total sets, repetitions and external volume, six-axis normalized radar, proportional region shares and selected-region comparison. Missing records distinguished from zero in text; radar treats missing as zero for plotting. No physiological scoring, no dependencies. CI/browser pending. Next training architect.
+
+## OLYMPUS 03 / training architect
+- Shared independent plan: up to eight phases, 1–12 weeks per phase, 1–14 weekly session templates and up to 24 regional targets per session. Editable names, sets/reps/external weight, confirmed phase/session deletion, stable IDs and cycle totals multiplied by phase duration. Separate from actual atlas records, session-local, no dependencies. CI/browser pending. Next recovery intelligence.
+
+## OLYMPUS 04 / recovery intelligence
+- Independent session-local dated self-report journal (180 records max), one record per date, sleep hours and four 0–10 subjective scales. Explicit zero-initialized records, confirmed deletion, date selection, 7/14/30-record trends, mean and equal-size prior-window comparison. Missing dates excluded; no readiness score, medical inference or training advice. Responsive bilingual UI, no dependencies. CI/browser pending. Next simulation matrix.
+
+## OLYMPUS 05 / simulation matrix
+- Three independent non-destructive scenario parameter sets, all-phase or specific phase scope, +/-50% sets/reps/external weight and +/-4 weeks. Bounded and rounded per target, baseline comparison for weeks/sessions/sets/reps/external volume, inactive removed-phase scopes, reset and proportional comparison bars. Recalculates against live plan; no physiological prediction or new dependencies. CI/browser pending. Next evolution engine.
+
+## OLYMPUS 06 / evolution engine
+- Explicit timestamped deep-copy snapshots of atlas records, 100-entry cap, regional/all filters, sets/repetitions/external volume metrics, 5/10/20 snapshot windows, highest captured value, latest absolute change and equal-size prior-window mean comparison. Missing regional records excluded, historical detail and confirmed deletion. Snapshots are not necessarily distinct workouts; session-local, no dependencies. CI/browser pending. Next Olympus Core.
+
+## OLYMPUS 07 / core
+- Unified command center with five live KPI shortcuts and six module controls. Panels stay mounted while hidden to preserve local filters, scenarios, IDs and selections. Shared session data, responsive bilingual navigation, no new dependencies. CI/browser pending. Next cinematic experience.
+
+## OLYMPUS 08 / cinematic experience
+- Inline SVG orbital core reflecting active module, amethyst radial lighting, scanline header, responsive visual composition, finite entrance/orbit/scan animations, pressed feedback and reduced-motion override. Scan overlay no longer intercepts pointer input. No video, WebGL or dependencies; runtime performance and browser acceptance remain unverified. Next showroom integration.
+
+## OLYMPUS 09 / showroom integration
+- Original orbital SVG cover, bilingual registry entry 032 / FITNESS MASTERPIECE, lazy DemoViewer route and scoped showroom/micro styling. Branch registry now 32 exhibits; main remains 31 until green CI and merge. Browser/device acceptance pending. Next quality gate.
