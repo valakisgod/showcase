@@ -730,3 +730,6 @@
 
 ## TITAN 02 / entity matrix
 - Shared editable entity state, bilingual names, assets/liabilities/cash/monthly income and expenses, add/edit/delete with confirmation, 20 entity cap, bounded nonnegative amounts rounded to cents, cash <= assets, negative net worth supported, consolidated fallback after deletion. Session-local, no dependencies. Build/browser tests pending. Next capital flow.
+
+## TITAN 03 / capital flow
+- Added explicit simulated non-repayable internal transfers, source cash and destination bounds, cent-rounded asset/cash changes, unchanged consolidated totals, session-local history (100 cap), selected-scope linear 3/6/12 month cash projection and shortfall indication. No future transfer forecasting, fees or intercompany loan accounting. Build/browser tests pending. Next crisis engine.
