@@ -1302,3 +1302,6 @@ Added deterministic breadth-first alternate path analysis for a facility outage 
 
 ## LEVIATHAN / Stage 07 Network Optimizer
 Added deterministic greedy direct-link redistribution with adjustable 0–800 target per SKU/facility, projected deficit including inbound, donor protection, physical stock and destination capacity constraints, cargo-limit validation through dispatch, before/after deficit and proposed cargo list. Explicit review bound to network/target/ID; confirmed batch updates shared network atomically against expected state. Arrival remains manual; not global optimization or route-capacity modeling. Tests pending.
+
+## LEVIATHAN / Stage 08 Intelligence
+Added independent deep-copy network snapshots (five per session), selectable snapshot/live comparison, adjustable shared deficit target for report calculations, signed live-minus-selected metrics, paired facility capacity bands, and CSV export with stable English columns for selected and live values. No persistent storage; CI and browser download verification pending.
