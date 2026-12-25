@@ -1224,3 +1224,6 @@ Registered corporate MASTERPIECE exhibit 056, lazy viewer route, shared tier sea
 
 ## AION / Stage 01 Temporal Engine
 Owner approved AION concept 057 MASTERPIECE booking: icy teal, deep navy, violet, temporal core. Added local seven-day model, 15-minute slots 08:00–20:00, three specialists, two rooms, one shared equipment resource, validated atomic placement/reschedule, overlap detection, earliest same-day candidate and daily metrics. Maximum 120 bookings, duration 15–120 minutes. No backend. UI, disruption/optimization and CI pending.
+
+## AION / Stage 02 Time Core
+Added bilingual command UI, actual daily utilization/conflict/booked-minute metrics, seven-day selection, animated SVG temporal core with unique gradient, 48 ticks, utilization arc, time cursor and three specialist tracks with active booking count. Visibility/reduced-motion safeguards, scoped CSS, no dependencies. Seed data only until scheduler; browser/CI pending.
