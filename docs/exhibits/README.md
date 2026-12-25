@@ -124,3 +124,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [AION — Temporal Command System (FA/EN)](aion.md) · 057 / MASTERPIECE / Booking
 
 - [NOCTURNE — MASTERPIECE Portfolio / FA–EN](nocturne.md)
+
+- [LEVIATHAN — BLACK CITADEL](leviathan.md) — MASTERPIECE / Inventory — FA/EN logistics simulation guide.

@@ -1281,3 +1281,36 @@ Added dedicated FA/EN guide covering all four workspaces, cinematic journey, con
 
 ## NOCTURNE / Stage 10 Integration
 Registered exhibit 058 as portfolio MASTERPIECE with lazy viewer route, original SVG cover, registry-driven tier seal and scoped theme selectors. Added four model tests for bounds, layer protection, independent captures, limits and curated order. Branch now contains 58 registry exhibits; main remains 57 pending PR and CI. Manual browser review pending.
+
+## LEVIATHAN / Stage 01 Network Engine
+Approved BLACK CITADEL visual direction: isometric six satellite facilities plus central hub, amber/teal holographic command, SVG/CSS. Added pure network model with four SKUs, seven facilities, ten bidirectional links, capacity reservations, bounded cargo, atomic dispatch/receive/cancel and conserved total. Local simulation only; tests and UI pending.
+
+## LEVIATHAN / Stage 02 Command Center
+Added original SVG isometric topology with seven selectable facilities, stock-dependent tower height, reservation-aware warning color, actual cargo route animation, keyboard selection, offscreen and reduced-motion handling. Connected shared network metrics and facility inspector to seed model. No shipment controls yet; seed has zero active cargo. Browser and CI pending.
+
+## LEVIATHAN / Stage 03 Inventory Matrix
+Added all 28 facility/SKU cells, on-hand and inbound counts, adjustable 0–800 shortage threshold, shortage-only facility filter, shared selection and per-SKU projected shortage inspector. Capacity band distinguishes occupied, inbound reserved and free space. Read-only derived inventory, no mutation or backend. Responsive horizontal table scroll; CI and visual tests pending.
+
+## LEVIATHAN / Stage 04 Logistics Engine
+Connected reviewed dispatch, direct linked destinations, product and integer quantity, live maximum transferable, origin stock and destination free-capacity preview, active cargo list and explicit arrival/cancellation confirmation. Shared network updates map, inventory and metrics; model reserves inbound capacity and conserves assets. Review invalidated on draft/network change; cancellation disabled when return capacity unavailable. Session-only manual simulation, no automatic delivery. CI and browser review pending.
+
+## LEVIATHAN / Stage 05 Demand Forecast
+Added pure bounded forecast for 1–30 days and 0–300% fixed illustrative daily demand, optional all-inbound day-one arrival assumption, baseline/scenario stock curves, cumulative unmet demand, first shortage day and ranked 28-cell network exposure list with selection. No mutation, historical data or real prediction. CI and visual tests pending.
+
+## LEVIATHAN / Stage 06 Crisis Simulator
+Added deterministic breadth-first alternate path analysis for a facility outage or bidirectional route closure, central-hub reachability, affected cargo, stranded and reroutable unit totals, separate hypothetical topology and reset. No live mutation or rerouting execution; route suggestions do not model capacity or transit time. CI and browser review pending.
+
+## LEVIATHAN / Stage 07 Network Optimizer
+Added deterministic greedy direct-link redistribution with adjustable 0–800 target per SKU/facility, projected deficit including inbound, donor protection, physical stock and destination capacity constraints, cargo-limit validation through dispatch, before/after deficit and proposed cargo list. Explicit review bound to network/target/ID; confirmed batch updates shared network atomically against expected state. Arrival remains manual; not global optimization or route-capacity modeling. Tests pending.
+
+## LEVIATHAN / Stage 08 Intelligence
+Added independent deep-copy network snapshots (five per session), selectable snapshot/live comparison, adjustable shared deficit target for report calculations, signed live-minus-selected metrics, paired facility capacity bands, and CSV export with stable English columns for selected and live values. No persistent storage; CI and browser download verification pending.
+
+## LEVIATHAN / Stage 09 Final Experience
+Unified seven operational workspaces with persistent mounted panels, shared live KPIs, responsive bilingual navigation, keyboard focus styling, simulation status, enhanced central spire, hidden-workspace animation pause and reduced-motion transitions. No new dependencies. Visual/device review and CI pending; guide and integration next.
+
+## LEVIATHAN / Stage 10 Bilingual Guide
+Added docs/exhibits/leviathan.md and indexed it in the exhibit guide directory. FA/EN instructions cover all seven workspaces, conservation, capacity reservations, hypothetical forecast/crisis assumptions, greedy optimization, snapshots, CSV and session-only limitations. Documentation only; no UI guide integration. Registry and CI next.
+
+## LEVIATHAN / Stage 11 Integration
+Registered exhibit 059 in inventory MASTERPIECE, lazy viewer route, automatic tier seal, vector cover and selector hooks. Added model tests for conservation, invalid dispatch, forecast, alternate paths, optimizer capacity and snapshot independence. CI and manual browser/device review pending.
