@@ -198,6 +198,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "fortune",
+    "category": "app",
+    "en": "Portfolio management and financial stress simulation",
+    "fa": "مدیریت سبد دارایی و شبیه‌سازی ریسک مالی",
+    "color": "#d1dce9",
+    "status": "ready",
+    "brand": "FORTUNE",
+    "industry": "finance",
+    "tier": "ELITE"
+  },
+  {
     "id": "fitness",
     "category": "app",
     "en": "Fitness",
