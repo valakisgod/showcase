@@ -25,3 +25,5 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 - Source audit and guide drafting: pending.
 - First batch: analytics.
 - Future exhibits: review and draft qualifying guides during development.
+
+- Analytics review: OMNIS, ORACLE, PRISM and VECTOR bilingual guides drafted; VECTOR selected additionally because table search and bar normalization require explanation. NEXORA reviewed, no dedicated guide currently required (straightforward KPI/chart controls). OMNIS guide based on implementation history and reviewed forecast source; full module source cross-check still pending. Other families pending. No UI changes.
