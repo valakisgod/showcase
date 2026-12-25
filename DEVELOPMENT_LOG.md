@@ -1263,3 +1263,6 @@ Added dedicated in-view cinematic chamber with artwork-specific atmosphere, larg
 
 ## NOCTURNE / Stage 04 Artist Control
 Added bilingual live illumination (0–100), rotation (-180–180), depth/scale (0–100), independent atmosphere/geometry/subject toggles with last-layer protection, motion toggle and restore original. Shared composition drives gallery and chamber; selecting another artwork still resets composition. Depth is SVG scaling, not 3D. No new dependencies. Browser and CI pending.
+
+## NOCTURNE / Stage 05 Exhibition Curator
+Added bilingual custom route editor with add/remove, bounded reorder, restore default, empty-route guard and curated chamber entry. Chamber previous/next and keyboard navigation follow selected order and wrap; normal entry uses all works. Route is session-only and does not delete artworks. Composition resets on artwork change as before. No new dependencies; browser and CI pending.
