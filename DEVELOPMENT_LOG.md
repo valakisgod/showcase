@@ -1048,3 +1048,6 @@ Added read-only illustrative compound monthly scenarios (3/6/12 months), network
 
 ## AESCURA / Stage 06 Executive Reports
 Added current network report, unmet-ranked facility table, five independent session-local snapshots, selected snapshot versus current unmet comparison, CSV export with stable English schema and fictional IDs, explicit clear. Snapshots intentionally survive baseline reset until cleared or unmounted. Bilingual interface, no backend or dependencies. CSV browser download and CI/visual acceptance pending. Next experience polish.
+
+## AESCURA / Stage 07 Experience Polish
+Unified five workspaces (command, allocation, disruption, projection, reports) under persistent shared KPIs and bilingual navigation. Hidden mounted panels preserve drafts and report snapshots; explicit hidden CSS avoids layout override. Responsive compact navigation, finite transform-only entrance, reduced motion support, no new dependencies. CI and visual acceptance pending. Next bilingual guide.
