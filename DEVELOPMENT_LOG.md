@@ -927,3 +927,5 @@
 - Foundation review: all six complete entry sources inspected. TEMPO, ATLAS and SENTIENT bilingual guides registered for overlap logic, stock metrics and scripted AI behavior respectively. VITALIS, MONOLITH and AURA need no dedicated guide at present; reassess when expanded. Initial inventory review 36/36; 27 guide drafts, 9 exclusions. Imported module cross-check and final documentation quality gate pending. No UI changes.
 
 - Quality gate pass 01: all 27 guide files retrieved and both Persian and English headings verified. OMNIS Data, Intelligence, Dimensions, Radar and Command source cross-check completed; added numeric bounds, cell totals and radar threshold details. Remaining module audits and CI pending; no merge or UI changes.
+
+- Quality gate pass 02: inspected ForgeRecords, KineticBalance, ApexLoad, OlympusRecovery, MintRecurring, CapitalForecast, FortuneRebalance and TitanCrisis; eight bilingual guides supplemented, including explicit budget-to-forecast copy and manual recurring posting. Other imported modules remain pending. No UI changes or merge.
