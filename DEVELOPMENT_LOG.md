@@ -1194,3 +1194,6 @@ Added three Node VM startup fault-injection tests covering entry-script failure,
 
 ## DOMINION / MASTERPIECE / Stage 01 kickoff
 Owner approved sovereign command concept. Created independent expansion/dominion branch from AESCURA merged main. Added six fictional divisions, conserved 100-unit capital allocation and coupled deterministic execution, resilience, opportunity, exposure and illustrative value metrics. No real financial forecasts. UI, model tests and CI pending. Ten-stage roadmap: model, command, allocation, strategy, crisis, projections, reports, polish, bilingual guide, integration.
+
+## DOMINION / Stage 02 Sovereign Command Center
+Added bilingual scoped command UI, five model-derived KPIs, six-sector SVG topology, selected division controls and allocation inspector. Navy/champagne palette, animated orbit and selected signal with visibility/reduced-motion handling. Native sector buttons below SVG for keyboard access. Capital remains read-only until allocation stage. Registry, CI and browser acceptance pending; no new dependencies.
