@@ -672,3 +672,6 @@
 
 ## CAPITAL 01 / design foundation
 - Finance PREMIUM branch expansion/capital. Independent bilingual navy/champagne dashboard with six fictional monthly income/expense records, 3/6-month filters, net cash flow, savings rate and selectable grouped bars. Responsive CSS, keyboard focus and reduced-motion-aware transitions. No new dependencies. Not registered in showroom; build and browser checks pending. Next: editable financial baseline and deterministic cash-flow forecast. Later: budget planning, scenario comparison, analytical reports, integration and quality gate. No real banking, persistence or financial advice.
+
+## CAPITAL 02 / forecast engine
+- Added editable opening balance, monthly income/expenses and independent monthly compound growth rates (-10% to +10%), 3/6/12-month projections, balance chart with zero reference and month inspection, first negative-balance warning and reset. Bounded numeric inputs; clearing a field sets zero. Forecast assumptions independent of historical dashboard for now. No taxes, investment returns, persistence or financial advice. Build/browser tests pending. Next budget planning.
