@@ -923,3 +923,5 @@
 - Estate initial review: five entry components and VerdantCards, HorizonMap, HorizonInsights, ObsidianCollection, AetherPrivate, AetherSound inspected. Four bilingual drafts registered; AXIS currently needs no dedicated guide. Tower, viewing and quality submodule cross-check pending. Total initial review 25/36, drafts 20. Next fashion. No UI changes.
 
 - Fashion initial review: Fashion (ÉLAN), Maison, Atelier, Runway and Couture entry components inspected. Four bilingual drafts registered; ÉLAN currently needs no separate guide. Imported module cross-check pending. Total initial review 30/36, drafts 24. Next six untiered foundation exhibits. No UI changes.
+
+- Foundation review: all six complete entry sources inspected. TEMPO, ATLAS and SENTIENT bilingual guides registered for overlap logic, stock metrics and scripted AI behavior respectively. VITALIS, MONOLITH and AURA need no dedicated guide at present; reassess when expanded. Initial inventory review 36/36; 27 guide drafts, 9 exclusions. Imported module cross-check and final documentation quality gate pending. No UI changes.
