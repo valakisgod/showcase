@@ -1284,3 +1284,6 @@ Registered exhibit 058 as portfolio MASTERPIECE with lazy viewer route, original
 
 ## LEVIATHAN / Stage 01 Network Engine
 Approved BLACK CITADEL visual direction: isometric six satellite facilities plus central hub, amber/teal holographic command, SVG/CSS. Added pure network model with four SKUs, seven facilities, ten bidirectional links, capacity reservations, bounded cargo, atomic dispatch/receive/cancel and conserved total. Local simulation only; tests and UI pending.
+
+## LEVIATHAN / Stage 02 Command Center
+Added original SVG isometric topology with seven selectable facilities, stock-dependent tower height, reservation-aware warning color, actual cargo route animation, keyboard selection, offscreen and reduced-motion handling. Connected shared network metrics and facility inspector to seed model. No shipment controls yet; seed has zero active cargo. Browser and CI pending.
