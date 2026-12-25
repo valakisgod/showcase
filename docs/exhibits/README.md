@@ -112,3 +112,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [SYNCHRON](synchron.md) — ELITE, guide draft 42; multi-resource booking, priority waitlist and capacity orbit. No guide UI changes.
 
 - [PHANTASMA](phantasma.md) — ELITE, guide draft 43; procedural art, atmosphere, personal collection and cinema. No guide UI changes.
+
+- [TITAN FORGE](titan-forge.md) — ELITE, guide draft 44; shipment lifecycle, capacity reservations and supply intelligence. No guide UI changes.
