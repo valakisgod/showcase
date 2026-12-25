@@ -14,6 +14,6 @@ Recovery journal retains up to 180 records; windows count records, not consecuti
 معمار تمرین حداکثر ۸ مرحله، ۱۴ الگوی جلسه هفتگی در هر مرحله و ۲۴ هدف در هر الگو دارد؛ مدت هر مرحله ۱ تا ۱۲ هفته است. سناریوها تعداد ست، تکرار و وزنه را تا ۵۰٪ و مدت را تا ۴ هفته تغییر می‌دهند؛ دامنه حذف‌شده غیرفعال است. تاریخچه حداکثر ۱۰۰ تصویر مستقل دارد و ناحیه فاقد داده از مقایسه حذف می‌شود.
 Architect supports up to 8 phases, 14 weekly session templates per phase and 24 targets per template; phases last 1–12 weeks. Scenarios vary sets, reps and weight by up to 50% and duration by up to 4 weeks; removed scopes are inactive. History holds up to 100 independent snapshots; missing regions are excluded from comparisons.
 
-## رفتار تکمیلی / Further verified behavior
+## رفتار تکمیلی 2 / Further verified behavior 2
 رادار نسبت به بیشترین مقدار ناحیه (با کف ۱) نرمال می‌شود، نه معیار سلامت؛ اختلاف دو ناحیه علامت‌دار است و فقط با وجود هر دو ثبت نمایش داده می‌شود.
 Radar normalizes against the largest regional value (floor 1), not a health standard. Regional difference is signed and requires both records.
