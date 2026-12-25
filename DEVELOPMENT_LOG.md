@@ -1075,3 +1075,13 @@
 - Created expansion/depot from merged MUSE main. Implemented three independent warehouses, three SKUs, live metrics, network visualization, bounded transfer/receipt/dispatch, search and filtered movement history. Scoped CSS and bilingual guide added. No backend. Registry, lazy route, cover, identity, guide index and CI pending.
 
 - DEPOT integrated after NEXUS STOCK: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 48/60. CI and manual device testing pending.
+
+## ASCENSION — Approved tier seals / مهرهای تأییدشده سطوح
+Owner approved the animated ASCENSION concept. Mandatory for every existing and future exhibit, automatically mapped from its registry tier, across all 60 planned exhibits. Preserve the approved distinct silhouettes, metallic gradients, dimensional facets, rings and restrained motion.
+- ESSENTIAL / I — THE FOUNDATION: matte silver shield / سپر نقره‌ای.
+- SIGNATURE / II — THE IDENTITY: emerald compass / قطب‌نمای زمردی.
+- PREMIUM / III — THE CRYSTAL: layered rotating amethyst crystal / کریستال آمیتیست چندلایه.
+- ELITE / IV — THE SOVEREIGN: golden crown and royal leaves / تاج طلایی و برگ‌های سلطنتی.
+- MASTERPIECE / V — THE ASCENDANT: luminous prismatic gemstone with counter-rotating layers / گوهر منشوری نورانی با لایه‌های چرخان.
+Implementation pending: shared lightweight SVG/CSS TierSeal component; compact stamped seal on each exhibit card and larger seal in exhibit details, placement to be verified without obscuring existing UI. Bilingual accessible labels, RTL/LTR, light/dark contrast, reduced-motion fallback, pause offscreen motion, no new heavy dependencies. Test all registry tier mappings and bundle budget. Do not redesign approved exhibits or replace tier identities without owner approval. No implementation or CI validation of seals yet.
+فارسی: مهر ASCENSION متناسب با سطح واقعی روی تمام نمونه‌های فعلی و آینده حک شود؛ نگاشت خودکار از رجیستری، نسخه کوچک کارت و نسخه بزرگ جزئیات، حفظ طرح متحرک تأییدشده و عملکرد سبک الزامی است. اجرای رابط هنوز انجام نشده است.
