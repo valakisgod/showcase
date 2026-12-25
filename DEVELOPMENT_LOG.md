@@ -1025,6 +1025,35 @@
 ## SYNAPSE / Stage 08 Integration candidate
 - Registered exhibit 039, lazy route, scoped styles, original SVG cover and four model tests for seed, resource availability, transfer guards/conservation and analytics ranking. No dependencies. Foundation CI and device acceptance pending. Next AESCURA after merge.
 
+## AESCURA / MASTERPIECE / Exhibit 040 / Stage 01 kickoff
+- SYNAPSE PR #34 merged after Foundation CI #897 success. Created expansion/aescura from merge. Added six fictional facilities and aggregate operational metrics, separating local unmet demand and spare capacity. Proposed roadmap: simulation core, command center, resource allocation, disruption scenarios, capacity projections, reports, experience polish, bilingual guide, integration & CI. Fixed synthetic planning units, not clinical decisions. UI, tests and registration pending.
+
+## AESCURA / Stage 01 Simulation Core
+- Added bounded integer edits (capacity 0–200, demand 0–300, teams 0–30), local utilization with zero-capacity undefined state, spare/unmet metrics, shared session-local React state, bilingual facility sliders and confirmed baseline reset. Teams independent of capacity. Navy/gold scoped CSS. Registration, CI and device tests pending. Next Command Center.
+
+## AESCURA / Stage 02 Eclipse Command Center — part 1
+Owner approved second Eclipse preview. Added shared-model animated six-facility topology, network/pressure views, accessible sector controls, aggregate demand/capacity and zero-capacity handling, scoped navy/gold styling, reduced-motion/offscreen handling. Preserved original seed and bounded inputs. Scenario controls and inspector polish pending; CI and visual acceptance pending. No new dependencies.
+
+### AESCURA Stage 02 — part 2
+Added bounded current-state demand surge (+30% all facilities, cap 300) and selected facility capacity loss (40%), explicit review/confirm, cumulative scenario disclosure, selected-sector pressure bar, existing confirmed baseline reset retained. Shared model only; no clinical decisions. Stage 02 implementation complete; CI and visual acceptance pending. Next resource allocation.
+
+## AESCURA / Stage 03 Resource Allocation
+Added pure bounded atomic capacity/team transfer with conservation, shared-state allocation inspector, source/destination review, before/after unmet demand, worsening warning, explicit confirmation and last 50 local events (10 shown). Baseline reset clears allocation history. Teams remain independent of capacity. Static transfer diagram to limit motion cost. No new dependencies. CI, model tests and visual acceptance pending. Next disruption scenarios.
+
+## AESCURA / Stage 04 Disruption Lab
+Added independent draft for multi-facility selection, bounded demand surge and capacity loss, recovery interpolation toward current snapshot, three-stage unmet comparison and per-facility before/after. Explicit apply to shared state; draft reset does not mutate network. Teams unchanged, no predictive or clinical claims, no dependencies. CI and visual acceptance pending. Next capacity projections.
+
+## AESCURA / Stage 05 Capacity Projections
+Added read-only illustrative compound monthly scenarios (3/6/12 months), network or facility scope, independent demand/capacity rates -10% to +20%, per-facility rounding and existing bounds, SVG curves, month inspection and first local unmet month including baseline. No forecast claim, no shared state mutation or new dependencies. CI and visual acceptance pending. Next reports.
+
+## AESCURA / Stage 06 Executive Reports
+Added current network report, unmet-ranked facility table, five independent session-local snapshots, selected snapshot versus current unmet comparison, CSV export with stable English schema and fictional IDs, explicit clear. Snapshots intentionally survive baseline reset until cleared or unmounted. Bilingual interface, no backend or dependencies. CSV browser download and CI/visual acceptance pending. Next experience polish.
+
+## AESCURA / Stage 07 Experience Polish
+Unified five workspaces (command, allocation, disruption, projection, reports) under persistent shared KPIs and bilingual navigation. Hidden mounted panels preserve drafts and report snapshots; explicit hidden CSS avoids layout override. Responsive compact navigation, finite transform-only entrance, reduced motion support, no new dependencies. CI and visual acceptance pending. Next bilingual guide.
+
+## AESCURA / Stage 08 Bilingual Guide
+Added dedicated FA/EN guide docs/exhibits/aescura.md covering five workspaces, model bounds, session retention, reset, local shortfalls, synthetic limitations and MASTERPIECE differentiation. Guide not exposed in UI. Index registration deferred until integration with current main to avoid stale numbering. Next integration and CI.
 
 ## VERTEX / SIGNATURE â€” Initial implementation
 - Owner approved industrial architecture concept. Independent expansion/vertex branch from main; AESCURA untouched. Added src/demos/Vertex.tsx, vertex.css and docs/exhibits/vertex.md. Bilingual FA/EN and RTL/LTR, four fictional projects with filters and inline details, three service tabs, local simulated inquiry, responsive scoped styling and original vector illustrations. Changed preview project count to actual four. No dependencies or network submission. Guide not exposed in UI. Registry, lazy route, cover, guide index, CI and browser acceptance pending; no tests run yet. Next integration and verification.
@@ -1149,6 +1178,8 @@ Added bounded 0â€“60 hypothetical slot requests, equal or single-center dis
 ### SYNAPSE REFORGE stage 4
 Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
 
+## AESCURA / Stage 09 Integration candidate
+Merged current main preserving history; registered clinic MASTERPIECE, lazy viewer route, tier seal via registry, scoped selectors, original SVG cover and guide 46. Added four model tests for baseline, conservation, invalid transfers and scenario bounds. Candidate 55/60. CI and browser acceptance pending; blackout recovery remains separate.
 ## BLACKOUT FIX — stage 1
 Source audit found no React error boundaries around root, lazy demos or Design Lab. Added scoped bilingual recovery and console diagnostics, preserving lazy imports. Root cause of intermittent blank screen remains unconfirmed; CI, failure injection and device reproduction pending. No new dependencies.
 
