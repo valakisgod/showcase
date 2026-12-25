@@ -833,3 +833,6 @@
 
 ## APEX 07 / showroom integration
 - Original lightweight alpine SVG cover, bilingual ELITE registry entry after KINETIC, lazy viewer route, dedicated micro tokens and showroom fallback preview selector. Branch catalog 31/60; main remains 30/60 until merge. No dependencies. CI/build/budget and browser acceptance pending. Next quality gate.
+
+## APEX 08 / quality gate
+- Source review: confirm deletion of weeks with actual/load records, named container queries and narrow-width overflow guards. Registry, lazy route and dedicated showroom selector present. Open PR for automated Foundation CI; physical mobile and browser acceptance remain pending.
