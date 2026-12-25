@@ -407,6 +407,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "imperium",
+    "category": "web",
+    "en": "Executive scenario intelligence and resource strategy",
+    "fa": "مرکز تصمیم‌گیری سازمانی و شبیه‌سازی استراتژی منابع",
+    "color": "#d4b784",
+    "status": "ready",
+    "brand": "IMPERIUM",
+    "industry": "corporate",
+    "tier": "ELITE"
+  },
+  {
     "id": "booking",
     "category": "app",
     "en": "Booking",

@@ -106,3 +106,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [DEPOT](depot.md) — PREMIUM, guide draft 39; multi-warehouse inventory, transfers and movement history. No guide UI changes.
 
 - [AXIOM](axiom.md) — PREMIUM, guide draft 40; mission templates, task dependencies and activity history. No guide UI changes.
+
+- [IMPERIUM](imperium.md) — ELITE, guide draft 41; scenario comparison, resource allocation and illustrative forecasts. No guide UI changes.
