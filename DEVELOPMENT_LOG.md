@@ -1239,3 +1239,6 @@ Added pure deterministic outage impact and same-day recovery proposal for specia
 
 ## AION / Stage 06 Chrono Optimizer
 Added deterministic greedy earlier-slot compaction, bounded per-booking advance, resource/duration/day preservation, atomic conflict validation, before/after tracks and explicit review tied to current rows/day/limit. Reports total advance separately from signed day-span reduction; no claim of global optimality or saved service duration. CI/browser pending.
+
+## AION / Stage 07 Temporal Intelligence
+Added seven-day aggregate report, specialist utilization comparison SVG, daily booking/minute/conflict metrics, five independent session-only booking snapshots, report-minus-live comparisons and CSV export with stable English columns. No backend or persistent storage. CSV download and browser behavior not yet verified; Foundation CI pending.
