@@ -1110,3 +1110,15 @@ Implemented three original animated SVG artworks, bilingual descriptions, local 
 
 ## TITAN FORGE / ELITE inventory
 Implemented three-hub, three-SKU logistics with transit conservation, destination capacity reservation, manual arrival, supply orders and cancellation, shortage detection and redistribution suggestions. Animated routes with visibility/reduced-motion controls, bilingual guide draft 44, original cover, lazy route and inventory family integration. Added bundle-budget alias without changing limits. Candidate 53/60. CI and device validation pending; no new dependencies.
+
+## ELITE REFORGE — FORTUNE stage 1
+Owner selected FORTUNE, APEX and SYNAPSE for targeted upgrades. FORTUNE approved navy/silver/gold workspace concept. Stage 1 separates existing shared portfolio tools into five bilingual views and updates the scoped design system. Next: benchmark illustration, scenario comparison, concentration and rebalance presentation; verify local state continuity, tests and device rendering. No merge or CI verification yet.
+
+### FORTUNE REFORGE stage 2
+Added interactive fixed illustrative benchmark series with three periods, sample cursor and benchmark toggle; clearly independent of live holdings. Added live class concentration map, HHI and effective class count from shared holdings. CI and device checks pending. Next: risk scenario comparison and rebalance presentation.
+
+### FORTUNE REFORGE stage 3
+Added side-by-side scenario comparisons (three presets, four temporary captures), load/remove controls and derived preset selection from shared shocks. Added before/after stacked allocation with class legends, preserving exact cent-based rebalance arithmetic. Updated bilingual guide. Captures are risk-view-local and reset on navigation. Next: integration verification, polish and CI; no merge yet.
+
+### FORTUNE REFORGE stage 4
+Verified analytics mount in source. Lifted captured scenario state and sequence to workspace parent so navigation retains captures; added simulation label, focus styles and compact navigation layout. Updated bilingual guide. Ready for CI; device visual acceptance remains pending. No new dependencies, no live financial data or execution.
