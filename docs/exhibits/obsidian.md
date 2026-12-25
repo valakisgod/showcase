@@ -7,3 +7,7 @@ Purpose: present a private collection of luxury residences with a bespoke spatia
 ## جزئیات تکمیلی / Additional mechanics
 در Vertical Explorer طبقه و واحد را انتخاب کنید؛ وضعیت آزاد با قاعده نمونه (طبقه + اندیس صفرمبنای واحد) پیمانه ۵ نابرابر صفر تعیین می‌شود. قیمت = قیمت پایه + طبقه × ۱۰٬۰۰۰ + اندیس واحد × ۲۵٬۰۰۰ دلار؛ مساحت = پایه + اندیس × ۲۰ مترمربع. واحد آزاد پلان، نمای اقامتگاه و Concierge را باز می‌کند؛ تغییر واحد آن‌ها را بازنشانی می‌کند.
 In Vertical Explorer choose floor and unit. Demo availability uses (floor + zero-based unit index) modulo 5 not equal to zero. Price = base + floor × $10,000 + index × $25,000; area = base + index × 20 m². Available units unlock Plan, Residence and Concierge; changing unit remounts them.
+
+## رفتار تکمیلی / Further verified behavior
+پلان شش فضا با سهم ثابت ۳۰، ۱۰، ۱۲، ۲۲، ۱۶ و ۱۰ درصد دارد؛ مساحت هر فضا گرد می‌شود. نمای فضایی تبدیل CSS پلان است، با چرخش ±۱۸۰ درجه و شیب ۲۰ تا ۶۵ درجه. دعوت‌نامه سه نوع بازدید، پنج روز و چهار ساعت نمونه دارد و ارسال واقعی ندارد.
+Six plan spaces have fixed shares of 30, 10, 12, 22, 16 and 10 percent; room areas are rounded. Spatial mode uses CSS transforms with ±180° rotation and 20–65° tilt. Invitation offers three viewing types, five days and four sample times without actual delivery.
