@@ -31,3 +31,5 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 - Fitness initial review: PULSE, FORGE, KINETIC, APEX, OLYMPUS entry components inspected. Four bilingual guides drafted; FORGE additionally selected for planned vs actual logging. PULSE currently does not require separate guide; planned reps/seconds already labeled. Detailed imported module cross-check pending for four guides. Total initial review 10/36, drafts 8. Next finance. No UI changes.
 
 - Finance initial review: all five entry components inspected. MINT, CAPITAL, FORTUNE and TITAN bilingual guide drafts registered; LEDGER currently needs no separate guide. Imported module cross-check pending; guides intentionally avoid unverified detailed controls. Total initial review 15/36, drafts 12. Next restaurant. No UI changes.
+
+- Restaurant initial review: five entry components inspected; SAFFRON, PALATE, VELVET and AMBROSIA bilingual drafts registered. EMBER currently needs no separate guide. Imported module cross-check pending, particularly SAFFRON selection justification and AMBROSIA quality behavior. Total initial review 20/36, drafts 16. Next estate. No UI changes.
