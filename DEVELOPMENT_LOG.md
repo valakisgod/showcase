@@ -756,3 +756,6 @@
 
 ## PULSE 01 / workout experience
 - Upgraded existing workout with exercise selection (at least one), editable bounded sets and repetitions/seconds, clamped completed sets, per-session historical totals and 100-session retention. Existing visibility-aware rest timer preserved. Session-local, no dependencies. Build/browser tests pending. Next session summary and quality gate.
+
+## PULSE 02 / session summary
+- Added dismissible completed-session summary, exercise/set counts, separate planned repetitions and timed seconds, dated recent session records and cumulative logged sets/reps. Metrics reflect prescribed targets, not sensor measurements. Session-local 100-record retention; build/browser tests pending. Next showroom integration.
