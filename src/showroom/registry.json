@@ -526,5 +526,16 @@
     "brand": "CORTEX",
     "industry": "assistant",
     "tier": "SIGNATURE"
+  },
+  {
+    "id": "axiom",
+    "category": "app",
+    "en": "Mission workspace and task dependencies",
+    "fa": "مدیریت مأموریت و وابستگی وظایف",
+    "color": "#77e4db",
+    "status": "ready",
+    "brand": "AXIOM",
+    "industry": "assistant",
+    "tier": "PREMIUM"
   }
 ]

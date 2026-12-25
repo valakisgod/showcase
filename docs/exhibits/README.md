@@ -104,3 +104,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [MUSE](muse.md) — PREMIUM, guide draft 38; immersive vector exhibition, zoom, pan and personal collection. No guide UI changes.
 
 - [DEPOT](depot.md) — PREMIUM, guide draft 39; multi-warehouse inventory, transfers and movement history. No guide UI changes.
+
+- [AXIOM](axiom.md) — PREMIUM, guide draft 40; mission templates, task dependencies and activity history. No guide UI changes.
