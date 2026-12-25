@@ -1326,3 +1326,6 @@ Added independent mission record factory and bilingual queue/creation component,
 
 ## OMNIPOTENT / Stage 04 Workflow Engine
 Added bilingual interactive dependency DAG, per-agent inspector, start-ready batch and complete-running batch, selected task start/complete/failure/retry controls using immutable model transitions. Budget is checked sequentially for batch starts; independent tasks can remain running concurrently. Guardian approval is deliberately not bypassed; Governance UI pending. Manual simulation only; parent integration and CI pending.
+
+## OMNIPOTENT / Stage 05 Strategy Lab
+Added three advisory compute reserve targets (0/20/40), remaining task cost, available compute, feasibility and signed headroom comparison, bilingual responsive cards and reviewed selection tied to current engine reference. All strategies currently share the same DAG; reserves are not enforced and selection callback needs parent integration. Exhausted retries can prevent completion independently of budget. CI pending. Next: Memory Vault.
