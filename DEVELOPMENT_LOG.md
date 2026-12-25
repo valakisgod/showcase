@@ -876,3 +876,6 @@
 
 ## PRISM PREMIUM / showroom integration
 - Original crystalline SVG cover, exhibit 034 registry, lazy DemoViewer route, scoped showroom and micro styling, reduced-motion-aware interaction polish. Main remains 33 until CI and merge. Browser/device acceptance pending. Next ORACLE ELITE.
+
+## ORACLE ELITE / forecast core
+- Added deterministic historical mean, recursive 3-month moving mean and nonnegative linear trend forecasts, 3/6/12 month horizon, editable 12-month synthetic history, three independent percentage-adjustment scenarios, held-out multi-step backtest with MAE/RMSE and actual/predicted table. Golden eye identity, bilingual responsive CSS, no dependencies. Forecasts are illustrative, not guarantees. Next cover, lazy route, registry and quality gate; CI/device acceptance pending.
