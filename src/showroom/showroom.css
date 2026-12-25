@@ -81,3 +81,5 @@
 .demo-card[data-demo=muse]{--exhibit-accent:#a52b32;background-color:#eae6dd}.demo-card[data-demo=muse] .demo-device{background:#eae6dd;color:#201e1c}.demo-card[data-demo=muse] i{background:#d3cdc1;border:1px solid #b8b0a3}.demo-card[data-demo=muse] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#17191c,#c5b9a2,#381619)}
 
 .demo-card[data-demo=depot]{--exhibit-accent:#e7b85b;background-color:#141b23}.demo-card[data-demo=depot] .demo-device{background:#141b23;color:#e7b85b}.demo-card[data-demo=depot] i{background:#202c38;border:1px solid #526778}.demo-card[data-demo=depot] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#202c38,#526778)}
+
+.demo-card[data-demo=axiom]{--exhibit-accent:#77e4db;background-color:#10131c}.demo-card[data-demo=axiom] .demo-device{background:#10131c;color:#77e4db}.demo-card[data-demo=axiom] i{background:#19212d;border:1px solid #344452}.demo-card[data-demo=axiom] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#19212d,#214c4c)}
