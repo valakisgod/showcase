@@ -426,7 +426,18 @@
     "status": "ready",
     "brand": "AURA",
     "industry": "portfolio",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "echo",
+    "category": "web",
+    "en": "Independent designer portfolio and interactive artwork",
+    "fa": "پورتفولیوی طراح مستقل و آثار تعاملی",
+    "color": "#e99865",
+    "status": "ready",
+    "brand": "ECHO",
+    "industry": "portfolio",
+    "tier": "SIGNATURE"
   },
   {
     "id": "inventory",
