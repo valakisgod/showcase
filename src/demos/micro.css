@@ -45,3 +45,5 @@
 .demo-viewport[data-product=couture]{--micro-accent:#d4bda1;--micro-radius:6px;--micro-focus:#f3e5cd}
 
 .demo-viewport[data-product=mint]{--micro-accent:#9ce5c5;--micro-radius:12px;--micro-focus:#e1fff0}
+
+.demo-viewport[data-product=capital]{--micro-accent:#d4b77a;--micro-radius:9px;--micro-focus:#e5c992}
