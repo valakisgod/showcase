@@ -1104,3 +1104,6 @@ Implemented local scenario cloning (max six), balanced resource allocation, stra
 
 ## SYNCHRON / ELITE booking
 Implemented five-day local resource scheduling with three specialists, two rooms, shared equipment, duration-aware overlap checks, manual reschedule/delay, priority waitlist (20), reviewed-request removal on confirmation, capacity orbit and 30-event stream. Reduced-motion and offscreen pause, bilingual guide draft 42, original SVG cover, lazy route and booking family integration. Candidate 51/60. CI and device validation pending; no new dependencies. Delay handling is manual, not automatic propagation.
+
+## PHANTASMA / ELITE portfolio
+Implemented three original animated SVG artworks, bilingual descriptions, local collection, light/angle/motion controls, three atmosphere presets, artwork transitions and immersive cinema dialog with navigation. Reduced-motion and visibility controls, original cover, guide draft 43, lazy route and portfolio family integration. Candidate 52/60. CI and device acceptance pending. No new dependencies; cinema is a dialog rather than OS fullscreen.
