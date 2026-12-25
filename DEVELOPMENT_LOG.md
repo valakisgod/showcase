@@ -1356,3 +1356,6 @@ Created Omnipotent parent with shared mission state, eight workspaces, per-missi
 
 ### Stage 10 Neural Pulse
 Added mission-derived idle/running/failed/complete core signal, animated energy lines only for running agents, and core wave rings. SVG animations pause offscreen and respect reduced motion. No new dependencies. Visual/browser performance and CI still unverified. Seal remains on hold pending owner image.
+
+### Stage 10 Final Experience / Workspace continuity
+Owner confirmed ABSOLUTE SOVEREIGN appearance is approved and must not be redesigned. Keep all eight workspaces mounted while switching tabs, with hidden panels excluded from layout and animations paused. Mission switch still remounts workspace state intentionally; mission engine and selected strategy remain independent. No seal changes. CI/browser verification and remaining integration pending.
