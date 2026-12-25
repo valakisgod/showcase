@@ -1,0 +1,13 @@
+import {useState} from 'react';
+import type {Week} from './Apex';
+import type {Actual} from './ApexActual';
+const labels={base:['Foundation','پایه'],build:['Build','توسعه'],peak:['Peak','اوج'],deload:['Reduced load','کاهش بار']};
+const colors={base:'#9b9d88',build:'#e3c36c',peak:'#f4e3b2',deload:'#819a91'};
+export function ApexCalendar({fa,weeks,selected,actual,onSelect}:{fa:boolean;weeks:Week[];selected:number;actual:Record<number,Actual>;onSelect:(id:number)=>void}){
+ const [start,T]=useState('2027-01-02');
+ const [filter,F]=useState<'all'|'recorded'|'pending'>('all');
+ const date=(offset:number)=>{const d=new Date(start+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);return d.toLocaleDateString(fa?'fa-IR':'en-GB',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})};
+ const n=(v:number)=>v.toLocaleString(fa?'fa-IR':'en-US');
+ const visible=weeks.map((w,i)=>({w,i})).filter(({w})=>filter==='all'||(filter==='recorded'?actual[w.id]!==undefined:actual[w.id]===undefined));
+ return <section className="apex-panel"><small>04 / INTERACTIVE CALENDAR</small><h2>{fa?'تقویم چرخه تمرین':'Cycle calendar'}</h2><p>{fa?'تاریخ‌ها بر اساس شروع دوره و ترتیب هفته‌ها محاسبه می‌شوند؛ ثبت عملکرد به شناسه هفته وابسته است.':'Dates follow cycle start and week order; actual records remain attached to week IDs.'}</p><label className="apex-date">{fa?'تاریخ شروع (میلادی)':'Cycle start (Gregorian)'}<input type="date" min="2000-01-01" max="2099-12-31" value={start} onChange={e=>{const v=e.target.value;if(/^\d{4}-\d{2}-\d{2}$/.test(v)&&v>='2000-01-01'&&v<='2099-12-31'&&Number.isFinite(Date.parse(v)))T(v)}}/></label><div className="apex-stats"><article>{fa?'شروع':'Start'}<strong>{date(0)}</strong></article><article>{fa?'پایان':'End'}<strong>{date(weeks.length*7-1)}</strong></article></div><div className="apex-controls">{(['all','recorded','pending'] as const).map((f,i)=><button key={f} aria-pressed={filter===f} onClick={()=>F(f)}>{(fa?['همه','دارای ثبت','بدون ثبت']:['All','Recorded','Unrecorded'])[i]}</button>)}</div><div className="apex-calendar">{visible.map(({w,i})=><button key={w.id} aria-pressed={selected===w.id} onClick={()=>onSelect(w.id)} style={{borderInlineStart:'4px solid '+colors[w.phase]}}><small>{fa?'هفته':'Week'} {n(i+1)} · {labels[w.phase][fa?1:0]}</small><strong>{date(i*7)} – {date(i*7+6)}</strong><span>{n(w.sessions)} {fa?'جلسه برنامه':'planned sessions'} · {n(w.sets)} {fa?'ست':'sets'}</span><small>{actual[w.id]!==undefined?(fa?'عملکرد ثبت شده':'Actual recorded'):(fa?'بدون ثبت عملکرد':'No actual record')}</small></button>)}</div>{!visible.length&&<p role="status">{fa?'هفته‌ای با این فیلتر وجود ندارد.':'No weeks match this filter.'}</p>}</section>
+}
