@@ -961,3 +961,6 @@
 
 ## HELIX / Stage 02 Appointment Studio
 - Added localized seven-day calendar starting tomorrow, six fixed sample slots per specialist/day, onsite or remote visit selection, explicit review and confirmation, duplicate slot prevention, shared session-local appointment records. Specialist changes reset draft selection, not confirmed visits. Responsive controls; no real bookings or telemedicine. My Visits, guide, integration and CI pending.
+
+## HELIX / Stage 03 My Visits
+- Added chronological appointment cards, expandable details, past/upcoming labels, explicit cancellation confirmation, seven-day rescheduling with occupied-slot checks and atomic replacement of the original booking. Shared session-local records release old slots after cancellation or rescheduling. Bilingual responsive controls. No medical records or real booking. CI/browser verification and integration pending. Next interaction polish.
