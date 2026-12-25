@@ -836,3 +836,7 @@
 
 ## APEX 08 / quality gate
 - Source review: confirm deletion of weeks with actual/load records, named container queries and narrow-width overflow guards. Registry, lazy route and dedicated showroom selector present. Open PR for automated Foundation CI; physical mobile and browser acceptance remain pending.
+
+## OLYMPUS 01 / athlete digital twin
+- APEX PR #24 merged after Foundation CI success (51783977312). Main 31/60. OLYMPUS branch starts from fbd40e4a85d24d9cd9f8899e7f8d5ebdd65ea6d2.
+- Original SVG front/rear body atlas, six selectable regions with keyboard-accessible companion buttons, manual session-local grouped set/repetition/external weight records and calculated external volume. Reduced-motion-aware scan, responsive bilingual UI. Illustrative atlas, not medical simulation. No dependencies; route and CI pending. Next performance nexus.
