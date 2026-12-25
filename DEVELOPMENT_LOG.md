@@ -724,3 +724,6 @@
 
 ## TITAN 00 / scope
 - Finance MASTERPIECE, sample 28. Proposed midnight titanium and ice-blue command center, fictional multi-entity balance sheets, consolidated net worth, internal transfers, cash-flow timeline, configurable multi-period stress scenarios, strategy comparison and executive reporting. Bilingual RTL/LTR, responsive lazy demo, no new dependencies, no live banking/trading or recommendations. Next command center foundation.
+
+## TITAN 01 / command center
+- Added bilingual responsive titanium dashboard with three fictional independent entities, consolidated/entity scope, net worth, assets, liabilities, cash included in assets, monthly net flow, debt ratio and net/cash comparison. Original SVG emblem, no dependencies. Assumes no inter-entity balances in seed; editing and transfers pending. Build/browser tests pending. Next entity matrix.
