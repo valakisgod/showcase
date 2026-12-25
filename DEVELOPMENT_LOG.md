@@ -861,3 +861,6 @@
 
 ## OLYMPUS 08 / cinematic experience
 - Inline SVG orbital core reflecting active module, amethyst radial lighting, scanline header, responsive visual composition, finite entrance/orbit/scan animations, pressed feedback and reduced-motion override. Scan overlay no longer intercepts pointer input. No video, WebGL or dependencies; runtime performance and browser acceptance remain unverified. Next showroom integration.
+
+## OLYMPUS 09 / showroom integration
+- Original orbital SVG cover, bilingual registry entry 032 / FITNESS MASTERPIECE, lazy DemoViewer route and scoped showroom/micro styling. Branch registry now 32 exhibits; main remains 31 until green CI and merge. Browser/device acceptance pending. Next quality gate.
