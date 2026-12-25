@@ -1148,3 +1148,6 @@ Added bounded 0â€“60 hypothetical slot requests, equal or single-center dis
 
 ### SYNAPSE REFORGE stage 4
 Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
+
+## BLACKOUT FIX — stage 1
+Source audit found no React error boundaries around root, lazy demos or Design Lab. Added scoped bilingual recovery and console diagnostics, preserving lazy imports. Root cause of intermittent blank screen remains unconfirmed; CI, failure injection and device reproduction pending. No new dependencies.
