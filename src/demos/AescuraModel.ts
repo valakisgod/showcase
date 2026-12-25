@@ -7,3 +7,5 @@ export type FacilityField='capacity'|'demand'|'teams';
 export const limits={capacity:200,demand:300,teams:30} as const;
 export function editFacility(rows:Facility[],id:string,field:FacilityField,value:number):Facility[]{if(!Object.prototype.hasOwnProperty.call(limits,field)||!Number.isInteger(value)||value<0||value>limits[field]||!rows.some(f=>f.id===id))return rows;return rows.map(f=>f.id===id?{...f,[field]:value}:f)}
 export function facilityMetrics(f:Facility){return {utilization:f.capacity?f.demand/f.capacity*100:null,unmet:Math.max(0,f.demand-f.capacity),spare:Math.max(0,f.capacity-f.demand)}}
+
+export function pressureScenario(rows:Facility[],mode:'surge'|'loss',selected:string):Facility[]{return rows.map(f=>mode==='surge'?{...f,demand:Math.min(limits.demand,Math.round(f.demand*1.3))}:f.id===selected?{...f,capacity:Math.round(f.capacity*.6)}:f)}
