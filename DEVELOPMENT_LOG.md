@@ -967,3 +967,6 @@
 
 ## HELIX / Stage 04 Interaction Polish
 - Added three compact navigation views with mounted hidden panels preserving drafts, direct specialist-to-schedule action, live visit count, finite CSS entrance/press feedback and reduced-motion override. Fixed localized success notice after language switching and expired-day availability count. No dependencies; guide, integration, CI and browser acceptance pending.
+
+## HELIX / Stage 05 Bilingual Guide
+- Added docs/exhibits/helix.md with equivalent FA/EN purpose, walkthrough, value, differentiation, slot identity, calendar lifecycle, navigation and limitations. Updated guide index (28 drafts including HELIX). Source-based draft; no guide UI integration. Next registry, lazy route, cover and CI.
