@@ -1371,3 +1371,6 @@ Isolated selected agent per mission, retaining shared selection between Nexus an
 
 ## OMNIPOTENT / Stage 11 Bilingual Guide
 Added docs/exhibits/omnipotent.md and indexed it. Covers eight workspaces, Observatory, Time Machine, a reproducible 100-compute demonstration with one Researcher failure (92 compute), and local simulation limitations in FA/EN. Documentation only; approved appearance and seal unchanged. Registry, model tests, CI and browser review remain pending; seal changes await owner reference.
+
+## OMNIPOTENT / Stage 12 Final Integration (partial)
+Added five node:test model cases for dependency/concurrency, approval and 80-compute completion, failed-attempt accounting and retry limits, suspension/budget gates, bounded events and immutability. Tests authored, not executed or verified yet. Confirmed registry assistant category has four existing tiers and viewer uses lazy imports. Registry/cover/viewer integration pending. Existing TierSeal unchanged; owner reference remains pending.
