@@ -8,6 +8,7 @@ import {OmnipotentMemory} from './OmnipotentMemory';
 import OmnipotentGovernance from './OmnipotentGovernance';
 import OmnipotentResilience from './OmnipotentResilience';
 import OmnipotentChronicle from './OmnipotentChronicle';
+import {OmnipotentSnapshots,copyMission,type Checkpoint} from './OmnipotentSnapshots';
 import './omnipotent.css';
 
 const tabs=[['nexus','Neural nexus','شبکه عصبی'],['missions','Missions','مأموریت‌ها'],['workflow','Workflow','گردش کار'],['strategy','Strategy','راهبرد'],['memory','Memory','حافظه'],['governance','Governance','حاکمیت'],['recovery','Recovery','بازیابی'],['chronicle','Chronicle','تاریخچه']] as const;
@@ -15,6 +16,7 @@ export default function Omnipotent({lang='en'}:{lang?:'fa'|'en'}){
  const fa=lang==='fa',t=(en:string,fr:string)=>fa?fr:en;
  const [records,setRecords]=useState<MissionRecord[]>(()=>[createMission(1,{title:'01',objective:'Simulation',criteria:'Complete all agents',constraints:'',priority:2,budget:100})!]);
  const [selected,setSelected]=useState(1),[agent,setAgent]=useState<Agent>('architect'),[tab,setTab]=useState<typeof tabs[number][0]>('nexus');
+ const [checkpoints,setCheckpoints]=useState<Record<number,Checkpoint[]>>({});
  const [strategies,setStrategies]=useState<Record<number,Strategy>>({});
  const record=records.find(r=>r.id===selected)??records[0],mission=record.engine,m=metrics(mission);
  const update=(fn:(m:Mission)=>Mission)=>setRecords(old=>old.map(r=>r.id===record.id?{...r,engine:fn(r.engine)}:r));
@@ -31,6 +33,6 @@ export default function Omnipotent({lang='en'}:{lang?:'fa'|'en'}){
  <div hidden={tab!=='memory'} className="omni-workspace"><OmnipotentMemory mission={mission} fa={fa}/></div>
  <div hidden={tab!=='governance'} className="omni-workspace"><OmnipotentGovernance mission={mission} onChange={replace} lang={lang}/></div>
  <div hidden={tab!=='recovery'} className="omni-workspace"><OmnipotentResilience mission={mission} onChange={replace} lang={lang}/></div>
- <div hidden={tab!=='chronicle'} className="omni-workspace"><OmnipotentChronicle mission={mission} lang={lang}/></div>
+ <div hidden={tab!=='chronicle'} className="omni-workspace"><OmnipotentChronicle mission={mission} lang={lang}/><OmnipotentSnapshots mission={mission} points={checkpoints[record.id]??[]} fa={fa} onCapture={()=>setCheckpoints(old=>{const points=old[record.id]??[];return points.length>=5?old:{...old,[record.id]:[...points,{id:points.length+1,engine:copyMission(mission)}]}})} onRestore={(expected,next)=>update(current=>current===expected?next:current)}/></div>
  </div></section>;
 }
