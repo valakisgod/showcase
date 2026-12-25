@@ -222,13 +222,13 @@
   {
     "id": "fitness",
     "category": "app",
-    "en": "Fitness",
-    "fa": "بدنسازی",
-    "color": "#a1b85c",
+    "en": "Workout tracking and rest timer",
+    "fa": "ثبت تمرین و تایمر استراحت",
+    "color": "#c3f56a",
     "status": "ready",
     "brand": "PULSE",
     "industry": "fitness",
-    "tier": ""
+    "tier": "ESSENTIAL"
   },
   {
     "id": "analytics",

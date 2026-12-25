@@ -748,3 +748,20 @@
 
 ## TITAN 08 / quality gate initiated
 - Corrected transfer atomicity: balance and history now commit in one root state update, rejected transfers cannot append history; dashboard currency precision aligned to cents. PR CI required before merge. Physical device and browser acceptance remain pending.
+
+- TITAN PR #20 Foundation CI success (51773418532); merged 94c502258c9feadfaa7c429832dd399a9cf02313. Main 28/60; finance 5/5. Browser/device acceptance pending.
+
+## FITNESS 00 / PULSE scope
+- Upgrade existing PULSE to ESSENTIAL, bilingual responsive workout log, exercise selection, sets/reps and session summary. Session-local, no new dependencies. Inspect existing demo before editing; preserve performance. Higher tiers to be designed separately.
+
+## PULSE 01 / workout experience
+- Upgraded existing workout with exercise selection (at least one), editable bounded sets and repetitions/seconds, clamped completed sets, per-session historical totals and 100-session retention. Existing visibility-aware rest timer preserved. Session-local, no dependencies. Build/browser tests pending. Next session summary and quality gate.
+
+## PULSE 02 / session summary
+- Added dismissible completed-session summary, exercise/set counts, separate planned repetitions and timed seconds, dated recent session records and cumulative logged sets/reps. Metrics reflect prescribed targets, not sensor measurements. Session-local 100-record retention; build/browser tests pending. Next showroom integration.
+
+## PULSE 03 / showroom integration
+- Updated existing fitness registry entry to ESSENTIAL, bilingual workout tracking description, lime accent, original lightweight pulse SVG and matching showroom/control tokens. Existing lazy route retained; no additional sample count or dependencies. Build/browser tests pending. Next quality gate.
+
+## PULSE 04 / quality gate initiated
+- Reset completed sets for a movement when its rep/time target changes; guard empty plans and session submission, capture timestamp outside state updater. CI and browser/device acceptance pending. Existing sample upgrade, no count increment.
