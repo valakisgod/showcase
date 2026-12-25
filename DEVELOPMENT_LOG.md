@@ -1012,3 +1012,6 @@
 
 ## SYNAPSE / Stage 04 Referral Engine
 - Added same-specialty cross-center destination options for scheduled/waiting visits, guarded atomic state update, source slot release, destination scheduled status, review and confirmation. Shared metrics/map/matrix update from same visit state. Preserved original seed and matrix design. Synthetic session-local workflow, no clinical referral. CI/device acceptance pending. Next Network Intelligence.
+
+## SYNAPSE / Stage 05 Network Intelligence
+- Added all-center utilization ranking, department scope, highest-lowest percentage-point gap, booked/free/waiting counts and top three eligible destination slots ranked by specialty free capacity, then earliest time and center ID. Suggestions read-only; confirmation stays in referral engine. Shared visit state, original seed retained, bilingual, no dependencies. CI/device acceptance pending. Next Experience Polish.
