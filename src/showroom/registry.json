@@ -286,6 +286,17 @@
     "tier": "ESSENTIAL"
   },
   {
+    "id": "vector",
+    "category": "dashboard",
+    "en": "Segmented analytics and interactive reports",
+    "fa": "تحلیل تفکیکی داده و گزارش تعاملی",
+    "color": "#73e5d2",
+    "status": "ready",
+    "brand": "VECTOR",
+    "industry": "analytics",
+    "tier": "SIGNATURE"
+  },
+  {
     "id": "clinic",
     "category": "web",
     "en": "Clinic",
