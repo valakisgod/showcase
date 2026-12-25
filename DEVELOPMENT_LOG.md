@@ -989,3 +989,6 @@
 
 ## ASCLEPIUS / Stage 04 Performance Analytics
 - Added live scoped completion/cancellation shares (all records denominator, undefined if empty), booked capacity excluding cancellations, fixed-slot distribution and independent whole-clinic specialist comparison. Single-day synthetic operational metrics only; no waiting duration or clinical quality inference. No dependencies; CI/device acceptance pending. Next Experience Polish.
+
+## ASCLEPIUS / Stage 05 Experience Polish
+- Four-view navigation (overview, flow, matrix, analytics), waiting-count indicator, overview shortcuts, mounted hidden workspaces preserve filters/drafts and shared visit state. Added scoped responsive controls, keyboard focus, finite entrance/press motion and reduced-motion override. No new dependencies. CI and device acceptance pending. Next bilingual guide.
