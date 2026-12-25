@@ -1281,3 +1281,6 @@ Added dedicated FA/EN guide covering all four workspaces, cinematic journey, con
 
 ## NOCTURNE / Stage 10 Integration
 Registered exhibit 058 as portfolio MASTERPIECE with lazy viewer route, original SVG cover, registry-driven tier seal and scoped theme selectors. Added four model tests for bounds, layer protection, independent captures, limits and curated order. Branch now contains 58 registry exhibits; main remains 57 pending PR and CI. Manual browser review pending.
+
+## LEVIATHAN / Stage 01 Network Engine
+Approved BLACK CITADEL visual direction: isometric six satellite facilities plus central hub, amber/teal holographic command, SVG/CSS. Added pure network model with four SKUs, seven facilities, ten bidirectional links, capacity reservations, bounded cargo, atomic dispatch/receive/cancel and conserved total. Local simulation only; tests and UI pending.
