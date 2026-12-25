@@ -7,3 +7,7 @@ Purpose: explore properties by neighborhood and lifestyle. Combine name, neighbo
 ## جزئیات تکمیلی / Additional mechanics
 حداقل اتاق خواب شرط بزرگ‌تر یا مساوی است؛ نشانگرهای خارج از محدوده نقشه در بزرگ‌نمایی نمایش داده نمی‌شوند. لغو درخواست وضعیت آن را تغییر می‌دهد و سابقه باقی می‌ماند.
 Minimum bedrooms uses a greater-than-or-equal filter; offscreen pins are hidden at zoom. Cancellation changes request status and retains history.
+
+## رفتار تکمیلی / Further verified behavior
+در جزئیات ملک، اختلاف درصدی قیمت هر متر با میانگین ساده قیمت هر متر تمام املاک نمونه محاسبه می‌شود، مستقل از فیلترهای نقشه.
+Property detail compares unit price against the unweighted mean unit price of all sample homes, independent of map filters.
