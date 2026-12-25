@@ -1293,3 +1293,6 @@ Added all 28 facility/SKU cells, on-hand and inbound counts, adjustable 0–800 
 
 ## LEVIATHAN / Stage 04 Logistics Engine
 Connected reviewed dispatch, direct linked destinations, product and integer quantity, live maximum transferable, origin stock and destination free-capacity preview, active cargo list and explicit arrival/cancellation confirmation. Shared network updates map, inventory and metrics; model reserves inbound capacity and conserves assets. Review invalidated on draft/network change; cancellation disabled when return capacity unavailable. Session-only manual simulation, no automatic delivery. CI and browser review pending.
+
+## LEVIATHAN / Stage 05 Demand Forecast
+Added pure bounded forecast for 1–30 days and 0–300% fixed illustrative daily demand, optional all-inbound day-one arrival assumption, baseline/scenario stock curves, cumulative unmet demand, first shortage day and ranked 28-cell network exposure list with selection. No mutation, historical data or real prediction. CI and visual tests pending.
