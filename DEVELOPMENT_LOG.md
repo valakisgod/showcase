@@ -1323,3 +1323,6 @@ Approved ABSOLUTE SOVEREIGN refinement. Added state-driven SVG crystalline core,
 
 ## OMNIPOTENT / Stage 03 Mission Control
 Added independent mission record factory and bilingual queue/creation component, priority sorting, selected mission callback, bounded text fields, 80–300 compute budget, maximum 12 records in UI, review before creation and per-mission progress. Acceptance criteria and constraints are descriptive, not automatically evaluated. Parent state integration and workflow controls next; CI pending.
+
+## OMNIPOTENT / Stage 04 Workflow Engine
+Added bilingual interactive dependency DAG, per-agent inspector, start-ready batch and complete-running batch, selected task start/complete/failure/retry controls using immutable model transitions. Budget is checked sequentially for batch starts; independent tasks can remain running concurrently. Guardian approval is deliberately not bypassed; Governance UI pending. Manual simulation only; parent integration and CI pending.
