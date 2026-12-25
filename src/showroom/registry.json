@@ -462,6 +462,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "muse",
+    "category": "web",
+    "en": "Immersive art exhibition and interactive portfolio",
+    "fa": "نمایشگاه هنری و پورتفولیوی تعاملی",
+    "color": "#a52b32",
+    "status": "ready",
+    "brand": "MUSE",
+    "industry": "portfolio",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "inventory",
     "category": "dashboard",
     "en": "Inventory",

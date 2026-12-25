@@ -100,3 +100,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [STRATUM](stratum.md) — PREMIUM, guide draft 36; executive dashboard and shared budget controls. No guide UI changes.
 
 - [MOMENTUM](momentum.md) — PREMIUM, guide draft 37; booking capacity, rescheduling and manual waitlist. No guide UI changes.
+
+- [MUSE](muse.md) — PREMIUM, guide draft 38; immersive vector exhibition, zoom, pan and personal collection. No guide UI changes.
