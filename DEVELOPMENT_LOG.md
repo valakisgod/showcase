@@ -650,3 +650,6 @@
 
 ## MINT 02 / wallet engine
 - Create up to ten named zero-balance wallets with color selection and duplicate-name prevention. Internal transfers use paired entries sharing transferId, cent-rounded amount, distinct wallets, sufficient balance validation and signature-bound review. Excluded transfer entries from income/expense KPIs; total balance conserved. Session-local transfer history. No real money movement, banking or persistence. Build/device tests pending. Next transaction management.
+
+## MINT 03 / transaction engine
+- Bilingual income/expense creation, editing and confirmed deletion; wallet/date/category selection, combined text/type/wallet/category filters and amount/date sort. Cent-rounded validation, no future dates, current wallet solvency guard on mutations. Paired transfers read-only. Shared entries update dashboard and wallet totals. Historical intraday solvency not enforced; user-entered titles shared across languages. Session-local only. Build/device tests pending. Next savings goals.
