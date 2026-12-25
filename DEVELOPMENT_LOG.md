@@ -1251,3 +1251,6 @@ Added dedicated FA/EN guide docs/exhibits/aion.md and indexed it. Covers six wor
 
 ## AION / Stage 10 Integration
 Registered 057 MASTERPIECE booking, lazy viewer route, automatic tier seal via registry, scoped accents, original SVG cover and four model tests. Main remains unchanged until PR approval and green CI. Manual browser/mobile review pending.
+
+## NOCTURNE / Stage 01 Exhibition Engine
+Started 058 MASTERPIECE portfolio from merged AION main. Four original artwork concepts, typed composition model with bounded light/angle/depth, three independently configurable layers (at least one visible), motion preference, six immutable local edition captures and deduplicated exhibition route. No external assets/dependencies or persistence. Rendering, controls, guide, integration and CI pending.
