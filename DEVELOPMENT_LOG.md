@@ -849,3 +849,6 @@
 
 ## OLYMPUS 04 / recovery intelligence
 - Independent session-local dated self-report journal (180 records max), one record per date, sleep hours and four 0–10 subjective scales. Explicit zero-initialized records, confirmed deletion, date selection, 7/14/30-record trends, mean and equal-size prior-window comparison. Missing dates excluded; no readiness score, medical inference or training advice. Responsive bilingual UI, no dependencies. CI/browser pending. Next simulation matrix.
+
+## OLYMPUS 05 / simulation matrix
+- Three independent non-destructive scenario parameter sets, all-phase or specific phase scope, +/-50% sets/reps/external weight and +/-4 weeks. Bounded and rounded per target, baseline comparison for weeks/sessions/sets/reps/external volume, inactive removed-phase scopes, reset and proportional comparison bars. Recalculates against live plan; no physiological prediction or new dependencies. CI/browser pending. Next evolution engine.
