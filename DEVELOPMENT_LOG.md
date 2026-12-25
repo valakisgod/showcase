@@ -855,3 +855,6 @@
 
 ## OLYMPUS 06 / evolution engine
 - Explicit timestamped deep-copy snapshots of atlas records, 100-entry cap, regional/all filters, sets/repetitions/external volume metrics, 5/10/20 snapshot windows, highest captured value, latest absolute change and equal-size prior-window mean comparison. Missing regional records excluded, historical detail and confirmed deletion. Snapshots are not necessarily distinct workouts; session-local, no dependencies. CI/browser pending. Next Olympus Core.
+
+## OLYMPUS 07 / core
+- Unified command center with five live KPI shortcuts and six module controls. Panels stay mounted while hidden to preserve local filters, scenarios, IDs and selections. Shared session data, responsive bilingual navigation, no new dependencies. CI/browser pending. Next cinematic experience.
