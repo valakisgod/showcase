@@ -675,3 +675,6 @@
 
 ## CAPITAL 02 / forecast engine
 - Added editable opening balance, monthly income/expenses and independent monthly compound growth rates (-10% to +10%), 3/6/12-month projections, balance chart with zero reference and month inspection, first negative-balance warning and reset. Bounded numeric inputs; clearing a field sets zero. Forecast assumptions independent of historical dashboard for now. No taxes, investment returns, persistence or financial advice. Build/browser tests pending. Next budget planning.
+
+## CAPITAL 03 / budget architect
+- Six editable fictional expense categories, editable monthly income, cent-rounded bounded category limits/spending, total planned/actual/remaining and unallocated income, oversubscription warning, 80% near-limit and over-limit status, zero-limit handling, status filters and reset. Bilingual responsive cards with accessible progress bars. Budget is independent of historical and forecast assumptions; no persistence or automatic transaction imports. Build/browser checks pending. Next scenario comparison.
