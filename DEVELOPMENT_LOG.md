@@ -1051,3 +1051,6 @@ Added current network report, unmet-ranked facility table, five independent sess
 
 ## AESCURA / Stage 07 Experience Polish
 Unified five workspaces (command, allocation, disruption, projection, reports) under persistent shared KPIs and bilingual navigation. Hidden mounted panels preserve drafts and report snapshots; explicit hidden CSS avoids layout override. Responsive compact navigation, finite transform-only entrance, reduced motion support, no new dependencies. CI and visual acceptance pending. Next bilingual guide.
+
+## AESCURA / Stage 08 Bilingual Guide
+Added dedicated FA/EN guide docs/exhibits/aescura.md covering five workspaces, model bounds, session retention, reset, local shortfalls, synthetic limitations and MASTERPIECE differentiation. Guide not exposed in UI. Index registration deferred until integration with current main to avoid stale numbering. Next integration and CI.
