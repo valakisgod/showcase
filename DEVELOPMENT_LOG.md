@@ -736,3 +736,6 @@
 
 ## TITAN 04 / crisis engine
 - Added pure multi-period crisis simulation, three illustrative presets, editable income reduction, expense increase and one-time noncash asset shock, 3/6/12/24 month horizon, selected-scope aggregate trajectory, net worth and entity-level first shortfall. No mutation; fixed debt and monthly flow, negative cash represents funding gap, no automatic transfers/interest/taxes. Build/browser tests pending. Next strategy core.
+
+## TITAN 05 / strategy core
+- Shared crisis settings with strategy sandbox; fixed baseline and two independently editable plans, income uplift, expense reduction and pre-shock noncash asset sale at book value, comparative cash trajectories, ending net worth, baseline delta and shortfall metrics. No source mutation, fees or automated recommendations. Build/browser tests pending. Next executive intelligence.
