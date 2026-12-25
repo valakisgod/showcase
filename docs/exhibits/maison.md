@@ -7,3 +7,7 @@ Purpose: concept boutique with garment selection and outfit composition. Browse 
 ## جزئیات تکمیلی / Additional mechanics
 لباس شب جایگزین بالاتنه و شلوار است؛ همه اجزا باید سایز داشته باشند. سبد بر اساس شناسه، رنگ و سایز ادغام می‌شود، حداکثر ۱۰ عدد در هر ردیف؛ ارسال سریع نمونه ۱۸ دلار است. تأیید سبد را خالی و آخرین رسید را نگهداری می‌کند.
 A dress replaces top and trousers; every piece requires a size. Cart merges by ID, tone and size, capped at 10 per line; sample express delivery costs $18. Confirmation clears the cart and retains the latest receipt.
+
+## رفتار تکمیلی / Further verified behavior
+استودیوی محصول پنج سایز XS تا XL دارد و افزودن به سبد نیازمند انتخاب سایز است. جدول اندازه لباس فرضی است و نمای بافت SVG است؛ پس از بستن پنجره تمرکز به کنترل قبلی بازمی‌گردد.
+Product studio offers XS–XL and requires size before adding to bag. Garment measurements are illustrative, texture is SVG, and closing restores focus.
