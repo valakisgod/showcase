@@ -2,3 +2,5 @@
 .kinetic-entry{display:grid;gap:8px;border-bottom:1px solid #234553;padding:12px 0}.kinetic-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.kinetic-entry label{display:grid;gap:5px}.kinetic-entry :is(input,select){box-sizing:border-box;width:100%;min-width:0;min-height:44px;background:#0b151d;color:#d9f3fa;border:1px solid #396576;border-radius:8px;padding:8px}.kinetic button:disabled{opacity:.45;cursor:not-allowed}.kinetic-entry :is(input,select):focus-visible{outline:2px solid #65d8ed}@container(max-width:350px){.kinetic-fields{grid-template-columns:1fr}}
 
 .kinetic-radar{display:block;width:100%;max-width:420px;margin:auto;overflow:visible}.kinetic-radar text{font-family:inherit}
+
+.kinetic-progress{display:block;width:100%;max-width:640px;margin:12px auto}.kinetic-filter{display:grid;gap:6px}.kinetic-filter select{min-height:44px;background:#0b151d;color:#d9f3fa;border:1px solid #396576;border-radius:8px;padding:8px;max-width:100%}.kinetic-filter select:focus-visible{outline:2px solid #65d8ed}
