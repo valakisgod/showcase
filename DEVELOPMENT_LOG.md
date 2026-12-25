@@ -665,3 +665,10 @@
 
 ## MINT 07 / showroom integration
 - Registered MINT as finance SIGNATURE app with bilingual metadata, lazy viewer route, emerald micro tokens and original SVG exhibit. Restored LEDGER ESSENTIAL tier. 25 demos on branch; main remains 24. No new dependencies. Build, budget and device verification pending. Next quality gate.
+
+
+## MINT 08 / quality gate and merge
+- Foundation CI #309 passed; PR #17 merged at ccf1a59b6aded6849564af2f0490f629e2afdad2. Main 25/60. Physical device acceptance pending.
+
+## CAPITAL 01 / design foundation
+- Finance PREMIUM branch expansion/capital. Independent bilingual navy/champagne dashboard with six fictional monthly income/expense records, 3/6-month filters, net cash flow, savings rate and selectable grouped bars. Responsive CSS, keyboard focus and reduced-motion-aware transitions. No new dependencies. Not registered in showroom; build and browser checks pending. Next: editable financial baseline and deterministic cash-flow forecast. Later: budget planning, scenario comparison, analytical reports, integration and quality gate. No real banking, persistence or financial advice.
