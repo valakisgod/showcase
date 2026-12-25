@@ -1,0 +1,7 @@
+# SYNCHRON — ELITE / Booking
+
+## English
+Five simulated days, three specialists, two rooms and one shared equipment resource. Select one- or two-hour appointments. The engine rejects overlapping specialist, room or equipment reservations and out-of-hours slots. The capacity orbit measures reserved specialist-hours divided by 24 per day. Rescheduling retains the original until confirmation. Delay opens manual rescheduling; no automatic delay propagation. Priority waitlist holds up to 20 requests, ordered by priority then arrival; review the earliest available slot and confirm manually. Confirmed reviewed requests are removed. Activity retains 30 events. Local fictional simulation only; no real bookings. Reduced-motion and visibility controls pause decorative orbit animation. Device testing pending.
+
+## فارسی
+پنج روز فرضی، سه متخصص، دو اتاق و یک منبع تجهیزات مشترک. نوبت یک یا دوساعته انتخاب کنید. موتور تداخل متخصص، اتاق یا تجهیزات و خروج از ساعت کاری را رد می‌کند. مدار ظرفیت نسبت ساعت‌های رزروشده متخصصان به ۲۴ ساعت ظرفیت روزانه را نشان می‌دهد. رزرو قبلی تا تأیید جابه‌جایی حفظ می‌شود. تأخیر مسیر جابه‌جایی دستی را باز می‌کند و خودکار منتشر نمی‌شود. صف انتظار حداکثر ۲۰ درخواست را بر اساس اولویت و ترتیب ورود مرتب می‌کند؛ اولین زمان آزاد را بررسی و دستی تأیید کنید. درخواست بررسی‌شده پس از تأیید حذف می‌شود. تاریخچه ۳۰ رویداد اخیر؛ شبیه‌سازی محلی بدون رزرو واقعی. حرکت تزئینی با تنظیم کاهش حرکت و وضعیت دید متوقف می‌شود. تست دستگاه باقی مانده است.
