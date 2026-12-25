@@ -870,3 +870,6 @@
 
 ## EXPANSION VI / VECTOR SIGNATURE
 - 54 deterministic synthetic records across six months, three channels and three regions. Combined filters, live revenue/orders/visits/conversion, channel or region distributions, searchable sortable report (table search does not alter dashboard), reset controls. Bilingual responsive teal UI, original SVG cover, lazy route, registry exhibit 033, no dependencies. Main 32 until CI and merge; browser/device acceptance pending. Next PRISM.
+
+## EXPANSION VI / PRISM PREMIUM / analytical core
+- Added 108 deterministic synthetic rows, 12 months, three markets and three segments; combined filters, KPI totals, relative heat matrix with cell drilldown, segment comparison and Pearson scatter analysis with null for undefined correlation. Bilingual responsive CSS. No dependencies. Next: cover, lazy route, registry and CI. Browser/device acceptance pending.
