@@ -1245,3 +1245,6 @@ Added seven-day aggregate report, specialist utilization comparison SVG, daily b
 
 ## AION / Stage 08 Sovereign Experience
 Six bilingual workspaces with persistent mounted state, shared day selector and live KPIs, responsive navigation, scoped transitions and reduced-motion handling. Hidden command orbit explicitly pauses. Scheduler draft still resets on day change intentionally. Hardened earliest-slot input validation. No new dependencies. Browser/CI pending; guide and integration next.
+
+## AION / Stage 09 Bilingual Guide
+Added dedicated FA/EN guide docs/exhibits/aion.md and indexed it. Covers six workspaces, suggested demonstration, capacity denominator, greedy optimization and outage limits, session-only storage and CSV. Guide stays outside UI pending separate approved integration. Final registry and CI pending.
