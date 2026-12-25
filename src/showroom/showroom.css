@@ -91,3 +91,5 @@
 .demo-card[data-demo=synchron] .demo-device{background:#080f17;color:#77d7ce}.demo-card[data-demo=synchron] i{background:#347f81}.demo-card[data-demo=synchron] i:first-child{border-radius:50%;border:2px solid #77d7ce;background:radial-gradient(circle,#14252f 55%,#77d7ce 60%,#14252f 65%)}
 
 .demo-card[data-demo=phantasma] .demo-device{background:#08080d;color:#c5a27e}.demo-card[data-demo=phantasma] i{background:#c5a27e44}.demo-card[data-demo=phantasma] i:first-child{grid-column:span 3;background:radial-gradient(ellipse,#86694c,#28202e 55%,#08080d)}
+
+.demo-card[data-demo=titan-forge] .demo-device{background:#0b1014;color:#dca85c}.demo-card[data-demo=titan-forge] i{background:#dca85c44}.demo-card[data-demo=titan-forge] i:first-child{grid-column:span 3;background:linear-gradient(120deg,#26343e,#dca85c)}
