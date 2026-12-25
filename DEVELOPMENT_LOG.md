@@ -1227,3 +1227,6 @@ Owner approved AION concept 057 MASTERPIECE booking: icy teal, deep navy, violet
 
 ## AION / Stage 02 Time Core
 Added bilingual command UI, actual daily utilization/conflict/booked-minute metrics, seven-day selection, animated SVG temporal core with unique gradient, 48 ticks, utilization arc, time cursor and three specialist tracks with active booking count. Visibility/reduced-motion safeguards, scoped CSS, no dependencies. Seed data only until scheduler; browser/CI pending.
+
+## AION / Stage 03 Smart Scheduler
+Added bilingual booking creation/edit/cancellation, resource conflict status, earliest same-day suggestion, review/confirmation and shared command metrics. Day change discards draft. Initial scheduler ID sequence is component-local and requires correction before final integration to prevent collisions on day changes. CI/browser pending.
