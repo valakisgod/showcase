@@ -1113,3 +1113,6 @@ Implemented three-hub, three-SKU logistics with transit conservation, destinatio
 
 ## ELITE REFORGE — FORTUNE stage 1
 Owner selected FORTUNE, APEX and SYNAPSE for targeted upgrades. FORTUNE approved navy/silver/gold workspace concept. Stage 1 separates existing shared portfolio tools into five bilingual views and updates the scoped design system. Next: benchmark illustration, scenario comparison, concentration and rebalance presentation; verify local state continuity, tests and device rendering. No merge or CI verification yet.
+
+### FORTUNE REFORGE stage 2
+Added interactive fixed illustrative benchmark series with three periods, sample cursor and benchmark toggle; clearly independent of live holdings. Added live class concentration map, HHI and effective class count from shared holdings. CI and device checks pending. Next: risk scenario comparison and rebalance presentation.
