@@ -1332,3 +1332,6 @@ Added three advisory compute reserve targets (0/20/40), remaining task cost, ava
 
 ## OMNIPOTENT / Stage 06 Memory Vault
 Added derived artifact metadata for completed agents, six record categories, bilingual search and filters, dependency provenance and reverse references. Records are derived from the selected mission state; no generated file contents, persistent storage or external evidence. Parent integration and CI pending. Next: Governance.
+
+## OMNIPOTENT / Stage 07 Governance (partial)
+Added bilingual sovereign approval chamber with eight-agent dependency matrix, existing Guardian approval transition, review tied to immutable mission reference, local decline and recorded approval history. Added scoped obsidian/amethyst responsive styling, keyboard focus and reduced-motion handling. Decline is temporary UI state, not an engine event. No independent permission overrides or revocation implemented. Parent mounting, localization of agent identifiers, model/UI tests and CI remain pending. No new dependencies. Main unchanged.
