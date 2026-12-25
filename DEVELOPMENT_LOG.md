@@ -794,3 +794,6 @@
 
 ## KINETIC 02 / training data engine
 - Editable session dataset seeded with two illustrative sessions; add sessions and add/edit/remove grouped identical-set rows. Bounded numeric inputs, 30 sessions and 30 rows per session. Shared derived sets, reps and external load volume by primary group; zero-safe chart. Session-local, no dependencies. CI/browser pending. Next muscle balance.
+
+## KINETIC 03 / muscle balance
+- Added five-axis SVG radar derived from shared sessions, set/external-load shares, editable normalized relative target weights, selected-group percentage-point gap and empty/zero-target handling. Targets illustrative, not recommendations; no dependencies. CI/browser pending. Next progress analytics.
