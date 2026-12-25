@@ -581,5 +581,16 @@
     "brand": "AXIOM",
     "industry": "assistant",
     "tier": "PREMIUM"
+  },
+  {
+    "id": "neuralis",
+    "category": "app",
+    "en": "Collective intelligence and multi-agent mission control",
+    "fa": "هوشمندی جمعی و فرماندهی مأموریت چندعاملی",
+    "color": "#a6cfff",
+    "status": "ready",
+    "brand": "NEURALIS",
+    "industry": "assistant",
+    "tier": "ELITE"
   }
 ]
