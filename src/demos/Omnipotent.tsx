@@ -1,0 +1,36 @@
+import {useState} from 'react';
+import {metrics,type Agent,type Mission} from './OmnipotentModel';
+import {createMission,OmnipotentMissions,type MissionDraft,type MissionRecord} from './OmnipotentMissions';
+import {OmnipotentNexus} from './OmnipotentNexus';
+import {OmnipotentWorkflow} from './OmnipotentWorkflow';
+import {OmnipotentStrategy,type Strategy} from './OmnipotentStrategy';
+import {OmnipotentMemory} from './OmnipotentMemory';
+import OmnipotentGovernance from './OmnipotentGovernance';
+import OmnipotentResilience from './OmnipotentResilience';
+import OmnipotentChronicle from './OmnipotentChronicle';
+import './omnipotent.css';
+
+const tabs=[['nexus','Neural nexus','شبکه عصبی'],['missions','Missions','مأموریت‌ها'],['workflow','Workflow','گردش کار'],['strategy','Strategy','راهبرد'],['memory','Memory','حافظه'],['governance','Governance','حاکمیت'],['recovery','Recovery','بازیابی'],['chronicle','Chronicle','تاریخچه']] as const;
+export default function Omnipotent({lang='en'}:{lang?:'fa'|'en'}){
+ const fa=lang==='fa',t=(en:string,fr:string)=>fa?fr:en;
+ const [records,setRecords]=useState<MissionRecord[]>(()=>[createMission(1,{title:'01',objective:'Simulation',criteria:'Complete all agents',constraints:'',priority:2,budget:100})!]);
+ const [selected,setSelected]=useState(1),[agent,setAgent]=useState<Agent>('architect'),[tab,setTab]=useState<typeof tabs[number][0]>('nexus');
+ const [strategies,setStrategies]=useState<Record<number,Strategy>>({});
+ const record=records.find(r=>r.id===selected)??records[0],mission=record.engine,m=metrics(mission);
+ const update=(fn:(m:Mission)=>Mission)=>setRecords(old=>old.map(r=>r.id===record.id?{...r,engine:fn(r.engine)}:r));
+ const replace=(next:Mission)=>update(current=>current===mission?next:current);
+ const add=(draft:MissionDraft)=>setRecords(old=>{if(old.length>=12)return old;const next=createMission(Math.max(...old.map(r=>r.id))+1,draft);return next?[...old,next]:old});
+ return <section className="omni-unified" dir={fa?'rtl':'ltr'} lang={lang} data-state={m.failed?'failed':m.complete===8?'complete':m.running?'running':'idle'}>
+ <header className="omni-command"><h2>OMNIPOTENT</h2><p>{t('Absolute Sovereign · local simulation','حاکم مطلق · شبیه‌سازی محلی')}</p><div className="omni-execution-metrics"><span>{t('Complete','تکمیل')}: {m.complete}/8</span><span>{t('Running','در حال اجرا')}: {m.running}</span><span>{t('Failed','شکست')}: {m.failed}</span><span>{t('Compute','بودجه')}: {m.remaining}</span></div></header>
+ <nav className="omni-command-nav" aria-label={t('Workspaces','فضاهای کاری')}>{tabs.map(([id,en,fr])=><button key={id} type="button" aria-pressed={tab===id} onClick={()=>setTab(id)}>{t(en,fr)}</button>)}</nav>
+ <div key={record.id}>
+ {tab==='nexus'&&<OmnipotentNexus mission={mission} selected={agent} onSelect={setAgent} fa={fa}/>}
+ {tab==='missions'&&<OmnipotentMissions records={records} selected={selected} onSelect={setSelected} onCreate={add} fa={fa}/>}
+ {tab==='workflow'&&<OmnipotentWorkflow mission={mission} selected={agent} onSelect={setAgent} onChange={update} fa={fa}/>}
+ {tab==='strategy'&&<OmnipotentStrategy mission={mission} selected={strategies[record.id]??'economy'} onSelect={s=>setStrategies(old=>({...old,[record.id]:s}))} fa={fa}/>}
+ {tab==='memory'&&<OmnipotentMemory mission={mission} fa={fa}/>}
+ {tab==='governance'&&<OmnipotentGovernance mission={mission} onChange={replace} lang={lang}/>}
+ {tab==='recovery'&&<OmnipotentResilience mission={mission} onChange={replace} lang={lang}/>}
+ {tab==='chronicle'&&<OmnipotentChronicle mission={mission} lang={lang}/>}
+ </div></section>;
+}
