@@ -827,3 +827,6 @@
 
 ## APEX 05 / scenario simulator
 - Non-destructive draft volume ±50% and session count ±4 changes, scoped to entire cycle, phase or stable week ID. Rounded and bounded weekly values, base/draft totals and weekly set bars, saved scenario A settings for live comparison, reset/clear. Saved settings recalculate against current plan; removed week scope is identified. Session-local, no dependencies or physiological predictions. CI/browser pending. Next elite command center.
+
+## APEX 06 / elite command center
+- Live planned sets, recorded week count, recorded-week completion, recorded load and session coverage. Shared week selector and five-module navigation with mounted hidden panels preserving calendar filters and scenario settings. Responsive bilingual layout, no dependencies. CI/browser pending. Next showroom integration.
