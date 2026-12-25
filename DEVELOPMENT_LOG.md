@@ -818,3 +818,6 @@
 
 ## APEX 02 / planned vs actual engine
 - Independent weekly actual sets/sessions keyed by stable week ID, explicit start/clear, removal cleanup, planned/actual bars, absolute gaps and completion ratios, recorded-week-only aggregate. Unrecorded weeks excluded, zero plan ratio undefined. Bilingual session-local, no dependencies. CI/browser pending. Next training load intelligence.
+
+## APEX 03 / training load intelligence
+- Per-actual-session duration and RPE records, estimated duration × RPE load (AU), weekly duration/load bars with completeness counts, absolute change only between adjacent fully recorded weeks. Missing records distinct from zero; actual count reduction or removal clears orphan load records. Session-local, no dependencies; no medical or injury predictions. CI/browser pending. Next interactive calendar.
