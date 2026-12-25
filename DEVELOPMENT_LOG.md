@@ -907,3 +907,7 @@
 
 ## OMNIS / Stage 08 integration candidate
 - Registry exhibit 036, lazy route, original SVG cover, scoped showroom/micro styling, localized navigation and computational tests. Await Foundation CI before merge; physical/mobile acceptance pending. After merge audit all 36 exhibits for bilingual guides, without UI changes.
+
+## Exhibit guide documentation kickoff
+- OMNIS PR #30 merged after Foundation CI #646 success; main registry 36/60. Device acceptance pending.
+- Created docs/exhibit-guides branch and docs/exhibits/README.md with inventory of all 36, 18 priority candidates and 18 additional review candidates. Source audit and bilingual guides pending; analytics first. No UI changes.
