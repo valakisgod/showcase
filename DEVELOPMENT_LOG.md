@@ -973,3 +973,7 @@
 
 ## HELIX / Stage 06 Integration candidate
 - Registered exhibit 037 and classified VITALIS Essential. Added lazy route, original SVG cover, scoped showroom and micro styles. No new dependencies. Guide included. Foundation CI and device acceptance pending; do not merge until CI passes. Next ASCLEPIUS Premium after merge.
+
+## ASCLEPIUS / Exhibit 038 kickoff
+- HELIX PR #32 merged after Foundation CI #819 success (94db2f4b66b9d3bcf9f2bc09d893bb638ee980f4); registry 37/60. Device acceptance pending.
+- Proposed PREMIUM single-clinic operations workspace: synthetic appointment queue, specialist schedule and capacity, operational metrics, shared local state, bilingual guide and lazy integration. No clinical decision support, real patient data or backend. Design and implementation pending.
