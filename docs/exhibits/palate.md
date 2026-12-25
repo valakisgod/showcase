@@ -7,3 +7,7 @@ Purpose: compose a dining experience from space selection to meal selection. Cho
 ## جزئیات تکمیلی / Additional mechanics
 زمان گذشته و رزرو تکراری همان میز/روز/ساعت مسدود می‌شوند؛ تأیید نیازمند ظرفیت کافی و مرور معتبر است. لغو زمان نمونه را آزاد می‌کند.
 Past times and duplicate table/day/slot bookings are blocked; confirmation requires sufficient capacity and valid review. Cancellation releases the demo slot.
+
+## رفتار تکمیلی / Further verified behavior
+نقشه ۱۰ میز در سه ناحیه دارد؛ میزهای مشغول ثابت نمونه و ظرفیت کمتر از تعداد مهمان غیرقابل انتخاب‌اند. تغییر ناحیه یا افزایش مهمان می‌تواند انتخاب را پاک کند. قیمت هر پرس برابر قیمت پایه و مجموع گزینه‌هاست؛ ترکیب یکسان غذا و گزینه‌ها در پیش‌سفارش ادغام می‌شود.
+The map has 10 tables across three zones; fixed sample busy tables and insufficient capacity are ineligible. Zone changes or increased party size can clear selection. Unit price is base plus options; identical dish-option combinations merge in preorder.
