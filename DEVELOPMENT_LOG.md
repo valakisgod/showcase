@@ -1236,3 +1236,6 @@ Added six-resource by 48-slot live occupancy grid, category filter, clickable ti
 
 ## AION / Stage 05 Disruption Lab
 Added pure deterministic outage impact and same-day recovery proposal for specialists, rooms and shared equipment. Preserve unaffected bookings and assigned resources; process affected bookings chronologically, search later valid slots, report unresolved and total delay for resolved moves. Bilingual interactive controls and before/after tracks; no live mutation or cancellation. Outage is hypothetical, not a persistent resource closure. CI/browser pending.
+
+## AION / Stage 06 Chrono Optimizer
+Added deterministic greedy earlier-slot compaction, bounded per-booking advance, resource/duration/day preservation, atomic conflict validation, before/after tracks and explicit review tied to current rows/day/limit. Reports total advance separately from signed day-span reduction; no claim of global optimality or saved service duration. CI/browser pending.
