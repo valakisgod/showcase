@@ -18,3 +18,6 @@ html[data-page-hidden=true] *,html[data-page-hidden=true] *::before,html[data-pa
 .demo-toolbar .demo-close{display:grid;place-items:center;inline-size:44px;block-size:44px;padding:0;border-radius:50%;font-size:25px;line-height:1;background:#241638;border-color:#79639c}
 
 .demo-viewport{container:demo / inline-size;width:100%;min-width:0}.demo-viewport :where(h1,h2,h3,h4){word-break:normal;overflow-wrap:break-word;hyphens:none}.demo-viewport :where(h1){font-size:clamp(28px,8cqw,76px)}@container demo (max-width:480px){.demo-viewport :where(input:not([type=checkbox]),select,textarea){font-size:16px}}
+
+/* Never pause an entrance animation at its invisible initial frame. */
+html[data-page-hidden=true] .demo-viewer[open],html[data-page-hidden=true] .demo-viewer[open]::backdrop{animation:none!important;opacity:1;transform:none}
