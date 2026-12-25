@@ -964,3 +964,6 @@
 
 ## HELIX / Stage 03 My Visits
 - Added chronological appointment cards, expandable details, past/upcoming labels, explicit cancellation confirmation, seven-day rescheduling with occupied-slot checks and atomic replacement of the original booking. Shared session-local records release old slots after cancellation or rescheduling. Bilingual responsive controls. No medical records or real booking. CI/browser verification and integration pending. Next interaction polish.
+
+## HELIX / Stage 04 Interaction Polish
+- Added three compact navigation views with mounted hidden panels preserving drafts, direct specialist-to-schedule action, live visit count, finite CSS entrance/press feedback and reduced-motion override. Fixed localized success notice after language switching and expired-day availability count. No dependencies; guide, integration, CI and browser acceptance pending.
