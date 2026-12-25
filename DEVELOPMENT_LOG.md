@@ -882,3 +882,6 @@
 
 ## ORACLE ELITE / integration and quality gate
 - Added forecast unit tests (linear floor, historical and recursive moving mean, held-out MAE/RMSE), golden eye SVG cover, exhibit 035 registry, lazy route and scoped styles, finite reduced-motion-aware entrance. Main 34 until CI and merge; browser/device acceptance pending. Next OMNIS MASTERPIECE.
+
+## OMNIS MASTERPIECE / Stage 01 DATA FORGE
+- ORACLE PR 29 merged after successful Foundation CI 51793970851. Main 35 exhibits. OMNIS branch adds shared typed synthetic dataset (108 rows), bounded editing, filter and aggregation helpers, missing-month handling, descriptive KPI and z-score anomaly helpers, bilingual data editor with search, add/edit/delete, confirmed restore and 500-row cap. Session-local; no dependencies. Module not mounted yet; next intelligence core and shared shell. CI and device acceptance pending.
