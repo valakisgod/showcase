@@ -7,3 +7,7 @@ Purpose: showcase curated residences and simplify comparison. Browse exterior, i
 ## جزئیات تکمیلی / Additional mechanics
 فیلتر علاقه‌مندی فقط کارت‌های مجموعه را محدود می‌کند؛ مقایسه مستقل باقی می‌ماند. کمترین قیمت میان گزینه‌های منتخب مشخص می‌شود.
 Favorites filters collection cards only; comparison remains independent. Lowest price among selected properties is highlighted.
+
+## رفتار تکمیلی / Further verified behavior
+بازدید نمونه پنج روز از فردا و شش ساعت ثابت دارد؛ تغییر روز ساعت انتخابی را پاک می‌کند. تأیید صرفاً محلی است.
+Demo viewing offers five days starting tomorrow and six fixed slots; changing day clears the selected time. Confirmation is local only.
