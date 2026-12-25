@@ -803,3 +803,6 @@
 
 ## KINETIC 05 / performance dashboard
 - Added live session/sets/reps/external-load KPIs, proportional group set-share strip and accessible legend, four-module navigation with mounted hidden panels preserving local filters and targets. Bilingual responsive CSS; no dependencies. CI/browser pending. Next showroom integration.
+
+## KINETIC 06 / showroom integration
+- Registered fitness PREMIUM KINETIC as sample 30 on branch, bilingual description, original cyan SVG, lazy DemoViewer route and matching micro controls. No dependencies. Main remains 29 until merge. CI/browser/device acceptance pending. Next quality gate.
