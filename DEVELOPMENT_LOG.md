@@ -719,3 +719,32 @@
 
 ## FORTUNE 08 / quality gate
 - Compared against main: 30 commits ahead, zero behind, 13 changed files, no package changes. Opening PR for Foundation CI (build, tests and bundle budget); results and interactive browser/physical mobile acceptance pending. Merge only after successful CI.
+
+- FORTUNE PR #19 Foundation CI success (51771267406); merged into main 55aaa377ebad8a5026c98d7de2239511808fe514. Main 27/60. Browser/device acceptance pending.
+
+## TITAN 00 / scope
+- Finance MASTERPIECE, sample 28. Proposed midnight titanium and ice-blue command center, fictional multi-entity balance sheets, consolidated net worth, internal transfers, cash-flow timeline, configurable multi-period stress scenarios, strategy comparison and executive reporting. Bilingual RTL/LTR, responsive lazy demo, no new dependencies, no live banking/trading or recommendations. Next command center foundation.
+
+## TITAN 01 / command center
+- Added bilingual responsive titanium dashboard with three fictional independent entities, consolidated/entity scope, net worth, assets, liabilities, cash included in assets, monthly net flow, debt ratio and net/cash comparison. Original SVG emblem, no dependencies. Assumes no inter-entity balances in seed; editing and transfers pending. Build/browser tests pending. Next entity matrix.
+
+## TITAN 02 / entity matrix
+- Shared editable entity state, bilingual names, assets/liabilities/cash/monthly income and expenses, add/edit/delete with confirmation, 20 entity cap, bounded nonnegative amounts rounded to cents, cash <= assets, negative net worth supported, consolidated fallback after deletion. Session-local, no dependencies. Build/browser tests pending. Next capital flow.
+
+## TITAN 03 / capital flow
+- Added explicit simulated non-repayable internal transfers, source cash and destination bounds, cent-rounded asset/cash changes, unchanged consolidated totals, session-local history (100 cap), selected-scope linear 3/6/12 month cash projection and shortfall indication. No future transfer forecasting, fees or intercompany loan accounting. Build/browser tests pending. Next crisis engine.
+
+## TITAN 04 / crisis engine
+- Added pure multi-period crisis simulation, three illustrative presets, editable income reduction, expense increase and one-time noncash asset shock, 3/6/12/24 month horizon, selected-scope aggregate trajectory, net worth and entity-level first shortfall. No mutation; fixed debt and monthly flow, negative cash represents funding gap, no automatic transfers/interest/taxes. Build/browser tests pending. Next strategy core.
+
+## TITAN 05 / strategy core
+- Shared crisis settings with strategy sandbox; fixed baseline and two independently editable plans, income uplift, expense reduction and pre-shock noncash asset sale at book value, comparative cash trajectories, ending net worth, baseline delta and shortfall metrics. No source mutation, fees or automated recommendations. Build/browser tests pending. Next executive intelligence.
+
+## TITAN 06 / executive intelligence
+- Shared strategy plans and transfer history at root, extracted reusable strategy evaluator, added live selected-scope executive report with balance sheet, monthly flow, baseline crisis, strategy comparison, related transfer counts and gross volume, negative net worth and cash-flow observations. Transfer volume is not income; descriptive session-local report, no export or audit claims. Build/browser tests pending. Next showroom integration.
+
+## TITAN 07 / showroom integration
+- Registered finance MASTERPIECE as sample 28 on expansion branch, added original lightweight SVG exhibit, titanium card/control tokens and lazy DemoViewer route. No dependencies. Main remains 27 until merge. Build, CI and browser/device acceptance pending. Next quality gate.
+
+## TITAN 08 / quality gate initiated
+- Corrected transfer atomicity: balance and history now commit in one root state update, rejected transfers cannot append history; dashboard currency precision aligned to cents. PR CI required before merge. Physical device and browser acceptance remain pending.

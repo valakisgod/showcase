@@ -49,3 +49,5 @@
 .demo-viewport[data-product=capital]{--micro-accent:#d4b77a;--micro-radius:9px;--micro-focus:#e5c992}
 
 .demo-viewport[data-product=fortune]{--micro-accent:#d1dce9;--micro-radius:8px;--micro-focus:#e3e9f1}
+
+.demo-viewport[data-product=titan]{--micro-accent:#a5d5ff;--micro-radius:8px;--micro-focus:#e1edff}
