@@ -1329,3 +1329,6 @@ Added bilingual interactive dependency DAG, per-agent inspector, start-ready bat
 
 ## OMNIPOTENT / Stage 05 Strategy Lab
 Added three advisory compute reserve targets (0/20/40), remaining task cost, available compute, feasibility and signed headroom comparison, bilingual responsive cards and reviewed selection tied to current engine reference. All strategies currently share the same DAG; reserves are not enforced and selection callback needs parent integration. Exhausted retries can prevent completion independently of budget. CI pending. Next: Memory Vault.
+
+## OMNIPOTENT / Stage 06 Memory Vault
+Added derived artifact metadata for completed agents, six record categories, bilingual search and filters, dependency provenance and reverse references. Records are derived from the selected mission state; no generated file contents, persistent storage or external evidence. Parent integration and CI pending. Next: Governance.
