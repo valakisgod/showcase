@@ -1134,3 +1134,6 @@ Extended existing scenario simulator with four session-local captured configurat
 
 ### APEX REFORGE stage 4
 Polished compact navigation, typography and focus; guarded removed-week scenario A comparisons and stale session detail; updated bilingual guide. Existing modules stay mounted, retaining scenario settings across navigation. Ready for CI and visual acceptance; no new dependencies or personalized training recommendations.
+
+## SYNAPSE REFORGE stage 1 — NEXUS protocol
+Owner approved second animated topology concept. Added deep navy identity, hexagonal brand/core, grid and halo, counter-rotating orbits, schematic signal paths and selected center emphasis with existing live local utilization. Accessible native node buttons retained; offscreen and reduced-motion handling. No actual connectivity or patient data. Existing modules preserved. CI and visual acceptance pending; next resources and transfer preview.
