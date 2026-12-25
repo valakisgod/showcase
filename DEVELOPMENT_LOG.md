@@ -1122,3 +1122,6 @@ Added side-by-side scenario comparisons (three presets, four temporary captures)
 
 ### FORTUNE REFORGE stage 4
 Verified analytics mount in source. Lifted captured scenario state and sequence to workspace parent so navigation retains captures; added simulation label, focus styles and compact navigation layout. Updated bilingual guide. Ready for CI; device visual acceptance remains pending. No new dependencies, no live financial data or execution.
+
+## ELITE REFORGE — APEX stage 1
+Owner approved black/gold/military green performance concept. Added selected-week planned-set instrument normalized to cycle maximum (not readiness), phase and week display, scoped visual identity, volume slider and navigation polish. Existing modules and data preserved. Next: execution comparison and load map; CI and visual acceptance pending.
