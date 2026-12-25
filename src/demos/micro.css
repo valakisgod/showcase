@@ -65,3 +65,5 @@
 .demo-viewport[data-product=prism]{--micro-accent:#c4a4ff;--micro-radius:10px;--micro-focus:#eee8ff}
 
 .demo-viewport[data-product=oracle]{--micro-accent:#e3c36c;--micro-radius:10px;--micro-focus:#f1ead8}
+
+.demo-viewport[data-product=omnis]{--micro-accent:#a9c8ff;--micro-radius:12px;--micro-focus:#d8e6ff}
