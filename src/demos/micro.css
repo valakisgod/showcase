@@ -69,3 +69,5 @@
 .demo-viewport[data-product=omnis]{--micro-accent:#a9c8ff;--micro-radius:12px;--micro-focus:#d8e6ff}
 
 .demo-viewport[data-product=helix]{--micro-accent:#327e6b;--micro-radius:12px;--micro-focus:#327e6b}
+
+.demo-viewport[data-product=asclepius]{--micro-accent:#8ad9e3;--micro-radius:10px;--micro-focus:#8ad9e3}
