@@ -911,3 +911,5 @@
 ## Exhibit guide documentation kickoff
 - OMNIS PR #30 merged after Foundation CI #646 success; main registry 36/60. Device acceptance pending.
 - Created docs/exhibit-guides branch and docs/exhibits/README.md with inventory of all 36, 18 priority candidates and 18 additional review candidates. Source audit and bilingual guides pending; analytics first. No UI changes.
+
+- Analytics review: OMNIS, ORACLE, PRISM and VECTOR bilingual guides drafted; VECTOR selected additionally because table search and bar normalization require explanation. NEXORA reviewed, no dedicated guide currently required (straightforward KPI/chart controls). OMNIS guide based on implementation history and reviewed forecast source; full module source cross-check still pending. Other families pending. No UI changes.
