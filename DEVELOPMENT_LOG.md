@@ -1039,3 +1039,6 @@ Added bounded current-state demand surge (+30% all facilities, cap 300) and sele
 
 ## AESCURA / Stage 03 Resource Allocation
 Added pure bounded atomic capacity/team transfer with conservation, shared-state allocation inspector, source/destination review, before/after unmet demand, worsening warning, explicit confirmation and last 50 local events (10 shown). Baseline reset clears allocation history. Teams remain independent of capacity. Static transfer diagram to limit motion cost. No new dependencies. CI, model tests and visual acceptance pending. Next disruption scenarios.
+
+## AESCURA / Stage 04 Disruption Lab
+Added independent draft for multi-facility selection, bounded demand surge and capacity loss, recovery interpolation toward current snapshot, three-stage unmet comparison and per-facility before/after. Explicit apply to shared state; draft reset does not mutate network. Teams unchanged, no predictive or clinical claims, no dependencies. CI and visual acceptance pending. Next capacity projections.
