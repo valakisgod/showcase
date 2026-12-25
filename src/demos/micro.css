@@ -55,3 +55,5 @@
 .demo-viewport[data-product=forge]{--micro-accent:#f5a46b;--micro-radius:8px;--micro-focus:#ffe0bd}
 
 .demo-viewport[data-product=kinetic]{--micro-accent:#65d8ed;--micro-radius:8px;--micro-focus:#d9f3fa}
+
+.demo-viewport[data-product=apex]{--micro-accent:#e3c36c;--micro-radius:8px;--micro-focus:#f4e3b2}
