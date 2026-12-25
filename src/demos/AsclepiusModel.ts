@@ -7,3 +7,6 @@ export function clinicMetrics(visits:ClinicVisit[]){const count=(s:VisitStatus)=
 
 export function allowedTransitions(status:VisitStatus):VisitStatus[]{switch(status){case 'scheduled':return ['waiting','cancelled'];case 'waiting':return ['active','cancelled'];case 'active':return ['done'];default:return []}}
 export function transitionVisit(visits:ClinicVisit[],id:string,next:VisitStatus):ClinicVisit[]{const v=visits.find(x=>x.id===id);if(!v||!allowedTransitions(v.status).includes(next))return visits;if(next==='active'&&visits.some(x=>x.doctor===v.doctor&&x.status==='active'))return visits;return visits.map(x=>x.id===id?{...x,status:next}:x)}
+
+export function slotFree(visits:ClinicVisit[],doctor:string,time:string){return specialists.some(d=>d.id===doctor)&&clinicSlots.includes(time)&&!visits.some(v=>v.doctor===doctor&&v.time===time&&v.status!=='cancelled')}
+export function bookSlot(visits:ClinicVisit[],doctor:string,time:string):ClinicVisit[]{if(!slotFree(visits,doctor,time))return visits;let n=110;while(visits.some(v=>v.id==='P-'+n))n++;return [...visits,{id:'P-'+n,doctor,time,status:'scheduled'}]}
