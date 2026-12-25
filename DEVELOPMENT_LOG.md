@@ -659,3 +659,6 @@
 
 ## MINT 05 / recurring engine
 - Session-local weekly/monthly/yearly income and expense schedules, first due date, wallet, pause/resume, due/paused filters, estimated monthly equivalents. Explicit review and confirmation only for due schedules with sufficient balance, deterministic occurrence IDs and anchored calendar recurrence (month-end clamping). Posting uses today's date; missed occurrences require separate confirmations. No automatic payments, notifications, persistence or schedule deletion/editing yet. Build/device tests pending. Next financial reports.
+
+## MINT 06 / financial insights
+- Shared posted-entry reports, 7/14/30/90-day and wallet filters, net cash flow, income savings rate (undefined without income), expense distribution CSS donut, category drill-down, equal-length prior-period income/expense comparison. Internal transfers excluded. No forecasting, external data or financial advice. Build/device tests pending. Next showroom integration.
