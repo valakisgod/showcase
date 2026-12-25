@@ -992,3 +992,6 @@
 
 ## ASCLEPIUS / Stage 05 Experience Polish
 - Four-view navigation (overview, flow, matrix, analytics), waiting-count indicator, overview shortcuts, mounted hidden workspaces preserve filters/drafts and shared visit state. Added scoped responsive controls, keyboard focus, finite entrance/press motion and reduced-motion override. No new dependencies. CI and device acceptance pending. Next bilingual guide.
+
+## ASCLEPIUS / Stage 06 Bilingual Guide
+- Added equivalent FA/EN guide covering purpose, four workspaces, guarded transitions, slot occupancy, metric denominators, differentiation and synthetic/session-local limitations. Indexed as draft 29. No runtime changes; integration and CI pending. Next Stage 07.
