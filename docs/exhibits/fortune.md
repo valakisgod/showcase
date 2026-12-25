@@ -7,3 +7,7 @@ Purpose: inspect portfolio structure and test risk assumptions. Review total val
 ## جزئیات تکمیلی / Additional mechanics
 متعادل‌سازی نیازمند ارزش مثبت و مجموع اهداف ۱۰۰٪ است؛ دارایی‌ها تغییر نمی‌کنند و کارمزد و مالیات لحاظ نمی‌شوند.
 Rebalance requires positive value and targets totaling 100%; holdings remain unchanged, excluding fees and taxes.
+
+## رفتار تکمیلی / Further verified behavior
+تمرکز HHI مجموع مربع سهم طبقات به صورت کسری است؛ تعداد مؤثر طبقات معکوس آن است. شوک هر طبقه مستقل و یک‌باره بر ارزش جاری اعمال می‌شود. گزارش جابه‌جایی سرمایه مجموع خریدهای لازم برای رسیدن به اهداف معتبر است، نه مجموع خرید و فروش.
+HHI sums squared fractional class shares; effective classes are its reciprocal. Each class shock is independently applied once to current value. Reported capital moved sums required purchases for valid targets, not buys plus sells.
