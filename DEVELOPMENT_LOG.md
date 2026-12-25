@@ -1143,3 +1143,6 @@ Added resource-cell occupancy instrument and exact eight-slot status grid from e
 
 ### SYNAPSE REFORGE stage 3
 Added bounded 0–60 hypothetical slot requests, equal or single-center distribution, scoped capacity fit/excess and before/after bars. No real forecasting, clinical prioritization or visit mutation. Added last 30 confirmed local transfer events, recorded only when validated transfer changes state. Existing ranking preserved. CI and visual acceptance pending; next final polish and bilingual guide.
+
+### SYNAPSE REFORGE stage 4
+Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
