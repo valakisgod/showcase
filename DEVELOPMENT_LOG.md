@@ -748,3 +748,8 @@
 
 ## TITAN 08 / quality gate initiated
 - Corrected transfer atomicity: balance and history now commit in one root state update, rejected transfers cannot append history; dashboard currency precision aligned to cents. PR CI required before merge. Physical device and browser acceptance remain pending.
+
+- TITAN PR #20 Foundation CI success (51773418532); merged 94c502258c9feadfaa7c429832dd399a9cf02313. Main 28/60; finance 5/5. Browser/device acceptance pending.
+
+## FITNESS 00 / PULSE scope
+- Upgrade existing PULSE to ESSENTIAL, bilingual responsive workout log, exercise selection, sets/reps and session summary. Session-local, no new dependencies. Inspect existing demo before editing; preserve performance. Higher tiers to be designed separately.
