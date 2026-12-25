@@ -1359,3 +1359,6 @@ Added mission-derived idle/running/failed/complete core signal, animated energy 
 
 ### Stage 10 Final Experience / Workspace continuity
 Owner confirmed ABSOLUTE SOVEREIGN appearance is approved and must not be redesigned. Keep all eight workspaces mounted while switching tabs, with hidden panels excluded from layout and animations paused. Mission switch still remounts workspace state intentionally; mission engine and selected strategy remain independent. No seal changes. CI/browser verification and remaining integration pending.
+
+### Stage 10 Time Machine
+Added five independent session-only checkpoints per mission, deep-copy task/event/suspension state, saved/live metric comparison and explicit restore review bound to the current engine reference. Restore replaces engine including compute, attempts, approval and retained history; later history is discarded from live state. Mission metadata and advisory strategy are not restored. Checkpoints survive tab and mission switching, not page reload. Integrated within Chronicle without redesign or seal changes. Tests and browser verification pending.
