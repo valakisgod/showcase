@@ -1177,3 +1177,6 @@ Added bounded 0â€“60 hypothetical slot requests, equal or single-center dis
 
 ### SYNAPSE REFORGE stage 4
 Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
+
+## AESCURA / Stage 09 Integration candidate
+Merged current main preserving history; registered clinic MASTERPIECE, lazy viewer route, tier seal via registry, scoped selectors, original SVG cover and guide 46. Added four model tests for baseline, conservation, invalid transfers and scenario bounds. Candidate 55/60. CI and browser acceptance pending; blackout recovery remains separate.
