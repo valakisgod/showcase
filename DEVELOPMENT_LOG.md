@@ -901,3 +901,6 @@
 
 ## OMNIS / Stage 06 COMMAND CENTER
 - Default overview with shared filtered KPIs, data coverage, five direct module links, monthly revenue signal and market distribution. Fixed three-month linear revenue projection and fixed |Z| >= 2 revenue flag summary explicitly distinguished from module-specific settings. Missing history and undefined variance handled. Responsive cards, no dependencies; CI and browser acceptance pending. Next cinematic experience.
+
+## OMNIS / Stage 07 CINEMATIC EXPERIENCE
+- Interactive orbital header, five module colors and active-state connectors, direct accessible module navigation and command return, layered radial lighting and scan texture, finite entrance animation, reduced-motion handling and pressed feedback. SVG/CSS only; no new dependencies or continuous animation. CI and browser acceptance pending. Next registry, cover and computational quality gate.
