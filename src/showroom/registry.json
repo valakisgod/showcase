@@ -429,6 +429,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "dominion",
+    "category": "web",
+    "en": "Corporate command and interconnected strategic simulation",
+    "fa": "فرماندهی سازمان و شبیه‌سازی یکپارچه استراتژی",
+    "color": "#c9aa76",
+    "status": "ready",
+    "brand": "DOMINION",
+    "industry": "corporate",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "booking",
     "category": "app",
     "en": "Booking",

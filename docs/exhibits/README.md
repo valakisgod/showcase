@@ -118,3 +118,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [NEURALIS](neuralis.md) — ELITE, guide draft 45; simulated agents, dependencies, mission approval and revision. No guide UI changes.
 
 - [AESCURA](aescura.md) — MASTERPIECE, guide draft 46; shared clinical network simulation. No guide UI changes.
+
+- [DOMINION](dominion.md) — MASTERPIECE, guide draft 47; corporate command, coupled capital, crisis and futures. No guide UI changes.

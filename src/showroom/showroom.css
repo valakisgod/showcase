@@ -97,3 +97,5 @@
 .demo-card[data-demo=neuralis] .demo-device{background:#080b14;color:#a6cfff}.demo-card[data-demo=neuralis] i{background:#708fbd55}.demo-card[data-demo=neuralis] i:first-child{grid-column:span 3;background:radial-gradient(circle,#a6cfff,#243658 35%,#080b14 70%)}
 
 [data-demo=aescura]{--demo-accent:#e4c990}
+
+[data-demo=dominion]{--demo-accent:#c9aa76}

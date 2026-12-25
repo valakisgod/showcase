@@ -1191,3 +1191,33 @@ Added independent bilingual HTML startup status and manual retry after entry-scr
 
 ### BLACKOUT FIX stage 4
 Added three Node VM startup fault-injection tests covering entry-script failure, timeout with late mount, and normal mount; verifies explicit retry and timer/observer cleanup. These are simulated DOM tests, not browser integration tests. Manual browser regression remains required: repeated demo open/close, Escape, history, tab visibility, blocked lazy chunk, console capture during actual blackout. CI pending.
+
+## DOMINION / MASTERPIECE / Stage 01 kickoff
+Owner approved sovereign command concept. Created independent expansion/dominion branch from AESCURA merged main. Added six fictional divisions, conserved 100-unit capital allocation and coupled deterministic execution, resilience, opportunity, exposure and illustrative value metrics. No real financial forecasts. UI, model tests and CI pending. Ten-stage roadmap: model, command, allocation, strategy, crisis, projections, reports, polish, bilingual guide, integration.
+
+## DOMINION / Stage 02 Sovereign Command Center
+Added bilingual scoped command UI, five model-derived KPIs, six-sector SVG topology, selected division controls and allocation inspector. Navy/champagne palette, animated orbit and selected signal with visibility/reduced-motion handling. Native sector buttons below SVG for keyboard access. Capital remains read-only until allocation stage. Registry, CI and browser acceptance pending; no new dependencies.
+
+## DOMINION / Stage 03 Capital Allocation
+Added source/destination and bounded transfer preview, paired allocation bars, coupled KPI before/after comparison, exposure warning and explicit confirmation. Shared command model updates only on confirm; 50 local events retained, eight displayed. Total capital conserved by existing pure transfer function. Responsive bilingual workspace, no dependencies. CI and browser acceptance pending.
+
+## DOMINION / Stage 04 Strategic War Room
+Added independent editable draft, copy-live action, four captured allocations, live/draft/capture comparison across five model metrics and six division allocations, load/remove and explicit reviewed adoption. Captures are session-local; adopting a strategy replaces shared allocation but does not create a single-transfer history event. No dependencies; CI and browser acceptance pending.
+
+## DOMINION / Stage 05 Cascade Crisis Lab
+Added fixed directed division dependencies, bounded initial stress, three deterministic propagation waves moderated by live resilience, and a final recovery mitigation step. Interactive origin/severity/recovery and wave selection, schematic topology and per-division stress bars. Read-only illustrative model, no live capital mutation or real forecast. CI/model tests and browser acceptance pending.
+
+## DOMINION / Stage 06 Parallel Futures
+Added read-only reference, selected and adverse hypothetical paths over 3/6/12/24 months. Adjustable monthly market/cost assumptions, live opportunity/resilience weighting, SVG comparison and month cursor, end-horizon values and reset. Reference is flat; adverse reduces market by five points and increases costs by five within bounds. Synthetic index only, not a financial forecast. No new dependencies; CI and visual tests pending.
+
+## DOMINION / Stage 07 Sovereign Intelligence Reports
+Added five independent session-local live allocation captures, live/capture selection, six metric comparisons and six division differences (report minus live), clear captures and CSV export of selected fictional allocation and derived metrics. CSV uses stable English identifiers; browser download not yet verified. Responsive table, bilingual UI, no dependencies. CI and visual acceptance pending.
+
+## DOMINION / Stage 08 Sovereign Experience
+Verified all five prior workspace imports and renders in parent. Added six bilingual workspace controls, shared header and KPIs, hidden mounted panels preserving drafts/captures, responsive navigation and transform-only entrance with reduced-motion support. Added confirmed live allocation reset clearing transfer history; independent strategy/report captures intentionally survive reset. No new dependencies. Visual/browser and CI acceptance pending.
+
+## DOMINION / Stage 09 Bilingual Guide
+Created docs/exhibits/dominion.md with dedicated FA/EN instructions for all six workspaces, model assumptions, limits, reset/session behavior and MASTERPIECE differentiation. Documentation only; no guide UI. Guide index, registry, lazy route, cover, model tests and CI remain for stage 10.
+
+## DOMINION / Stage 10 Integration
+Registered corporate MASTERPIECE exhibit 056, lazy viewer route, shared tier seal via registry, scoped accents, original SVG cover and guide index draft 47. Added four deterministic model tests covering conservation, invalid transfers, propagation and recovery. No guide UI changes. Foundation CI and browser acceptance pending; do not merge until green and owner approval.
