@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const source=readFileSync(new URL('../src/demos/OmnisModel.ts',import.meta.url),'utf8');
+const {outputText}=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}});
+const {seed,filterRows,monthly,summary,anomalies,bounded}=await import('data:text/javascript;base64,'+Buffer.from(outputText).toString('base64'));
+test('deterministic unique seed and combined filters',()=>{const r=seed();assert.equal(r.length,108);assert.equal(new Set(r.map(x=>x.id)).size,108);assert.deepEqual(r,seed());assert.equal(filterRows(r,10,12,'north','business').length,3)});
+test('missing months distinct from zero',()=>{const r={...seed()[0],revenue:0};assert.deepEqual(monthly([r],'revenue',1,2).map(x=>x.value),[0,null])});
+test('signed profit and undefined ratios',()=>{const r={...seed()[0],revenue:0,cost:10,orders:0,visits:0};const s=summary([r]);assert.equal(s.profit,-10);assert.equal(s.margin,null);assert.equal(s.conversion,null);assert.equal(s.averageOrder,null)});
+test('anomaly ranking and degenerate samples',()=>{const r=seed().slice(0,5).map((x,i)=>({...x,revenue:i===4?100:0}));assert.equal(anomalies(r,'revenue',1.9)[0].row.id,r[4].id);assert.deepEqual(anomalies(r.slice(0,4),'revenue',1),[]);assert.deepEqual(anomalies(r.slice(0,2),'revenue',1),[])});
+test('bounded input',()=>{assert.equal(bounded(-1),0);assert.equal(bounded(Infinity),0);assert.equal(bounded(11,10),10)});
