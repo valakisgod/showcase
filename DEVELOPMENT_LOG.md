@@ -769,3 +769,6 @@
 - PULSE PR #21 CI passed; merged 08348b20fc41bedd13e0383f11286c674b3cbe03. Main 28/60, fitness ESSENTIAL upgraded. Browser/device acceptance pending.
 ## FORGE 00 / scope
 - Fitness SIGNATURE, sample 29. Copper/industrial identity, bilingual workout builder, exercise library, editable sets/reps/weights, session log and personal records based on logged data. Session-local, no dependencies, lazy route. Next workout builder.
+
+## FORGE 01 / workout builder
+- Added standalone bilingual copper-themed workout builder, six-exercise library with group filters, duplicate prevention, editable bounded sets/reps/kg and calculated target volume. Session-local, no dependencies. Route, session logging, records and CI pending.
