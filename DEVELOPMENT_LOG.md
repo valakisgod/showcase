@@ -1075,3 +1075,6 @@
 - Created expansion/depot from merged MUSE main. Implemented three independent warehouses, three SKUs, live metrics, network visualization, bounded transfer/receipt/dispatch, search and filtered movement history. Scoped CSS and bilingual guide added. No backend. Registry, lazy route, cover, identity, guide index and CI pending.
 
 - DEPOT integrated after NEXUS STOCK: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 48/60. CI and manual device testing pending.
+
+## AXIOM / PREMIUM
+- Created expansion/axiom from merged DEPOT main. Implemented three mission templates, up to 20 independent missions, five-task dependency graph and prerequisite enforcement, manual completion, activity history and bilingual guide. Session-local simulation only. Registry, lazy route, cover, identity, guide index and CI pending.
