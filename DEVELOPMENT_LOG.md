@@ -662,3 +662,6 @@
 
 ## MINT 06 / financial insights
 - Shared posted-entry reports, 7/14/30/90-day and wallet filters, net cash flow, income savings rate (undefined without income), expense distribution CSS donut, category drill-down, equal-length prior-period income/expense comparison. Internal transfers excluded. No forecasting, external data or financial advice. Build/device tests pending. Next showroom integration.
+
+## MINT 07 / showroom integration
+- Registered MINT as finance SIGNATURE app with bilingual metadata, lazy viewer route, emerald micro tokens and original SVG exhibit. Restored LEDGER ESSENTIAL tier. 25 demos on branch; main remains 24. No new dependencies. Build, budget and device verification pending. Next quality gate.
