@@ -308,6 +308,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "oracle",
+    "category": "dashboard",
+    "en": "Statistical forecasting and scenario laboratory",
+    "fa": "آزمایشگاه پیش‌بینی آماری و سناریوها",
+    "color": "#e3c36c",
+    "status": "ready",
+    "brand": "ORACLE",
+    "industry": "analytics",
+    "tier": "ELITE"
+  },
+  {
     "id": "clinic",
     "category": "web",
     "en": "Clinic",
