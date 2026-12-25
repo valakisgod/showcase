@@ -11,3 +11,7 @@ Past times and duplicate table/day/slot bookings are blocked; confirmation requi
 ## رفتار تکمیلی / Further verified behavior
 نقشه ۱۰ میز در سه ناحیه دارد؛ میزهای مشغول ثابت نمونه و ظرفیت کمتر از تعداد مهمان غیرقابل انتخاب‌اند. تغییر ناحیه یا افزایش مهمان می‌تواند انتخاب را پاک کند. قیمت هر پرس برابر قیمت پایه و مجموع گزینه‌هاست؛ ترکیب یکسان غذا و گزینه‌ها در پیش‌سفارش ادغام می‌شود.
 The map has 10 tables across three zones; fixed sample busy tables and insufficient capacity are ineligible. Zone changes or increased party size can clear selection. Unit price is base plus options; identical dish-option combinations merge in preorder.
+
+## رفتار تکمیلی / Further verified behavior
+نمای میز دو حالت فضای مفهومی و چیدمان شماتیک دارد؛ اطلاعات نور و محیط بر اساس ناحیه انتخابی ثابت است.
+Table preview has conceptual space and schematic layout modes; lighting and ambience descriptions are fixed by selected zone.
