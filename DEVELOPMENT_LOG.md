@@ -772,3 +772,6 @@
 
 ## FORGE 01 / workout builder
 - Added standalone bilingual copper-themed workout builder, six-exercise library with group filters, duplicate prevention, editable bounded sets/reps/kg and calculated target volume. Session-local, no dependencies. Route, session logging, records and CI pending.
+
+## FORGE 02 / training execution
+- Snapshot workout at session start; independent actual weight/reps per set, completion/undo, logged volume and partial completed-set submission, confirmed discard. Root session history capped at 100, session-local. No dependencies. CI/browser pending. Next personal records.
