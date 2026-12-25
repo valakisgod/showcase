@@ -698,3 +698,6 @@
 
 ## FORTUNE 01 / wealth terminal
 - Graphite/platinum responsive bilingual dashboard with five fictional asset classes, computed portfolio value/cost/unrealized gain, SVG allocation, value/gain toggle and selected asset details. No historical performance series invented in implementation. Static holdings until Asset Vault; no dependencies, no live market data. Build/browser checks and showroom registration pending. Next editable holdings.
+
+## FORTUNE 02 / asset vault
+- Shared session-local holdings with bilingual names, six asset classes, editable current value and cost, add/edit/cancel and explicit delete confirmation. Bounded nonnegative amounts, 50 holding cap, stable generated IDs, empty/zero portfolio guards, live dashboard totals and selection fallback. No persistence or live trading. Build/browser checks pending. Next allocation engine.
