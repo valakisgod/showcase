@@ -1230,3 +1230,6 @@ Added bilingual command UI, actual daily utilization/conflict/booked-minute metr
 
 ## AION / Stage 03 Smart Scheduler
 Added bilingual booking creation/edit/cancellation, resource conflict status, earliest same-day suggestion, review/confirmation and shared command metrics. Day change discards draft. Initial scheduler ID sequence is component-local and requires correction before final integration to prevent collisions on day changes. CI/browser pending.
+
+## AION / Stage 04 Resource Matrix
+Added six-resource by 48-slot live occupancy grid, category filter, clickable time cursor, per-resource occupied/free capacity and selected-slot booking IDs. Responsive horizontal matrix scroll, bilingual labels. Fixed stage 03 ID collision by selecting an unused local ID from current bookings rather than remount-local counter; deleted IDs may be reused. CI/browser pending.
