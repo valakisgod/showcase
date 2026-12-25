@@ -821,3 +821,6 @@
 
 ## APEX 03 / training load intelligence
 - Per-actual-session duration and RPE records, estimated duration × RPE load (AU), weekly duration/load bars with completeness counts, absolute change only between adjacent fully recorded weeks. Missing records distinct from zero; actual count reduction or removal clears orphan load records. Session-local, no dependencies; no medical or injury predictions. CI/browser pending. Next interactive calendar.
+
+## APEX 04 / interactive calendar
+- Editable Gregorian cycle start, UTC-safe seven-day week ranges with localized display, phase colors, recorded/unrecorded filters, shared week selection and cycle end. Illustrative default 2027-01-02. Changing dates or removing weeks shifts displayed ranges; records remain attached to stable week IDs. No daily scheduling or dependencies. CI/browser pending. Next scenario simulator.
