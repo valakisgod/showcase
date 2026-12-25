@@ -17,3 +17,13 @@ export function simulateDisruption(rows:Booking[],d:Disruption){
  for(const b of impacted){let after:Booking|null=null;for(let start=b.start;start+b.duration<=slots;start++){const candidate={...b,start};if(valid(candidate)&&!affected(candidate,d)&&!proposed.some(r=>conflicts(r,candidate))){after=candidate;break}}if(after)proposed=[...proposed,after];moves.push({before:b,after})}
  return {moves,proposed,affectedCount:impacted.length,unresolved:moves.filter(m=>!m.after).length,delayMinutes:moves.reduce((sum,m)=>sum+(m.after?(m.after.start-m.before.start)*15:0),0)}
 }
+
+export function optimizeDay(rows:Booking[],day:number,maxAdvance:number){
+ const limit=Number.isFinite(maxAdvance)?Math.max(0,Math.min(slots,Math.floor(maxAdvance))):0;
+ let proposed=rows.slice();const moves:{before:Booking;after:Booking}[]=[];
+ for(const b of rows.filter(b=>b.day===day).sort((a,b)=>a.start-b.start||a.id.localeCompare(b.id))){
+ for(let start=Math.max(0,b.start-limit);start<b.start;start++){const candidate={...b,start};const next=place(proposed,candidate);if(next!==proposed){proposed=next;moves.push({before:b,after:candidate});break}}
+ }
+ const span=(r:Booking[])=>{const a=r.filter(b=>b.day===day);return a.length?Math.max(...a.map(b=>b.start+b.duration))-Math.min(...a.map(b=>b.start)):0};
+ return {proposed,moves,advancedMinutes:moves.reduce((s,m)=>s+(m.before.start-m.after.start)*15,0),spanSavedMinutes:(span(rows)-span(proposed))*15};
+}
