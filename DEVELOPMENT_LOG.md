@@ -1320,3 +1320,6 @@ Approved DIVINE ARCHITECTURE concept: obsidian/amethyst/platinum/teal, eight-age
 
 ## OMNIPOTENT / Stage 02 Neural Nexus
 Approved ABSOLUTE SOVEREIGN refinement. Added state-driven SVG crystalline core, eight bilingual selectable agent nodes, readiness/running/completed/failed colors, animated active links, keyboard controls, visibility observer and reduced-motion CSS. No 3D dependency. Component not yet mounted; mission shell and controls next. Strategy comparison, recovery, memory, approval, snapshots and replay remain planned; CI and visual validation pending.
+
+## OMNIPOTENT / Stage 03 Mission Control
+Added independent mission record factory and bilingual queue/creation component, priority sorting, selected mission callback, bounded text fields, 80–300 compute budget, maximum 12 records in UI, review before creation and per-mission progress. Acceptance criteria and constraints are descriptive, not automatically evaluated. Parent state integration and workflow controls next; CI pending.
