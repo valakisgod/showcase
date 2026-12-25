@@ -47,3 +47,17 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 - Quality gate pass 03: inspected SaffronReservation, PalateReservation, VelvetConcierge, useAmbrosiaQuality, VerdantCards, HorizonMap, ObsidianTower and useAetherQuality. Eight guides supplemented; distinct AUTO quality behavior documented. Other imported modules and CI pending. No UI changes or merge.
 
 - Quality gate pass 04: inspected MaisonLook, MaisonCart, AtelierOrder, AtelierMeasurements, RunwayDirector, RunwayGuests, CoutureConcierge and useCoutureQuality. Four bilingual guides supplemented. Remaining imported-module audit and CI pending; no UI changes or merge.
+
+## Current guide index / فهرست فعلی راهنماها
+
+36/36 entry reviews; 27 bilingual drafts; 9 exclusions. Selected module checks completed, exhaustive imported-module audit and device acceptance remain pending. No UI integration.
+
+| Family | Guides | No dedicated guide yet |
+|---|---|---|
+| Fashion | [MAISON](maison.md), [ATELIER](atelier.md), [RUNWAY](runway.md), [COUTURE](couture.md) | ÉLAN |
+| Estate | [VERDANT](verdant.md), [HORIZON](horizon.md), [OBSIDIAN](obsidian.md), [AETHER](aether.md) | AXIS |
+| Restaurant | [SAFFRON](saffron.md), [PALATE](palate.md), [VELVET](velvet.md), [AMBROSIA](ambrosia.md) | EMBER |
+| Finance | [MINT](mint.md), [CAPITAL](capital.md), [FORTUNE](fortune.md), [TITAN](titan.md) | LEDGER |
+| Fitness | [FORGE](forge.md), [KINETIC](kinetic.md), [APEX](apex.md), [OLYMPUS](olympus.md) | PULSE |
+| Analytics | [VECTOR](vector.md), [PRISM](prism.md), [ORACLE](oracle.md), [OMNIS](omnis.md) | NEXORA |
+| Foundation | [TEMPO](tempo.md), [ATLAS](atlas.md), [SENTIENT](sentient.md) | VITALIS, MONOLITH, AURA |
