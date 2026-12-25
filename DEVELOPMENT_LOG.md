@@ -695,3 +695,6 @@
 
 ## FORTUNE 00 / scope
 - Finance ELITE, sample 27. Proposed graphite/platinum identity, fictional multi-asset portfolio, editable holdings, allocation analysis, concentration and drawdown stress simulations, rebalancing sandbox, bilingual reporting and lazy showroom integration. No live trading, banking or investment recommendations. Next design foundation.
+
+## FORTUNE 01 / wealth terminal
+- Graphite/platinum responsive bilingual dashboard with five fictional asset classes, computed portfolio value/cost/unrealized gain, SVG allocation, value/gain toggle and selected asset details. No historical performance series invented in implementation. Static holdings until Asset Vault; no dependencies, no live market data. Build/browser checks and showroom registration pending. Next editable holdings.
