@@ -1,0 +1,4 @@
+export const facilities=[{id:'north',en:'North',fa:'شمال',capacity:48,demand:36,teams:8},{id:'west',en:'West',fa:'غرب',capacity:40,demand:32,teams:7},{id:'east',en:'East',fa:'شرق',capacity:56,demand:42,teams:9},{id:'central',en:'Central',fa:'مرکز',capacity:64,demand:58,teams:10},{id:'south',en:'South',fa:'جنوب',capacity:32,demand:20,teams:6},{id:'coastal',en:'Coastal',fa:'ساحلی',capacity:40,demand:28,teams:7}] as const;
+export type Facility={id:string;en:string;fa:string;capacity:number;demand:number;teams:number};
+export function seedFacilities():Facility[]{return facilities.map(f=>({...f}))}
+export function commandMetrics(rows:Facility[]){return rows.reduce((a,f)=>({capacity:a.capacity+f.capacity,demand:a.demand+f.demand,teams:a.teams+f.teams,unmet:a.unmet+Math.max(0,f.demand-f.capacity),spare:a.spare+Math.max(0,f.capacity-f.demand)}),{capacity:0,demand:0,teams:0,unmet:0,spare:0})}
