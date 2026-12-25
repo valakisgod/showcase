@@ -1368,3 +1368,6 @@ Added read-only live diagnostics in recovery workspace: minimum remaining comput
 
 ### Stage 10 Final Experience audit
 Isolated selected agent per mission, retaining shared selection between Nexus and Workflow. Checkpoint restore resets Chronicle cursor/filter via per-mission replay epoch; stale expected engine remains guarded. No redesign or seal change. Stage 10 implementation ready for guide preparation; comprehensive localization, automated tests and browser validation remain release gates. No claim of passing CI.
+
+## OMNIPOTENT / Stage 11 Bilingual Guide
+Added docs/exhibits/omnipotent.md and indexed it. Covers eight workspaces, Observatory, Time Machine, a reproducible 100-compute demonstration with one Researcher failure (92 compute), and local simulation limitations in FA/EN. Documentation only; approved appearance and seal unchanged. Registry, model tests, CI and browser review remain pending; seal changes await owner reference.
