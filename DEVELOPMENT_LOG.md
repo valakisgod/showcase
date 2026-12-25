@@ -800,3 +800,6 @@
 
 ## KINETIC 04 / progress analytics
 - Added group-filtered session trends for external load, sets and reps; 5/10/15-session windows, equal-length prior-window absolute comparison, selectable session detail and lightweight SVG. Missing group rows count as zero; windows use session order, not dates. No dependencies. CI/browser pending. Next dashboard.
+
+## KINETIC 05 / performance dashboard
+- Added live session/sets/reps/external-load KPIs, proportional group set-share strip and accessible legend, four-module navigation with mounted hidden panels preserving local filters and targets. Bilingual responsive CSS; no dependencies. CI/browser pending. Next showroom integration.
