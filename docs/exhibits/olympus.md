@@ -9,3 +9,7 @@ Differentiation: unlike APEX, combines body atlas, regional analysis, plan archi
 ## جزئیات تکمیلی / Additional mechanics
 دفتر ریکاوری حداکثر ۱۸۰ ثبت دارد؛ بازه‌ها تعداد ثبت هستند نه روز متوالی.
 Recovery journal retains up to 180 records; windows count records, not consecutive days.
+
+## رفتار تکمیلی / Further verified behavior
+معمار تمرین حداکثر ۸ مرحله، ۱۴ الگوی جلسه هفتگی در هر مرحله و ۲۴ هدف در هر الگو دارد؛ مدت هر مرحله ۱ تا ۱۲ هفته است. سناریوها تعداد ست، تکرار و وزنه را تا ۵۰٪ و مدت را تا ۴ هفته تغییر می‌دهند؛ دامنه حذف‌شده غیرفعال است. تاریخچه حداکثر ۱۰۰ تصویر مستقل دارد و ناحیه فاقد داده از مقایسه حذف می‌شود.
+Architect supports up to 8 phases, 14 weekly session templates per phase and 24 targets per template; phases last 1–12 weeks. Scenarios vary sets, reps and weight by up to 50% and duration by up to 4 weeks; removed scopes are inactive. History holds up to 100 independent snapshots; missing regions are excluded from comparisons.
