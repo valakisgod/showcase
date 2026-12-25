@@ -4,3 +4,5 @@
 .omni-workflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}.omni-graph{display:block;width:100%;max-height:480px}.omni-actions,.omni-execution-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-block:10px}.omni-actions button{min-width:0;white-space:normal;overflow-wrap:anywhere}.omni-execution-metrics span{padding:7px;background:#211831;border-radius:5px}
 
 .omni-strategies{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}.omni-strategies button{display:grid;gap:8px;text-align:start;padding:12px;white-space:normal}.omni-strategies button[aria-pressed=true]{border-color:#d6baff;background:#30213f}.omni-panel small{display:block;margin-top:10px;color:#b9a5d6}
+
+.omni-memory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}.omni-memory .omni-mission-row{padding:10px;border-inline-start:3px solid #a88ae6}
