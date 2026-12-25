@@ -1341,3 +1341,6 @@ Added optional per-mission suspended agent list, immutable suspend/restore trans
 
 ### Stage 07 Policy Engine
 Centralized start eligibility in pure policyBlocks, returning unknown agent, suspension, task status, dependency, approval and budget blockers. ready delegates to this evaluator; Governance displays all blockers and localized agent names. Fixed policy rules, not a configurable policy authoring system. Parent mounting and automated/browser verification pending; no new dependencies.
+
+## OMNIPOTENT / Stage 08 Resilience (partial)
+Added deterministic transitive dependency impact, failed-agent retry eligibility, remaining compute and aggregate immediate retry cost. Added bilingual reviewed individual retry workspace using existing immutable retry transition; no automatic execution or budget reservation. Impact excludes completed downstream tasks; estimate is not a full mission recovery forecast. Parent mounting, dedicated visual refinement and tests pending. Owner reiterated dedicated FA/EN guide and MASTERPIECE registry seal after completion; guide remains outside UI until separately approved.
