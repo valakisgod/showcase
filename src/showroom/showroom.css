@@ -43,3 +43,5 @@
 .demo-card[data-demo=fitness] .demo-device{background:#111710;color:#c3f56a}.demo-card[data-demo=fitness] i{background:#303e24;border:1px solid #59694c;border-radius:6px}.demo-card[data-demo=fitness] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#c3f56a 65%,#35432a 65%)}
 
 .demo-card[data-demo=forge] .demo-device{background:#151210;color:#f5a46b}.demo-card[data-demo=forge] i{background:#33241b;border:1px solid #a36d47;border-radius:6px}.demo-card[data-demo=forge] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#241b16 0 9px,#f5a46b 9px 12px)}
+
+.demo-card[data-demo=kinetic] .demo-device{background:#0b151d;color:#65d8ed}.demo-card[data-demo=kinetic] i{background:#163340;border:1px solid #396576;border-radius:6px}.demo-card[data-demo=kinetic] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#10232e 0 12px,#65d8ed 12px 14px)}
