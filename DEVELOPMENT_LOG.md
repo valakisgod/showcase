@@ -894,3 +894,7 @@
 
 ## OMNIS / Stage 04 FUTURE MATRIX
 - Shared filtered monthly history, five selectable metrics, three deterministic forecast models, 3/6/12 month horizon, three independent signed scenarios and monthly comparison, separate held-out MAE/RMSE. Profit forecasts revenue minus cost to preserve negative outcomes; missing months block forecasts rather than impute zero. Scenarios are not confidence intervals. Mounted bilingual module, no new dependencies. CI/browser acceptance pending. Next ANOMALY RADAR.
+
+## OMNIS / Stage 05 ANOMALY RADAR
+- Shared filtered records, five metrics, adjustable absolute Z threshold 1–4, population mean/SD, month-angle and absolute-Z radius radar, ranked flagged records and inspection. Explicit insufficient/constant data and no-hit states. Descriptive flags, not fraud detection. CI/browser pending. Next COMMAND CENTER.
+- Owner requirement: after OMNIS completion audit all 36 exhibits and prepare separate bilingual FA/EN guides for advanced, complex or explanation-worthy samples; include purpose, features, controls, business value, differentiation, technical behavior and limitations. Proposed docs/exhibits/ location; no UI changes until dedicated guide design is agreed. Continue this practice for later exhibits.
