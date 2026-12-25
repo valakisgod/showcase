@@ -1027,3 +1027,6 @@
 
 ## AESCURA / MASTERPIECE / Exhibit 040 / Stage 01 kickoff
 - SYNAPSE PR #34 merged after Foundation CI #897 success. Created expansion/aescura from merge. Added six fictional facilities and aggregate operational metrics, separating local unmet demand and spare capacity. Proposed roadmap: simulation core, command center, resource allocation, disruption scenarios, capacity projections, reports, experience polish, bilingual guide, integration & CI. Fixed synthetic planning units, not clinical decisions. UI, tests and registration pending.
+
+## AESCURA / Stage 01 Simulation Core
+- Added bounded integer edits (capacity 0–200, demand 0–300, teams 0–30), local utilization with zero-capacity undefined state, spare/unmet metrics, shared session-local React state, bilingual facility sliders and confirmed baseline reset. Teams independent of capacity. Navy/gold scoped CSS. Registration, CI and device tests pending. Next Command Center.
