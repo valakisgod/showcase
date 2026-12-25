@@ -114,3 +114,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [PHANTASMA](phantasma.md) — ELITE, guide draft 43; procedural art, atmosphere, personal collection and cinema. No guide UI changes.
 
 - [TITAN FORGE](titan-forge.md) — ELITE, guide draft 44; shipment lifecycle, capacity reservations and supply intelligence. No guide UI changes.
+
+- [NEURALIS](neuralis.md) — ELITE, guide draft 45; simulated agents, dependencies, mission approval and revision. No guide UI changes.
