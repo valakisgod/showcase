@@ -809,3 +809,5 @@
 
 ## KINETIC 07 / quality gate
 - Reviewed shared session calculations, zero-safe charts, module state preservation and lazy registration. Adjusted radar label viewport and front/rear selection consistency. CI and physical browser/device acceptance pending.
+
+- KINETIC CI 51782243458 failed 1/26 tests: missing showroom preview selector. Added dedicated cyan card CSS without weakening tests. Recheck CI before merge.
