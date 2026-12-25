@@ -7,3 +7,7 @@ Purpose: manage multiple wallets and personal cash flows. Choose a 7/14/30-day p
 ## جزئیات تکمیلی / Additional mechanics
 ثبت دوره‌ای دستی و نیازمند بررسی و تأیید است؛ سررسید بعدی از چرخه اصلی محاسبه می‌شود، نه تاریخ ثبت. پرداخت خودکار وجود ندارد.
 Recurring posting requires manual review and confirmation; next due date follows the original schedule, not posting date. No automatic payments.
+
+## رفتار تکمیلی / Further verified behavior
+انتقال داخلی دو ثبت هم‌مبلغ با علامت مخالف دارد و موجودی کل ثابت می‌ماند. ایجاد هدف پس‌انداز تا ۸ هدف مجاز است؛ تخصیص به هدف از موجودی مبدأ و مبلغ باقی‌مانده هدف بیشتر نمی‌شود. گزارش مالی بازه‌های ۷، ۱۴، ۳۰ و ۹۰ روزه دارد و انتقال داخلی را حذف می‌کند. ویرایش تراکنش معمولی نباید موجودی نهایی کیف پول را منفی کند؛ این کنترل تضمین موجودی تاریخی نیست.
+Internal transfers create equal opposite entries, preserving total balance. Up to 8 savings goals; allocation cannot exceed source balance or remaining target. Insights offer 7, 14, 30 and 90-day windows and exclude internal transfers. Ordinary transaction edits must not overdraw final wallet balances; this does not guarantee historical solvency.
