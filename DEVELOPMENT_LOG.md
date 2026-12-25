@@ -1305,3 +1305,6 @@ Added deterministic greedy direct-link redistribution with adjustable 0–800 ta
 
 ## LEVIATHAN / Stage 08 Intelligence
 Added independent deep-copy network snapshots (five per session), selectable snapshot/live comparison, adjustable shared deficit target for report calculations, signed live-minus-selected metrics, paired facility capacity bands, and CSV export with stable English columns for selected and live values. No persistent storage; CI and browser download verification pending.
+
+## LEVIATHAN / Stage 09 Final Experience
+Unified seven operational workspaces with persistent mounted panels, shared live KPIs, responsive bilingual navigation, keyboard focus styling, simulation status, enhanced central spire, hidden-workspace animation pause and reduced-motion transitions. No new dependencies. Visual/device review and CI pending; guide and integration next.
