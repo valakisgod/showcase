@@ -1128,3 +1128,6 @@ Owner approved black/gold/military green performance concept. Added selected-wee
 
 ### APEX REFORGE stage 2
 Added cycle-wide paired planned/actual bars with sets/sessions toggle, active week highlight and explicit missing records. Added selectable session RPE map and duration × RPE detail; no injury/readiness inference. Existing load calculations preserved. CI and device visual review pending. Next: scenario laboratory.
+
+### APEX REFORGE stage 3
+Extended existing scenario simulator with four session-local captured configurations, comparison of base/draft/captures by sets or sessions, load/remove controls and explicit invalid removed-week scope. Existing scenario A and bounded simulation retained; no plan mutation. CI and device visual review pending. Next: final polish and bilingual guide.
