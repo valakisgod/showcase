@@ -1045,3 +1045,6 @@ Added independent draft for multi-facility selection, bounded demand surge and c
 
 ## AESCURA / Stage 05 Capacity Projections
 Added read-only illustrative compound monthly scenarios (3/6/12 months), network or facility scope, independent demand/capacity rates -10% to +20%, per-facility rounding and existing bounds, SVG curves, month inspection and first local unmet month including baseline. No forecast claim, no shared state mutation or new dependencies. CI and visual acceptance pending. Next reports.
+
+## AESCURA / Stage 06 Executive Reports
+Added current network report, unmet-ranked facility table, five independent session-local snapshots, selected snapshot versus current unmet comparison, CSV export with stable English schema and fictional IDs, explicit clear. Snapshots intentionally survive baseline reset until cleared or unmounted. Bilingual interface, no backend or dependencies. CSV browser download and CI/visual acceptance pending. Next experience polish.
