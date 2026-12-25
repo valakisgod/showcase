@@ -775,3 +775,6 @@
 
 ## FORGE 02 / training execution
 - Snapshot workout at session start; independent actual weight/reps per set, completion/undo, logged volume and partial completed-set submission, confirmed discard. Root session history capped at 100, session-local. No dependencies. CI/browser pending. Next personal records.
+
+## FORGE 03 / personal records
+- Derive heaviest completed set, highest reps per set and highest per-exercise session volume from retained logged sessions. Bilingual exercise filter and empty state; no estimated max or lifetime claims. No dependencies. CI/browser pending. Next performance history.
