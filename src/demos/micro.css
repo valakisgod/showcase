@@ -73,3 +73,5 @@
 .demo-viewport[data-product=asclepius]{--micro-accent:#8ad9e3;--micro-radius:10px;--micro-focus:#8ad9e3}
 
 .demo-viewport[data-product=synapse]{--micro-accent:#b4a1e5;--micro-radius:12px;--micro-focus:#d7cbff}
+
+[data-product=vertex]{--demo-accent:#b49b72;accent-color:#b49b72}

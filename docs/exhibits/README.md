@@ -86,3 +86,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [ASCLEPIUS](asclepius.md) — PREMIUM, guide draft 29; shared operations, capacity and analytics definitions. Integration and CI pending. No guide UI changes.
 
 - [SYNAPSE](synapse.md) — ELITE, guide draft 30; multi-center capacity, transfer rules and destination ranking. Integration and CI pending. No guide UI changes.
+
+- [VERTEX](vertex.md) — SIGNATURE, guide draft 31; architecture gallery and simulated inquiry. No guide UI changes.

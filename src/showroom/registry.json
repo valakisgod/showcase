@@ -382,7 +382,18 @@
     "status": "ready",
     "brand": "MONOLITH",
     "industry": "corporate",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "vertex",
+    "category": "web",
+    "en": "Architecture studio and interactive project gallery",
+    "fa": "استودیو معماری و گالری تعاملی پروژه‌ها",
+    "color": "#b49b72",
+    "status": "ready",
+    "brand": "VERTEX",
+    "industry": "corporate",
+    "tier": "SIGNATURE"
   },
   {
     "id": "booking",
