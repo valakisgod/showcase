@@ -9,3 +9,6 @@ export function editFacility(rows:Facility[],id:string,field:FacilityField,value
 export function facilityMetrics(f:Facility){return {utilization:f.capacity?f.demand/f.capacity*100:null,unmet:Math.max(0,f.demand-f.capacity),spare:Math.max(0,f.capacity-f.demand)}}
 
 export function pressureScenario(rows:Facility[],mode:'surge'|'loss',selected:string):Facility[]{return rows.map(f=>mode==='surge'?{...f,demand:Math.min(limits.demand,Math.round(f.demand*1.3))}:f.id===selected?{...f,capacity:Math.round(f.capacity*.6)}:f)}
+
+export type TransferResource='capacity'|'teams';
+export function transferResource(rows:Facility[],source:string,destination:string,resource:TransferResource,amount:number):Facility[]{const a=rows.find(f=>f.id===source),b=rows.find(f=>f.id===destination);if(!a||!b||source===destination||(resource!=='capacity'&&resource!=='teams')||!Number.isInteger(amount)||amount<=0||amount>a[resource]||b[resource]+amount>limits[resource])return rows;return rows.map(f=>f.id===source?{...f,[resource]:f[resource]-amount}:f.id===destination?{...f,[resource]:f[resource]+amount}:f)}
