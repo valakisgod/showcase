@@ -7,3 +7,7 @@ Purpose: inspect training distribution and muscle-group trends. Select one of fi
 ## جزئیات تکمیلی / Additional mechanics
 وزن‌های هدف به درصد نرمال می‌شوند؛ اگر همه صفر باشند مقایسه نامعتبر است. حجم خارجی شامل وزن بدن نیست.
 Target weights are normalized; all-zero targets invalidate comparison. External load excludes body weight.
+
+## رفتار تکمیلی / Further verified behavior
+حداکثر ۳۰ جلسه و ۳۰ ردیف در هر جلسه؛ هر ردیف ست‌های همسان را نشان می‌دهد. روند بر اساس ترتیب ثبت است و نبود ردیف گروه در جلسه صفر محسوب می‌شود؛ مقایسه فقط با بازه هم‌اندازه قبلی.
+Up to 30 sessions and 30 rows per session; each row represents identical sets. Trends follow entry order, missing group rows count as zero, and comparison requires an equal previous window.
