@@ -1148,3 +1148,15 @@ Added bounded 0â€“60 hypothetical slot requests, equal or single-center dis
 
 ### SYNAPSE REFORGE stage 4
 Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
+
+## BLACKOUT FIX — stage 1
+Source audit found no React error boundaries around root, lazy demos or Design Lab. Added scoped bilingual recovery and console diagnostics, preserving lazy imports. Root cause of intermittent blank screen remains unconfirmed; CI, failure injection and device reproduction pending. No new dependencies.
+
+### BLACKOUT FIX stage 2
+Guarded native dialog open, restored previous scroll and demo-open state on failure and cleanup, synchronized unexpected native close, and prevented hidden-page animation pause at the invisible modal entrance frame. These are defensive changes, not a confirmed reproduction of the reported blackout. CI and browser regression pending.
+
+### BLACKOUT FIX stage 3
+Added independent bilingual HTML startup status and manual retry after entry-script error or 12-second empty-root timeout; hides on React mount. Scoped runtime fallback also offers explicit reload for cached rejected lazy imports. No automatic reload, cache clearing or new dependency. Browser fault injection and CI pending; root cause remains unconfirmed.
+
+### BLACKOUT FIX stage 4
+Added three Node VM startup fault-injection tests covering entry-script failure, timeout with late mount, and normal mount; verifies explicit retry and timer/observer cleanup. These are simulated DOM tests, not browser integration tests. Manual browser regression remains required: repeated demo open/close, Escape, history, tab visibility, blocked lazy chunk, console capture during actual blackout. CI pending.
