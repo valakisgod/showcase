@@ -1006,3 +1006,6 @@
 
 ## SYNAPSE / Stage 02 Command Map
 - Added responsive schematic SVG network with accessible HTML node buttons, shared scope selection, utilization labels, selected link emphasis and live scope capacity detail. Explicitly not geographic or live connectivity. No dependencies; CI/device acceptance pending. Next Resource Matrix.
+
+## SYNAPSE / Stage 03 Resource Matrix
+- Derived per-center/department capacity, booked, waiting and free times from shared visits. Added all-network 4x3 selectable matrix with three metric modes, intensity shading and selected-cell details. Read-only availability, not booking or referral yet. Bilingual, responsive, no dependencies. CI/device acceptance pending. Next Referral Engine.
