@@ -1,6 +1,7 @@
 import {useState} from 'react';
-import {clinicMetrics,seedVisits,specialists,transitionVisit} from './AsclepiusModel';
+import {clinicMetrics,seedVisits,specialists,transitionVisit,bookSlot} from './AsclepiusModel';
 import './asclepius.css';
+import {AsclepiusMatrix} from './AsclepiusMatrix';
 import {AsclepiusFlow} from './AsclepiusFlow';
 export function Asclepius({fa}:{fa:boolean}){
  const [visits,setVisits]=useState(seedVisits);
@@ -15,5 +16,6 @@ export function Asclepius({fa}:{fa:boolean}){
  <section className="asc-panel"><h3>{t('Booked capacity','ظرفیت رزروشده')}</h3><strong>{num(m.booked)} / {num(m.capacity)} · {num(m.utilization)}%</strong><progress value={m.booked} max={m.capacity} aria-label={t('Booked capacity','ظرفیت رزروشده')}/><small>{t('All non-cancelled visits / fixed daily slots','همه نوبت‌های لغونشده / ظرفیت ثابت روزانه')}</small></section>
  <section className="asc-panel"><h3>{t('Specialist overview','نمای متخصصان')}</h3>{specialists.map(d=>{const n=visits.filter(v=>v.doctor===d.id&&v.status!=='cancelled').length;return <div className="asc-specialist" key={d.id}><div><strong>{fa?d.fa:d.en}</strong><small>{fa?d.faDept:d.enDept}</small></div><span>{num(n)} {t('visits','نوبت')}</span></div>})}</section>
  <AsclepiusFlow fa={fa} visits={visits} onChange={(id,next)=>setVisits(prev=>transitionVisit(prev,id,next))}/>
+ <AsclepiusMatrix fa={fa} visits={visits} onBook={(doctor,time)=>setVisits(prev=>bookSlot(prev,doctor,time))}/>
  <footer>{t('Fictional operational demo · No patient records or clinical decisions','نمونه عملیاتی فرضی · بدون پرونده بیمار یا تصمیم بالینی')}</footer></section>
 }
