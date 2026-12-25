@@ -1191,3 +1191,6 @@ Added independent bilingual HTML startup status and manual retry after entry-scr
 
 ### BLACKOUT FIX stage 4
 Added three Node VM startup fault-injection tests covering entry-script failure, timeout with late mount, and normal mount; verifies explicit retry and timer/observer cleanup. These are simulated DOM tests, not browser integration tests. Manual browser regression remains required: repeated demo open/close, Escape, history, tab visibility, blocked lazy chunk, console capture during actual blackout. CI pending.
+
+## DOMINION / MASTERPIECE / Stage 01 kickoff
+Owner approved sovereign command concept. Created independent expansion/dominion branch from AESCURA merged main. Added six fictional divisions, conserved 100-unit capital allocation and coupled deterministic execution, resilience, opportunity, exposure and illustrative value metrics. No real financial forecasts. UI, model tests and CI pending. Ten-stage roadmap: model, command, allocation, strategy, crisis, projections, reports, polish, bilingual guide, integration.
