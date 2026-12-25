@@ -1154,3 +1154,6 @@ Source audit found no React error boundaries around root, lazy demos or Design L
 
 ### BLACKOUT FIX stage 2
 Guarded native dialog open, restored previous scroll and demo-open state on failure and cleanup, synchronized unexpected native close, and prevented hidden-page animation pause at the invisible modal entrance frame. These are defensive changes, not a confirmed reproduction of the reported blackout. CI and browser regression pending.
+
+### BLACKOUT FIX stage 3
+Added independent bilingual HTML startup status and manual retry after entry-script error or 12-second empty-root timeout; hides on React mount. Scoped runtime fallback also offers explicit reload for cached rejected lazy imports. No automatic reload, cache clearing or new dependency. Browser fault injection and CI pending; root cause remains unconfirmed.
