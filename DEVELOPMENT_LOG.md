@@ -681,3 +681,6 @@
 
 ## CAPITAL 04 / scenario lab
 - Three editable optimistic/baseline/stress assumptions with common opening balance and 3/6/12-month horizon. Monthly compound income/expense growth, shared-axis comparison with distinct line patterns, month inspection, final balances, first negative month and reset. Bilingual responsive cards and bounded inputs. Scenarios independent of other modules; no probabilities, taxes, investment returns or persistence. Build/browser checks pending. Next analytical reports and cross-module assumption handoff.
+
+## CAPITAL 05 / intelligence report
+- Lifted budget rows, budget income and forecast opening balance to Capital root. Live report: surplus, savings rate, cash coverage assuming zero income, budget variance, sorted expense composition and overspending observations. Explicit forecast button copies budget income and actual spending without changing growth assumptions; no automatic overwrite. Forecast expense bound raised to 600000 to accommodate six categories. Historical data and scenarios remain independent. Session-local, no financial advice. Build/browser checks pending. Next showroom integration.
