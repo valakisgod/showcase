@@ -656,3 +656,6 @@
 
 ## MINT 04 / savings goals
 - Up to eight session-local goals with name, color, target and date. Dedicated zero-opening goal subaccounts, paired transfer allocation/release, sufficient funds and target cap validation, signature review, progress and spendable/allocated totals. Normal transfer and transaction selectors exclude goal accounts. Goal subaccounts still appear in wallet cards and transfer history; no goal edit/delete yet. No real money movement or persistence. Build/device tests pending. Next recurring transactions.
+
+## MINT 05 / recurring engine
+- Session-local weekly/monthly/yearly income and expense schedules, first due date, wallet, pause/resume, due/paused filters, estimated monthly equivalents. Explicit review and confirmation only for due schedules with sufficient balance, deterministic occurrence IDs and anchored calendar recurrence (month-end clamping). Posting uses today's date; missed occurrences require separate confirmations. No automatic payments, notifications, persistence or schedule deletion/editing yet. Build/device tests pending. Next financial reports.
