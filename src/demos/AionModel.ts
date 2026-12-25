@@ -9,3 +9,11 @@ export function place(rows:Booking[],candidate:Booking){if(!valid(candidate)||ro
 export function remove(rows:Booking[],id:string){return rows.filter(b=>b.id!==id)}
 export function earliest(rows:Booking[],candidate:Booking){for(let start=Math.max(0,candidate.start);start+candidate.duration<=slots;start++){const b={...candidate,start};if(valid(b)&&!rows.some(r=>conflicts(r,b)))return b}return null}
 export function metrics(rows:Booking[],day:number){const list=rows.filter(b=>b.day===day);let collisions=0;list.forEach((b,i)=>list.slice(i+1).forEach(c=>{if(conflicts(b,c))collisions++}));return {bookings:list.length,minutes:list.reduce((s,b)=>s+b.duration*15,0),specialistUtilization:list.reduce((s,b)=>s+b.duration,0)/(slots*specialists.length)*100,collisions}}
+
+export type Disruption={day:number;resource:string;start:number;duration:number};
+export function affected(b:Booking,d:Disruption){return b.day===d.day&&b.start<d.start+d.duration&&d.start<b.start+b.duration&&(b.specialist===d.resource||b.room===d.resource||(d.resource==='equipment'&&b.equipment))}
+export function simulateDisruption(rows:Booking[],d:Disruption){
+ const impacted=rows.filter(b=>affected(b,d)).sort((a,b)=>a.start-b.start||a.id.localeCompare(b.id));let proposed=rows.filter(b=>!affected(b,d));const moves:{before:Booking;after:Booking|null}[]=[];
+ for(const b of impacted){let after:Booking|null=null;for(let start=b.start;start+b.duration<=slots;start++){const candidate={...b,start};if(valid(candidate)&&!affected(candidate,d)&&!proposed.some(r=>conflicts(r,candidate))){after=candidate;break}}if(after)proposed=[...proposed,after];moves.push({before:b,after})}
+ return {moves,proposed,affectedCount:impacted.length,unresolved:moves.filter(m=>!m.after).length,delayMinutes:moves.reduce((sum,m)=>sum+(m.after?(m.after.start-m.before.start)*15:0),0)}
+}
