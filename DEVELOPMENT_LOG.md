@@ -811,3 +811,28 @@
 - Reviewed shared session calculations, zero-safe charts, module state preservation and lazy registration. Adjusted radar label viewport and front/rear selection consistency. CI and physical browser/device acceptance pending.
 
 - KINETIC CI 51782243458 failed 1/26 tests: missing showroom preview selector. Added dedicated cyan card CSS without weakening tests. Recheck CI before merge.
+
+- KINETIC PR #23 CI 51782442354 passed; merged 2064f05e2f9185cb4cc5d13ad03c39bbb3f70045. Main 30/60; browser/device acceptance pending.
+## APEX 01 / cycle architect
+- Fitness ELITE planned sample 31. Matte gold identity, bilingual editable illustrative 6-week cycle, four phase labels, weekly sets/sessions, selectable timeline and add/remove weeks (1–16). Session-local, no dependencies. No individualized training prescription. Next planned vs actual engine. CI/route/browser pending.
+
+## APEX 02 / planned vs actual engine
+- Independent weekly actual sets/sessions keyed by stable week ID, explicit start/clear, removal cleanup, planned/actual bars, absolute gaps and completion ratios, recorded-week-only aggregate. Unrecorded weeks excluded, zero plan ratio undefined. Bilingual session-local, no dependencies. CI/browser pending. Next training load intelligence.
+
+## APEX 03 / training load intelligence
+- Per-actual-session duration and RPE records, estimated duration × RPE load (AU), weekly duration/load bars with completeness counts, absolute change only between adjacent fully recorded weeks. Missing records distinct from zero; actual count reduction or removal clears orphan load records. Session-local, no dependencies; no medical or injury predictions. CI/browser pending. Next interactive calendar.
+
+## APEX 04 / interactive calendar
+- Editable Gregorian cycle start, UTC-safe seven-day week ranges with localized display, phase colors, recorded/unrecorded filters, shared week selection and cycle end. Illustrative default 2027-01-02. Changing dates or removing weeks shifts displayed ranges; records remain attached to stable week IDs. No daily scheduling or dependencies. CI/browser pending. Next scenario simulator.
+
+## APEX 05 / scenario simulator
+- Non-destructive draft volume ±50% and session count ±4 changes, scoped to entire cycle, phase or stable week ID. Rounded and bounded weekly values, base/draft totals and weekly set bars, saved scenario A settings for live comparison, reset/clear. Saved settings recalculate against current plan; removed week scope is identified. Session-local, no dependencies or physiological predictions. CI/browser pending. Next elite command center.
+
+## APEX 06 / elite command center
+- Live planned sets, recorded week count, recorded-week completion, recorded load and session coverage. Shared week selector and five-module navigation with mounted hidden panels preserving calendar filters and scenario settings. Responsive bilingual layout, no dependencies. CI/browser pending. Next showroom integration.
+
+## APEX 07 / showroom integration
+- Original lightweight alpine SVG cover, bilingual ELITE registry entry after KINETIC, lazy viewer route, dedicated micro tokens and showroom fallback preview selector. Branch catalog 31/60; main remains 30/60 until merge. No dependencies. CI/build/budget and browser acceptance pending. Next quality gate.
+
+## APEX 08 / quality gate
+- Source review: confirm deletion of weeks with actual/load records, named container queries and narrow-width overflow guards. Registry, lazy route and dedicated showroom selector present. Open PR for automated Foundation CI; physical mobile and browser acceptance remain pending.
