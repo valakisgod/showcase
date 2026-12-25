@@ -983,3 +983,6 @@
 
 ## ASCLEPIUS / Stage 02 Patient Flow
 - Added status/specialist filters, chronological queue, check-in/start/complete/cancel with confirmation, retained cancelled records, shared derived metrics and guarded state transitions. One active visit per specialist; terminal states immutable. No new dependencies; CI and browser acceptance pending. Next Schedule Matrix.
+
+## ASCLEPIUS / Stage 03 Schedule Matrix
+- Added single-day 8×3 specialist matrix, occupancy/status labels, selectable free slots, review and confirmation, unique synthetic IDs, state-level specialist/slot/conflict validation. Cancelled records release slots; completed visits retain occupancy. Shared queue and metrics update. No dependencies; CI/device acceptance pending. Next Performance Analytics.
