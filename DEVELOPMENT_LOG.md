@@ -791,3 +791,6 @@
 - FORGE PR #22 Foundation CI 51779669730 passed; merged 1913c379b74e46f75887cca312a045f055326ad6. Main 29/60. Browser/device acceptance pending.
 ## KINETIC 01 / performance lab
 - Fitness PREMIUM, planned sample 30. Cyan lab identity, bilingual interactive front/rear muscle schematic, accessible group buttons and set/external load distribution using illustrative data. No dependencies. Next editable session dataset and derived metrics. Route/CI/browser pending.
+
+## KINETIC 02 / training data engine
+- Editable session dataset seeded with two illustrative sessions; add sessions and add/edit/remove grouped identical-set rows. Bounded numeric inputs, 30 sessions and 30 rows per session. Shared derived sets, reps and external load volume by primary group; zero-safe chart. Session-local, no dependencies. CI/browser pending. Next muscle balance.
