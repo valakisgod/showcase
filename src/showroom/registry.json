@@ -242,6 +242,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "kinetic",
+    "category": "app",
+    "en": "Muscle distribution and training performance analytics",
+    "fa": "تحلیل توزیع عضلات و عملکرد تمرینی",
+    "color": "#65d8ed",
+    "status": "ready",
+    "brand": "KINETIC",
+    "industry": "fitness",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "analytics",
     "category": "dashboard",
     "en": "Analytics",

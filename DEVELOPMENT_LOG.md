@@ -787,3 +787,27 @@
 
 ## FORGE 06 / quality gate initiated
 - Reviewed session snapshot, completed-set-only records, history selection and empty states. Clarified numeric input step and stale record selection. CI and physical browser/device acceptance pending; no merge before CI success.
+
+- FORGE PR #22 Foundation CI 51779669730 passed; merged 1913c379b74e46f75887cca312a045f055326ad6. Main 29/60. Browser/device acceptance pending.
+## KINETIC 01 / performance lab
+- Fitness PREMIUM, planned sample 30. Cyan lab identity, bilingual interactive front/rear muscle schematic, accessible group buttons and set/external load distribution using illustrative data. No dependencies. Next editable session dataset and derived metrics. Route/CI/browser pending.
+
+## KINETIC 02 / training data engine
+- Editable session dataset seeded with two illustrative sessions; add sessions and add/edit/remove grouped identical-set rows. Bounded numeric inputs, 30 sessions and 30 rows per session. Shared derived sets, reps and external load volume by primary group; zero-safe chart. Session-local, no dependencies. CI/browser pending. Next muscle balance.
+
+## KINETIC 03 / muscle balance
+- Added five-axis SVG radar derived from shared sessions, set/external-load shares, editable normalized relative target weights, selected-group percentage-point gap and empty/zero-target handling. Targets illustrative, not recommendations; no dependencies. CI/browser pending. Next progress analytics.
+
+## KINETIC 04 / progress analytics
+- Added group-filtered session trends for external load, sets and reps; 5/10/15-session windows, equal-length prior-window absolute comparison, selectable session detail and lightweight SVG. Missing group rows count as zero; windows use session order, not dates. No dependencies. CI/browser pending. Next dashboard.
+
+## KINETIC 05 / performance dashboard
+- Added live session/sets/reps/external-load KPIs, proportional group set-share strip and accessible legend, four-module navigation with mounted hidden panels preserving local filters and targets. Bilingual responsive CSS; no dependencies. CI/browser pending. Next showroom integration.
+
+## KINETIC 06 / showroom integration
+- Registered fitness PREMIUM KINETIC as sample 30 on branch, bilingual description, original cyan SVG, lazy DemoViewer route and matching micro controls. No dependencies. Main remains 29 until merge. CI/browser/device acceptance pending. Next quality gate.
+
+## KINETIC 07 / quality gate
+- Reviewed shared session calculations, zero-safe charts, module state preservation and lazy registration. Adjusted radar label viewport and front/rear selection consistency. CI and physical browser/device acceptance pending.
+
+- KINETIC CI 51782243458 failed 1/26 tests: missing showroom preview selector. Added dedicated cyan card CSS without weakening tests. Recheck CI before merge.
