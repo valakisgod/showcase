@@ -1,8 +1,9 @@
 import {useState,useRef} from 'react';
+import type {Dispatch,SetStateAction} from 'react';
 import type {TitanEntity} from './Titan';
-type Transfer={id:number;from:TitanEntity;to:TitanEntity;amount:number};
-export function TitanFlow({fa,entities,scope,onTransfer}:{fa:boolean;entities:TitanEntity[];scope:TitanEntity[];onTransfer:(from:string,to:string,amount:number)=>void}){
- const [from,F]=useState(''),[to,T]=useState(''),[amount,A]=useState(''),[history,H]=useState<Transfer[]>([]),[months,M]=useState(6);
+export type Transfer={id:number;from:TitanEntity;to:TitanEntity;amount:number};
+export function TitanFlow({fa,entities,scope,onTransfer,history,H}:{fa:boolean;entities:TitanEntity[];scope:TitanEntity[];onTransfer:(from:string,to:string,amount:number)=>void;history:Transfer[];H:Dispatch<SetStateAction<Transfer[]>>}){
+ const [from,F]=useState(''),[to,T]=useState(''),[amount,A]=useState(''),[months,M]=useState(6);
  const seq=useRef(0),source=entities.find(e=>e.id===from),dest=entities.find(e=>e.id===to),n=Math.round(Number(amount)*100)/100;
  const valid=!!source&&!!dest&&from!==to&&Number.isFinite(n)&&n>0&&n<=source.cash&&n<=source.assets&&dest.assets+n<=1e9&&history.length<100;
  const money=(v:number)=>new Intl.NumberFormat(fa?'fa-IR':'en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(v);
