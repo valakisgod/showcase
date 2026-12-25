@@ -1125,3 +1125,6 @@ Verified analytics mount in source. Lifted captured scenario state and sequence 
 
 ## ELITE REFORGE — APEX stage 1
 Owner approved black/gold/military green performance concept. Added selected-week planned-set instrument normalized to cycle maximum (not readiness), phase and week display, scoped visual identity, volume slider and navigation polish. Existing modules and data preserved. Next: execution comparison and load map; CI and visual acceptance pending.
+
+### APEX REFORGE stage 2
+Added cycle-wide paired planned/actual bars with sets/sessions toggle, active week highlight and explicit missing records. Added selectable session RPE map and duration × RPE detail; no injury/readiness inference. Existing load calculations preserved. CI and device visual review pending. Next: scenario laboratory.
