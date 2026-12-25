@@ -1060,3 +1060,8 @@
 - Created expansion/stratum from CORTEX merged main. Implemented bilingual executive dashboard, shared $200k budget cap, project progress and risk controls, live KPIs, illustrative period charts and bounded change report. Added scoped CSS and bilingual guide. Registry, lazy route, cover, identity, guide index and CI pending. No backend.
 
 - STRATUM integrated after VERTEX: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 45/60. CI and manual device testing pending.
+
+## MOMENTUM / PREMIUM
+- Created expansion/momentum from merged STRATUM main. Implemented bilingual rolling-date booking, independent specialist capacity, duration-aware overlap prevention, cancellation/reschedule, earliest-slot suggestion, manually reviewed waitlist and bounded history. Scoped CSS and bilingual guide added. No backend. Registry, lazy route, cover, identity, guide index and CI pending.
+
+- MOMENTUM integrated after CHRONOS: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 46/60. CI and manual device testing pending.
