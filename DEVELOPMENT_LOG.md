@@ -1377,3 +1377,6 @@ Added five node:test model cases for dependency/concurrency, approval and 80-com
 
 ### Stage 12 Catalog integration
 Registered OMNIPOTENT as assistant MASTERPIECE, bilingual ready entry, and connected lazy DemoViewer import with explicit FA/EN prop. Catalog now includes exhibit 060 on development branch. Cover reference, CI, browser review and final merge pending. No changes to TierSeal or approved exhibit appearance.
+
+### Stage 12 CI correction
+PR #61 initial verify: 68/70 tests passed, including all five Omnipotent model tests. Missing catalog and viewer CSS identity tokens caused two failures. Added matching accent tokens without changing exhibit layout or seal. Reverification pending.
