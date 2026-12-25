@@ -108,3 +108,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [AXIOM](axiom.md) — PREMIUM, guide draft 40; mission templates, task dependencies and activity history. No guide UI changes.
 
 - [IMPERIUM](imperium.md) — ELITE, guide draft 41; scenario comparison, resource allocation and illustrative forecasts. No guide UI changes.
+
+- [SYNCHRON](synchron.md) — ELITE, guide draft 42; multi-resource booking, priority waitlist and capacity orbit. No guide UI changes.

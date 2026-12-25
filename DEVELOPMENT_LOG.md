@@ -1101,3 +1101,6 @@ Implementation pending: shared lightweight SVG/CSS TierSeal component; compact s
 
 ## IMPERIUM / ELITE corporate
 Implemented local scenario cloning (max six), balanced resource allocation, strategy intensity, deterministic fictional revenue/risk, illustrative quarterly comparison, risk matrix and bounded history. Bilingual guide draft 41, original SVG cover, lazy route and corporate family registry integration. Candidate 50/60. CI and device validation pending; no dependencies or guide UI changes.
+
+## SYNCHRON / ELITE booking
+Implemented five-day local resource scheduling with three specialists, two rooms, shared equipment, duration-aware overlap checks, manual reschedule/delay, priority waitlist (20), reviewed-request removal on confirmation, capacity orbit and 30-event stream. Reduced-motion and offscreen pause, bilingual guide draft 42, original SVG cover, lazy route and booking family integration. Candidate 51/60. CI and device validation pending; no new dependencies. Delay handling is manual, not automatic propagation.

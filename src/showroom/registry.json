@@ -451,6 +451,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "synchron",
+    "category": "app",
+    "en": "Multi-resource scheduling and temporal intelligence",
+    "fa": "هماهنگی زمان و رزرو چندمنبعی",
+    "color": "#77d7ce",
+    "status": "ready",
+    "brand": "SYNCHRON",
+    "industry": "booking",
+    "tier": "ELITE"
+  },
+  {
     "id": "portfolio",
     "category": "web",
     "en": "Portfolio",
