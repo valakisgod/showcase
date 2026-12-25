@@ -1134,3 +1134,15 @@ Extended existing scenario simulator with four session-local captured configurat
 
 ### APEX REFORGE stage 4
 Polished compact navigation, typography and focus; guarded removed-week scenario A comparisons and stale session detail; updated bilingual guide. Existing modules stay mounted, retaining scenario settings across navigation. Ready for CI and visual acceptance; no new dependencies or personalized training recommendations.
+
+## SYNAPSE REFORGE stage 1 — NEXUS protocol
+Owner approved second animated topology concept. Added deep navy identity, hexagonal brand/core, grid and halo, counter-rotating orbits, schematic signal paths and selected center emphasis with existing live local utilization. Accessible native node buttons retained; offscreen and reduced-motion handling. No actual connectivity or patient data. Existing modules preserved. CI and visual acceptance pending; next resources and transfer preview.
+
+### SYNAPSE REFORGE stage 2
+Added resource-cell occupancy instrument and exact eight-slot status grid from existing model; free metric cyan tint. Referral review now computes source/destination before/after capacity using the existing validated pure transfer function, without mutating visits until confirmation. Existing same-specialty eligibility retained. CI and visual acceptance pending. Next: analytics pressure simulation and operations history.
+
+### SYNAPSE REFORGE stage 3
+Added bounded 0–60 hypothetical slot requests, equal or single-center distribution, scoped capacity fit/excess and before/after bars. No real forecasting, clinical prioritization or visit mutation. Added last 30 confirmed local transfer events, recorded only when validated transfer changes state. Existing ranking preserved. CI and visual acceptance pending; next final polish and bilingual guide.
+
+### SYNAPSE REFORGE stage 4
+Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
