@@ -1,5 +1,6 @@
 import {useState} from 'react';
 import './helix.css';
+import {HelixSchedule,type HelixVisit} from './HelixSchedule';
 const doctors=[
  {id:'morgan',en:'Dr. Morgan',fa:'دکتر مورگان',specialty:'Cardiology',specialtyFa:'قلب و عروق',initial:'M'},
  {id:'ellis',en:'Dr. Ellis',fa:'دکتر الیس',specialty:'Dermatology',specialtyFa:'پوست',initial:'E'},
@@ -8,6 +9,7 @@ const doctors=[
 export function Helix({fa}:{fa:boolean}){
  const [selected,setSelected]=useState('morgan');
  const [query,setQuery]=useState('');
+ const [visits,setVisits]=useState<HelixVisit[]>([]);
  const t=(en:string,per:string)=>fa?per:en;
  const doctor=doctors.find(d=>d.id===selected)!;
  const visible=doctors.filter(d=>[d.en,d.fa,d.specialty,d.specialtyFa].some(v=>v.toLowerCase().includes(query.trim().toLowerCase())));
@@ -19,6 +21,7 @@ export function Helix({fa}:{fa:boolean}){
  <div className="helix-doctors">{visible.map(d=><button type="button" key={d.id} aria-pressed={selected===d.id} onClick={()=>setSelected(d.id)}><span className="helix-avatar">{d.initial}</span><span><strong>{fa?d.fa:d.en}</strong><small>{fa?d.specialtyFa:d.specialty}</small></span><span aria-hidden="true">{selected===d.id?'✓':'○'}</span></button>)}</div>
  {!visible.length&&<p role="status">{t('No matching specialists.','متخصصی یافت نشد.')}</p>}
  <div className="helix-selection" aria-live="polite"><small>{t('Selected specialist','متخصص انتخاب‌شده')}</small><strong>{fa?doctor.fa:doctor.en}</strong><span>{fa?doctor.specialtyFa:doctor.specialty}</span></div>
+ <HelixSchedule key={selected} fa={fa} doctor={selected} doctorName={fa?doctor.fa:doctor.en} visits={visits} onBook={v=>setVisits(prev=>prev.some(x=>x.id===v.id)?prev:[...prev,v])}/>
  <footer>{t('Fictional demonstration • No medical advice or real booking','نمونه فرضی • بدون توصیه پزشکی یا رزرو واقعی')}</footer>
  </section>;
 }
