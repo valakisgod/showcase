@@ -3,3 +3,7 @@
 هدف: مدیریت چند کیف پول و جریان پول شخصی. بازه ۷، ۱۴ یا ۳۰ روز را انتخاب و با نوار لغزنده موجودی تاریخی را بررسی کنید. بخش‌های کیف پول، تراکنش، اهداف، پرداخت‌های دوره‌ای و تحلیل را به کار بگیرید. موجودی کل برابر مجموع موجودی اولیه و تراکنش‌هاست؛ انتقال داخلی در درآمد و هزینه دوره شمرده نمی‌شود. برخلاف LEDGER، چند کیف پول و اهداف و عملیات دوره‌ای دارد. داده فرضی و موقت است؛ هیچ اتصال بانکی یا پرداخت واقعی وجود ندارد.
 ## English
 Purpose: manage multiple wallets and personal cash flows. Choose a 7/14/30-day period and inspect historical balance with the slider. Explore wallets, transactions, goals, recurring entries and insights. Total balance sums opening balances and entries; internal transfers are excluded from period income and expenses. Unlike LEDGER, supports multiple wallets, goals and recurring operations. Synthetic session-local data; no bank connection or real payment.
+
+## جزئیات تکمیلی / Additional mechanics
+ثبت دوره‌ای دستی و نیازمند بررسی و تأیید است؛ سررسید بعدی از چرخه اصلی محاسبه می‌شود، نه تاریخ ثبت. پرداخت خودکار وجود ندارد.
+Recurring posting requires manual review and confirmation; next due date follows the original schedule, not posting date. No automatic payments.
