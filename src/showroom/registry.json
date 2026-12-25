@@ -396,6 +396,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "stratum",
+    "category": "web",
+    "en": "Executive workspace and strategic project management",
+    "fa": "فضای مدیریت سازمانی و پروژه‌های استراتژیک",
+    "color": "#d8bf90",
+    "status": "ready",
+    "brand": "STRATUM",
+    "industry": "corporate",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "booking",
     "category": "app",
     "en": "Booking",

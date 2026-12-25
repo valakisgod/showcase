@@ -96,3 +96,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [NEXUS STOCK](nexus-stock.md) — SIGNATURE, guide draft 34; simulated inventory and movements. No guide UI changes.
 
 - [CORTEX](cortex.md) — SIGNATURE, guide draft 35; local workflow templates and request history. No guide UI changes.
+
+- [STRATUM](stratum.md) — PREMIUM, guide draft 36; executive dashboard and shared budget controls. No guide UI changes.
