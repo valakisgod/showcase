@@ -784,3 +784,6 @@
 
 ## FORGE 05 / showroom integration
 - Registered FORGE as fitness SIGNATURE, sample 29 on branch; bilingual description, original copper SVG, matching card/control styles and lazy DemoViewer route. No new dependencies. Main remains 28 until merge. Next quality gate; CI and browser/device acceptance pending.
+
+## FORGE 06 / quality gate initiated
+- Reviewed session snapshot, completed-set-only records, history selection and empty states. Clarified numeric input step and stale record selection. CI and physical browser/device acceptance pending; no merge before CI success.
