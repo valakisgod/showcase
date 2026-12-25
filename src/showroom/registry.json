@@ -352,6 +352,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "asclepius",
+    "category": "dashboard",
+    "en": "Clinic operations and capacity analytics",
+    "fa": "مدیریت عملیات کلینیک و تحلیل ظرفیت",
+    "color": "#8ad9e3",
+    "status": "ready",
+    "brand": "ASCLEPIUS",
+    "industry": "clinic",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "corporate",
     "category": "web",
     "en": "Corporate",
