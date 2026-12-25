@@ -929,3 +929,5 @@
 - Quality gate pass 01: all 27 guide files retrieved and both Persian and English headings verified. OMNIS Data, Intelligence, Dimensions, Radar and Command source cross-check completed; added numeric bounds, cell totals and radar threshold details. Remaining module audits and CI pending; no merge or UI changes.
 
 - Quality gate pass 02: inspected ForgeRecords, KineticBalance, ApexLoad, OlympusRecovery, MintRecurring, CapitalForecast, FortuneRebalance and TitanCrisis; eight bilingual guides supplemented, including explicit budget-to-forecast copy and manual recurring posting. Other imported modules remain pending. No UI changes or merge.
+
+- Quality gate pass 03: inspected SaffronReservation, PalateReservation, VelvetConcierge, useAmbrosiaQuality, VerdantCards, HorizonMap, ObsidianTower and useAetherQuality. Eight guides supplemented; distinct AUTO quality behavior documented. Other imported modules and CI pending. No UI changes or merge.
