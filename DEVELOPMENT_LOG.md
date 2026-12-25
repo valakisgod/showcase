@@ -1200,3 +1200,6 @@ Added bilingual scoped command UI, five model-derived KPIs, six-sector SVG topol
 
 ## DOMINION / Stage 03 Capital Allocation
 Added source/destination and bounded transfer preview, paired allocation bars, coupled KPI before/after comparison, exposure warning and explicit confirmation. Shared command model updates only on confirm; 50 local events retained, eight displayed. Total capital conserved by existing pure transfer function. Responsive bilingual workspace, no dependencies. CI and browser acceptance pending.
+
+## DOMINION / Stage 04 Strategic War Room
+Added independent editable draft, copy-live action, four captured allocations, live/draft/capture comparison across five model metrics and six division allocations, load/remove and explicit reviewed adoption. Captures are session-local; adopting a strategy replaces shared allocation but does not create a single-transfer history event. No dependencies; CI and browser acceptance pending.
