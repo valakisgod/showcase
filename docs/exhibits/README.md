@@ -63,3 +63,5 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 | Foundation | [TEMPO](tempo.md), [ATLAS](atlas.md), [SENTIENT](sentient.md) | VITALIS, MONOLITH, AURA |
 
 - Final source verification 01: inspected ForgeHistory, ForgeTraining, KineticDashboard, KineticProgress, KineticData, ApexCommand, ApexScenario, ApexCalendar and ApexActual. Supplemented three bilingual guides. Direct module checks for FORGE, KINETIC and APEX complete; remaining families pending. PR #31 stays draft; no runtime changes.
+
+- Final source verification 02: reviewed visible source portions of OlympusCore, OlympusEvolution, OlympusMatrix, OlympusArchitect, OlympusNexus, MintInsights, MintGoals, MintTransactions and MintWallets. Added verified planning, snapshot, transfer, savings and reporting details to two guides. Output truncation prevents declaring exhaustive review; recheck Nexus, Insights and Transactions remaining portions. PR #31 remains draft; no runtime changes.
