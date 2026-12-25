@@ -9,7 +9,7 @@ const entries=Object.keys(manifest).filter(k=>manifest[k].isEntry);
 if(entries.length!==1)throw Error('Expected exactly one application entry');
 const initial=closure(entries[0]);const weight=a=>[...a].reduce((n,p)=>n+bytes(p),0);
 const checks=[['entry static dependency gzip',weight(initial),100*1024],['all JS/CSS gzip',sum(files),(100+registry.length*16+32)*1024],['largest JS/CSS chunk',Math.max(0,...files.map(f=>f.gzip)),100*1024]];
-const aliases={fashion:'Fashion',estate:'Axis',restaurant:'Ember',finance:'Ledger',fitness:'Pulse',analytics:'Nexora',clinic:'Vitalis',corporate:'Monolith',booking:'Tempo',portfolio:'Aura',inventory:'Atlas',assistant:'Sentient'};
+const aliases={fashion:'Fashion',estate:'Axis',restaurant:'Ember',finance:'Ledger',fitness:'Pulse',analytics:'Nexora',clinic:'Vitalis',corporate:'Monolith',booking:'Tempo',portfolio:'Aura',inventory:'Atlas','nexus-stock':'NexusStock',assistant:'Sentient'};
 for(const demo of registry){const name=aliases[demo.id]??demo.id[0].toUpperCase()+demo.id.slice(1);const key='src/demos/'+name+'.tsx';if(!manifest[key]?.isDynamicEntry)throw Error('Missing lazy demo: '+key);const assets=closure(key);if(initial.has(manifest[key].file))throw Error('Demo loaded at startup: '+key);checks.push(['demo '+demo.id+' incremental gzip',weight([...assets].filter(p=>!initial.has(p))),16*1024]);}
 for(const [key,m] of Object.entries(manifest)){if(m.isDynamicEntry&&!key.startsWith('src/demos/'))checks.push(['auxiliary '+key,weight([...closure(key)].filter(p=>!initial.has(p))),16*1024]);}
 console.table(files);console.table(checks.map(([metric,bytes,limit])=>({metric,bytes,limit,pass:bytes<=limit})));if(checks.some(([,n,l])=>n>l))process.exitCode=1;

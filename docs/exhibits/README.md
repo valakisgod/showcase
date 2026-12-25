@@ -92,3 +92,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [CHRONOS](chronos.md) — SIGNATURE, guide draft 32; simulated appointment selection and cancellation. No guide UI changes.
 
 - [ECHO](echo.md) — SIGNATURE, guide draft 33; independent designer portfolio. No guide UI changes.
+
+- [NEXUS STOCK](nexus-stock.md) — SIGNATURE, guide draft 34; simulated inventory and movements. No guide UI changes.
