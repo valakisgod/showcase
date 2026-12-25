@@ -1,10 +1,8 @@
-import {useState} from 'react';
 import type {Dispatch,SetStateAction} from 'react';
 import {assetClasses} from './FortuneAllocation';
 import type {Holding} from './FortuneVault';
 export const riskPresets=[{en:'Correction',fa:'اصلاح بازار',shocks:[-15,-5,3,-2,0, -8]},{en:'Recession',fa:'رکود اقتصادی',shocks:[-30,-20,8,-5,0,-15]},{en:'Severe stress',fa:'بحران شدید',shocks:[-50,-35,-10,-15,0,-30]}];
-export function FortuneRisk({fa,rows,shocks,S}:{fa:boolean;rows:Holding[];shocks:number[];S:Dispatch<SetStateAction<number[]>>}){
- const [saved,Save]=useState<{id:number;shocks:number[]}[]>([]),[seq,Q]=useState(1);
+export function FortuneRisk({fa,rows,shocks,S,saved,Save,seq,Q}:{fa:boolean;rows:Holding[];shocks:number[];S:Dispatch<SetStateAction<number[]>>;saved:{id:number;shocks:number[]}[];Save:Dispatch<SetStateAction<{id:number;shocks:number[]}[]>>;seq:number;Q:Dispatch<SetStateAction<number>>}){
  const preset=riskPresets.findIndex(p=>p.shocks.every((v,i)=>v===shocks[i]));
  const money=(n:number)=>new Intl.NumberFormat(fa?'fa-IR':'en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(n);
  const data=assetClasses.map((a,i)=>{const before=rows.filter(r=>r.kind===a.id).reduce((s,r)=>s+r.value,0);const after=before*(1+shocks[i]/100);return {...a,before,after,delta:after-before}});
