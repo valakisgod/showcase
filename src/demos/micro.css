@@ -67,3 +67,5 @@
 .demo-viewport[data-product=oracle]{--micro-accent:#e3c36c;--micro-radius:10px;--micro-focus:#f1ead8}
 
 .demo-viewport[data-product=omnis]{--micro-accent:#a9c8ff;--micro-radius:12px;--micro-focus:#d8e6ff}
+
+.demo-viewport[data-product=helix]{--micro-accent:#327e6b;--micro-radius:12px;--micro-focus:#327e6b}
