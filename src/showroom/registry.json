@@ -297,6 +297,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "prism",
+    "category": "dashboard",
+    "en": "Multidimensional analytics and metric associations",
+    "fa": "تحلیل چندبعدی داده و ارتباط شاخص‌ها",
+    "color": "#c4a4ff",
+    "status": "ready",
+    "brand": "PRISM",
+    "industry": "analytics",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "clinic",
     "category": "web",
     "en": "Clinic",
