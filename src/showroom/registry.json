@@ -374,6 +374,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "aescura",
+    "category": "dashboard",
+    "en": "Unified healthcare network simulation and command",
+    "fa": "شبیه‌سازی و فرماندهی یکپارچه شبکه درمانی",
+    "color": "#e4c990",
+    "status": "ready",
+    "brand": "AESCURA",
+    "industry": "clinic",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "corporate",
     "category": "web",
     "en": "Corporate",
