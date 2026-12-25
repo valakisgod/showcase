@@ -1063,3 +1063,5 @@
 
 ## MOMENTUM / PREMIUM
 - Created expansion/momentum from merged STRATUM main. Implemented bilingual rolling-date booking, independent specialist capacity, duration-aware overlap prevention, cancellation/reschedule, earliest-slot suggestion, manually reviewed waitlist and bounded history. Scoped CSS and bilingual guide added. No backend. Registry, lazy route, cover, identity, guide index and CI pending.
+
+- MOMENTUM integrated after CHRONOS: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 46/60. CI and manual device testing pending.
