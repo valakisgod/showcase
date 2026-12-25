@@ -53,3 +53,5 @@
 .demo-viewport[data-product=titan]{--micro-accent:#a5d5ff;--micro-radius:8px;--micro-focus:#e1edff}
 
 .demo-viewport[data-product=forge]{--micro-accent:#f5a46b;--micro-radius:8px;--micro-focus:#ffe0bd}
+
+.demo-viewport[data-product=kinetic]{--micro-accent:#65d8ed;--micro-radius:8px;--micro-focus:#d9f3fa}
