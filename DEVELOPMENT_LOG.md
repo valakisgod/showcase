@@ -1070,3 +1070,8 @@
 - Created expansion/muse from merged MOMENTUM main. Implemented three original SVG artworks, bilingual category filters, session-local favorites, bounded zoom and directional pan, immersive modal exhibition and artwork notes. Scoped CSS and bilingual guide added. Registry, lazy route, cover, identity, guide index and CI pending.
 
 - MUSE integrated after ECHO: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 47/60. CI and manual device testing pending.
+
+## DEPOT / PREMIUM
+- Created expansion/depot from merged MUSE main. Implemented three independent warehouses, three SKUs, live metrics, network visualization, bounded transfer/receipt/dispatch, search and filtered movement history. Scoped CSS and bilingual guide added. No backend. Registry, lazy route, cover, identity, guide index and CI pending.
+
+- DEPOT integrated after NEXUS STOCK: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 48/60. CI and manual device testing pending.
