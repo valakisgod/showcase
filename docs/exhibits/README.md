@@ -35,3 +35,5 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 - Restaurant initial review: five entry components inspected; SAFFRON, PALATE, VELVET and AMBROSIA bilingual drafts registered. EMBER currently needs no separate guide. Imported module cross-check pending, particularly SAFFRON selection justification and AMBROSIA quality behavior. Total initial review 20/36, drafts 16. Next estate. No UI changes.
 
 - Estate initial review: five entry components and VerdantCards, HorizonMap, HorizonInsights, ObsidianCollection, AetherPrivate, AetherSound inspected. Four bilingual drafts registered; AXIS currently needs no dedicated guide. Tower, viewing and quality submodule cross-check pending. Total initial review 25/36, drafts 20. Next fashion. No UI changes.
+
+- Fashion initial review: Fashion (ÉLAN), Maison, Atelier, Runway and Couture entry components inspected. Four bilingual drafts registered; ÉLAN currently needs no separate guide. Imported module cross-check pending. Total initial review 30/36, drafts 24. Next six untiered foundation exhibits. No UI changes.
