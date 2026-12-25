@@ -1033,3 +1033,6 @@
 
 ## AESCURA / Stage 02 Eclipse Command Center — part 1
 Owner approved second Eclipse preview. Added shared-model animated six-facility topology, network/pressure views, accessible sector controls, aggregate demand/capacity and zero-capacity handling, scoped navy/gold styling, reduced-motion/offscreen handling. Preserved original seed and bounded inputs. Scenario controls and inspector polish pending; CI and visual acceptance pending. No new dependencies.
+
+### AESCURA Stage 02 — part 2
+Added bounded current-state demand surge (+30% all facilities, cap 300) and selected facility capacity loss (40%), explicit review/confirm, cumulative scenario disclosure, selected-sector pressure bar, existing confirmed baseline reset retained. Shared model only; no clinical decisions. Stage 02 implementation complete; CI and visual acceptance pending. Next resource allocation.
