@@ -701,3 +701,6 @@
 
 ## FORTUNE 02 / asset vault
 - Shared session-local holdings with bilingual names, six asset classes, editable current value and cost, add/edit/cancel and explicit delete confirmation. Bounded nonnegative amounts, 50 holding cap, stable generated IDs, empty/zero portfolio guards, live dashboard totals and selection fallback. No persistence or live trading. Build/browser checks pending. Next allocation engine.
+
+## FORTUNE 03 / allocation engine
+- Live aggregation of holdings by six asset classes, largest allocation, HHI (0–10000 scale), effective class count (inverse HHI), editable concentration threshold and target weights with 100% validation, actual/target bars and percentage-point deviations. Empty portfolio guarded. Targets illustrative, session-local and independent of market risk; no recommendations. No dependencies. Build/browser tests pending. Next Risk Lab.
