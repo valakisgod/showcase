@@ -644,3 +644,6 @@
 
 ## COUTURE 09 / quality gate and merge
 - Foundation CI #298 (51683321658) completed successfully. PR #16 merged into main at 6e619a750a03728a344dff5a1dcd5ae2cacac494. 24/60 interactive demos, fashion 5/5, estate 5/5, restaurant 5/5. Deployment and physical device/audio checks remain unverified. Next finance collection.
+
+## MINT 01 / financial dashboard
+- Finance SIGNATURE direction: emerald identity, bilingual sample wallet balances and transaction-derived totals, 7/14/30-day balance trend with selectable day, period income/expenses and recent activity. Shared typed wallet/entry model for next stages. Fictional USD, no banking, persistence or financial advice. Not registered yet; build/device tests pending. Next wallet management and transfers.
