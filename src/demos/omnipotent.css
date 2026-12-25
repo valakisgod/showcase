@@ -24,3 +24,5 @@
 @media(prefers-reduced-motion:reduce){.omnipotent-governance button{transition:none}}
 
 .omni-cascade{display:block;width:100%;max-height:465px;background:radial-gradient(ellipse,#241a36,#101019);border:1px solid #443553;border-radius:10px}.omni-resilience article{margin-block:10px}.omni-resilience button{white-space:normal;overflow-wrap:anywhere}
+
+.omni-chronicle input[type=range]{accent-color:#b69be9;padding:0}.omni-chronicle-list{list-style:none;padding-inline-start:18px;border-inline-start:1px solid #69528f;max-height:420px;overflow:auto}.omni-chronicle-list li{position:relative;display:grid;gap:4px;padding:10px;margin-block:8px;background:#21182e;border:1px solid #443553;border-radius:6px}.omni-chronicle-list li:before{content:'';position:absolute;inset-inline-start:-24px;top:15px;width:9px;height:9px;border-radius:50%;background:#b69be9}.omni-chronicle-list li[data-action=fail]:before{background:#f08090}.omni-chronicle-list li[data-action=complete]:before{background:#71d8cc}.omni-chronicle-list li[data-action=suspend]:before{background:#e5b967}.omni-chronicle-list small{margin:0}
