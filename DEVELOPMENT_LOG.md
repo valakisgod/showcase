@@ -904,3 +904,6 @@
 
 ## OMNIS / Stage 07 CINEMATIC EXPERIENCE
 - Interactive orbital header, five module colors and active-state connectors, direct accessible module navigation and command return, layered radial lighting and scan texture, finite entrance animation, reduced-motion handling and pressed feedback. SVG/CSS only; no new dependencies or continuous animation. CI and browser acceptance pending. Next registry, cover and computational quality gate.
+
+## OMNIS / Stage 08 integration candidate
+- Registry exhibit 036, lazy route, original SVG cover, scoped showroom/micro styling, localized navigation and computational tests. Await Foundation CI before merge; physical/mobile acceptance pending. After merge audit all 36 exhibits for bilingual guides, without UI changes.
