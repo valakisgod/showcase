@@ -1272,3 +1272,6 @@ Added up to six independent session-only composition captures, monotonic IDs, se
 
 ## NOCTURNE / Stage 07 Cinematic Journey
 Added opt-in timed playback within chamber, 6/12/20/30-second dwell, pause/resume, per-art progress and route position, final-art stop, manual navigation pauses playback, hidden-document timer suspension and cleanup, keyed fade respecting reduced motion. Uses active curated or full route. No audio or OS fullscreen. Timer is approximate browser interval, not frame-accurate. Browser and CI pending.
+
+## NOCTURNE / Stage 08 Final Experience
+Unified gallery, studio, curator and editions into four responsive workspaces. Mounted hidden panels retain local selection; explicit hidden CSS pauses motion. Shared composition, route and capture counts; quick studio capture, restore-to-studio, same-work selection preserves edits, chamber opener focus restoration, native select/input arrow handling. Original vector brand mark. Other-work selection still resets composition unless captured. Browser and CI pending.
