@@ -1206,3 +1206,6 @@ Added independent editable draft, copy-live action, four captured allocations, l
 
 ## DOMINION / Stage 05 Cascade Crisis Lab
 Added fixed directed division dependencies, bounded initial stress, three deterministic propagation waves moderated by live resilience, and a final recovery mitigation step. Interactive origin/severity/recovery and wave selection, schematic topology and per-division stress bars. Read-only illustrative model, no live capital mutation or real forecast. CI/model tests and browser acceptance pending.
+
+## DOMINION / Stage 06 Parallel Futures
+Added read-only reference, selected and adverse hypothetical paths over 3/6/12/24 months. Adjustable monthly market/cost assumptions, live opportunity/resilience weighting, SVG comparison and month cursor, end-horizon values and reset. Reference is flat; adverse reduces market by five points and increases costs by five within bounds. Synthetic index only, not a financial forecast. No new dependencies; CI and visual tests pending.
