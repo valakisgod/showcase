@@ -26,3 +26,19 @@
 .omni-cascade{display:block;width:100%;max-height:465px;background:radial-gradient(ellipse,#241a36,#101019);border:1px solid #443553;border-radius:10px}.omni-resilience article{margin-block:10px}.omni-resilience button{white-space:normal;overflow-wrap:anywhere}
 
 .omni-chronicle input[type=range]{accent-color:#b69be9;padding:0}.omni-chronicle-list{list-style:none;padding-inline-start:18px;border-inline-start:1px solid #69528f;max-height:420px;overflow:auto}.omni-chronicle-list li{position:relative;display:grid;gap:4px;padding:10px;margin-block:8px;background:#21182e;border:1px solid #443553;border-radius:6px}.omni-chronicle-list li:before{content:'';position:absolute;inset-inline-start:-24px;top:15px;width:9px;height:9px;border-radius:50%;background:#b69be9}.omni-chronicle-list li[data-action=fail]:before{background:#f08090}.omni-chronicle-list li[data-action=complete]:before{background:#71d8cc}.omni-chronicle-list li[data-action=suspend]:before{background:#e5b967}.omni-chronicle-list small{margin:0}
+
+.omni-unified{--omni-signal:#b69be9;position:relative;isolation:isolate;color:#eee5ff;background:radial-gradient(ellipse at 50% 0,#302044,#100d19 65%);border:1px solid #69528f;border-radius:20px;padding:clamp(12px,3vw,28px);line-height:1.65;overflow-wrap:anywhere}
+.omni-unified[data-state=failed]{--omni-signal:#f08090}.omni-unified[data-state=complete]{--omni-signal:#71d8cc}
+.omni-command{position:relative;border-block-end:1px solid var(--omni-signal);padding-block:12px 20px}
+.omni-command h2{letter-spacing:.14em;color:#eee5ff;font-size:clamp(1.2rem,4vw,2.4rem)}
+.omni-command-nav{display:flex;flex-wrap:wrap;gap:8px;margin-block:16px}
+.omni-command-nav button{flex:1 1 100px;min-height:44px;padding:10px;border:1px solid #69528f;border-radius:9px;background:#21182e;color:#eee5ff;line-height:1.5}
+.omni-command-nav button[aria-pressed=true]{border-color:var(--omni-signal);box-shadow:inset 0 -2px var(--omni-signal)}
+.omni-unified button:focus-visible{outline:2px solid #eee5ff;outline-offset:3px}
+.omni-unified .omni-nexus{display:block;width:100%;max-height:520px;filter:drop-shadow(0 0 14px var(--omni-signal))}
+.omni-unified[data-state=running] .omni-command{animation:omni-signal-pulse 2.8s ease-in-out infinite}
+@keyframes omni-signal-pulse{50%{border-block-end-color:transparent}}
+.omni-chronicle-list li{height:auto;min-height:76px;grid-template-columns:minmax(0,1fr);align-content:start;line-height:1.65;gap:6px;overflow-wrap:anywhere}
+.omni-chronicle-list li strong,.omni-chronicle-list li span,.omni-chronicle-list li small{display:block;position:static;white-space:normal;line-height:1.65;min-width:0}
+.omni-unified[lang=fa]{font-family:inherit;line-height:1.8}
+@media(prefers-reduced-motion:reduce){.omni-unified[data-state=running] .omni-command{animation:none}}
