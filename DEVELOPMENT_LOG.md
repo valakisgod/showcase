@@ -727,3 +727,6 @@
 
 ## TITAN 01 / command center
 - Added bilingual responsive titanium dashboard with three fictional independent entities, consolidated/entity scope, net worth, assets, liabilities, cash included in assets, monthly net flow, debt ratio and net/cash comparison. Original SVG emblem, no dependencies. Assumes no inter-entity balances in seed; editing and transfers pending. Build/browser tests pending. Next entity matrix.
+
+## TITAN 02 / entity matrix
+- Shared editable entity state, bilingual names, assets/liabilities/cash/monthly income and expenses, add/edit/delete with confirmation, 20 entity cap, bounded nonnegative amounts rounded to cents, cash <= assets, negative net worth supported, consolidated fallback after deletion. Session-local, no dependencies. Build/browser tests pending. Next capital flow.
