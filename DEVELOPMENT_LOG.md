@@ -1347,3 +1347,6 @@ Added deterministic transitive dependency impact, failed-agent retry eligibility
 
 ### Stage 08 Failure Cascade
 Added responsive static SVG dependency graph, failed/affected/complete/other state colors, and estimated remaining compute after all eligible retry starts. No automatic retry or guaranteed successful recovery. Parent mounting and tests/CI pending. Final dedicated FA/EN guide and registry-driven MASTERPIECE seal remain required.
+
+## OMNIPOTENT / Stage 09 Chronicle
+Added bilingual read-only event timeline, agent filter, manual event cursor, previous/next and live-follow controls, and cumulative compute at cursor including cost preceding retained history. Timeline covers bounded 100-event window, not complete historical state reconstruction; no timestamps, automatic playback or persistence. Parent should key workspace by mission ID to isolate cursor state. CSS timeline with action markers. Tests, browser and CI pending; final guide and MASTERPIECE seal required.
