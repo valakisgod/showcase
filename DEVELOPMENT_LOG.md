@@ -1076,7 +1076,21 @@
 
 - DEPOT integrated after NEXUS STOCK: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 48/60. CI and manual device testing pending.
 
+## ASCENSION — Approved tier seals / مهرهای تأییدشده سطوح
+Owner approved the animated ASCENSION concept. Mandatory for every existing and future exhibit, automatically mapped from its registry tier, across all 60 planned exhibits. Preserve the approved distinct silhouettes, metallic gradients, dimensional facets, rings and restrained motion.
+- ESSENTIAL / I — THE FOUNDATION: matte silver shield / سپر نقره‌ای.
+- SIGNATURE / II — THE IDENTITY: emerald compass / قطب‌نمای زمردی.
+- PREMIUM / III — THE CRYSTAL: layered rotating amethyst crystal / کریستال آمیتیست چندلایه.
+- ELITE / IV — THE SOVEREIGN: golden crown and royal leaves / تاج طلایی و برگ‌های سلطنتی.
+- MASTERPIECE / V — THE ASCENDANT: luminous prismatic gemstone with counter-rotating layers / گوهر منشوری نورانی با لایه‌های چرخان.
+Implementation pending: shared lightweight SVG/CSS TierSeal component; compact stamped seal on each exhibit card and larger seal in exhibit details, placement to be verified without obscuring existing UI. Bilingual accessible labels, RTL/LTR, light/dark contrast, reduced-motion fallback, pause offscreen motion, no new heavy dependencies. Test all registry tier mappings and bundle budget. Do not redesign approved exhibits or replace tier identities without owner approval. No implementation or CI validation of seals yet.
+فارسی: مهر ASCENSION متناسب با سطح واقعی روی تمام نمونه‌های فعلی و آینده حک شود؛ نگاشت خودکار از رجیستری، نسخه کوچک کارت و نسخه بزرگ جزئیات، حفظ طرح متحرک تأییدشده و عملکرد سبک الزامی است. اجرای رابط هنوز انجام نشده است.
+
+- ASCENSION implementation branch feature/ascension-seals: shared five-tier SVG engine, unique gradient IDs, visibility and reduced-motion controls, registry-driven card and preview seals. Chosen sizes 76/128px; placement inline with tier label and centered above preview. CI, visual verification and merge pending.
+
 ## AXIOM / PREMIUM
 - Created expansion/axiom from merged DEPOT main. Implemented three mission templates, up to 20 independent missions, five-task dependency graph and prerequisite enforcement, manual completion, activity history and bilingual guide. Session-local simulation only. Registry, lazy route, cover, identity, guide index and CI pending.
 
 - AXIOM integrated after CORTEX: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 49/60; all 12 PREMIUM entries after merge. CI and manual device testing pending.
+
+- Reconciled ASCENSION changes from main; rerun CI before merge.
