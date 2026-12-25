@@ -958,3 +958,6 @@
 
 ## HELIX / Stage 01 Patient Experience
 - Added standalone Helix.tsx and scoped helix.css: original SVG hero, fictional three-specialist directory, bilingual name/specialty search, selection and empty state, responsive layout and keyboard focus. No dependencies. Scheduling, appointment management, guide, lazy registry integration and CI pending. Not yet accessible from showroom.
+
+## HELIX / Stage 02 Appointment Studio
+- Added localized seven-day calendar starting tomorrow, six fixed sample slots per specialist/day, onsite or remote visit selection, explicit review and confirmation, duplicate slot prevention, shared session-local appointment records. Specialist changes reset draft selection, not confirmed visits. Responsive controls; no real bookings or telemedicine. My Visits, guide, integration and CI pending.
