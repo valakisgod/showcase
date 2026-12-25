@@ -1000,3 +1000,6 @@
 - Registered exhibit 038, lazy route, scoped styles, original SVG cover and four model tests for capacity, transitions, booking and analytics. No new dependencies. Foundation CI and device acceptance pending. Next SYNAPSE Elite after merge.
 
 - CI #855: 37/38 tests passed; analytics strict floating-point equality differed by ~4e-15. Replaced two fractional percentage assertions with 1e-10 tolerance; production formula unchanged. Await fresh CI before merge.
+
+## SYNAPSE / ELITE / Exhibit 039 / Stage 01 Network Core
+- ASCLEPIUS PR #33 merged after Foundation CI #858 success. SYNAPSE branch created from merge. Three fictional centers, four departments per center, 12 specialists, eight slots each, 42 deterministic visits and scoped network metrics. Bilingual overview, center selection and violet responsive styles. No dependencies; not registered yet; CI/device acceptance pending. Next Command Map, Resource Matrix, Referral Engine, Network Intelligence, Experience Polish, Bilingual Guide, Integration & CI.
