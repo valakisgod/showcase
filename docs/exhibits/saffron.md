@@ -7,3 +7,7 @@ Purpose: demonstrate a restaurant experience with dedicated menu and reservation
 ## جزئیات تکمیلی / Additional mechanics
 رزرو سه مرحله دارد: زمان، مهمان‌ها (۱ تا ۸ نفر) و مرور؛ هفت روز شامل امروز و شش ساعت ثابت نمونه.
 Three reservation steps: time, guests (1–8), review; seven days including today and six fixed sample times.
+
+## رفتار تکمیلی / Further verified behavior
+منو پنج غذای نمونه در چهار دسته دارد؛ تصاویر SVG مفهومی هستند.
+The menu contains five sample dishes in four categories; SVG illustrations are conceptual.
