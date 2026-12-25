@@ -733,3 +733,6 @@
 
 ## TITAN 03 / capital flow
 - Added explicit simulated non-repayable internal transfers, source cash and destination bounds, cent-rounded asset/cash changes, unchanged consolidated totals, session-local history (100 cap), selected-scope linear 3/6/12 month cash projection and shortfall indication. No future transfer forecasting, fees or intercompany loan accounting. Build/browser tests pending. Next crisis engine.
+
+## TITAN 04 / crisis engine
+- Added pure multi-period crisis simulation, three illustrative presets, editable income reduction, expense increase and one-time noncash asset shock, 3/6/12/24 month horizon, selected-scope aggregate trajectory, net worth and entity-level first shortfall. No mutation; fixed debt and monthly flow, negative cash represents funding gap, no automatic transfers/interest/taxes. Build/browser tests pending. Next strategy core.
