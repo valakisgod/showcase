@@ -448,7 +448,18 @@
     "status": "ready",
     "brand": "ATLAS",
     "industry": "inventory",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "nexus-stock",
+    "category": "dashboard",
+    "en": "Industrial inventory and stock movements",
+    "fa": "مدیریت موجودی صنعتی و ورود و خروج",
+    "color": "#9bd1ae",
+    "status": "ready",
+    "brand": "NEXUS STOCK",
+    "industry": "inventory",
+    "tier": "SIGNATURE"
   },
   {
     "id": "assistant",
