@@ -3,3 +3,5 @@
 .titan-editor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.titan-editor label{display:grid;gap:6px;color:#a7b9d1}.titan-editor input{min-width:0;width:100%;box-sizing:border-box;min-height:44px;background:#090d15;color:#e1edff;border:1px solid #40536d;border-radius:8px;padding:8px}.titan-editor input:focus-visible{outline:2px solid #a5d5ff}.titan button:disabled{opacity:.45;cursor:not-allowed}@container(max-width:420px){.titan-editor{grid-template-columns:1fr}}
 
 .titan-editor select{min-width:0;width:100%;min-height:44px;background:#090d15;color:#e1edff;border:1px solid #40536d;border-radius:8px;padding:8px}.titan-editor select:focus-visible{outline:2px solid #a5d5ff}
+
+.titan-editor input[type=range]{accent-color:#a5d5ff;padding:0;border:0;background:transparent}
