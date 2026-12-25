@@ -1269,3 +1269,6 @@ Added bilingual custom route editor with add/remove, bounded reorder, restore de
 
 ## NOCTURNE / Stage 06 Personal Editions
 Added up to six independent session-only composition captures, monotonic IDs, selection, side-by-side static artwork and parameter comparison, restore through validated deep-copy composition update, and explicit removal confirmation. Captures survive chamber navigation via parent state. No persistent storage or image export. Browser and CI pending.
+
+## NOCTURNE / Stage 07 Cinematic Journey
+Added opt-in timed playback within chamber, 6/12/20/30-second dwell, pause/resume, per-art progress and route position, final-art stop, manual navigation pauses playback, hidden-document timer suspension and cleanup, keyed fade respecting reduced motion. Uses active curated or full route. No audio or OS fullscreen. Timer is approximate browser interval, not frame-accurate. Browser and CI pending.
