@@ -1,4 +1,4 @@
-# SHOWCASE — Development Log
+# SHOWCASE â€” Development Log
 
 ## Development protocol
 - Read this log before starting each development session.
@@ -7,7 +7,7 @@
 - Never report unverified tests or deployments as successful.
 - Do not commit credentials or private information.
 
-## 2026-12-24 — Project initialization
+## 2026-12-24 â€” Project initialization
 - Repository: valakisgod/showcase; default branch: main.
 - Repository read/write permissions verified.
 - Established this development log at the owner's request.
@@ -15,25 +15,25 @@
 - Proposed stack: React, TypeScript, Vite, Motion, selective Three.js, local demo data, GitHub Pages.
 - Visual direction: obsidian and violet, cinematic entrance, floating elements, responsive layout.
 - LIVING ENGINE: adaptive visual effects with Ultra, Balanced and Lite modes; progressive loading, reduced-motion support and mobile performance testing. 60 FPS is a target, not a verified result.
-- Roadmap: Foundation → Living Engine → Cinematic Entrance → Showroom → Demo Factory → Performance Lab → Production.
+- Roadmap: Foundation â†’ Living Engine â†’ Cinematic Entrance â†’ Showroom â†’ Demo Factory â†’ Performance Lab â†’ Production.
 - Tests: none run; documentation only.
 - Next: scaffold Foundation, add build/test CI, and verify initial build before proceeding.
 
-## 2026-12-24 — Foundation scaffold
+## 2026-12-24 â€” Foundation scaffold
 - Added React/TypeScript/Vite scaffold, responsive bilingual placeholder, basic accessibility, relative Pages asset base and CI.
 - Files: package.json, index.html, tsconfig.json, vite.config.ts, src/main.tsx, src/App.tsx, src/styles.css, tests/foundation.test.mjs, .github/workflows/ci.yml.
 - Tests: two static smoke tests authored; CI execution pending. No runtime or mobile performance verification yet.
 - Dependencies pinned directly; lockfile still needed. Motion/Three.js intentionally deferred until visual engine work.
 - Next: verify CI, add lockfile, then implement LIVING ENGINE.
 
-## 2026-12-24 — Living Engine prototype
+## 2026-12-24 â€” Living Engine prototype
 - Foundation CI run 51599240914 completed successfully (tests and build workflow).
 - Added src/living/quality.ts, LivingScene.tsx and living.css; integrated scene into App.tsx.
 - CSS-only procedural scene, three quality tiers, reduced-motion/save-data hints, background-tab pause, and sustained low-frame-rate downgrade.
 - No external media or WebGL dependencies. Hardware concurrency is only a heuristic; actual device performance is unverified.
 - New CI pending; lockfile and device profiling remain outstanding. Next: verify CI and refine cinematic entrance.
 
-## 2026-12-24 — Cinematic Entrance prototype
+## 2026-12-24 â€” Cinematic Entrance prototype
 - Living Engine CI run 51599854288 completed successfully.
 - Added src/entrance/CinematicEntrance.tsx and entrance.css; updated App.tsx and added tests/entrance.test.mjs.
 - Responsive cinematic hero with bilingual copy, layered scene, subtle reveal, accessible gallery link and reduced-motion support.
@@ -41,170 +41,170 @@
 - Two additional static smoke tests authored; new CI and visual/device verification pending. Lockfile still outstanding.
 - Next: verify CI, implement showroom gallery and demo registry.
 
-## 2026-12-24 — Showroom registry and gallery
+## 2026-12-24 â€” Showroom registry and gallery
 - Cinematic Entrance CI run 51601498807 completed successfully.
 - Added src/showroom/registry.json, Showroom.tsx, showroom.css and tests/showroom.test.mjs; integrated gallery in App.tsx.
 - Twelve bilingual planned demo entries, category filters, responsive cards and lightweight CSS placeholders. No fake live demo links; all entries explicitly planned.
 - New CI pending; no browser/device verification yet. Lockfile outstanding.
 - Next: verify CI, implement Demo Factory and first working demo.
 
-## 2026-12-24 — Demo Factory / ÉLAN prototype
+## 2026-12-24 â€” Demo Factory / أ‰LAN prototype
 - Showroom CI run 51601861326 succeeded.
 - Owner requirement: ALL demos and shared UI must support Persian (FA) and English (EN), including RTL/LTR; treat this as mandatory for future changes.
 - Added DemoViewer, Fashion and fashion.css; registry marks fashion ready, showroom opens demo with desktop/mobile width toggle and accessible dialog.
-- ÉLAN prototype has bilingual products, simulated cart add/remove/clear and totals. Abstract CSS product placeholders, USD demo prices, no real payments or backend.
+- أ‰LAN prototype has bilingual products, simulated cart add/remove/clear and totals. Abstract CSS product placeholders, USD demo prices, no real payments or backend.
 - Updated registry smoke test; new CI pending. Browser/device testing, product imagery, lockfile and deployment remain outstanding.
 
-## 2026-12-24 — ÉLAN refinement
+## 2026-12-24 â€” أ‰LAN refinement
 - Previous Demo Factory CI run 51602435431 completed successfully.
 - Mandatory bilingual FA/EN and RTL/LTR support for every SHOWCASE demo; independent visual identity per demo.
 - Updated Fashion.tsx and fashion.css: category filters, product detail panel, color/size selection, variant-aware cart, localized labels and CSS garment silhouettes.
 - Product art remains illustrative CSS, not photography; cart is an inline panel, not a floating modal. No real checkout. New CI and visual/interaction verification pending.
 - Next: verify CI, improve product imagery and build next demo.
 
-## 2026-12-24 — AXIS prototype
-- ÉLAN refinement CI run 51603055494 succeeded.
+## 2026-12-24 â€” AXIS prototype
+- أ‰LAN refinement CI run 51603055494 succeeded.
 - Added Axis.tsx and axis.css, wired DemoViewer and marked estate ready in registry.
 - Bilingual fictional property search, transaction/area/room/price filters, saved items, detail panel and simulated viewing request. Price filter scoped to transaction type to avoid mixing rent and sale prices.
 - CSS architectural illustrations only; no photo gallery, backend or actual booking. State is session-local. New CI and browser testing pending.
 - Next: verify CI, improve visual assets, continue restaurant demo.
 
-## 2026-12-24 — EMBER prototype
+## 2026-12-24 â€” EMBER prototype
 - AXIS CI run 51612627817 succeeded.
 - Added Ember.tsx and ember.css; wired DemoViewer and restaurant registry entry.
 - Bilingual fictional menu, category filters, simulated order quantities/totals and date/time/guest reservation simulation. No actual availability or booking, no payment or backend. CSS plate illustrations, Gregorian date input and local session state.
 - New CI and visual/device testing pending. Next: verify CI and build personal finance demo.
 
-## 2026-12-24 — LEDGER prototype
+## 2026-12-24 â€” LEDGER prototype
 - Previous EMBER CI completed successfully (run 51613165502).
 - Added Ledger.tsx and ledger.css; wired DemoViewer and finance registry entry.
 - Bilingual simulated income/expense ledger, editable budget, category progress charts, transaction creation/removal/filtering, USD demo amounts. No banking integration, persistence or real financial data.
 - New CI and visual/device tests pending. Next: verify CI and build fitness demo.
 
-## 2026-12-24 — PULSE prototype
+## 2026-12-24 â€” PULSE prototype
 - LEDGER CI succeeded (run 51614321051).
 - Added Pulse.tsx and pulse.css, wired fitness registry and viewer. Bilingual sample workout, set tracking, deadline-based rest timer, completed session log and progress indicators.
 - Session-local state; no wearable integration, personalized coaching or persistent history. New CI and device tests pending.
 - Next: verify CI and build analytics dashboard.
 
-## 2026-12-24 — NEXORA prototype
+## 2026-12-24 â€” NEXORA prototype
 - PULSE CI succeeded (run 51614766259).
 - Added Nexora.tsx and nexora.css, wired analytics registry and viewer. Bilingual synthetic monthly dataset, period and metric filters, calculated KPI cards, CSS bar chart and monthly table.
 - No backend, live data or export. New CI and visual/device verification pending.
 - Next: verify CI and build clinic demo.
 
-## 2026-12-24 — VITALIS prototype
+## 2026-12-24 â€” VITALIS prototype
 - NEXORA CI succeeded (run 51615326499).
 - Added Vitalis.tsx and vitalis.css, wired clinic registry and viewer. Bilingual fictional clinician directory, specialty filter, simulated date/time booking, local duplicate-slot prevention and cancellation.
 - No real medical services, patient data, backend or persistent bookings. Gregorian date input and symbolic avatars. New CI and visual/device verification pending.
 - Next: verify CI and build corporate website.
 
-## 2026-12-24 — MONOLITH prototype
+## 2026-12-24 â€” MONOLITH prototype
 - VITALIS CI succeeded (run 51615910218).
 - Added Monolith.tsx and monolith.css, wired corporate registry and viewer. Bilingual corporate landing, interactive service tabs, concept projects and simulated inquiry form.
 - Fictional company and projects, CSS architectural art, no real inquiry transmission or backend. New CI and visual/device verification pending.
 - Next: verify CI and build booking demo.
 
-## 2026-12-24 — TEMPO prototype
+## 2026-12-24 â€” TEMPO prototype
 - MONOLITH CI succeeded (run 51616245538).
 - Added Tempo.tsx and tempo.css, wired booking registry and viewer. Bilingual service durations, next-seven-day selector, half-hour slots, overlapping appointment prevention and cancellation.
 - Session-local demo only, no backend or actual reservations. New CI and visual/device verification pending.
 - Next: verify CI and build personal portfolio.
 
-## 2026-12-24 — AURA prototype
+## 2026-12-24 â€” AURA prototype
 - TEMPO CI succeeded (run 51617093652).
 - Added Aura.tsx and aura.css, wired portfolio registry and viewer. Bilingual creative portfolio, category filters, project detail panel, CSS abstract art and reduced-motion-aware hero, simulated collaboration inquiry.
 - Fictional creator and projects; no actual inquiry transmission. New CI and visual/device verification pending.
 - Next: verify CI and build inventory demo.
 
-## 2026-12-24 — ATLAS prototype
+## 2026-12-24 â€” ATLAS prototype
 - AURA CI succeeded (run 51617329946).
 - Added Atlas.tsx and atlas.css, wired inventory registry and viewer. Bilingual inventory KPIs, SKU/name search, low-stock filter, item creation, unit adjustments, recent movements and calculated stock value.
 - Fictional session-local data, low-stock threshold below 10, USD valuation; no backend, barcode integration or persistent audit trail. New CI and visual/device verification pending.
 - Next: verify CI and build AI assistant demo.
 
-## 2026-12-24 — SENTIENT prototype
+## 2026-12-24 â€” SENTIENT prototype
 - ATLAS CI succeeded (run 51617874033).
 - Added bilingual Sentient.tsx and sentient.css, wired assistant registry and viewer. Three scripted modes, chat history and clearing, task creation/completion/removal, CSS animated core with reduced motion.
 - No real AI, API, backend or persistence. All 12 initial demos implemented; SENTIENT CI and visual/device verification pending.
 - Next: verify CI, integration and performance audit, then visual polish and deployment.
 
-## 2026-12-24 — Performance Lab / phase 1
+## 2026-12-24 â€” Performance Lab / phase 1
 - SENTIENT CI succeeded (run 51618593292).
 - Converted all twelve demo imports to React.lazy dynamic imports with bilingual Suspense fallback; added static integration test for registry, routes and lazy loading.
 - Intended to defer demo code and styles until selected; actual bundle sizes, network waterfall and device FPS not measured yet. New CI pending.
 - Next: inspect production bundle sizes and add measurable budgets; browser/device testing.
 
-## 2026-12-24 — Performance Lab / phase 2
+## 2026-12-24 â€” Performance Lab / phase 2
 - Lazy-loading CI succeeded (run 51619033955).
 - Added gzip bundle measurement and CI budget gate: index JS/CSS 100 KiB, total JS/CSS 200 KiB, largest individual JS/CSS 100 KiB; requires entry JS and at least 13 assets. Initial provisional budgets, not measured device speed. Entry metric excludes any separately emitted shared dependencies and is not a full network waterfall.
 - CI will print per-file raw/gzip sizes and fail on exceeded budgets. First measurements pending.
 - Next: inspect CI results and audit animation lifecycle and actual device performance.
 
-## 2026-12-24 — Performance Lab / Resource Guardian
+## 2026-12-24 â€” Performance Lab / Resource Guardian
 - Bundle budget CI passed (run 51619190302); exact sizes not retrieved.
 - Living scene now gates RAF sampling and CSS animation on intersection, document visibility and demo modal state; observers and modal flags cleaned on unmount. Global CSS pauses animations in hidden tabs. Added static lifecycle wiring test.
 - Does not measure heap or battery, nor pause all demo timers; browser/device verification and new CI pending.
 - Next: audit demo timers and motion lifecycle, then measure runtime performance.
 
-## 2026-12-24 — Performance Lab / Motion Optimizer
+## 2026-12-24 â€” Performance Lab / Motion Optimizer
 - Resource Guardian CI passed (51619685360).
 - PULSE timer now schedules second-boundary updates against absolute deadline, suspends updates in hidden tabs and resyncs on visibility; completed countdown stays at zero. Added scoped observer for EMBER, AURA and SENTIENT decorative motion in dialog, with cleanup and lazy-mount handling. Static regression checks added.
 - Actual timer behavior, frame rates and battery savings need browser/device verification. New CI pending.
 - Next: runtime measurement and browser/device verification.
 
-## 2026-12-24 — Performance Lab / Runtime Profiler
+## 2026-12-24 â€” Performance Lab / Runtime Profiler
 - Motion Optimizer CI passed (run 51620609761).
 - Added opt-in lazy-loaded diagnostics via ?debug=1: approximate RAF FPS, scene quality/pause state, navigation load time, recorded resource count/transfer, pause/resume and hidden-tab cleanup. No telemetry transmission. Static wiring tests added.
 - Debug flag is not authentication; panel is absent by default, not private. RAF sampling has overhead and transfer metrics can undercount cached/restricted resources. No actual device measurements yet; new CI pending.
 - Next: verify CI, prepare device/browser test and deployment preview.
 
-## 2026-12-24 — Performance Lab / Device Compatibility preparation
+## 2026-12-24 â€” Performance Lab / Device Compatibility preparation
 - Runtime Profiler CI passed (run 51620882474).
 - CI now packages verified production dist as showcase-preview artifact (7-day retention); added device test matrix and trusted LAN preview instructions in docs/DEVICE_TEST.md.
 - No public deployment, browser automation or physical device verification performed in this step. Artifact availability depends on new CI success.
 - Next: verify artifact CI, execute device checks, then Visual Evolution.
 
-## 2026-12-24 — Visual Evolution / Cinematic Depth
+## 2026-12-24 â€” Visual Evolution / Cinematic Depth
 - Preview packaging CI passed (51621115358); physical device tests remain pending.
 - Added CSS-only depth grid, ambient layer, refined orb, orbital rings, frame corners and bilingual signature. RTL mirrors principal composition; balanced/lite suppress selected decorative layers. Existing motion suspension preserved. No new dependencies or media.
 - New CI and visual/device verification pending; no claim of measured visual quality or FPS.
 - Next: reactive lighting with resource gating and reduced-motion support.
 
-## 2026-12-24 — Visual Evolution / Reactive Lighting
+## 2026-12-24 â€” Visual Evolution / Reactive Lighting
 - Cinematic Depth CI passed (run 51621335931).
 - Added pointer-reactive ambient light for active Ultra scene on fine mouse pointers only; coalesces updates to one RAF, no React state updates per move. Cleans listeners and pending frames on disable/unmount; reduced motion, coarse pointers, hidden tabs and lower quality retain static lighting. No new dependencies.
 - Static wiring test added. Gradient updates may incur paint cost; actual FPS and visual/device checks pending, new CI pending.
 - Next: lightweight transitions and showroom polish.
 
-## 2026-12-24 — Visual Evolution / Liquid Transitions
+## 2026-12-24 â€” Visual Evolution / Liquid Transitions
 - Reactive Lighting CI passed (run 51621696764).
 - Added short CSS dialog/backdrop entrance, newly mounted showroom card entrance, fine-pointer hover motion and button color transitions. Reduced-motion overrides, no delayed interaction, no new dependencies. Closing remains immediate; no animated exit or layout morph. Existing cards retained by React keys do not replay entrance on filter change.
 - Static wiring test added. New CI and actual visual/device checks pending.
 - Next: Premium Showroom.
 
-## 2026-12-24 — Visual Evolution / Premium Showroom
+## 2026-12-24 â€” Visual Evolution / Premium Showroom
 - Liquid Transitions CI passed (51622051268).
 - Added distinct brand names and CSS miniature artwork for all 12 demos, bilingual category descriptions, improved card hierarchy and full-width demo CTA. Art is schematic, not screenshots; no image assets or new dependencies. Existing filters and demo routing retained.
 - Static brand/selector coverage test added; CI and visual/device checks pending.
 - Next: Visual Identity consistency and final review.
 
-## 2026-12-24 — Visual Evolution / Visual Identity
+## 2026-12-24 â€” Visual Evolution / Visual Identity
 - Premium Showroom CI passed (run 51623282198).
 - Added CSS studio mark, scoped shell header and bilingual signature footer with concept-demo disclosure; aligned showroom controls and RTL text spacing. Existing individual demo palettes preserved. No new dependencies or media.
 - Static identity test added. New CI, actual visual/device testing and production deployment pending. Next: production readiness review and preview testing.
 
-## 2026-12-24 — Production / Release candidate preparation
+## 2026-12-24 â€” Production / Release candidate preparation
 - Visual Identity CI passed (run 51623755378).
 - Added site metadata, local SVG favicon, main-only GitHub Pages publishing workflow with test/build/budget gates, and release checklist.
 - GitHub Pages chosen as proposed static hosting; not enabled or deployed by this change. PR remains unmerged; new CI, device testing, dependency lockfile and deployment verification pending.
 
-## 2026-12-24 — RC-01 public preview / user acceptance
+## 2026-12-24 â€” RC-01 public preview / user acceptance
 - PR #1 merged at 67d791b; user enabled Pages via GitHub Actions and reported successful publish workflow.
 - User reports all requested smoke checks working without problems: loading, animation, language switching, demo opening and mobile display mode. This is user-reported acceptance, not independent browser verification or physical-device benchmarking.
 - Remaining: measured device performance, dependency lockfile, and commercial contact/order features.
 
-## Visual Overhaul 2.0 — VOID Experience / phase 1
+## Visual Overhaul 2.0 â€” VOID Experience / phase 1
 - Approved C-led design with cinematic lighting and premium typography. Added CSS-only featured product stage, focus/hover accent and links to gallery cards. No new dependencies or image assets. Physical/visual tests pending; production remains unchanged.
 
 ## VOID Motion / phase 2
@@ -222,11 +222,11 @@
 ## Visual asset build repair
 - CI #70: all 17 tests passed, TypeScript build failed TS2339 because ImportMeta.env lacked Vite declarations. Added src/vite-env.d.ts referencing vite/client. No test or budget thresholds relaxed. Build and budget awaiting rerun.
 
-## ÉLAN editorial redesign / phase 1
+## أ‰LAN editorial redesign / phase 1
 - CI #72 passed 17 tests, build and bundle guard (entry gzip 70,171 bytes; total JS/CSS gzip 98,662 bytes). Added editorial hero, responsive premium product cards and selected-tone visual preview while preserving cart/filter/size flows. CSS silhouettes remain, no photography. New build and visual/device checks pending.
 
 ## AXIS 2.0 / architectural editorial
-- ÉLAN CI #74 passed. Added split architectural hero, layered CSS building artwork, transaction labels, live result count and responsive filter surface. Existing search, filters, saved items and simulated viewing request preserved. Fictional property illustrations, not photographs; new CI and visual tests pending.
+- أ‰LAN CI #74 passed. Added split architectural hero, layered CSS building artwork, transaction labels, live result count and responsive filter surface. Existing search, filters, saved items and simulated viewing request preserved. Fictional property illustrations, not photographs; new CI and visual tests pending.
 
 ## EMBER 2.0 / warm dining editorial
 - AXIS CI #76 passed. Added responsive editorial dining hero, CSS table scene with candle and cutlery, distinct plate illustrations, refined menu and reservation surfaces. Existing order and simulated booking preserved. No new dependencies, photographs or real reservations. New CI and visual/device checks pending.
@@ -264,7 +264,7 @@
 ## Final Polish 02 / experience audit
 - Final Polish 01 CI #98 passed. Scoped global section/article layout to direct main children to avoid imposing shell height and flex layout on demo sections. Added sticky modal controls, selected viewport state styling, body scroll lock with restoration, opener focus restoration, input/select focus outlines and mobile viewport height. Extended offscreen animation selector to fashion hero art (verify actual selector in follow-up). No dependencies. New CI pending; browser keyboard, RTL and device checks still required.
 
-- Follow-up: verified actual ÉLAN animation selector in fashion.css and corrected offscreen observer to target `.fashion-editorial-art .fashion-silhouette`. CI pending.
+- Follow-up: verified actual أ‰LAN animation selector in fashion.css and corrected offscreen observer to target `.fashion-editorial-art .fashion-silhouette`. CI pending.
 
 ## Final Polish 03 / responsive and language audit
 - Experience Audit CI #102 passed. Added guarded local language preference, language switch metadata, scoped form sizing and text wrapping, RTL heading spacing, narrow viewport modal padding and VOID core sizing. Added static regression checks and expanded device test matrix. These are source-level safeguards, not measured browser compatibility. New CI pending; lockfile and physical tests outstanding. Main unchanged.
@@ -297,7 +297,7 @@
 - Design systems CI passed. Consolidated six collections into a shared renderer, removed redundant category placeholders, added responsive editorial hero, category counts, stable work numbers, larger two-column boards and single-column mobile layout. Lazy SVG loading retained; subtle fine-pointer hover motion respects reduced motion. Static concept disclosure added. Viewer and ordering still pending. New CI and actual browser checks pending; main unchanged.
 
 ## Design Lab 09 / Design viewer
-- Immersive gallery CI passed. Added native modal viewer, same-collection previous/next, RTL-aware arrow keys, 100–300% zoom with scrollable stage, Escape handling, body scroll lock and opener focus restoration. SVGs remain static; no new dependencies. Source regression test added. New CI and actual browser/mobile interaction checks pending; main unchanged.
+- Immersive gallery CI passed. Added native modal viewer, same-collection previous/next, RTL-aware arrow keys, 100â€“300% zoom with scrollable stage, Escape handling, body scroll lock and opener focus restoration. SVGs remain static; no new dependencies. Source regression test added. New CI and actual browser/mobile interaction checks pending; main unchanged.
 
 ## Design Lab 10 / Commission brief
 - Viewer CI passed. Added two bilingual service options and local project brief composer with manually copyable text. No submission, contact collection, storage or backend. New CI pending; main unchanged.
@@ -318,13 +318,13 @@
 - Added shared lightweight control baseline with 12 product-specific accent and radius tokens, minimum 44px control height, focus rings, disabled states, native input accents, subtle press feedback and reduced-motion handling. Preserved native form behavior and existing product palettes. Individual control redesigns next; visual/device validation pending. Owner principle: beauty is in the details.
 
 ## UX Reconstruction 04 / EMBER Detail Edition
-- Micro CI passed. Replaced time dropdown with four accessible pressed-state slots, guest dropdown with bounded 1–6 stepper, added live selection summary, date-gated submit, refined warm reservation surface and mobile hero art-first layout. Native Gregorian date input retained for accessibility; simulation only, no availability or real booking. Browser validation pending.
+- Micro CI passed. Replaced time dropdown with four accessible pressed-state slots, guest dropdown with bounded 1â€“6 stepper, added live selection summary, date-gated submit, refined warm reservation surface and mobile hero art-first layout. Native Gregorian date input retained for accessibility; simulation only, no availability or real booking. Browser validation pending.
 
 ## UX Reconstruction 05 / AXIS Detail Edition
 - EMBER CI passed. Added segmented transaction and room filters, reset action, property spec chips with visible transaction type, refined responsive filter/card surfaces and accessible detail close icon. Existing area and budget controls, saved properties and simulated viewing preserved. Browser validation pending.
 
 ## UX Reconstruction 06 / ELAN Detail Edition
-- AXIS CI passed. Added visible color swatches, quantity selector (1–10 per add), live line price, cart increment/decrement controls, circular accessible close icons and refined product panel surfaces. Existing variant-aware cart and fictional shopping behavior preserved. No payment or persistence; browser validation pending.
+- AXIS CI passed. Added visible color swatches, quantity selector (1â€“10 per add), live line price, cart increment/decrement controls, circular accessible close icons and refined product panel surfaces. Existing variant-aware cart and fictional shopping behavior preserved. No payment or persistence; browser validation pending.
 
 ## UX Reconstruction 07 / LEDGER Detail Edition
 - ELAN CI passed. Added segmented income/expense and category selection, prominent currency input, amount-gated submit, transaction filter buttons, directional transaction markers and accessible remove icons. Preserved synthetic ledger calculations, budget and native numeric validation. No bank connection or persistence; browser validation pending.
@@ -383,7 +383,7 @@
 - VERDANT merged after successful CI run 51650788030; browser/device acceptance pending. Started expansion/horizon from merge e74b452. HORIZON Premium bilingual navy/steel visual foundation and original inline SVG skyline, responsive container layout, fictional-data disclosure. Planned schematic interactive map, linked search, neighborhood comparison and price analytics. No real map data or external services; no 3D tours at this tier. Integration and CI pending.
 
 ## HORIZON 02 / map engine
-- Added fictional shared property dataset and lightweight SVG schematic map with accessible HTML price pins, selected property, linked result buttons, 100–200% zoom, reset and focus controls. No external map SDK, geolocation or real coordinates. Search/filter integration, CI and browser testing pending.
+- Added fictional shared property dataset and lightweight SVG schematic map with accessible HTML price pins, selected property, linked result buttons, 100â€“200% zoom, reset and focus controls. No external map SDK, geolocation or real coordinates. Search/filter integration, CI and browser testing pending.
 
 ## HORIZON 03 / smart search
 - Added combined bilingual name search, neighborhood segmented controls, max price and min area native sliders with live values, minimum bedroom selection, reset, result count and empty state. Both schematic pins and result list use the same filtered dataset; focus disabled when selected property is filtered out. No new dependencies. Build/browser checks pending.
@@ -395,7 +395,7 @@
 - Added bilingual selectable neighborhood comparison, three illustrative score metrics, accessible CSS meter bars, calculated mean listing price and mean per-square-meter price from shared fictional dataset, sample counts and minimum-two selection guidance. Scores explicitly hypothetical; one listing per neighborhood, not market statistics. No external data or dependencies. CI/browser verification pending.
 
 ## HORIZON 06 / property intelligence panel
-- Added accessible native detail dialog with focus restoration, width tied to simulated demo viewport via ResizeObserver, three conceptual gallery views, overview/price/nearby controls, per-m² comparison against three-listing sample mean, explicitly fictional nearby distances. No floor plans, virtual tours or live data. CI and browser checks pending.
+- Added accessible native detail dialog with focus restoration, width tied to simulated demo viewport via ResizeObserver, three conceptual gallery views, overview/price/nearby controls, per-mآ² comparison against three-listing sample mean, explicitly fictional nearby distances. No floor plans, virtual tours or live data. CI and browser checks pending.
 
 ## HORIZON 07 / smart viewing
 - Added three-step simulated viewing/consultation request, five upcoming dates, five time slots, local duplicate-slot prevention, review, confirmation, request history and cancellation. Requests survive detail dialog closure only during demo session. No contact collection, actual booking or server status. CI/browser checks pending.
@@ -434,7 +434,7 @@
 - Five named scene states, direct selection and bounded previous/next navigation, shared camera scale/translation presets, responsive controls and reduced-motion override. Currently all states reframe the original arrival illustration; distinct interior/exterior scene artwork is not yet implemented. No new dependencies. Build/browser checks pending.
 
 ## AETHER 03 / interactive lighting
-- Added hourly 00–23 lighting slider and morning/sunset/night presets. Calculated sky gradient, illustrative sun/moon position, window light intensity and water highlights. Bilingual controls, shared scene state, no external assets. Stylized lighting rather than physically accurate solar simulation; distinct scene art and validation pending.
+- Added hourly 00â€“23 lighting slider and morning/sunset/night presets. Calculated sky gradient, illustrative sun/moon position, window light intensity and water highlights. Bilingual controls, shared scene state, no external assets. Stylized lighting rather than physically accurate solar simulation; distinct scene art and validation pending.
 
 ## AETHER 04 / illustrated virtual tour
 - Added distinct original SVG courtyard, living room, suite and terrace scenes alongside arrival. Shared lighting colors and interior light intensity, scene selection and reduced-motion-aware arrival transition. Conceptual illustrated tour, not navigable volumetric 3D. No external assets. Build and device validation pending.
@@ -464,13 +464,13 @@
 - Added five fictional bilingual dishes across four categories, category filter, live count, localized USD prices, ingredient summaries, tags and lightweight procedural SVG dish illustrations. Shared Dish type/art for next detail phase. No actual food imagery, allergy certification or ordering yet. Build/browser checks pending.
 
 ## SAFFRON 03 / dish experience
-- Added native detail dialog with viewport-width synchronization, close/focus restoration, dish-specific optional extras, quantity 1–10, live localized total and local order-line capture. Ingredient descriptions are illustrative and incomplete for allergy decisions. Full cart management next; no actual ordering or persistence. Build and browser checks pending.
+- Added native detail dialog with viewport-width synchronization, close/focus restoration, dish-specific optional extras, quantity 1â€“10, live localized total and local order-line capture. Ingredient descriptions are illustrative and incomplete for allergy decisions. Full cart management next; no actual ordering or persistence. Build and browser checks pending.
 
 ## SAFFRON 04 / order atelier
 - Added expandable local cart, canonical dish/extras identity merging, distinct customization lines, quantity adjustments/removal, optional local note, subtotal and simulated review. No tax/delivery calculation, payment, submission or persistence. Cart remains session-local. Build/browser checks pending.
 
 ## SAFFRON 05 / reservation flow
-- Added bilingual three-stage simulated reservation: seven local calendar days, six illustrative time slots, 1–8 guests, four occasions, review, confirmation and reset. Back navigation preserves selections. No table map (reserved for Premium), real availability, personal data collection, persistence or submission. Build/browser checks pending.
+- Added bilingual three-stage simulated reservation: seven local calendar days, six illustrative time slots, 1â€“8 guests, four occasions, review, confirmation and reset. Back navigation preserves selections. No table map (reserved for Premium), real availability, personal data collection, persistence or submission. Build/browser checks pending.
 
 ## SAFFRON 06 / showroom integration
 - Assigned EMBER Essential and registered SAFFRON Signature under restaurant industry; added lazy viewer route, product micro tokens, distinct showroom preview and original SVG exhibit. Registry now has 17 demos, restaurant 2/5. No dependencies added. CI and actual device validation pending.
@@ -479,13 +479,13 @@
 - SAFFRON PR #9 merged after CI #221 success; deployment/device acceptance pending. Started expansion/palate from merged main. Added bilingual editorial hero and original SVG dining-room illustration, responsive container layout, accessible CTA. No new dependencies. Next: interactive restaurant map, table experience, advanced menu, dining composer, smart reservation, integration and CI. Final SHOWCASE gallery/navigation review deferred until all samples complete, including direct tier switching inside demo viewer. Update this log at every stage for chat-independent recovery. No real reservations or availability; build/browser checks pending.
 
 ## PALATE 02 / interactive restaurant map
-- Added three schematic zones and ten fictional tables (2–8 seats), guest stepper, zone filter, capacity and sample reserved-state gating, accessible table buttons, selection/clear and live suitable count. Selection clears when capacity or zone becomes incompatible. Responsive CSS container layout; no external map or real availability. Next: table experience and details. Build/browser checks pending.
+- Added three schematic zones and ten fictional tables (2â€“8 seats), guest stepper, zone filter, capacity and sample reserved-state gating, accessible table buttons, selection/clear and live suitable count. Selection clears when capacity or zone becomes incompatible. Responsive CSS container layout; no external map or real availability. Next: table experience and details. Build/browser checks pending.
 
 ## PALATE 03 / table experience
 - Added selection-linked inline detail panel with zone-specific schematic atmosphere, toggle between space and seating layout, capacity and party count, illustrative lighting and ambience. Layout highlights party seats, not individual seat assignments. No photographs, true 3D or real seating guarantees. Responsive container layout. Next: advanced menu. Build/browser checks pending.
 
 ## PALATE 04 / advanced menu
-- Added three bilingual fictional dishes with dish-specific option groups, portion size, applicable doneness, sides, sauces and finish, quantity 1–10, live localized USD total, original SVG illustrations and typed preorder callback for next composer phase. Current standalone menu counts selected portions; actual shared cart integration next. No real order submission, payment, complete allergen data or persistence. Build/browser checks pending.
+- Added three bilingual fictional dishes with dish-specific option groups, portion size, applicable doneness, sides, sauces and finish, quantity 1â€“10, live localized USD total, original SVG illustrations and typed preorder callback for next composer phase. Current standalone menu counts selected portions; actual shared cart integration next. No real order submission, payment, complete allergen data or persistence. Build/browser checks pending.
 
 ## PALATE 05 / dining composer
 - Lifted table, party and preorder state into Palate; connected map and menu to shared composer. Canonical configuration merging, quantity adjustments, removal, live table/zone/guest/portion summary and USD subtotal. Table changes preserve preorder. No real submission, tax/service calculation or persistence. Next: smart reservation review and confirmation. Build/browser checks pending.
@@ -561,7 +561,7 @@
 - Added three editable outfit presets, empty start, independent garment/color/size selection, remove controls, schematic moodboard and live USD total. Dress replaces top/bottom and vice versa. No virtual try-on, fit prediction, real inventory or persistence; cart integration pending. Build/browser checks pending. Next: shopping experience.
 
 ## MAISON 05 / shopping experience
-- Shared session cart from product studio and complete sized looks; variant-key merging, quantity 1–10, removal, sample standard/express delivery, live totals, signature-bound review and latest receipt snapshot. No real payment, inventory, shipping, tax or persistence. Build/browser checks pending. Next: showroom integration.
+- Shared session cart from product studio and complete sized looks; variant-key merging, quantity 1â€“10, removal, sample standard/express delivery, live totals, signature-bound review and latest receipt snapshot. No real payment, inventory, shipping, tax or persistence. Build/browser checks pending. Next: showroom integration.
 
 ## MAISON 06 / showroom integration
 - Registered MAISON as fashion SIGNATURE, bilingual metadata, lazy viewer route, micro tokens, original olive coat exhibit SVG and product-specific card styling. Branch contains 21/60 demos, fashion 2/5; main remains 20. No dependencies added. Next: quality gate PR and CI. Physical device and deployment checks pending.
@@ -573,7 +573,7 @@
 - Started fashion PREMIUM on expansion/atelier. Bilingual dark copper/cream editorial hero with original schematic tailoring pattern SVG, responsive container layout, reduced motion. Roadmap fabric library, garment designer, measurements, preview, custom order, integration and quality gate. Not registered or tested yet. No real tailoring service.
 
 ## ATELIER 02 / fabric library
-- Six fictional fabrics, weight filters, controlled fabric/color selection shared at Atelier root, original schematic SVG textures with 1–3x pattern scale, sample weight/softness/flexibility and USD/m, comparison of up to two fabrics. No actual inventory or laboratory measurements. Build/browser checks pending. Next: garment designer.
+- Six fictional fabrics, weight filters, controlled fabric/color selection shared at Atelier root, original schematic SVG textures with 1â€“3x pattern scale, sample weight/softness/flexibility and USD/m, comparison of up to two fabrics. No actual inventory or laboratory measurements. Build/browser checks pending. Next: garment designer.
 
 ## ATELIER 03 / garment designer
 - Controlled jacket design at root with 3 silhouettes, 3 collars, 3 sleeve styles, 3 button layouts and 3 pocket options; schematic SVG front/back reflects selections where visible, shared fabric color, reset and illustrative material/labor/options estimate. No production pattern, true 3D, physics or fit prediction. Build/browser checks pending. Next: measurement studio.
@@ -582,13 +582,13 @@
 - Six interactive body/garment measurement points with bilingual instructions, cm/in conversion, sample/reset controls, illustrative range validation, completion progress and three ease choices with sample chest estimate. Controlled root state; no persistence, body scanning, fit guarantee or production pattern. Build/browser checks pending; next design preview.
 
 ## ATELIER 05 / design preview
-- Shared garment/fabric preview with front/back, base-versus-custom comparison using current fabric, brightness 60–140%, three surrounding stage backgrounds, scrollable 100–200% zoom, reset and measurement completion/ease summary. Measurements do not reshape schematic art; background affects surrounding frame only. No true 3D, virtual try-on or physical lighting simulation. Build/browser checks pending. Next: custom order.
+- Shared garment/fabric preview with front/back, base-versus-custom comparison using current fabric, brightness 60â€“140%, three surrounding stage backgrounds, scrollable 100â€“200% zoom, reset and measurement completion/ease summary. Measurements do not reshape schematic art; background affects surrounding frame only. No true 3D, virtual try-on or physical lighting simulation. Build/browser checks pending. Next: custom order.
 
 ## ATELIER 06 / custom order
 - Session-local bespoke dossier with six valid measurements required, standard/priority sample lead times, optional note, itemized fabric/base labor/design/priority cost, signature-bound review and immutable confirmed snapshot, expandable history and cancellation. No real submission/payment/persistence, taxes or guaranteed lead time. Build/browser checks pending. Next: showroom integration.
 
 ## ATELIER 07 / showroom integration
-- Registered ATELIER as fashion PREMIUM with bilingual metadata, lazy route, micro tokens, card styling and original schematic exhibit SVG. Restored missing ESSENTIAL tier metadata for existing ÉLAN. Branch 22/60, fashion 3/5; main 21/60. No dependencies added. Next quality gate. Physical/browser tests pending.
+- Registered ATELIER as fashion PREMIUM with bilingual metadata, lazy route, micro tokens, card styling and original schematic exhibit SVG. Restored missing ESSENTIAL tier metadata for existing أ‰LAN. Branch 22/60, fashion 3/5; main 21/60. No dependencies added. Next quality gate. Physical/browser tests pending.
 
 ## Performance Guardian 3.0 / ATELIER quality gate repair
 - CI #274 tests/build passed; old aggregate cap failed (208886/204800 bytes), entry 73861 bytes. Replaced fixed aggregate cap with explicit 100 KiB initial static dependency closure, 16 KiB incremental static closure per lazy demo and auxiliary route, 100 KiB individual chunk cap, aggregate 100 + 16 per registered demo + 32 KiB auxiliary allowance. Vite manifest enabled; missing lazy route or eager demo fails. Existing visual caps unchanged. These are compressed build estimates, not measured network/FPS; aggregate allowance intentionally grows with catalog. CI rerun pending; no merge yet.
@@ -606,10 +606,10 @@
 - Editable six-look cue sheet, add/remove/reorder, five duration presets, direct cue selection, play/pause/previous/next/restart, countdown and total progress, automatic advancement, completion state, hidden-tab pause and timeout cleanup. Edits reset playback; timer is approximate, not production show synchronization. Local schematic SVG only. Build/browser checks pending. Next lighting and camera.
 
 ## RUNWAY 04 / lighting and camera
-- Added controlled stage presets Editorial/Midnight/Spotlight, five light colors, intensity 50–150%, three schematic view angles, zoom 80–150%, reset. Applied to director's active look without resetting playback. CSS brightness, shadow, skew and scale only; not real lighting or 3D camera. Hardened cue sheet layout with bounded 88px duration column and non-character-breaking labels after chat preview overflow report; actual browser layout not yet verified. Next backstage. Build/browser checks pending.
+- Added controlled stage presets Editorial/Midnight/Spotlight, five light colors, intensity 50â€“150%, three schematic view angles, zoom 80â€“150%, reset. Applied to director's active look without resetting playback. CSS brightness, shadow, skew and scale only; not real lighting or 3D camera. Hardened cue sheet layout with bounded 88px duration column and non-character-breaking labels after chat preview overflow report; actual browser layout not yet verified. Next backstage. Build/browser checks pending.
 
 ## RUNWAY 05 / backstage
-- Shared gallery selection, four interactive schematic inspection hotspots and accessible alternative buttons, front/back, 1–3x illustrative fabric swatch, side-by-side look comparison and per-look session-local notes. Responsive stacking. Descriptions are conceptual, not verified garment construction or actual textile photography. Build/browser tests pending; next guest experience.
+- Shared gallery selection, four interactive schematic inspection hotspots and accessible alternative buttons, front/back, 1â€“3x illustrative fabric swatch, side-by-side look comparison and per-look session-local notes. Responsive stacking. Descriptions are conceptual, not verified garment construction or actual textile photography. Build/browser tests pending; next guest experience.
 
 ## RUNWAY 06 / guest experience
 - Three fictional seat tiers, 18 schematic seats, three sample sessions, simulated unavailable seats and local duplicate prevention, tier-dependent schematic stage zoom, optional display name, signature-bound invitation review, local invitation history and cancellation. Sample USD pricing; no actual ticket, backstage access, payment, submission or persistence. Build/browser tests pending. Next showroom integration.
@@ -628,7 +628,7 @@
 - Shared controlled design seeded from gallery selection; silhouette, volume, sleeves, neckline, independent bodice/lower colors, overlay and ornament options. Live schematic SVG layers, front/back seam toggle, original comparison, up to six session-local version snapshots and reset. Gallery selection resets current design; saved versions remain. No actual cloth physics, fitting or production patterns. Build/browser checks pending. Next material laboratory.
 
 ## COUTURE 04 / material laboratory
-- Six fictional textile options, independent controlled selections for bodice/lower/overlay (overlay disabled when absent), 1–5x vector swatches, illustrative shine/opacity/weight indices, 50–150% lab light, two-material comparison and sample USD estimate. Shared current design preview changes overall brightness; textile selection changes swatches and layer summary, not garment rendering or physics. No real textile measurements or quotes. Build/browser checks pending. Next private exhibition.
+- Six fictional textile options, independent controlled selections for bodice/lower/overlay (overlay disabled when absent), 1â€“5x vector swatches, illustrative shine/opacity/weight indices, 50â€“150% lab light, two-material comparison and sample USD estimate. Shared current design preview changes overall brightness; textile selection changes swatches and layer summary, not garment rendering or physics. No real textile measurements or quotes. Build/browser checks pending. Next private exhibition.
 
 ## COUTURE 05 / private exhibition
 - Three schematic halls, shared current design and textile summary, light/zoom controls, front/back, optional six-second automatic hall/view sequence, pure view, opt-in generated ambient noise via Web Audio, hidden-tab stop and unmount cleanup. CSS reduced-motion transition override. No recorded music, real 3D or cloth rendering. Browser/audio lifecycle and build checks pending. Next personal concierge.
@@ -703,7 +703,7 @@
 - Shared session-local holdings with bilingual names, six asset classes, editable current value and cost, add/edit/cancel and explicit delete confirmation. Bounded nonnegative amounts, 50 holding cap, stable generated IDs, empty/zero portfolio guards, live dashboard totals and selection fallback. No persistence or live trading. Build/browser checks pending. Next allocation engine.
 
 ## FORTUNE 03 / allocation engine
-- Live aggregation of holdings by six asset classes, largest allocation, HHI (0–10000 scale), effective class count (inverse HHI), editable concentration threshold and target weights with 100% validation, actual/target bars and percentage-point deviations. Empty portfolio guarded. Targets illustrative, session-local and independent of market risk; no recommendations. No dependencies. Build/browser tests pending. Next Risk Lab.
+- Live aggregation of holdings by six asset classes, largest allocation, HHI (0â€“10000 scale), effective class count (inverse HHI), editable concentration threshold and target weights with 100% validation, actual/target bars and percentage-point deviations. Empty portfolio guarded. Targets illustrative, session-local and independent of market risk; no recommendations. No dependencies. Build/browser tests pending. Next Risk Lab.
 
 ## FORTUNE 04 / risk lab
 - Live class-level one-step stress test, three illustrative presets and custom shocks from -100% to +100%, original/stressed values, absolute and percentage changes, paired bars and largest loss contribution. No mutation of holdings, zero-value guard, bilingual controls, no new dependencies. No probability, correlation, liquidity, tax or transaction-cost modeling. Build/browser tests pending. Next rebalancing sandbox.
@@ -814,19 +814,19 @@
 
 - KINETIC PR #23 CI 51782442354 passed; merged 2064f05e2f9185cb4cc5d13ad03c39bbb3f70045. Main 30/60; browser/device acceptance pending.
 ## APEX 01 / cycle architect
-- Fitness ELITE planned sample 31. Matte gold identity, bilingual editable illustrative 6-week cycle, four phase labels, weekly sets/sessions, selectable timeline and add/remove weeks (1–16). Session-local, no dependencies. No individualized training prescription. Next planned vs actual engine. CI/route/browser pending.
+- Fitness ELITE planned sample 31. Matte gold identity, bilingual editable illustrative 6-week cycle, four phase labels, weekly sets/sessions, selectable timeline and add/remove weeks (1â€“16). Session-local, no dependencies. No individualized training prescription. Next planned vs actual engine. CI/route/browser pending.
 
 ## APEX 02 / planned vs actual engine
 - Independent weekly actual sets/sessions keyed by stable week ID, explicit start/clear, removal cleanup, planned/actual bars, absolute gaps and completion ratios, recorded-week-only aggregate. Unrecorded weeks excluded, zero plan ratio undefined. Bilingual session-local, no dependencies. CI/browser pending. Next training load intelligence.
 
 ## APEX 03 / training load intelligence
-- Per-actual-session duration and RPE records, estimated duration × RPE load (AU), weekly duration/load bars with completeness counts, absolute change only between adjacent fully recorded weeks. Missing records distinct from zero; actual count reduction or removal clears orphan load records. Session-local, no dependencies; no medical or injury predictions. CI/browser pending. Next interactive calendar.
+- Per-actual-session duration and RPE records, estimated duration أ— RPE load (AU), weekly duration/load bars with completeness counts, absolute change only between adjacent fully recorded weeks. Missing records distinct from zero; actual count reduction or removal clears orphan load records. Session-local, no dependencies; no medical or injury predictions. CI/browser pending. Next interactive calendar.
 
 ## APEX 04 / interactive calendar
 - Editable Gregorian cycle start, UTC-safe seven-day week ranges with localized display, phase colors, recorded/unrecorded filters, shared week selection and cycle end. Illustrative default 2027-01-02. Changing dates or removing weeks shifts displayed ranges; records remain attached to stable week IDs. No daily scheduling or dependencies. CI/browser pending. Next scenario simulator.
 
 ## APEX 05 / scenario simulator
-- Non-destructive draft volume ±50% and session count ±4 changes, scoped to entire cycle, phase or stable week ID. Rounded and bounded weekly values, base/draft totals and weekly set bars, saved scenario A settings for live comparison, reset/clear. Saved settings recalculate against current plan; removed week scope is identified. Session-local, no dependencies or physiological predictions. CI/browser pending. Next elite command center.
+- Non-destructive draft volume آ±50% and session count آ±4 changes, scoped to entire cycle, phase or stable week ID. Rounded and bounded weekly values, base/draft totals and weekly set bars, saved scenario A settings for live comparison, reset/clear. Saved settings recalculate against current plan; removed week scope is identified. Session-local, no dependencies or physiological predictions. CI/browser pending. Next elite command center.
 
 ## APEX 06 / elite command center
 - Live planned sets, recorded week count, recorded-week completion, recorded load and session coverage. Shared week selector and five-module navigation with mounted hidden panels preserving calendar filters and scenario settings. Responsive bilingual layout, no dependencies. CI/browser pending. Next showroom integration.
@@ -845,10 +845,10 @@
 - Shared atlas records drive total sets, repetitions and external volume, six-axis normalized radar, proportional region shares and selected-region comparison. Missing records distinguished from zero in text; radar treats missing as zero for plotting. No physiological scoring, no dependencies. CI/browser pending. Next training architect.
 
 ## OLYMPUS 03 / training architect
-- Shared independent plan: up to eight phases, 1–12 weeks per phase, 1–14 weekly session templates and up to 24 regional targets per session. Editable names, sets/reps/external weight, confirmed phase/session deletion, stable IDs and cycle totals multiplied by phase duration. Separate from actual atlas records, session-local, no dependencies. CI/browser pending. Next recovery intelligence.
+- Shared independent plan: up to eight phases, 1â€“12 weeks per phase, 1â€“14 weekly session templates and up to 24 regional targets per session. Editable names, sets/reps/external weight, confirmed phase/session deletion, stable IDs and cycle totals multiplied by phase duration. Separate from actual atlas records, session-local, no dependencies. CI/browser pending. Next recovery intelligence.
 
 ## OLYMPUS 04 / recovery intelligence
-- Independent session-local dated self-report journal (180 records max), one record per date, sleep hours and four 0–10 subjective scales. Explicit zero-initialized records, confirmed deletion, date selection, 7/14/30-record trends, mean and equal-size prior-window comparison. Missing dates excluded; no readiness score, medical inference or training advice. Responsive bilingual UI, no dependencies. CI/browser pending. Next simulation matrix.
+- Independent session-local dated self-report journal (180 records max), one record per date, sleep hours and four 0â€“10 subjective scales. Explicit zero-initialized records, confirmed deletion, date selection, 7/14/30-record trends, mean and equal-size prior-window comparison. Missing dates excluded; no readiness score, medical inference or training advice. Responsive bilingual UI, no dependencies. CI/browser pending. Next simulation matrix.
 
 ## OLYMPUS 05 / simulation matrix
 - Three independent non-destructive scenario parameter sets, all-phase or specific phase scope, +/-50% sets/reps/external weight and +/-4 weeks. Bounded and rounded per target, baseline comparison for weeks/sessions/sets/reps/external volume, inactive removed-phase scopes, reset and proportional comparison bars. Recalculates against live plan; no physiological prediction or new dependencies. CI/browser pending. Next evolution engine.
@@ -896,7 +896,7 @@
 - Shared filtered monthly history, five selectable metrics, three deterministic forecast models, 3/6/12 month horizon, three independent signed scenarios and monthly comparison, separate held-out MAE/RMSE. Profit forecasts revenue minus cost to preserve negative outcomes; missing months block forecasts rather than impute zero. Scenarios are not confidence intervals. Mounted bilingual module, no new dependencies. CI/browser acceptance pending. Next ANOMALY RADAR.
 
 ## OMNIS / Stage 05 ANOMALY RADAR
-- Shared filtered records, five metrics, adjustable absolute Z threshold 1–4, population mean/SD, month-angle and absolute-Z radius radar, ranked flagged records and inspection. Explicit insufficient/constant data and no-hit states. Descriptive flags, not fraud detection. CI/browser pending. Next COMMAND CENTER.
+- Shared filtered records, five metrics, adjustable absolute Z threshold 1â€“4, population mean/SD, month-angle and absolute-Z radius radar, ranked flagged records and inspection. Explicit insufficient/constant data and no-hit states. Descriptive flags, not fraud detection. CI/browser pending. Next COMMAND CENTER.
 - Owner requirement: after OMNIS completion audit all 36 exhibits and prepare separate bilingual FA/EN guides for advanced, complex or explanation-worthy samples; include purpose, features, controls, business value, differentiation, technical behavior and limitations. Proposed docs/exhibits/ location; no UI changes until dedicated guide design is agreed. Continue this practice for later exhibits.
 
 ## OMNIS / Stage 06 COMMAND CENTER
@@ -922,7 +922,7 @@
 
 - Estate initial review: five entry components and VerdantCards, HorizonMap, HorizonInsights, ObsidianCollection, AetherPrivate, AetherSound inspected. Four bilingual drafts registered; AXIS currently needs no dedicated guide. Tower, viewing and quality submodule cross-check pending. Total initial review 25/36, drafts 20. Next fashion. No UI changes.
 
-- Fashion initial review: Fashion (ÉLAN), Maison, Atelier, Runway and Couture entry components inspected. Four bilingual drafts registered; ÉLAN currently needs no separate guide. Imported module cross-check pending. Total initial review 30/36, drafts 24. Next six untiered foundation exhibits. No UI changes.
+- Fashion initial review: Fashion (أ‰LAN), Maison, Atelier, Runway and Couture entry components inspected. Four bilingual drafts registered; أ‰LAN currently needs no separate guide. Imported module cross-check pending. Total initial review 30/36, drafts 24. Next six untiered foundation exhibits. No UI changes.
 
 - Foundation review: all six complete entry sources inspected. TEMPO, ATLAS and SENTIENT bilingual guides registered for overlap logic, stock metrics and scripted AI behavior respectively. VITALIS, MONOLITH and AURA need no dedicated guide at present; reassess when expanded. Initial inventory review 36/36; 27 guide drafts, 9 exclusions. Imported module cross-check and final documentation quality gate pending. No UI changes.
 
@@ -985,7 +985,7 @@
 - Added status/specialist filters, chronological queue, check-in/start/complete/cancel with confirmation, retained cancelled records, shared derived metrics and guarded state transitions. One active visit per specialist; terminal states immutable. No new dependencies; CI and browser acceptance pending. Next Schedule Matrix.
 
 ## ASCLEPIUS / Stage 03 Schedule Matrix
-- Added single-day 8×3 specialist matrix, occupancy/status labels, selectable free slots, review and confirmation, unique synthetic IDs, state-level specialist/slot/conflict validation. Cancelled records release slots; completed visits retain occupancy. Shared queue and metrics update. No dependencies; CI/device acceptance pending. Next Performance Analytics.
+- Added single-day 8أ—3 specialist matrix, occupancy/status labels, selectable free slots, review and confirmation, unique synthetic IDs, state-level specialist/slot/conflict validation. Cancelled records release slots; completed visits retain occupancy. Shared queue and metrics update. No dependencies; CI/device acceptance pending. Next Performance Analytics.
 
 ## ASCLEPIUS / Stage 04 Performance Analytics
 - Added live scoped completion/cancellation shares (all records denominator, undefined if empty), booked capacity excluding cancellations, fixed-slot distribution and independent whole-clinic specialist comparison. Single-day synthetic operational metrics only; no waiting duration or clinical quality inference. No dependencies; CI/device acceptance pending. Next Experience Polish.
@@ -1026,7 +1026,7 @@
 - Registered exhibit 039, lazy route, scoped styles, original SVG cover and four model tests for seed, resource availability, transfer guards/conservation and analytics ranking. No dependencies. Foundation CI and device acceptance pending. Next AESCURA after merge.
 
 
-## VERTEX / SIGNATURE — Initial implementation
+## VERTEX / SIGNATURE â€” Initial implementation
 - Owner approved industrial architecture concept. Independent expansion/vertex branch from main; AESCURA untouched. Added src/demos/Vertex.tsx, vertex.css and docs/exhibits/vertex.md. Bilingual FA/EN and RTL/LTR, four fictional projects with filters and inline details, three service tabs, local simulated inquiry, responsive scoped styling and original vector illustrations. Changed preview project count to actual four. No dependencies or network submission. Guide not exposed in UI. Registry, lazy route, cover, guide index, CI and browser acceptance pending; no tests run yet. Next integration and verification.
 
 ## VERTEX / Integration candidate
@@ -1076,15 +1076,15 @@
 
 - DEPOT integrated after NEXUS STOCK: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 48/60. CI and manual device testing pending.
 
-## ASCENSION — Approved tier seals / مهرهای تأییدشده سطوح
+## ASCENSION â€” Approved tier seals / ظ…ظ‡ط±ظ‡ط§غŒ طھط£غŒغŒط¯ط´ط¯ظ‡ ط³ط·ظˆط­
 Owner approved the animated ASCENSION concept. Mandatory for every existing and future exhibit, automatically mapped from its registry tier, across all 60 planned exhibits. Preserve the approved distinct silhouettes, metallic gradients, dimensional facets, rings and restrained motion.
-- ESSENTIAL / I — THE FOUNDATION: matte silver shield / سپر نقره‌ای.
-- SIGNATURE / II — THE IDENTITY: emerald compass / قطب‌نمای زمردی.
-- PREMIUM / III — THE CRYSTAL: layered rotating amethyst crystal / کریستال آمیتیست چندلایه.
-- ELITE / IV — THE SOVEREIGN: golden crown and royal leaves / تاج طلایی و برگ‌های سلطنتی.
-- MASTERPIECE / V — THE ASCENDANT: luminous prismatic gemstone with counter-rotating layers / گوهر منشوری نورانی با لایه‌های چرخان.
+- ESSENTIAL / I â€” THE FOUNDATION: matte silver shield / ط³ظ¾ط± ظ†ظ‚ط±ظ‡â€Œط§غŒ.
+- SIGNATURE / II â€” THE IDENTITY: emerald compass / ظ‚ط·ط¨â€Œظ†ظ…ط§غŒ ط²ظ…ط±ط¯غŒ.
+- PREMIUM / III â€” THE CRYSTAL: layered rotating amethyst crystal / ع©ط±غŒط³طھط§ظ„ ط¢ظ…غŒطھغŒط³طھ ع†ظ†ط¯ظ„ط§غŒظ‡.
+- ELITE / IV â€” THE SOVEREIGN: golden crown and royal leaves / طھط§ط¬ ط·ظ„ط§غŒغŒ ظˆ ط¨ط±ع¯â€Œظ‡ط§غŒ ط³ظ„ط·ظ†طھغŒ.
+- MASTERPIECE / V â€” THE ASCENDANT: luminous prismatic gemstone with counter-rotating layers / ع¯ظˆظ‡ط± ظ…ظ†ط´ظˆط±غŒ ظ†ظˆط±ط§ظ†غŒ ط¨ط§ ظ„ط§غŒظ‡â€Œظ‡ط§غŒ ع†ط±ط®ط§ظ†.
 Implementation pending: shared lightweight SVG/CSS TierSeal component; compact stamped seal on each exhibit card and larger seal in exhibit details, placement to be verified without obscuring existing UI. Bilingual accessible labels, RTL/LTR, light/dark contrast, reduced-motion fallback, pause offscreen motion, no new heavy dependencies. Test all registry tier mappings and bundle budget. Do not redesign approved exhibits or replace tier identities without owner approval. No implementation or CI validation of seals yet.
-فارسی: مهر ASCENSION متناسب با سطح واقعی روی تمام نمونه‌های فعلی و آینده حک شود؛ نگاشت خودکار از رجیستری، نسخه کوچک کارت و نسخه بزرگ جزئیات، حفظ طرح متحرک تأییدشده و عملکرد سبک الزامی است. اجرای رابط هنوز انجام نشده است.
+ظپط§ط±ط³غŒ: ظ…ظ‡ط± ASCENSION ظ…طھظ†ط§ط³ط¨ ط¨ط§ ط³ط·ط­ ظˆط§ظ‚ط¹غŒ ط±ظˆغŒ طھظ…ط§ظ… ظ†ظ…ظˆظ†ظ‡â€Œظ‡ط§غŒ ظپط¹ظ„غŒ ظˆ ط¢غŒظ†ط¯ظ‡ ط­ع© ط´ظˆط¯ط› ظ†ع¯ط§ط´طھ ط®ظˆط¯ع©ط§ط± ط§ط² ط±ط¬غŒط³طھط±غŒطŒ ظ†ط³ط®ظ‡ ع©ظˆع†ع© ع©ط§ط±طھ ظˆ ظ†ط³ط®ظ‡ ط¨ط²ط±ع¯ ط¬ط²ط¦غŒط§طھطŒ ط­ظپط¸ ط·ط±ط­ ظ…طھط­ط±ع© طھط£غŒغŒط¯ط´ط¯ظ‡ ظˆ ط¹ظ…ظ„ع©ط±ط¯ ط³ط¨ع© ط§ظ„ط²ط§ظ…غŒ ط§ط³طھ. ط§ط¬ط±ط§غŒ ط±ط§ط¨ط· ظ‡ظ†ظˆط² ط§ظ†ط¬ط§ظ… ظ†ط´ط¯ظ‡ ط§ط³طھ.
 
 - ASCENSION implementation branch feature/ascension-seals: shared five-tier SVG engine, unique gradient IDs, visibility and reduced-motion controls, registry-driven card and preview seals. Chosen sizes 76/128px; placement inline with tier label and centered above preview. CI, visual verification and merge pending.
 
@@ -1095,9 +1095,9 @@ Implementation pending: shared lightweight SVG/CSS TierSeal component; compact s
 
 - Reconciled ASCENSION changes from main; rerun CI before merge.
 
-## FAMILY HALLS / سالن‌های تخصصی
+## FAMILY HALLS / ط³ط§ظ„ظ†â€Œظ‡ط§غŒ طھط®طµطµغŒ
 - Owner approved 12 registry-driven industry halls, each with original lightweight SVG identity, distinct palette, bilingual title and five-tier availability indicator. Default showroom opens family selection; selected hall sorts existing exhibits by ASCENSION tier. All-exhibits fallback and existing category filters retained; reveal events select the correct family before focusing a card. No demo redesign or new dependency. 49/60 exhibits; new exhibits automatically join their industry hall. Responsive layout and manual visual verification pending CI.
-- فارسی: دسته‌بندی خودکار ۱۲ خانواده، کاور اختصاصی، شمارش سطوح، حفظ مهرها و نمایش همه نمونه‌ها. تست و ادغام هنوز انجام نشده است.
+- ظپط§ط±ط³غŒ: ط¯ط³طھظ‡â€Œط¨ظ†ط¯غŒ ط®ظˆط¯ع©ط§ط± غ±غ² ط®ط§ظ†ظˆط§ط¯ظ‡طŒ ع©ط§ظˆط± ط§ط®طھطµط§طµغŒطŒ ط´ظ…ط§ط±ط´ ط³ط·ظˆط­طŒ ط­ظپط¸ ظ…ظ‡ط±ظ‡ط§ ظˆ ظ†ظ…ط§غŒط´ ظ‡ظ…ظ‡ ظ†ظ…ظˆظ†ظ‡â€Œظ‡ط§. طھط³طھ ظˆ ط§ط¯ط؛ط§ظ… ظ‡ظ†ظˆط² ط§ظ†ط¬ط§ظ… ظ†ط´ط¯ظ‡ ط§ط³طھ.
 
 ## IMPERIUM / ELITE corporate
 Implemented local scenario cloning (max six), balanced resource allocation, strategy intensity, deterministic fictional revenue/risk, illustrative quarterly comparison, risk matrix and bounded history. Bilingual guide draft 41, original SVG cover, lazy route and corporate family registry integration. Candidate 50/60. CI and device validation pending; no dependencies or guide UI changes.
@@ -1111,7 +1111,9 @@ Implemented three original animated SVG artworks, bilingual descriptions, local 
 ## TITAN FORGE / ELITE inventory
 Implemented three-hub, three-SKU logistics with transit conservation, destination capacity reservation, manual arrival, supply orders and cancellation, shortage detection and redistribution suggestions. Animated routes with visibility/reduced-motion controls, bilingual guide draft 44, original cover, lazy route and inventory family integration. Added bundle-budget alias without changing limits. Candidate 53/60. CI and device validation pending; no new dependencies.
 
-## ELITE REFORGE — FORTUNE stage 1
+## NEURALIS / ELITE assistant
+Implemented four simulated agents with explicit dependencies, 20 priority-sorted local missions, enabled-agent control, approval/revision, per-mission activity (40), current-state network metrics and animated neural core. Bilingual guide draft 45, original SVG cover, lazy route and assistant family integration. Candidate 54/60; ELITE 12/12 after merge. CI and device acceptance pending. No new dependencies or real AI connection.
+## ELITE REFORGE â€” FORTUNE stage 1
 Owner selected FORTUNE, APEX and SYNAPSE for targeted upgrades. FORTUNE approved navy/silver/gold workspace concept. Stage 1 separates existing shared portfolio tools into five bilingual views and updates the scoped design system. Next: benchmark illustration, scenario comparison, concentration and rebalance presentation; verify local state continuity, tests and device rendering. No merge or CI verification yet.
 
 ### FORTUNE REFORGE stage 2
@@ -1123,11 +1125,11 @@ Added side-by-side scenario comparisons (three presets, four temporary captures)
 ### FORTUNE REFORGE stage 4
 Verified analytics mount in source. Lifted captured scenario state and sequence to workspace parent so navigation retains captures; added simulation label, focus styles and compact navigation layout. Updated bilingual guide. Ready for CI; device visual acceptance remains pending. No new dependencies, no live financial data or execution.
 
-## ELITE REFORGE — APEX stage 1
+## ELITE REFORGE â€” APEX stage 1
 Owner approved black/gold/military green performance concept. Added selected-week planned-set instrument normalized to cycle maximum (not readiness), phase and week display, scoped visual identity, volume slider and navigation polish. Existing modules and data preserved. Next: execution comparison and load map; CI and visual acceptance pending.
 
 ### APEX REFORGE stage 2
-Added cycle-wide paired planned/actual bars with sets/sessions toggle, active week highlight and explicit missing records. Added selectable session RPE map and duration × RPE detail; no injury/readiness inference. Existing load calculations preserved. CI and device visual review pending. Next: scenario laboratory.
+Added cycle-wide paired planned/actual bars with sets/sessions toggle, active week highlight and explicit missing records. Added selectable session RPE map and duration أ— RPE detail; no injury/readiness inference. Existing load calculations preserved. CI and device visual review pending. Next: scenario laboratory.
 
 ### APEX REFORGE stage 3
 Extended existing scenario simulator with four session-local captured configurations, comparison of base/draft/captures by sets or sessions, load/remove controls and explicit invalid removed-week scope. Existing scenario A and bounded simulation retained; no plan mutation. CI and device visual review pending. Next: final polish and bilingual guide.
@@ -1135,14 +1137,14 @@ Extended existing scenario simulator with four session-local captured configurat
 ### APEX REFORGE stage 4
 Polished compact navigation, typography and focus; guarded removed-week scenario A comparisons and stale session detail; updated bilingual guide. Existing modules stay mounted, retaining scenario settings across navigation. Ready for CI and visual acceptance; no new dependencies or personalized training recommendations.
 
-## SYNAPSE REFORGE stage 1 — NEXUS protocol
+## SYNAPSE REFORGE stage 1 â€” NEXUS protocol
 Owner approved second animated topology concept. Added deep navy identity, hexagonal brand/core, grid and halo, counter-rotating orbits, schematic signal paths and selected center emphasis with existing live local utilization. Accessible native node buttons retained; offscreen and reduced-motion handling. No actual connectivity or patient data. Existing modules preserved. CI and visual acceptance pending; next resources and transfer preview.
 
 ### SYNAPSE REFORGE stage 2
 Added resource-cell occupancy instrument and exact eight-slot status grid from existing model; free metric cyan tint. Referral review now computes source/destination before/after capacity using the existing validated pure transfer function, without mutating visits until confirmation. Existing same-specialty eligibility retained. CI and visual acceptance pending. Next: analytics pressure simulation and operations history.
 
 ### SYNAPSE REFORGE stage 3
-Added bounded 0–60 hypothetical slot requests, equal or single-center distribution, scoped capacity fit/excess and before/after bars. No real forecasting, clinical prioritization or visit mutation. Added last 30 confirmed local transfer events, recorded only when validated transfer changes state. Existing ranking preserved. CI and visual acceptance pending; next final polish and bilingual guide.
+Added bounded 0â€“60 hypothetical slot requests, equal or single-center distribution, scoped capacity fit/excess and before/after bars. No real forecasting, clinical prioritization or visit mutation. Added last 30 confirmed local transfer events, recorded only when validated transfer changes state. Existing ranking preserved. CI and visual acceptance pending; next final polish and bilingual guide.
 
 ### SYNAPSE REFORGE stage 4
 Removed superseded hidden hero markup, refined compact controls, topology labels and resource overflow. Updated bilingual exhibit guide with all new interactions and limitations. Implementation ready for Foundation CI and manual visual acceptance. No dependency additions. Scope restricted to SYNAPSE.
