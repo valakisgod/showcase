@@ -1036,3 +1036,6 @@ Owner approved second Eclipse preview. Added shared-model animated six-facility 
 
 ### AESCURA Stage 02 — part 2
 Added bounded current-state demand surge (+30% all facilities, cap 300) and selected facility capacity loss (40%), explicit review/confirm, cumulative scenario disclosure, selected-sector pressure bar, existing confirmed baseline reset retained. Shared model only; no clinical decisions. Stage 02 implementation complete; CI and visual acceptance pending. Next resource allocation.
+
+## AESCURA / Stage 03 Resource Allocation
+Added pure bounded atomic capacity/team transfer with conservation, shared-state allocation inspector, source/destination review, before/after unmet demand, worsening warning, explicit confirmation and last 50 local events (10 shown). Baseline reset clears allocation history. Teams remain independent of capacity. Static transfer diagram to limit motion cost. No new dependencies. CI, model tests and visual acceptance pending. Next disruption scenarios.
