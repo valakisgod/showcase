@@ -77,3 +77,5 @@
 .demo-card[data-demo=stratum]{--exhibit-accent:#d8bf90;background-color:#14171b}.demo-card[data-demo=stratum] .demo-device{background:#14171b;color:#d8bf90}.demo-card[data-demo=stratum] i{background:#20242a;border:1px solid #655b46}.demo-card[data-demo=stratum] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#20242a,#655b46)}
 
 .demo-card[data-demo=momentum]{--exhibit-accent:#ff8969;background-color:#141619}.demo-card[data-demo=momentum] .demo-device{background:#141619;color:#ff8969}.demo-card[data-demo=momentum] i{background:#22252a;border:1px solid #484b52}.demo-card[data-demo=momentum] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#22252a,#a65c4b)}
+
+.demo-card[data-demo=muse]{--exhibit-accent:#a52b32;background-color:#eae6dd}.demo-card[data-demo=muse] .demo-device{background:#eae6dd;color:#201e1c}.demo-card[data-demo=muse] i{background:#d3cdc1;border:1px solid #b8b0a3}.demo-card[data-demo=muse] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#17191c,#c5b9a2,#381619)}
