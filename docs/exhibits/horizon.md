@@ -12,6 +12,6 @@ Minimum bedrooms uses a greater-than-or-equal filter; offscreen pins are hidden 
 در جزئیات ملک، اختلاف درصدی قیمت هر متر با میانگین ساده قیمت هر متر تمام املاک نمونه محاسبه می‌شود، مستقل از فیلترهای نقشه.
 Property detail compares unit price against the unweighted mean unit price of all sample homes, independent of map filters.
 
-## رفتار تکمیلی / Further verified behavior
+## رفتار تکمیلی 2 / Further verified behavior 2
 درخواست بازدید حضوری یا تماس مشاوره، پنج روز از فردا و پنج ساعت ثابت دارد. زمان فعال ثبت‌شده در هر ملک، همان روز و ساعت را برای تمام املاک مسدود می‌کند.
 Viewing offers onsite or consultation call, five days starting tomorrow and five fixed slots. An active request blocks the same date and time across all homes.
