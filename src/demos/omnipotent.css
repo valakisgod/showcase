@@ -6,3 +6,19 @@
 .omni-strategies{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}.omni-strategies button{display:grid;gap:8px;text-align:start;padding:12px;white-space:normal}.omni-strategies button[aria-pressed=true]{border-color:#d6baff;background:#30213f}.omni-panel small{display:block;margin-top:10px;color:#b9a5d6}
 
 .omni-memory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}.omni-memory .omni-mission-row{padding:10px;border-inline-start:3px solid #a88ae6}
+
+.omnipotent-governance{position:relative;isolation:isolate;min-width:0;padding:clamp(12px,3vw,26px);border:1px solid #66517f;border-radius:12px;background:radial-gradient(ellipse at 85% 0%,#302044 0%,transparent 55%),linear-gradient(145deg,#191522,#0e0d15);color:#e9ddff;overflow-wrap:anywhere}
+.omnipotent-governance h2{margin-block:0 10px;color:#eee5ff;letter-spacing:.04em}
+.omnipotent-governance [role=status]{padding:12px;border-inline-start:3px solid #71d8cc;background:#1a2930;color:#a6e9df;border-radius:5px}
+.omnipotent-governance table{width:100%;border-collapse:collapse;table-layout:fixed;margin-block:16px;font-size:clamp(.72rem,2vw,.9rem)}
+.omnipotent-governance th,.omnipotent-governance td{text-align:start;padding:10px 6px;border-bottom:1px solid #493957;overflow-wrap:anywhere}
+.omnipotent-governance th{color:#c6a9ef;background:#21182e}
+.omnipotent-governance tbody tr:hover{background:#251b35}
+.omnipotent-governance button{margin:4px;padding:10px 14px;max-width:100%;white-space:normal;color:#eee5ff;background:#30213f;border:1px solid #8a70aa;border-radius:6px;cursor:pointer;font:inherit;transition:background .15s,border-color .15s}
+.omnipotent-governance button:hover:not(:disabled){background:#493263;border-color:#d6baff}
+.omnipotent-governance button:focus-visible{outline:2px solid #d6baff;outline-offset:3px}
+.omnipotent-governance button:disabled{opacity:.45;cursor:not-allowed}
+.omnipotent-governance>div{margin-block:12px;padding:14px;border:1px solid #6c5588;background:#21182e;border-radius:8px}
+.omnipotent-governance ol{max-height:180px;overflow:auto;padding-inline-start:24px}
+@media(max-width:480px){.omnipotent-governance th,.omnipotent-governance td{padding:8px 4px}.omnipotent-governance button{width:100%;margin-inline:0}}
+@media(prefers-reduced-motion:reduce){.omnipotent-governance button{transition:none}}
