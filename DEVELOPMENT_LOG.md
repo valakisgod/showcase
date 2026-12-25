@@ -753,3 +753,6 @@
 
 ## FITNESS 00 / PULSE scope
 - Upgrade existing PULSE to ESSENTIAL, bilingual responsive workout log, exercise selection, sets/reps and session summary. Session-local, no new dependencies. Inspect existing demo before editing; preserve performance. Higher tiers to be designed separately.
+
+## PULSE 01 / workout experience
+- Upgraded existing workout with exercise selection (at least one), editable bounded sets and repetitions/seconds, clamped completed sets, per-session historical totals and 100-session retention. Existing visibility-aware rest timer preserved. Session-local, no dependencies. Build/browser tests pending. Next session summary and quality gate.
