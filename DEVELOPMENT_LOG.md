@@ -951,3 +951,25 @@
 - Final source verification 07: rechecked presence of Persian and English sections in all 27 guides; disambiguated repeated headings in five guides, removed stale Tower review wording, aligned CAPITAL explicit forecast copy in both languages. Structural check complete, exhaustive source and semantic translation review still pending. No runtime changes; keep PR #31 draft.
 
 - Documentation final gate: compared main and docs/exhibit-guides (121 commits ahead, 0 behind, 29 Markdown-only files before gate updates). Consolidated current README status and bilingual release criteria. Exhaustive source/translation checks and CI remain open; no merge or runtime changes.
+
+## CLINIC expansion / HELIX kickoff
+- PR #31 merged as initial guide drafts with owner approval. Future complex exhibits receive bilingual guides immediately after design/implementation; guide UI remains separate.
+- Proposed family: VITALIS Essential, HELIX Signature (037), ASCLEPIUS Premium, SYNAPSE Elite, AESCURA Masterpiece. HELIX scope: fictional specialist directory, appointment scheduling and appointment management, no medical diagnosis or real booking. FA/EN and RTL/LTR; lazy route, no new dependencies. Design proposal pending implementation and CI. Registry remains 36/60.
+
+## HELIX / Stage 01 Patient Experience
+- Added standalone Helix.tsx and scoped helix.css: original SVG hero, fictional three-specialist directory, bilingual name/specialty search, selection and empty state, responsive layout and keyboard focus. No dependencies. Scheduling, appointment management, guide, lazy registry integration and CI pending. Not yet accessible from showroom.
+
+## HELIX / Stage 02 Appointment Studio
+- Added localized seven-day calendar starting tomorrow, six fixed sample slots per specialist/day, onsite or remote visit selection, explicit review and confirmation, duplicate slot prevention, shared session-local appointment records. Specialist changes reset draft selection, not confirmed visits. Responsive controls; no real bookings or telemedicine. My Visits, guide, integration and CI pending.
+
+## HELIX / Stage 03 My Visits
+- Added chronological appointment cards, expandable details, past/upcoming labels, explicit cancellation confirmation, seven-day rescheduling with occupied-slot checks and atomic replacement of the original booking. Shared session-local records release old slots after cancellation or rescheduling. Bilingual responsive controls. No medical records or real booking. CI/browser verification and integration pending. Next interaction polish.
+
+## HELIX / Stage 04 Interaction Polish
+- Added three compact navigation views with mounted hidden panels preserving drafts, direct specialist-to-schedule action, live visit count, finite CSS entrance/press feedback and reduced-motion override. Fixed localized success notice after language switching and expired-day availability count. No dependencies; guide, integration, CI and browser acceptance pending.
+
+## HELIX / Stage 05 Bilingual Guide
+- Added docs/exhibits/helix.md with equivalent FA/EN purpose, walkthrough, value, differentiation, slot identity, calendar lifecycle, navigation and limitations. Updated guide index (28 drafts including HELIX). Source-based draft; no guide UI integration. Next registry, lazy route, cover and CI.
+
+## HELIX / Stage 06 Integration candidate
+- Registered exhibit 037 and classified VITALIS Essential. Added lazy route, original SVG cover, scoped showroom and micro styles. No new dependencies. Guide included. Foundation CI and device acceptance pending; do not merge until CI passes. Next ASCLEPIUS Premium after merge.

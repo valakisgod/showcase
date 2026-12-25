@@ -79,3 +79,6 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 ## Release gate / وضعیت انتشار
 All 27 drafts are available for editorial review. The branch comparison confirmed 29 Markdown-only files and zero commits behind main. These are draft guides, not certified exhaustive source documentation. Remaining checks: full source/translation verification, CI on the final head, and owner-approved UI integration in a separate phase.
 تمام ۲۷ پیش‌نویس آماده بازبینی محتوایی هستند. مقایسه شاخه ۲۹ فایل Markdown و عدم عقب‌ماندگی از شاخه اصلی را تأیید کرد. بررسی جامع کد و ترجمه، CI آخرین نسخه و طراحی رابط با تأیید مالک همچنان باقی است.
+
+## Post-baseline additions
+- PR #31 merged as initial drafts. [HELIX](helix.md) — SIGNATURE, guide draft 28; source-based scheduling and rescheduling explanation, integration and CI pending. No guide UI changes.

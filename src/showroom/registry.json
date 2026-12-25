@@ -338,7 +338,18 @@
     "status": "ready",
     "brand": "VITALIS",
     "industry": "clinic",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "helix",
+    "category": "web",
+    "en": "Specialist discovery and patient appointment management",
+    "fa": "انتخاب متخصص و مدیریت نوبت مراجعه‌کننده",
+    "color": "#327e6b",
+    "status": "ready",
+    "brand": "HELIX",
+    "industry": "clinic",
+    "tier": "SIGNATURE"
   },
   {
     "id": "corporate",
