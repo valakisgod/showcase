@@ -762,3 +762,6 @@
 
 ## PULSE 03 / showroom integration
 - Updated existing fitness registry entry to ESSENTIAL, bilingual workout tracking description, lime accent, original lightweight pulse SVG and matching showroom/control tokens. Existing lazy route retained; no additional sample count or dependencies. Build/browser tests pending. Next quality gate.
+
+## PULSE 04 / quality gate initiated
+- Reset completed sets for a movement when its rep/time target changes; guard empty plans and session submission, capture timestamp outside state updater. CI and browser/device acceptance pending. Existing sample upgrade, no count increment.
