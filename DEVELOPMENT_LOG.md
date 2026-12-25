@@ -1131,3 +1131,6 @@ Added cycle-wide paired planned/actual bars with sets/sessions toggle, active we
 
 ### APEX REFORGE stage 3
 Extended existing scenario simulator with four session-local captured configurations, comparison of base/draft/captures by sets or sessions, load/remove controls and explicit invalid removed-week scope. Existing scenario A and bounded simulation retained; no plan mutation. CI and device visual review pending. Next: final polish and bilingual guide.
+
+### APEX REFORGE stage 4
+Polished compact navigation, typography and focus; guarded removed-week scenario A comparisons and stale session detail; updated bilingual guide. Existing modules stay mounted, retaining scenario settings across navigation. Ready for CI and visual acceptance; no new dependencies or personalized training recommendations.
