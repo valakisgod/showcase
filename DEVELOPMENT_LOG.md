@@ -647,3 +647,6 @@
 
 ## MINT 01 / financial dashboard
 - Finance SIGNATURE direction: emerald identity, bilingual sample wallet balances and transaction-derived totals, 7/14/30-day balance trend with selectable day, period income/expenses and recent activity. Shared typed wallet/entry model for next stages. Fictional USD, no banking, persistence or financial advice. Not registered yet; build/device tests pending. Next wallet management and transfers.
+
+## MINT 02 / wallet engine
+- Create up to ten named zero-balance wallets with color selection and duplicate-name prevention. Internal transfers use paired entries sharing transferId, cent-rounded amount, distinct wallets, sufficient balance validation and signature-bound review. Excluded transfer entries from income/expense KPIs; total balance conserved. Session-local transfer history. No real money movement, banking or persistence. Build/device tests pending. Next transaction management.
