@@ -429,6 +429,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "momentum",
+    "category": "app",
+    "en": "Advanced booking and capacity management",
+    "fa": "رزرو پیشرفته و مدیریت ظرفیت",
+    "color": "#ff8969",
+    "status": "ready",
+    "brand": "MOMENTUM",
+    "industry": "booking",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "portfolio",
     "category": "web",
     "en": "Portfolio",
