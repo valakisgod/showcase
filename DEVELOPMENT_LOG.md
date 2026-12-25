@@ -653,3 +653,6 @@
 
 ## MINT 03 / transaction engine
 - Bilingual income/expense creation, editing and confirmed deletion; wallet/date/category selection, combined text/type/wallet/category filters and amount/date sort. Cent-rounded validation, no future dates, current wallet solvency guard on mutations. Paired transfers read-only. Shared entries update dashboard and wallet totals. Historical intraday solvency not enforced; user-entered titles shared across languages. Session-local only. Build/device tests pending. Next savings goals.
+
+## MINT 04 / savings goals
+- Up to eight session-local goals with name, color, target and date. Dedicated zero-opening goal subaccounts, paired transfer allocation/release, sufficient funds and target cap validation, signature review, progress and spendable/allocated totals. Normal transfer and transaction selectors exclude goal accounts. Goal subaccounts still appear in wallet cards and transfer history; no goal edit/delete yet. No real money movement or persistence. Build/device tests pending. Next recurring transactions.
