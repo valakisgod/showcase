@@ -53,3 +53,5 @@
 .demo-card[data-demo=vector] .demo-device{background:#101d20;color:#73e5d2}.demo-card[data-demo=vector] i{background:#192d31;border:1px solid #47716e;border-radius:6px}.demo-card[data-demo=vector] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#192d31 0 12%,#73e5d2 12% 16%,#192d31 16% 20%)}
 
 .demo-card[data-demo=prism] .demo-device{background:#15101f;color:#c4a4ff}.demo-card[data-demo=prism] i{background:#21182f;border:1px solid #75649c;border-radius:6px}.demo-card[data-demo=prism] i:first-child{grid-column:span 3;background:conic-gradient(from 45deg,#21182f,#9475df,#362351,#c4a4ff,#21182f)}
+
+.demo-card[data-demo=oracle] .demo-device{background:#17160f;color:#e3c36c}.demo-card[data-demo=oracle] i{background:#30291b;border:1px solid #76633b;border-radius:8px}.demo-card[data-demo=oracle] i:first-child{grid-column:span 3;background:radial-gradient(ellipse,#e3c36c 0 9%,#17160f 10% 22%,#76633b 23% 24%,#30291b 25% 40%,#17160f 41%)}
