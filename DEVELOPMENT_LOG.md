@@ -806,3 +806,6 @@
 
 ## KINETIC 06 / showroom integration
 - Registered fitness PREMIUM KINETIC as sample 30 on branch, bilingual description, original cyan SVG, lazy DemoViewer route and matching micro controls. No dependencies. Main remains 29 until merge. CI/browser/device acceptance pending. Next quality gate.
+
+## KINETIC 07 / quality gate
+- Reviewed shared session calculations, zero-safe charts, module state preservation and lazy registration. Adjusted radar label viewport and front/rear selection consistency. CI and physical browser/device acceptance pending.
