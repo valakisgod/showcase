@@ -898,3 +898,6 @@
 ## OMNIS / Stage 05 ANOMALY RADAR
 - Shared filtered records, five metrics, adjustable absolute Z threshold 1–4, population mean/SD, month-angle and absolute-Z radius radar, ranked flagged records and inspection. Explicit insufficient/constant data and no-hit states. Descriptive flags, not fraud detection. CI/browser pending. Next COMMAND CENTER.
 - Owner requirement: after OMNIS completion audit all 36 exhibits and prepare separate bilingual FA/EN guides for advanced, complex or explanation-worthy samples; include purpose, features, controls, business value, differentiation, technical behavior and limitations. Proposed docs/exhibits/ location; no UI changes until dedicated guide design is agreed. Continue this practice for later exhibits.
+
+## OMNIS / Stage 06 COMMAND CENTER
+- Default overview with shared filtered KPIs, data coverage, five direct module links, monthly revenue signal and market distribution. Fixed three-month linear revenue projection and fixed |Z| >= 2 revenue flag summary explicitly distinguished from module-specific settings. Missing history and undefined variance handled. Responsive cards, no dependencies; CI and browser acceptance pending. Next cinematic experience.
