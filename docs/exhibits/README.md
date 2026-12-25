@@ -61,3 +61,5 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 | Fitness | [FORGE](forge.md), [KINETIC](kinetic.md), [APEX](apex.md), [OLYMPUS](olympus.md) | PULSE |
 | Analytics | [VECTOR](vector.md), [PRISM](prism.md), [ORACLE](oracle.md), [OMNIS](omnis.md) | NEXORA |
 | Foundation | [TEMPO](tempo.md), [ATLAS](atlas.md), [SENTIENT](sentient.md) | VITALIS, MONOLITH, AURA |
+
+- Final source verification 01: inspected ForgeHistory, ForgeTraining, KineticDashboard, KineticProgress, KineticData, ApexCommand, ApexScenario, ApexCalendar and ApexActual. Supplemented three bilingual guides. Direct module checks for FORGE, KINETIC and APEX complete; remaining families pending. PR #31 stays draft; no runtime changes.
