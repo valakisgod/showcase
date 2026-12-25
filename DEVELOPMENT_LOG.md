@@ -1209,3 +1209,6 @@ Added fixed directed division dependencies, bounded initial stress, three determ
 
 ## DOMINION / Stage 06 Parallel Futures
 Added read-only reference, selected and adverse hypothetical paths over 3/6/12/24 months. Adjustable monthly market/cost assumptions, live opportunity/resilience weighting, SVG comparison and month cursor, end-horizon values and reset. Reference is flat; adverse reduces market by five points and increases costs by five within bounds. Synthetic index only, not a financial forecast. No new dependencies; CI and visual tests pending.
+
+## DOMINION / Stage 07 Sovereign Intelligence Reports
+Added five independent session-local live allocation captures, live/capture selection, six metric comparisons and six division differences (report minus live), clear captures and CSV export of selected fictional allocation and derived metrics. CSV uses stable English identifiers; browser download not yet verified. Responsive table, bilingual UI, no dependencies. CI and visual acceptance pending.
