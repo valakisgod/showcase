@@ -128,3 +128,6 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [LEVIATHAN — BLACK CITADEL](leviathan.md) — MASTERPIECE / Inventory — FA/EN logistics simulation guide.
 
 - [OMNIPOTENT — ABSOLUTE SOVEREIGN](omnipotent.md) — 060 / MASTERPIECE / FA–EN
+
+## Full family coverage / پوشش کامل خانواده
+Owner requested a guide for every registered exhibit, regardless of tier. The previous nine exclusions are now covered: [ÉLAN](fashion.md), [AXIS](estate.md), [EMBER](restaurant.md), [LEDGER](finance.md), [PULSE](fitness.md), [NEXORA](analytics.md), [VITALIS](clinic.md), [MONOLITH](corporate.md), [AURA](portfolio.md). All 60 registry IDs now have a dedicated FA/EN guide. Existing 51 guides are unchanged; their earlier draft/review status is not upgraded by this inventory. No UI integration.
