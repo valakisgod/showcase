@@ -1,0 +1,5 @@
+# TEMPO — FOUNDATION
+## فارسی
+هدف و ارزش: نمایش زمان‌بندی خدمات با مدت متفاوت و جلوگیری از هم‌پوشانی. خدمت ۳۰، ۶۰ یا ۹۰ دقیقه‌ای و یکی از هفت روز آینده را انتخاب کنید. ساعت شروع در گام‌های ۳۰ دقیقه‌ای بین ۹ تا ۱۸ ارائه می‌شود؛ پایان باید حداکثر ۱۸ باشد. ثبت نوبت تمام شروع‌های متداخل همان روز را غیرفعال می‌کند؛ لغو دوباره ظرفیت را آزاد می‌کند. تعداد زمان‌های آزاد، تعداد شروع‌های ممکن برای خدمت فعلی است، نه تعداد نوبت‌های مستقل قابل فروش. برخلاف رزرو ساده VITALIS، مدت خدمت در تشخیص تداخل لحاظ می‌شود. داده محلی و موقت؛ بدون تقویم مشترک یا رزرو واقعی.
+## English
+Purpose and value: demonstrate duration-aware service scheduling and overlap prevention. Choose a 30/60/90-minute service and one of the next seven days. Starts are offered in 30-minute increments from 09:00, with completion by 18:00. Booking disables overlapping starts on that day; cancellation restores availability. Available slots count possible starts for the current service, not independent saleable appointments. Unlike VITALIS's fixed slots, overlap detection accounts for service duration. Session-local; no shared calendar or real booking.
