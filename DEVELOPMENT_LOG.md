@@ -1290,3 +1290,6 @@ Added original SVG isometric topology with seven selectable facilities, stock-de
 
 ## LEVIATHAN / Stage 03 Inventory Matrix
 Added all 28 facility/SKU cells, on-hand and inbound counts, adjustable 0–800 shortage threshold, shortage-only facility filter, shared selection and per-SKU projected shortage inspector. Capacity band distinguishes occupied, inbound reserved and free space. Read-only derived inventory, no mutation or backend. Responsive horizontal table scroll; CI and visual tests pending.
+
+## LEVIATHAN / Stage 04 Logistics Engine
+Connected reviewed dispatch, direct linked destinations, product and integer quantity, live maximum transferable, origin stock and destination free-capacity preview, active cargo list and explicit arrival/cancellation confirmation. Shared network updates map, inventory and metrics; model reserves inbound capacity and conserves assets. Review invalidated on draft/network change; cancellation disabled when return capacity unavailable. Session-only manual simulation, no automatic delivery. CI and browser review pending.
