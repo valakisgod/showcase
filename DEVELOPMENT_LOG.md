@@ -1042,3 +1042,6 @@ Added pure bounded atomic capacity/team transfer with conservation, shared-state
 
 ## AESCURA / Stage 04 Disruption Lab
 Added independent draft for multi-facility selection, bounded demand surge and capacity loss, recovery interpolation toward current snapshot, three-stage unmet comparison and per-facility before/after. Explicit apply to shared state; draft reset does not mutate network. Teams unchanged, no predictive or clinical claims, no dependencies. CI and visual acceptance pending. Next capacity projections.
+
+## AESCURA / Stage 05 Capacity Projections
+Added read-only illustrative compound monthly scenarios (3/6/12 months), network or facility scope, independent demand/capacity rates -10% to +20%, per-facility rounding and existing bounds, SVG curves, month inspection and first local unmet month including baseline. No forecast claim, no shared state mutation or new dependencies. CI and visual acceptance pending. Next reports.
