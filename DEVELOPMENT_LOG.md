@@ -1221,3 +1221,33 @@ Created docs/exhibits/dominion.md with dedicated FA/EN instructions for all six 
 
 ## DOMINION / Stage 10 Integration
 Registered corporate MASTERPIECE exhibit 056, lazy viewer route, shared tier seal via registry, scoped accents, original SVG cover and guide index draft 47. Added four deterministic model tests covering conservation, invalid transfers, propagation and recovery. No guide UI changes. Foundation CI and browser acceptance pending; do not merge until green and owner approval.
+
+## AION / Stage 01 Temporal Engine
+Owner approved AION concept 057 MASTERPIECE booking: icy teal, deep navy, violet, temporal core. Added local seven-day model, 15-minute slots 08:00–20:00, three specialists, two rooms, one shared equipment resource, validated atomic placement/reschedule, overlap detection, earliest same-day candidate and daily metrics. Maximum 120 bookings, duration 15–120 minutes. No backend. UI, disruption/optimization and CI pending.
+
+## AION / Stage 02 Time Core
+Added bilingual command UI, actual daily utilization/conflict/booked-minute metrics, seven-day selection, animated SVG temporal core with unique gradient, 48 ticks, utilization arc, time cursor and three specialist tracks with active booking count. Visibility/reduced-motion safeguards, scoped CSS, no dependencies. Seed data only until scheduler; browser/CI pending.
+
+## AION / Stage 03 Smart Scheduler
+Added bilingual booking creation/edit/cancellation, resource conflict status, earliest same-day suggestion, review/confirmation and shared command metrics. Day change discards draft. Initial scheduler ID sequence is component-local and requires correction before final integration to prevent collisions on day changes. CI/browser pending.
+
+## AION / Stage 04 Resource Matrix
+Added six-resource by 48-slot live occupancy grid, category filter, clickable time cursor, per-resource occupied/free capacity and selected-slot booking IDs. Responsive horizontal matrix scroll, bilingual labels. Fixed stage 03 ID collision by selecting an unused local ID from current bookings rather than remount-local counter; deleted IDs may be reused. CI/browser pending.
+
+## AION / Stage 05 Disruption Lab
+Added pure deterministic outage impact and same-day recovery proposal for specialists, rooms and shared equipment. Preserve unaffected bookings and assigned resources; process affected bookings chronologically, search later valid slots, report unresolved and total delay for resolved moves. Bilingual interactive controls and before/after tracks; no live mutation or cancellation. Outage is hypothetical, not a persistent resource closure. CI/browser pending.
+
+## AION / Stage 06 Chrono Optimizer
+Added deterministic greedy earlier-slot compaction, bounded per-booking advance, resource/duration/day preservation, atomic conflict validation, before/after tracks and explicit review tied to current rows/day/limit. Reports total advance separately from signed day-span reduction; no claim of global optimality or saved service duration. CI/browser pending.
+
+## AION / Stage 07 Temporal Intelligence
+Added seven-day aggregate report, specialist utilization comparison SVG, daily booking/minute/conflict metrics, five independent session-only booking snapshots, report-minus-live comparisons and CSV export with stable English columns. No backend or persistent storage. CSV download and browser behavior not yet verified; Foundation CI pending.
+
+## AION / Stage 08 Sovereign Experience
+Six bilingual workspaces with persistent mounted state, shared day selector and live KPIs, responsive navigation, scoped transitions and reduced-motion handling. Hidden command orbit explicitly pauses. Scheduler draft still resets on day change intentionally. Hardened earliest-slot input validation. No new dependencies. Browser/CI pending; guide and integration next.
+
+## AION / Stage 09 Bilingual Guide
+Added dedicated FA/EN guide docs/exhibits/aion.md and indexed it. Covers six workspaces, suggested demonstration, capacity denominator, greedy optimization and outage limits, session-only storage and CSV. Guide stays outside UI pending separate approved integration. Final registry and CI pending.
+
+## AION / Stage 10 Integration
+Registered 057 MASTERPIECE booking, lazy viewer route, automatic tier seal via registry, scoped accents, original SVG cover and four model tests. Main remains unchanged until PR approval and green CI. Manual browser/mobile review pending.

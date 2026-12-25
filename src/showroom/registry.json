@@ -484,6 +484,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "aion",
+    "category": "app",
+    "en": "Temporal command, scheduling and recovery simulation",
+    "fa": "فرماندهی زمان، رزرو و شبیه‌سازی بازیابی",
+    "color": "#83c7cc",
+    "status": "ready",
+    "brand": "AION",
+    "industry": "booking",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "portfolio",
     "category": "web",
     "en": "Portfolio",
