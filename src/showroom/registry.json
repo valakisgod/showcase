@@ -277,13 +277,13 @@
   {
     "id": "analytics",
     "category": "dashboard",
-    "en": "Analytics",
-    "fa": "داشبورد مدیریتی",
+    "en": "Business KPI dashboard and monthly reports",
+    "fa": "داشبورد شاخص‌های کسب‌وکار و گزارش ماهانه",
     "color": "#6797dc",
     "status": "ready",
     "brand": "NEXORA",
     "industry": "analytics",
-    "tier": ""
+    "tier": "ESSENTIAL"
   },
   {
     "id": "clinic",
