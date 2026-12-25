@@ -678,3 +678,6 @@
 
 ## CAPITAL 03 / budget architect
 - Six editable fictional expense categories, editable monthly income, cent-rounded bounded category limits/spending, total planned/actual/remaining and unallocated income, oversubscription warning, 80% near-limit and over-limit status, zero-limit handling, status filters and reset. Bilingual responsive cards with accessible progress bars. Budget is independent of historical and forecast assumptions; no persistence or automatic transaction imports. Build/browser checks pending. Next scenario comparison.
+
+## CAPITAL 04 / scenario lab
+- Three editable optimistic/baseline/stress assumptions with common opening balance and 3/6/12-month horizon. Monthly compound income/expense growth, shared-axis comparison with distinct line patterns, month inspection, final balances, first negative month and reset. Bilingual responsive cards and bounded inputs. Scenarios independent of other modules; no probabilities, taxes, investment returns or persistence. Build/browser checks pending. Next analytical reports and cross-module assumption handoff.
