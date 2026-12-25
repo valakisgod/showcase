@@ -913,3 +913,5 @@
 - Created docs/exhibit-guides branch and docs/exhibits/README.md with inventory of all 36, 18 priority candidates and 18 additional review candidates. Source audit and bilingual guides pending; analytics first. No UI changes.
 
 - Analytics review: OMNIS, ORACLE, PRISM and VECTOR bilingual guides drafted; VECTOR selected additionally because table search and bar normalization require explanation. NEXORA reviewed, no dedicated guide currently required (straightforward KPI/chart controls). OMNIS guide based on implementation history and reviewed forecast source; full module source cross-check still pending. Other families pending. No UI changes.
+
+- Fitness initial review: PULSE, FORGE, KINETIC, APEX, OLYMPUS entry components inspected. Four bilingual guides drafted; FORGE additionally selected for planned vs actual logging. PULSE currently does not require separate guide; planned reps/seconds already labeled. Detailed imported module cross-check pending for four guides. Total initial review 10/36, drafts 8. Next finance. No UI changes.
