@@ -1275,3 +1275,6 @@ Added opt-in timed playback within chamber, 6/12/20/30-second dwell, pause/resum
 
 ## NOCTURNE / Stage 08 Final Experience
 Unified gallery, studio, curator and editions into four responsive workspaces. Mounted hidden panels retain local selection; explicit hidden CSS pauses motion. Shared composition, route and capture counts; quick studio capture, restore-to-studio, same-work selection preserves edits, chamber opener focus restoration, native select/input arrow handling. Original vector brand mark. Other-work selection still resets composition unless captured. Browser and CI pending.
+
+## NOCTURNE / Stage 09 Bilingual Guide
+Added dedicated FA/EN guide covering all four workspaces, cinematic journey, controls, session-only state and implementation limitations. Indexed in exhibit documentation; no UI guide integration. Registry, cover, lazy route, tests and CI pending.
