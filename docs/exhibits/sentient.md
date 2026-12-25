@@ -1,0 +1,5 @@
+# SENTIENT — FOUNDATION
+## فارسی
+هدف و ارزش: نمایش رابط کاربری دستیار دیجیتال و مدیریت وظایف. حالت گفتگو، تحلیل یا برنامه‌ریزی را انتخاب و پیام حداکثر ۵۰۰ نویسه ارسال کنید. پاسخ ثابت هر حالت مستقل از محتوای پیام است؛ تغییر حالت پاسخ پیام‌های قبلی را عوض نمی‌کند. گفتگو قابل پاک‌سازی است. وظایف را جداگانه با حداکثر ۱۲۰ نویسه اضافه، تکمیل یا حذف کنید؛ پیشرفت نسبت تعداد تکمیل‌شده به کل است. وظایف از گفتگو خودکار تولید یا اجرا نمی‌شوند. این نمونه شبیه‌ساز رابط است، نه هوش مصنوعی واقعی؛ بدون مدل، API، ارسال به سرور یا حافظه پایدار.
+## English
+Purpose and value: demonstrate a digital assistant interface and task management. Choose Chat, Analysis or Planning and submit a message up to 500 characters. Each mode returns a fixed response independent of message content; switching modes does not change previous replies. Clear conversation independently. Add tasks manually (up to 120 characters), mark complete or delete; progress is completed count divided by total. Tasks are not automatically generated or executed from chat. Interface simulation, not real AI; no model, API, server transmission or persistent memory.
