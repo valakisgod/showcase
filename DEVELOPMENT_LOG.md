@@ -778,3 +778,6 @@
 
 ## FORGE 03 / personal records
 - Derive heaviest completed set, highest reps per set and highest per-exercise session volume from retained logged sessions. Bilingual exercise filter and empty state; no estimated max or lifetime claims. No dependencies. CI/browser pending. Next performance history.
+
+## FORGE 04 / performance history
+- Added retained-session history with volume/heaviest weight/set metrics, 7/14/30-session filters, absolute latest-vs-previous change, selectable session bars and details. Descriptive comparison only; no dependencies. CI/browser pending. Next showroom integration.
