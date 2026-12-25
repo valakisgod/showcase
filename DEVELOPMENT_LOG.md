@@ -742,3 +742,6 @@
 
 ## TITAN 06 / executive intelligence
 - Shared strategy plans and transfer history at root, extracted reusable strategy evaluator, added live selected-scope executive report with balance sheet, monthly flow, baseline crisis, strategy comparison, related transfer counts and gross volume, negative net worth and cash-flow observations. Transfer volume is not income; descriptive session-local report, no export or audit claims. Build/browser tests pending. Next showroom integration.
+
+## TITAN 07 / showroom integration
+- Registered finance MASTERPIECE as sample 28 on expansion branch, added original lightweight SVG exhibit, titanium card/control tokens and lazy DemoViewer route. No dependencies. Main remains 27 until merge. Build, CI and browser/device acceptance pending. Next quality gate.
