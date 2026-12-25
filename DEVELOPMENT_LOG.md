@@ -1233,3 +1233,6 @@ Added bilingual booking creation/edit/cancellation, resource conflict status, ea
 
 ## AION / Stage 04 Resource Matrix
 Added six-resource by 48-slot live occupancy grid, category filter, clickable time cursor, per-resource occupied/free capacity and selected-slot booking IDs. Responsive horizontal matrix scroll, bilingual labels. Fixed stage 03 ID collision by selecting an unused local ID from current bookings rather than remount-local counter; deleted IDs may be reused. CI/browser pending.
+
+## AION / Stage 05 Disruption Lab
+Added pure deterministic outage impact and same-day recovery proposal for specialists, rooms and shared equipment. Preserve unaffected bookings and assigned resources; process affected bookings chronologically, search later valid slots, report unresolved and total delay for resolved moves. Bilingual interactive controls and before/after tracks; no live mutation or cancellation. Outage is hypothetical, not a persistent resource closure. CI/browser pending.
