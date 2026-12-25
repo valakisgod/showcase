@@ -1157,3 +1157,6 @@ Guarded native dialog open, restored previous scroll and demo-open state on fail
 
 ### BLACKOUT FIX stage 3
 Added independent bilingual HTML startup status and manual retry after entry-script error or 12-second empty-root timeout; hides on React mount. Scoped runtime fallback also offers explicit reload for cached rejected lazy imports. No automatic reload, cache clearing or new dependency. Browser fault injection and CI pending; root cause remains unconfirmed.
+
+### BLACKOUT FIX stage 4
+Added three Node VM startup fault-injection tests covering entry-script failure, timeout with late mount, and normal mount; verifies explicit retry and timer/observer cleanup. These are simulated DOM tests, not browser integration tests. Manual browser regression remains required: repeated demo open/close, Escape, history, tab visibility, blocked lazy chunk, console capture during actual blackout. CI pending.
