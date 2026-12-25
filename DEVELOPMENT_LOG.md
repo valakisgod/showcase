@@ -1018,3 +1018,6 @@
 
 ## SYNAPSE / Stage 06 Experience Polish
 - Four accessible workspaces (network, resources, referral, intelligence) with hidden mounted panels preserving selections/drafts, shared visit state, network shortcuts, decorative SVG hero, compact responsive navigation and finite reduced-motion-aware transitions. Existing matrix styling and seed unchanged. No dependencies; CI/device acceptance pending. Next Bilingual Guide.
+
+## SYNAPSE / Stage 07 Bilingual Guide
+- Added equivalent FA/EN guide covering shared network scope, resource matrix, guarded transfers, utilization gap and slot ranking, tier differentiation and synthetic limitations. Indexed as draft 30. No runtime changes. Next Integration & CI.
