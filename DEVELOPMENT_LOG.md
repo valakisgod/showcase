@@ -1386,3 +1386,6 @@ CI passed 70/70 tests and build; budget failed because 59 SVG covers existed for
 
 ### OMNIPOTENT responsive hotfix
 User screenshot showed collapsed Persian header columns. Scoped grid header and width safeguards to Omnipotent; named container query handles mobile preview independently of browser width. Existing visual identity and seal preserved. CI and visual retest pending.
+
+### Full family guide coverage
+Audited 60 registry IDs against docs/exhibits. Added nine previously excluded guides after reviewing their entry components (Fashion, Axis, Ember, Ledger, Pulse, Nexora, Vitalis, Monolith, Aura). Each includes equivalent FA/EN purpose, features, walkthrough, technical behavior and value/limitations. Existing 51 guide files untouched. Documentation-only; UI integration and CI pending.
