@@ -1383,3 +1383,6 @@ PR #61 initial verify: 68/70 tests passed, including all five Omnipotent model t
 
 ### Stage 12 release asset correction
 CI passed 70/70 tests and build; budget failed because 59 SVG covers existed for 60 entries. Added lightweight static cover derived from existing OmnipotentNexus geometry and palette. No exhibit UI or seal changes. CI rerun pending.
+
+### OMNIPOTENT responsive hotfix
+User screenshot showed collapsed Persian header columns. Scoped grid header and width safeguards to Omnipotent; named container query handles mobile preview independently of browser width. Existing visual identity and seal preserved. CI and visual retest pending.
