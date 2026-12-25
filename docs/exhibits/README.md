@@ -71,3 +71,5 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 - Final source verification 04: reviewed initial source portions of SaffronMenu, PalateMap/Menu/Composer, VelvetRooms/Atmosphere/Tasting/Occasion, VerdantViewing and HorizonDetail. Five guides supplemented with verified interactions. Remaining source portions, nested SaffronOrder/PalateTableExperience/HorizonViewing and other modules pending. PR #31 stays draft; no runtime changes.
 
 - Final source verification 05: inspected initial portions of six Ambrosia modules, AetherInterior, SaffronOrder, PalateTableExperience and HorizonViewing. Five guides supplemented. Remaining source portions and Obsidian nested modules pending; PR #31 stays draft. No runtime changes.
+
+- Final source verification 06: retrieved 15 modules; fully inspected ObsidianPlan/Residence/Concierge and MaisonStudio, checked initial portions of ObsidianTower and ten fashion modules. Five guides supplemented. Remaining source portions and CI pending; PR #31 stays draft. No runtime changes.
