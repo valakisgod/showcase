@@ -1098,3 +1098,6 @@ Implementation pending: shared lightweight SVG/CSS TierSeal component; compact s
 ## FAMILY HALLS / سالن‌های تخصصی
 - Owner approved 12 registry-driven industry halls, each with original lightweight SVG identity, distinct palette, bilingual title and five-tier availability indicator. Default showroom opens family selection; selected hall sorts existing exhibits by ASCENSION tier. All-exhibits fallback and existing category filters retained; reveal events select the correct family before focusing a card. No demo redesign or new dependency. 49/60 exhibits; new exhibits automatically join their industry hall. Responsive layout and manual visual verification pending CI.
 - فارسی: دسته‌بندی خودکار ۱۲ خانواده، کاور اختصاصی، شمارش سطوح، حفظ مهرها و نمایش همه نمونه‌ها. تست و ادغام هنوز انجام نشده است.
+
+## IMPERIUM / ELITE corporate
+Implemented local scenario cloning (max six), balanced resource allocation, strategy intensity, deterministic fictional revenue/risk, illustrative quarterly comparison, risk matrix and bounded history. Bilingual guide draft 41, original SVG cover, lazy route and corporate family registry integration. Candidate 50/60. CI and device validation pending; no dependencies or guide UI changes.
