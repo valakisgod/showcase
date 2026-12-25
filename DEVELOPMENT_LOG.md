@@ -873,3 +873,6 @@
 
 ## EXPANSION VI / PRISM PREMIUM / analytical core
 - Added 108 deterministic synthetic rows, 12 months, three markets and three segments; combined filters, KPI totals, relative heat matrix with cell drilldown, segment comparison and Pearson scatter analysis with null for undefined correlation. Bilingual responsive CSS. No dependencies. Next: cover, lazy route, registry and CI. Browser/device acceptance pending.
+
+## PRISM PREMIUM / showroom integration
+- Original crystalline SVG cover, exhibit 034 registry, lazy DemoViewer route, scoped showroom and micro styling, reduced-motion-aware interaction polish. Main remains 33 until CI and merge. Browser/device acceptance pending. Next ORACLE ELITE.
