@@ -51,3 +51,5 @@
 .demo-viewport[data-product=fortune]{--micro-accent:#d1dce9;--micro-radius:8px;--micro-focus:#e3e9f1}
 
 .demo-viewport[data-product=titan]{--micro-accent:#a5d5ff;--micro-radius:8px;--micro-focus:#e1edff}
+
+.demo-viewport[data-product=forge]{--micro-accent:#f5a46b;--micro-radius:8px;--micro-focus:#ffe0bd}

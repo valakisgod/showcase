@@ -41,3 +41,5 @@
 .demo-card[data-demo=titan] .demo-device{background:#090d15;color:#a5d5ff}.demo-card[data-demo=titan] i{background:#26384f;border:1px solid #52647f;border-radius:6px}.demo-card[data-demo=titan] i:first-child{grid-column:span 3;background:radial-gradient(circle,#c6d6ed 0 12%,#26384f 13% 25%,#a5d5ff 26% 27%,#090d15 28%)}
 
 .demo-card[data-demo=fitness] .demo-device{background:#111710;color:#c3f56a}.demo-card[data-demo=fitness] i{background:#303e24;border:1px solid #59694c;border-radius:6px}.demo-card[data-demo=fitness] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#c3f56a 65%,#35432a 65%)}
+
+.demo-card[data-demo=forge] .demo-device{background:#151210;color:#f5a46b}.demo-card[data-demo=forge] i{background:#33241b;border:1px solid #a36d47;border-radius:6px}.demo-card[data-demo=forge] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#241b16 0 9px,#f5a46b 9px 12px)}

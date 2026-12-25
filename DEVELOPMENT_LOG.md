@@ -765,3 +765,25 @@
 
 ## PULSE 04 / quality gate initiated
 - Reset completed sets for a movement when its rep/time target changes; guard empty plans and session submission, capture timestamp outside state updater. CI and browser/device acceptance pending. Existing sample upgrade, no count increment.
+
+- PULSE PR #21 CI passed; merged 08348b20fc41bedd13e0383f11286c674b3cbe03. Main 28/60, fitness ESSENTIAL upgraded. Browser/device acceptance pending.
+## FORGE 00 / scope
+- Fitness SIGNATURE, sample 29. Copper/industrial identity, bilingual workout builder, exercise library, editable sets/reps/weights, session log and personal records based on logged data. Session-local, no dependencies, lazy route. Next workout builder.
+
+## FORGE 01 / workout builder
+- Added standalone bilingual copper-themed workout builder, six-exercise library with group filters, duplicate prevention, editable bounded sets/reps/kg and calculated target volume. Session-local, no dependencies. Route, session logging, records and CI pending.
+
+## FORGE 02 / training execution
+- Snapshot workout at session start; independent actual weight/reps per set, completion/undo, logged volume and partial completed-set submission, confirmed discard. Root session history capped at 100, session-local. No dependencies. CI/browser pending. Next personal records.
+
+## FORGE 03 / personal records
+- Derive heaviest completed set, highest reps per set and highest per-exercise session volume from retained logged sessions. Bilingual exercise filter and empty state; no estimated max or lifetime claims. No dependencies. CI/browser pending. Next performance history.
+
+## FORGE 04 / performance history
+- Added retained-session history with volume/heaviest weight/set metrics, 7/14/30-session filters, absolute latest-vs-previous change, selectable session bars and details. Descriptive comparison only; no dependencies. CI/browser pending. Next showroom integration.
+
+## FORGE 05 / showroom integration
+- Registered FORGE as fitness SIGNATURE, sample 29 on branch; bilingual description, original copper SVG, matching card/control styles and lazy DemoViewer route. No new dependencies. Main remains 28 until merge. Next quality gate; CI and browser/device acceptance pending.
+
+## FORGE 06 / quality gate initiated
+- Reviewed session snapshot, completed-set-only records, history selection and empty states. Clarified numeric input step and stale record selection. CI and physical browser/device acceptance pending; no merge before CI success.

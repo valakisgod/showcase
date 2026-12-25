@@ -231,6 +231,17 @@
     "tier": "ESSENTIAL"
   },
   {
+    "id": "forge",
+    "category": "app",
+    "en": "Workout builder and personal records",
+    "fa": "برنامه‌ساز تمرین و رکوردهای شخصی",
+    "color": "#f5a46b",
+    "status": "ready",
+    "brand": "FORGE",
+    "industry": "fitness",
+    "tier": "SIGNATURE"
+  },
+  {
     "id": "analytics",
     "category": "dashboard",
     "en": "Analytics",
