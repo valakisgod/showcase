@@ -1068,3 +1068,5 @@
 
 ## MUSE / PREMIUM
 - Created expansion/muse from merged MOMENTUM main. Implemented three original SVG artworks, bilingual category filters, session-local favorites, bounded zoom and directional pan, immersive modal exhibition and artwork notes. Scoped CSS and bilingual guide added. Registry, lazy route, cover, identity, guide index and CI pending.
+
+- MUSE integrated after ECHO: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 47/60. CI and manual device testing pending.
