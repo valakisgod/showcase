@@ -7,3 +7,7 @@ Purpose: cinematic couture house for creating and presenting bespoke designs. Se
 ## جزئیات تکمیلی / Additional mechanics
 پرونده نیازمند پنج اندازه معتبر است؛ هزینه شامل طراحی، مواد فعال، خدمات و اولویت ۳۵۰ دلار است. زمان نمونه ۳۰ یا ۱۴ روز؛ ثبت تکراری پرونده یکسان مسدود است. AUTO پس از دو بازه دوثانیه‌ای زیر ۴۵ FPS کیفیت را کاهش می‌دهد؛ ترجیح کاهش حرکت حتی در حالت دستی LITE را تحمیل می‌کند. پایش فقط هنگام مشاهده صحنه و فعال بودن صفحه است.
 Dossiers require five valid measurements; estimate includes design, active materials, services and $350 priority. Sample lead times are 30 or 14 days; duplicate identical dossiers are blocked. AUTO downgrades after two 2-second windows below 45 FPS; reduced motion forces LITE even in manual modes. Monitoring requires visible scenes and an active page.
+
+## رفتار تکمیلی / Further verified behavior
+شش متریال نمونه برای لایه بالا، پایین و رویه وجود دارد؛ هزینه رویه فقط در صورت فعال بودن آن محاسبه می‌شود. نمایش خودکار تالار هر شش ثانیه تغییر می‌کند و جهت لباس عوض می‌شود؛ خروج از محدوده دید یا مخفی شدن صفحه پخش و صدا را متوقف می‌کند.
+Six sample textiles serve top, bottom and overlay; overlay cost applies only when enabled. Exhibition autoplay changes hall and flips garment orientation every six seconds; leaving view or hiding the page stops playback and sound.
