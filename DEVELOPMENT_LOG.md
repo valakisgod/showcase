@@ -713,3 +713,6 @@
 
 ## FORTUNE 06 / wealth intelligence
 - Lifted stress shocks to parent state and added bilingual live descriptive report across holdings, allocation targets and risk shocks. Portfolio value, unrealized gain, cost-relative return, effective classes, stressed value, stress contribution and approximate turnover; invalid targets and zero denominators guarded. Turnover report approximate versus cent-rounded rebalance. Existing styles reused; no dependencies or historical/probabilistic claims. Build/browser tests pending. Next showroom integration.
+
+## FORTUNE 07 / showroom integration
+- Registered finance ELITE sample 27 with bilingual metadata, lazy viewer route, original lightweight SVG exhibit and platinum micro/card styles. Branch 27/60, finance 4/5; main 26/60. No new dependencies. Build, bundle budget and physical/browser acceptance pending. Next quality gate.
