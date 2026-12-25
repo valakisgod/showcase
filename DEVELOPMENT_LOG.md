@@ -1043,3 +1043,6 @@
 - Created expansion/echo after CHRONOS merge. Implemented bilingual portfolio, three original SVG artworks, category navigation, native modal details, capabilities and simulated inquiry. Added responsive scoped CSS and dedicated bilingual guide. Registry, lazy route, cover, identity selectors, guide index and CI pending. No device tests yet.
 
 - ECHO integrated after AURA (ESSENTIAL): lazy route, registry, original cover, showroom/micro identity and guide index. Candidate 42/60; CI and manual acceptance pending.
+
+## NEXUS STOCK / SIGNATURE
+- Created expansion/nexus-stock after ECHO merge. Bilingual inventory simulation, search/filter, live metrics, bounded integer adjustments and 30-entry session history. Scoped CSS and bilingual guide added. Registry, lazy route, cover, identity, guide index and CI pending. No tests yet.
