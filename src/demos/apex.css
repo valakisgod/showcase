@@ -2,3 +2,5 @@
 .apex-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.apex-comparison article{background:#25251c;padding:12px;border-radius:8px}.apex-meter{height:9px;background:#11120f;border-radius:5px;overflow:hidden;margin:6px 0 12px}.apex-meter i{display:block;height:100%;background:#76633b}.apex-meter.actual i{background:#e3c36c}@container(max-width:420px){.apex-comparison{grid-template-columns:1fr}}
 
 .apex-load-row{display:grid;gap:8px;padding:10px 0;border-bottom:1px solid #51472e}.apex-load-row .apex-meter{margin:0}.apex-load-row button{justify-self:start}
+
+.apex-date{display:grid;gap:6px;margin:12px 0}.apex-date input{width:100%;color-scheme:dark}.apex-calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px;margin-top:12px}.apex-calendar button{display:grid;gap:6px;text-align:start;overflow-wrap:anywhere}.apex-calendar strong{font-size:14px}.apex-date+.apex-stats strong{font-size:clamp(14px,4cqw,22px)}
