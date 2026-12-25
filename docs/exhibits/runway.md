@@ -7,3 +7,7 @@ Purpose: interactive fashion exhibition with stage and guest experiences. Enter 
 ## جزئیات تکمیلی / Additional mechanics
 ترتیب اجرا قابل تغییر است؛ مدت هر اثر ۵، ۸، ۱۲، ۱۶ یا ۲۰ ثانیه. ویرایش ترتیب اجرا را متوقف و بازنشانی می‌کند؛ صفحه پنهان زمان‌بندی را متوقف می‌کند. بخش مهمان ۱۸ صندلی نمونه در سه ناحیه دارد؛ رزرو تکراری همان صندلی و نوبت مسدود و لغو آن آزاد می‌شود.
 Cue order is editable; durations are 5, 8, 12, 16 or 20 seconds. Editing stops and resets playback; hidden pages pause timing. Guest experience has 18 sample seats across three zones; duplicate seat/session bookings are blocked and cancellation releases them.
+
+## رفتار تکمیلی / Further verified behavior
+شش لباس نمونه در سه مجموعه وجود دارد. پشت صحنه چهار نقطه بررسی مفهومی دارد؛ انتخاب لباس از همان بخش نقطه، جهت و بزرگ‌نمایی را بازنشانی می‌کند.
+Six sample looks span three collections. Backstage offers four conceptual inspection points; selecting a look there resets point, orientation and zoom.
