@@ -7,7 +7,7 @@ export function valid(b:Booking){return !!b.id&&Number.isInteger(b.day)&&b.day>=
 export function conflicts(a:Booking,b:Booking){return a.id!==b.id&&a.day===b.day&&a.start<b.start+b.duration&&b.start<a.start+a.duration&&(a.specialist===b.specialist||a.room===b.room||(a.equipment&&b.equipment))}
 export function place(rows:Booking[],candidate:Booking){if(!valid(candidate)||rows.some(b=>conflicts(b,candidate))||(!rows.some(b=>b.id===candidate.id)&&rows.length>=120))return rows;return [...rows.filter(b=>b.id!==candidate.id),{...candidate}]}
 export function remove(rows:Booking[],id:string){return rows.filter(b=>b.id!==id)}
-export function earliest(rows:Booking[],candidate:Booking){for(let start=Math.max(0,candidate.start);start+candidate.duration<=slots;start++){const b={...candidate,start};if(valid(b)&&!rows.some(r=>conflicts(r,b)))return b}return null}
+export function earliest(rows:Booking[],candidate:Booking){if(!Number.isInteger(candidate.start)||!valid({...candidate,start:0}))return null;for(let start=Math.max(0,candidate.start);start+candidate.duration<=slots;start++){const b={...candidate,start};if(valid(b)&&!rows.some(r=>conflicts(r,b)))return b}return null}
 export function metrics(rows:Booking[],day:number){const list=rows.filter(b=>b.day===day);let collisions=0;list.forEach((b,i)=>list.slice(i+1).forEach(c=>{if(conflicts(b,c))collisions++}));return {bookings:list.length,minutes:list.reduce((s,b)=>s+b.duration*15,0),specialistUtilization:list.reduce((s,b)=>s+b.duration,0)/(slots*specialists.length)*100,collisions}}
 
 export type Disruption={day:number;resource:string;start:number;duration:number};
