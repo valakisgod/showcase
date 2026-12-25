@@ -781,3 +781,6 @@
 
 ## FORGE 04 / performance history
 - Added retained-session history with volume/heaviest weight/set metrics, 7/14/30-session filters, absolute latest-vs-previous change, selectable session bars and details. Descriptive comparison only; no dependencies. CI/browser pending. Next showroom integration.
+
+## FORGE 05 / showroom integration
+- Registered FORGE as fitness SIGNATURE, sample 29 on branch; bilingual description, original copper SVG, matching card/control styles and lazy DemoViewer route. No new dependencies. Main remains 28 until merge. Next quality gate; CI and browser/device acceptance pending.
