@@ -1254,3 +1254,6 @@ Registered 057 MASTERPIECE booking, lazy viewer route, automatic tier seal via r
 
 ## NOCTURNE / Stage 01 Exhibition Engine
 Started 058 MASTERPIECE portfolio from merged AION main. Four original artwork concepts, typed composition model with bounded light/angle/depth, three independently configurable layers (at least one visible), motion preference, six immutable local edition captures and deduplicated exhibition route. No external assets/dependencies or persistence. Rendering, controls, guide, integration and CI pending.
+
+## NOCTURNE / Stage 02 Living Artworks
+Added four distinct procedural SVG artworks, shared composition-driven renderer, independent layer visibility, palette, angle, depth and lighting inputs, unique gradient IDs, artwork-specific motion, offscreen/page-hidden pause and reduced-motion handling. Bilingual gallery shell with artwork selection. Controls and final integration pending; visual/CI verification pending.
