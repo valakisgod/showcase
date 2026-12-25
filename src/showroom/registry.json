@@ -319,6 +319,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "omnis",
+    "category": "dashboard",
+    "en": "Unified analytical command center",
+    "fa": "مرکز فرماندهی یکپارچه تحلیل داده",
+    "color": "#a9c8ff",
+    "status": "ready",
+    "brand": "OMNIS",
+    "industry": "analytics",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "clinic",
     "category": "web",
     "en": "Clinic",
