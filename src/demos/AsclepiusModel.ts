@@ -10,3 +10,5 @@ export function transitionVisit(visits:ClinicVisit[],id:string,next:VisitStatus)
 
 export function slotFree(visits:ClinicVisit[],doctor:string,time:string){return specialists.some(d=>d.id===doctor)&&clinicSlots.includes(time)&&!visits.some(v=>v.doctor===doctor&&v.time===time&&v.status!=='cancelled')}
 export function bookSlot(visits:ClinicVisit[],doctor:string,time:string):ClinicVisit[]{if(!slotFree(visits,doctor,time))return visits;let n=110;while(visits.some(v=>v.id==='P-'+n))n++;return [...visits,{id:'P-'+n,doctor,time,status:'scheduled'}]}
+
+export function clinicAnalytics(visits:ClinicVisit[],doctor='all'){const rows=visits.filter(v=>doctor==='all'||v.doctor===doctor);const total=rows.length;const done=rows.filter(v=>v.status==='done').length;const cancelled=rows.filter(v=>v.status==='cancelled').length;const capacity=(doctor==='all'?specialists.length:1)*clinicSlots.length;return {total,done,cancelled,completion:total?done/total*100:null,cancellation:total?cancelled/total*100:null,occupancy:(total-cancelled)/capacity*100,slots:clinicSlots.map(time=>({time,count:rows.filter(v=>v.time===time&&v.status!=='cancelled').length}))}}
