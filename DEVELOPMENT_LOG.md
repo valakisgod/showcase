@@ -1078,3 +1078,5 @@
 
 ## AXIOM / PREMIUM
 - Created expansion/axiom from merged DEPOT main. Implemented three mission templates, up to 20 independent missions, five-task dependency graph and prerequisite enforcement, manual completion, activity history and bilingual guide. Session-local simulation only. Registry, lazy route, cover, identity, guide index and CI pending.
+
+- AXIOM integrated after CORTEX: registry, lazy route, original SVG cover, scoped identity and guide index. Candidate 49/60; all 12 PREMIUM entries after merge. CI and manual device testing pending.
