@@ -824,3 +824,6 @@
 
 ## APEX 04 / interactive calendar
 - Editable Gregorian cycle start, UTC-safe seven-day week ranges with localized display, phase colors, recorded/unrecorded filters, shared week selection and cycle end. Illustrative default 2027-01-02. Changing dates or removing weeks shifts displayed ranges; records remain attached to stable week IDs. No daily scheduling or dependencies. CI/browser pending. Next scenario simulator.
+
+## APEX 05 / scenario simulator
+- Non-destructive draft volume ±50% and session count ±4 changes, scoped to entire cycle, phase or stable week ID. Rounded and bounded weekly values, base/draft totals and weekly set bars, saved scenario A settings for live comparison, reset/clear. Saved settings recalculate against current plan; removed week scope is identified. Session-local, no dependencies or physiological predictions. CI/browser pending. Next elite command center.
