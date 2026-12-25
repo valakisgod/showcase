@@ -864,3 +864,6 @@
 
 ## OLYMPUS 09 / showroom integration
 - Original orbital SVG cover, bilingual registry entry 032 / FITNESS MASTERPIECE, lazy DemoViewer route and scoped showroom/micro styling. Branch registry now 32 exhibits; main remains 31 until green CI and merge. Browser/device acceptance pending. Next quality gate.
+
+## EXPANSION VI / NEXORA ESSENTIAL
+- Upgrade existing analytics exhibit in place: period average, peak monthly value, equal-length prior-period absolute comparison (unavailable when insufficient data), average order value. Existing synthetic dataset, chart controls, bilingual monthly report and lazy route retained. No dependencies or new exhibit count. Proposed next tiers VECTOR, PRISM, ORACLE, OMNIS. CI and device acceptance pending.
