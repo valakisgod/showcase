@@ -539,6 +539,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "titan-forge",
+    "category": "dashboard",
+    "en": "Industrial logistics and supply intelligence",
+    "fa": "فرماندهی لجستیک صنعتی و هوشمندی تأمین",
+    "color": "#dca85c",
+    "status": "ready",
+    "brand": "TITAN FORGE",
+    "industry": "inventory",
+    "tier": "ELITE"
+  },
+  {
     "id": "assistant",
     "category": "app",
     "en": "AI assistant",
