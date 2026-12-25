@@ -24,13 +24,13 @@ export default function Omnipotent({lang='en'}:{lang?:'fa'|'en'}){
  <header className="omni-command"><h2>OMNIPOTENT</h2><p>{t('Absolute Sovereign · local simulation','حاکم مطلق · شبیه‌سازی محلی')}</p><div className="omni-execution-metrics"><span>{t('Complete','تکمیل')}: {m.complete}/8</span><span>{t('Running','در حال اجرا')}: {m.running}</span><span>{t('Failed','شکست')}: {m.failed}</span><span>{t('Compute','بودجه')}: {m.remaining}</span></div></header>
  <nav className="omni-command-nav" aria-label={t('Workspaces','فضاهای کاری')}>{tabs.map(([id,en,fr])=><button key={id} type="button" aria-pressed={tab===id} onClick={()=>setTab(id)}>{t(en,fr)}</button>)}</nav>
  <div key={record.id}>
- {tab==='nexus'&&<OmnipotentNexus mission={mission} selected={agent} onSelect={setAgent} fa={fa}/>}
- {tab==='missions'&&<OmnipotentMissions records={records} selected={selected} onSelect={setSelected} onCreate={add} fa={fa}/>}
- {tab==='workflow'&&<OmnipotentWorkflow mission={mission} selected={agent} onSelect={setAgent} onChange={update} fa={fa}/>}
- {tab==='strategy'&&<OmnipotentStrategy mission={mission} selected={strategies[record.id]??'economy'} onSelect={s=>setStrategies(old=>({...old,[record.id]:s}))} fa={fa}/>}
- {tab==='memory'&&<OmnipotentMemory mission={mission} fa={fa}/>}
- {tab==='governance'&&<OmnipotentGovernance mission={mission} onChange={replace} lang={lang}/>}
- {tab==='recovery'&&<OmnipotentResilience mission={mission} onChange={replace} lang={lang}/>}
- {tab==='chronicle'&&<OmnipotentChronicle mission={mission} lang={lang}/>}
+ <div hidden={tab!=='nexus'} className="omni-workspace"><OmnipotentNexus mission={mission} selected={agent} onSelect={setAgent} fa={fa}/></div>
+ <div hidden={tab!=='missions'} className="omni-workspace"><OmnipotentMissions records={records} selected={selected} onSelect={setSelected} onCreate={add} fa={fa}/></div>
+ <div hidden={tab!=='workflow'} className="omni-workspace"><OmnipotentWorkflow mission={mission} selected={agent} onSelect={setAgent} onChange={update} fa={fa}/></div>
+ <div hidden={tab!=='strategy'} className="omni-workspace"><OmnipotentStrategy mission={mission} selected={strategies[record.id]??'economy'} onSelect={s=>setStrategies(old=>({...old,[record.id]:s}))} fa={fa}/></div>
+ <div hidden={tab!=='memory'} className="omni-workspace"><OmnipotentMemory mission={mission} fa={fa}/></div>
+ <div hidden={tab!=='governance'} className="omni-workspace"><OmnipotentGovernance mission={mission} onChange={replace} lang={lang}/></div>
+ <div hidden={tab!=='recovery'} className="omni-workspace"><OmnipotentResilience mission={mission} onChange={replace} lang={lang}/></div>
+ <div hidden={tab!=='chronicle'} className="omni-workspace"><OmnipotentChronicle mission={mission} lang={lang}/></div>
  </div></section>;
 }
