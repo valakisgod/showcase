@@ -1278,3 +1278,6 @@ Unified gallery, studio, curator and editions into four responsive workspaces. M
 
 ## NOCTURNE / Stage 09 Bilingual Guide
 Added dedicated FA/EN guide covering all four workspaces, cinematic journey, controls, session-only state and implementation limitations. Indexed in exhibit documentation; no UI guide integration. Registry, cover, lazy route, tests and CI pending.
+
+## NOCTURNE / Stage 10 Integration
+Registered exhibit 058 as portfolio MASTERPIECE with lazy viewer route, original SVG cover, registry-driven tier seal and scoped theme selectors. Added four model tests for bounds, layer protection, independent captures, limits and curated order. Branch now contains 58 registry exhibits; main remains 57 pending PR and CI. Manual browser review pending.
