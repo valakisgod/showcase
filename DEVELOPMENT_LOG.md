@@ -858,3 +858,6 @@
 
 ## OLYMPUS 07 / core
 - Unified command center with five live KPI shortcuts and six module controls. Panels stay mounted while hidden to preserve local filters, scenarios, IDs and selections. Shared session data, responsive bilingual navigation, no new dependencies. CI/browser pending. Next cinematic experience.
+
+## OLYMPUS 08 / cinematic experience
+- Inline SVG orbital core reflecting active module, amethyst radial lighting, scanline header, responsive visual composition, finite entrance/orbit/scan animations, pressed feedback and reduced-motion override. Scan overlay no longer intercepts pointer input. No video, WebGL or dependencies; runtime performance and browser acceptance remain unverified. Next showroom integration.
