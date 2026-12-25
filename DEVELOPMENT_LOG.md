@@ -1344,3 +1344,6 @@ Centralized start eligibility in pure policyBlocks, returning unknown agent, sus
 
 ## OMNIPOTENT / Stage 08 Resilience (partial)
 Added deterministic transitive dependency impact, failed-agent retry eligibility, remaining compute and aggregate immediate retry cost. Added bilingual reviewed individual retry workspace using existing immutable retry transition; no automatic execution or budget reservation. Impact excludes completed downstream tasks; estimate is not a full mission recovery forecast. Parent mounting, dedicated visual refinement and tests pending. Owner reiterated dedicated FA/EN guide and MASTERPIECE registry seal after completion; guide remains outside UI until separately approved.
+
+### Stage 08 Failure Cascade
+Added responsive static SVG dependency graph, failed/affected/complete/other state colors, and estimated remaining compute after all eligible retry starts. No automatic retry or guaranteed successful recovery. Parent mounting and tests/CI pending. Final dedicated FA/EN guide and registry-driven MASTERPIECE seal remain required.
