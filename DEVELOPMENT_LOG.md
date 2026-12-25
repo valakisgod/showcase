@@ -995,3 +995,6 @@
 
 ## ASCLEPIUS / Stage 06 Bilingual Guide
 - Added equivalent FA/EN guide covering purpose, four workspaces, guarded transitions, slot occupancy, metric denominators, differentiation and synthetic/session-local limitations. Indexed as draft 29. No runtime changes; integration and CI pending. Next Stage 07.
+
+## ASCLEPIUS / Stage 07 Integration candidate
+- Registered exhibit 038, lazy route, scoped styles, original SVG cover and four model tests for capacity, transitions, booking and analytics. No new dependencies. Foundation CI and device acceptance pending. Next SYNAPSE Elite after merge.
