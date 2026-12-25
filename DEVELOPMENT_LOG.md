@@ -1362,3 +1362,6 @@ Owner confirmed ABSOLUTE SOVEREIGN appearance is approved and must not be redesi
 
 ### Stage 10 Time Machine
 Added five independent session-only checkpoints per mission, deep-copy task/event/suspension state, saved/live metric comparison and explicit restore review bound to the current engine reference. Restore replaces engine including compute, attempts, approval and retained history; later history is discarded from live state. Mission metadata and advisory strategy are not restored. Checkpoints survive tab and mission switching, not page reload. Integrated within Chronicle without redesign or seal changes. Tests and browser verification pending.
+
+### Stage 10 Observatory
+Added read-only live diagnostics in recovery workspace: minimum remaining compute assuming running tasks succeed, signed budget headroom, cost of attempts beyond first, exhausted retry limits, pending agent policy blockers and unmet dependencies. Uses actual mission state and bilingual labels; no automatic changes or predictive AI. Extra attempt cost is not total failed-attempt cost. Approved appearance and seal unchanged. CI and browser verification pending.
