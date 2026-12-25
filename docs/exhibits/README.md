@@ -22,8 +22,8 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 
 ## Progress
 - Registry inventory: complete (36).
-- Source audit and guide drafting: pending.
-- First batch: analytics.
+- Initial source review and guide drafting: complete (36 reviewed, 27 drafts, 9 exclusions).
+- Selected module verification: completed in recorded passes; exhaustive verification remains open.
 - Future exhibits: review and draft qualifying guides during development.
 
 - Analytics review: OMNIS, ORACLE, PRISM and VECTOR bilingual guides drafted; VECTOR selected additionally because table search and bar normalization require explanation. NEXORA reviewed, no dedicated guide currently required (straightforward KPI/chart controls). OMNIS guide based on implementation history and reviewed forecast source; full module source cross-check still pending. Other families pending. No UI changes.
@@ -75,3 +75,7 @@ One Markdown file per selected exhibit, with equivalent Persian and English sect
 - Final source verification 06: retrieved 15 modules; fully inspected ObsidianPlan/Residence/Concierge and MaisonStudio, checked initial portions of ObsidianTower and ten fashion modules. Five guides supplemented. Remaining source portions and CI pending; PR #31 stays draft. No runtime changes.
 
 - Final source verification 07: rechecked presence of Persian and English sections in all 27 guides; disambiguated repeated headings in five guides, removed stale Tower review wording, aligned CAPITAL explicit forecast copy in both languages. Structural check complete, exhaustive source and semantic translation review still pending. No runtime changes; keep PR #31 draft.
+
+## Release gate / وضعیت انتشار
+All 27 drafts are available for editorial review. The branch comparison confirmed 29 Markdown-only files and zero commits behind main. These are draft guides, not certified exhaustive source documentation. Remaining checks: full source/translation verification, CI on the final head, and owner-approved UI integration in a separate phase.
+تمام ۲۷ پیش‌نویس آماده بازبینی محتوایی هستند. مقایسه شاخه ۲۹ فایل Markdown و عدم عقب‌ماندگی از شاخه اصلی را تأیید کرد. بررسی جامع کد و ترجمه، CI آخرین نسخه و طراحی رابط با تأیید مالک همچنان باقی است.
