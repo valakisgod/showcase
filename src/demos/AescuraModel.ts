@@ -2,3 +2,8 @@ export const facilities=[{id:'north',en:'North',fa:'شمال',capacity:48,demand
 export type Facility={id:string;en:string;fa:string;capacity:number;demand:number;teams:number};
 export function seedFacilities():Facility[]{return facilities.map(f=>({...f}))}
 export function commandMetrics(rows:Facility[]){return rows.reduce((a,f)=>({capacity:a.capacity+f.capacity,demand:a.demand+f.demand,teams:a.teams+f.teams,unmet:a.unmet+Math.max(0,f.demand-f.capacity),spare:a.spare+Math.max(0,f.capacity-f.demand)}),{capacity:0,demand:0,teams:0,unmet:0,spare:0})}
+
+export type FacilityField='capacity'|'demand'|'teams';
+export const limits={capacity:200,demand:300,teams:30} as const;
+export function editFacility(rows:Facility[],id:string,field:FacilityField,value:number):Facility[]{if(!Object.prototype.hasOwnProperty.call(limits,field)||!Number.isInteger(value)||value<0||value>limits[field]||!rows.some(f=>f.id===id))return rows;return rows.map(f=>f.id===id?{...f,[field]:value}:f)}
+export function facilityMetrics(f:Facility){return {utilization:f.capacity?f.demand/f.capacity*100:null,unmet:Math.max(0,f.demand-f.capacity),spare:Math.max(0,f.capacity-f.demand)}}
