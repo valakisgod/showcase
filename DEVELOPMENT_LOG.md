@@ -1000,3 +1000,27 @@
 - Registered exhibit 038, lazy route, scoped styles, original SVG cover and four model tests for capacity, transitions, booking and analytics. No new dependencies. Foundation CI and device acceptance pending. Next SYNAPSE Elite after merge.
 
 - CI #855: 37/38 tests passed; analytics strict floating-point equality differed by ~4e-15. Replaced two fractional percentage assertions with 1e-10 tolerance; production formula unchanged. Await fresh CI before merge.
+
+## SYNAPSE / ELITE / Exhibit 039 / Stage 01 Network Core
+- ASCLEPIUS PR #33 merged after Foundation CI #858 success. SYNAPSE branch created from merge. Three fictional centers, four departments per center, 12 specialists, eight slots each, 42 deterministic visits and scoped network metrics. Bilingual overview, center selection and violet responsive styles. No dependencies; not registered yet; CI/device acceptance pending. Next Command Map, Resource Matrix, Referral Engine, Network Intelligence, Experience Polish, Bilingual Guide, Integration & CI.
+
+## SYNAPSE / Stage 02 Command Map
+- Added responsive schematic SVG network with accessible HTML node buttons, shared scope selection, utilization labels, selected link emphasis and live scope capacity detail. Explicitly not geographic or live connectivity. No dependencies; CI/device acceptance pending. Next Resource Matrix.
+
+## SYNAPSE / Stage 03 Resource Matrix
+- Derived per-center/department capacity, booked, waiting and free times from shared visits. Added all-network 4x3 selectable matrix with three metric modes, intensity shading and selected-cell details. Read-only availability, not booking or referral yet. Bilingual, responsive, no dependencies. CI/device acceptance pending. Next Referral Engine.
+
+## SYNAPSE / Stage 04 Referral Engine
+- Added same-specialty cross-center destination options for scheduled/waiting visits, guarded atomic state update, source slot release, destination scheduled status, review and confirmation. Shared metrics/map/matrix update from same visit state. Preserved original seed and matrix design. Synthetic session-local workflow, no clinical referral. CI/device acceptance pending. Next Network Intelligence.
+
+## SYNAPSE / Stage 05 Network Intelligence
+- Added all-center utilization ranking, department scope, highest-lowest percentage-point gap, booked/free/waiting counts and top three eligible destination slots ranked by specialty free capacity, then earliest time and center ID. Suggestions read-only; confirmation stays in referral engine. Shared visit state, original seed retained, bilingual, no dependencies. CI/device acceptance pending. Next Experience Polish.
+
+## SYNAPSE / Stage 06 Experience Polish
+- Four accessible workspaces (network, resources, referral, intelligence) with hidden mounted panels preserving selections/drafts, shared visit state, network shortcuts, decorative SVG hero, compact responsive navigation and finite reduced-motion-aware transitions. Existing matrix styling and seed unchanged. No dependencies; CI/device acceptance pending. Next Bilingual Guide.
+
+## SYNAPSE / Stage 07 Bilingual Guide
+- Added equivalent FA/EN guide covering shared network scope, resource matrix, guarded transfers, utilization gap and slot ranking, tier differentiation and synthetic limitations. Indexed as draft 30. No runtime changes. Next Integration & CI.
+
+## SYNAPSE / Stage 08 Integration candidate
+- Registered exhibit 039, lazy route, scoped styles, original SVG cover and four model tests for seed, resource availability, transfer guards/conservation and analytics ranking. No dependencies. Foundation CI and device acceptance pending. Next AESCURA after merge.

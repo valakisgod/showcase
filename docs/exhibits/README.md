@@ -84,3 +84,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - PR #31 merged as initial drafts. [HELIX](helix.md) — SIGNATURE, guide draft 28; source-based scheduling and rescheduling explanation, integration and CI pending. No guide UI changes.
 
 - [ASCLEPIUS](asclepius.md) — PREMIUM, guide draft 29; shared operations, capacity and analytics definitions. Integration and CI pending. No guide UI changes.
+
+- [SYNAPSE](synapse.md) — ELITE, guide draft 30; multi-center capacity, transfer rules and destination ranking. Integration and CI pending. No guide UI changes.
