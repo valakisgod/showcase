@@ -1248,3 +1248,6 @@ Six bilingual workspaces with persistent mounted state, shared day selector and 
 
 ## AION / Stage 09 Bilingual Guide
 Added dedicated FA/EN guide docs/exhibits/aion.md and indexed it. Covers six workspaces, suggested demonstration, capacity denominator, greedy optimization and outage limits, session-only storage and CSV. Guide stays outside UI pending separate approved integration. Final registry and CI pending.
+
+## AION / Stage 10 Integration
+Registered 057 MASTERPIECE booking, lazy viewer route, automatic tier seal via registry, scoped accents, original SVG cover and four model tests. Main remains unchanged until PR approval and green CI. Manual browser/mobile review pending.
