@@ -1266,3 +1266,6 @@ Added bilingual live illumination (0–100), rotation (-180–180), depth/scale 
 
 ## NOCTURNE / Stage 05 Exhibition Curator
 Added bilingual custom route editor with add/remove, bounded reorder, restore default, empty-route guard and curated chamber entry. Chamber previous/next and keyboard navigation follow selected order and wrap; normal entry uses all works. Route is session-only and does not delete artworks. Composition resets on artwork change as before. No new dependencies; browser and CI pending.
+
+## NOCTURNE / Stage 06 Personal Editions
+Added up to six independent session-only composition captures, monotonic IDs, selection, side-by-side static artwork and parameter comparison, restore through validated deep-copy composition update, and explicit removal confirmation. Captures survive chamber navigation via parent state. No persistent storage or image export. Browser and CI pending.
