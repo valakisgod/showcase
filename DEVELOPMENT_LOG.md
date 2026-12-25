@@ -852,3 +852,6 @@
 
 ## OLYMPUS 05 / simulation matrix
 - Three independent non-destructive scenario parameter sets, all-phase or specific phase scope, +/-50% sets/reps/external weight and +/-4 weeks. Bounded and rounded per target, baseline comparison for weeks/sessions/sets/reps/external volume, inactive removed-phase scopes, reset and proportional comparison bars. Recalculates against live plan; no physiological prediction or new dependencies. CI/browser pending. Next evolution engine.
+
+## OLYMPUS 06 / evolution engine
+- Explicit timestamped deep-copy snapshots of atlas records, 100-entry cap, regional/all filters, sets/repetitions/external volume metrics, 5/10/20 snapshot windows, highest captured value, latest absolute change and equal-size prior-window mean comparison. Missing regional records excluded, historical detail and confirmed deletion. Snapshots are not necessarily distinct workouts; session-local, no dependencies. CI/browser pending. Next Olympus Core.
