@@ -187,6 +187,17 @@
     "tier": "SIGNATURE"
   },
   {
+    "id": "capital",
+    "category": "app",
+    "en": "Financial forecasting, budgets and scenario analysis",
+    "fa": "پیش‌بینی مالی، بودجه‌بندی و تحلیل سناریو",
+    "color": "#d4b77a",
+    "status": "ready",
+    "brand": "CAPITAL",
+    "industry": "finance",
+    "tier": "PREMIUM"
+  },
+  {
     "id": "fitness",
     "category": "app",
     "en": "Fitness",

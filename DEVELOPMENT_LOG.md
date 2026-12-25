@@ -665,3 +665,28 @@
 
 ## MINT 07 / showroom integration
 - Registered MINT as finance SIGNATURE app with bilingual metadata, lazy viewer route, emerald micro tokens and original SVG exhibit. Restored LEDGER ESSENTIAL tier. 25 demos on branch; main remains 24. No new dependencies. Build, budget and device verification pending. Next quality gate.
+
+
+## MINT 08 / quality gate and merge
+- Foundation CI #309 passed; PR #17 merged at ccf1a59b6aded6849564af2f0490f629e2afdad2. Main 25/60. Physical device acceptance pending.
+
+## CAPITAL 01 / design foundation
+- Finance PREMIUM branch expansion/capital. Independent bilingual navy/champagne dashboard with six fictional monthly income/expense records, 3/6-month filters, net cash flow, savings rate and selectable grouped bars. Responsive CSS, keyboard focus and reduced-motion-aware transitions. No new dependencies. Not registered in showroom; build and browser checks pending. Next: editable financial baseline and deterministic cash-flow forecast. Later: budget planning, scenario comparison, analytical reports, integration and quality gate. No real banking, persistence or financial advice.
+
+## CAPITAL 02 / forecast engine
+- Added editable opening balance, monthly income/expenses and independent monthly compound growth rates (-10% to +10%), 3/6/12-month projections, balance chart with zero reference and month inspection, first negative-balance warning and reset. Bounded numeric inputs; clearing a field sets zero. Forecast assumptions independent of historical dashboard for now. No taxes, investment returns, persistence or financial advice. Build/browser tests pending. Next budget planning.
+
+## CAPITAL 03 / budget architect
+- Six editable fictional expense categories, editable monthly income, cent-rounded bounded category limits/spending, total planned/actual/remaining and unallocated income, oversubscription warning, 80% near-limit and over-limit status, zero-limit handling, status filters and reset. Bilingual responsive cards with accessible progress bars. Budget is independent of historical and forecast assumptions; no persistence or automatic transaction imports. Build/browser checks pending. Next scenario comparison.
+
+## CAPITAL 04 / scenario lab
+- Three editable optimistic/baseline/stress assumptions with common opening balance and 3/6/12-month horizon. Monthly compound income/expense growth, shared-axis comparison with distinct line patterns, month inspection, final balances, first negative month and reset. Bilingual responsive cards and bounded inputs. Scenarios independent of other modules; no probabilities, taxes, investment returns or persistence. Build/browser checks pending. Next analytical reports and cross-module assumption handoff.
+
+## CAPITAL 05 / intelligence report
+- Lifted budget rows, budget income and forecast opening balance to Capital root. Live report: surplus, savings rate, cash coverage assuming zero income, budget variance, sorted expense composition and overspending observations. Explicit forecast button copies budget income and actual spending without changing growth assumptions; no automatic overwrite. Forecast expense bound raised to 600000 to accommodate six categories. Historical data and scenarios remain independent. Session-local, no financial advice. Build/browser checks pending. Next showroom integration.
+
+## CAPITAL 06 / showroom integration
+- Registered CAPITAL as finance PREMIUM app with bilingual metadata, lazy viewer route, champagne micro tokens, card styling and original schematic SVG exhibit. Branch 26/60, finance 3/5; main 25/60. No new dependencies. Build, performance budget and physical/browser acceptance pending. Next quality gate.
+
+## CAPITAL 07 / quality gate
+- Compared branch against main: 27 commits ahead, zero behind before this entry; 12 changed files, no package changes. Reviewed forecast and budget integration and viewer registration. Open PR for existing Foundation CI (test, build, bundle budget as configured); no claim of passing before results. Physical mobile and interactive browser acceptance remain pending.
