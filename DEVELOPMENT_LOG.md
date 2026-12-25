@@ -811,3 +811,7 @@
 - Reviewed shared session calculations, zero-safe charts, module state preservation and lazy registration. Adjusted radar label viewport and front/rear selection consistency. CI and physical browser/device acceptance pending.
 
 - KINETIC CI 51782243458 failed 1/26 tests: missing showroom preview selector. Added dedicated cyan card CSS without weakening tests. Recheck CI before merge.
+
+- KINETIC PR #23 CI 51782442354 passed; merged 2064f05e2f9185cb4cc5d13ad03c39bbb3f70045. Main 30/60; browser/device acceptance pending.
+## APEX 01 / cycle architect
+- Fitness ELITE planned sample 31. Matte gold identity, bilingual editable illustrative 6-week cycle, four phase labels, weekly sets/sessions, selectable timeline and add/remove weeks (1–16). Session-local, no dependencies. No individualized training prescription. Next planned vs actual engine. CI/route/browser pending.
