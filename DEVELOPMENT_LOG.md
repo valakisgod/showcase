@@ -949,3 +949,5 @@
 - Final source verification 06: retrieved 15 modules; fully inspected ObsidianPlan/Residence/Concierge and MaisonStudio, checked initial portions of ObsidianTower and ten fashion modules. Five guides supplemented. Remaining source portions and CI pending; PR #31 stays draft. No runtime changes.
 
 - Final source verification 07: rechecked presence of Persian and English sections in all 27 guides; disambiguated repeated headings in five guides, removed stale Tower review wording, aligned CAPITAL explicit forecast copy in both languages. Structural check complete, exhaustive source and semantic translation review still pending. No runtime changes; keep PR #31 draft.
+
+- Documentation final gate: compared main and docs/exhibit-guides (121 commits ahead, 0 behind, 29 Markdown-only files before gate updates). Consolidated current README status and bilingual release criteria. Exhaustive source/translation checks and CI remain open; no merge or runtime changes.
