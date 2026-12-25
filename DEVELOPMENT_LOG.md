@@ -947,3 +947,5 @@
 - Final source verification 05: inspected initial portions of six Ambrosia modules, AetherInterior, SaffronOrder, PalateTableExperience and HorizonViewing. Five guides supplemented. Remaining source portions and Obsidian nested modules pending; PR #31 stays draft. No runtime changes.
 
 - Final source verification 06: retrieved 15 modules; fully inspected ObsidianPlan/Residence/Concierge and MaisonStudio, checked initial portions of ObsidianTower and ten fashion modules. Five guides supplemented. Remaining source portions and CI pending; PR #31 stays draft. No runtime changes.
+
+- Final source verification 07: rechecked presence of Persian and English sections in all 27 guides; disambiguated repeated headings in five guides, removed stale Tower review wording, aligned CAPITAL explicit forecast copy in both languages. Structural check complete, exhaustive source and semantic translation review still pending. No runtime changes; keep PR #31 draft.
