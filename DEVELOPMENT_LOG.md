@@ -745,3 +745,6 @@
 
 ## TITAN 07 / showroom integration
 - Registered finance MASTERPIECE as sample 28 on expansion branch, added original lightweight SVG exhibit, titanium card/control tokens and lazy DemoViewer route. No dependencies. Main remains 27 until merge. Build, CI and browser/device acceptance pending. Next quality gate.
+
+## TITAN 08 / quality gate initiated
+- Corrected transfer atomicity: balance and history now commit in one root state update, rejected transfers cannot append history; dashboard currency precision aligned to cents. PR CI required before merge. Physical device and browser acceptance remain pending.
