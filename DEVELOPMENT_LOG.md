@@ -1203,3 +1203,6 @@ Added source/destination and bounded transfer preview, paired allocation bars, c
 
 ## DOMINION / Stage 04 Strategic War Room
 Added independent editable draft, copy-live action, four captured allocations, live/draft/capture comparison across five model metrics and six division allocations, load/remove and explicit reviewed adoption. Captures are session-local; adopting a strategy replaces shared allocation but does not create a single-transfer history event. No dependencies; CI and browser acceptance pending.
+
+## DOMINION / Stage 05 Cascade Crisis Lab
+Added fixed directed division dependencies, bounded initial stress, three deterministic propagation waves moderated by live resilience, and a final recovery mitigation step. Interactive origin/severity/recovery and wave selection, schematic topology and per-division stress bars. Read-only illustrative model, no live capital mutation or real forecast. CI/model tests and browser acceptance pending.
