@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const source=readFileSync(new URL('../src/demos/OracleModel.ts',import.meta.url),'utf8');
+const {outputText}=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}});
+const {forecast,backtest}=await import('data:text/javascript;base64,'+Buffer.from(outputText).toString('base64'));
+test('linear forecast and nonnegative floor',()=>{assert.deepEqual(forecast([10,20,30],2,'linear'),[40,50]);assert.deepEqual(forecast([30,20,10],2,'linear'),[0,0])});
+test('historical and recursive moving mean',()=>{assert.deepEqual(forecast([3,6,9],2,'mean'),[6,6]);assert.deepEqual(forecast([3,6,9],2,'moving'),[6,7])});
+test('holdout does not leak into training',()=>{const r=backtest([10,20,30,40,60],'linear',2);assert.deepEqual(r.predicted,[40,50]);assert.equal(r.mae,5);assert.equal(r.rmse,Math.sqrt(50));assert.equal(backtest([1,2,3],'linear',2),null)});
