@@ -644,3 +644,24 @@
 
 ## COUTURE 09 / quality gate and merge
 - Foundation CI #298 (51683321658) completed successfully. PR #16 merged into main at 6e619a750a03728a344dff5a1dcd5ae2cacac494. 24/60 interactive demos, fashion 5/5, estate 5/5, restaurant 5/5. Deployment and physical device/audio checks remain unverified. Next finance collection.
+
+## MINT 01 / financial dashboard
+- Finance SIGNATURE direction: emerald identity, bilingual sample wallet balances and transaction-derived totals, 7/14/30-day balance trend with selectable day, period income/expenses and recent activity. Shared typed wallet/entry model for next stages. Fictional USD, no banking, persistence or financial advice. Not registered yet; build/device tests pending. Next wallet management and transfers.
+
+## MINT 02 / wallet engine
+- Create up to ten named zero-balance wallets with color selection and duplicate-name prevention. Internal transfers use paired entries sharing transferId, cent-rounded amount, distinct wallets, sufficient balance validation and signature-bound review. Excluded transfer entries from income/expense KPIs; total balance conserved. Session-local transfer history. No real money movement, banking or persistence. Build/device tests pending. Next transaction management.
+
+## MINT 03 / transaction engine
+- Bilingual income/expense creation, editing and confirmed deletion; wallet/date/category selection, combined text/type/wallet/category filters and amount/date sort. Cent-rounded validation, no future dates, current wallet solvency guard on mutations. Paired transfers read-only. Shared entries update dashboard and wallet totals. Historical intraday solvency not enforced; user-entered titles shared across languages. Session-local only. Build/device tests pending. Next savings goals.
+
+## MINT 04 / savings goals
+- Up to eight session-local goals with name, color, target and date. Dedicated zero-opening goal subaccounts, paired transfer allocation/release, sufficient funds and target cap validation, signature review, progress and spendable/allocated totals. Normal transfer and transaction selectors exclude goal accounts. Goal subaccounts still appear in wallet cards and transfer history; no goal edit/delete yet. No real money movement or persistence. Build/device tests pending. Next recurring transactions.
+
+## MINT 05 / recurring engine
+- Session-local weekly/monthly/yearly income and expense schedules, first due date, wallet, pause/resume, due/paused filters, estimated monthly equivalents. Explicit review and confirmation only for due schedules with sufficient balance, deterministic occurrence IDs and anchored calendar recurrence (month-end clamping). Posting uses today's date; missed occurrences require separate confirmations. No automatic payments, notifications, persistence or schedule deletion/editing yet. Build/device tests pending. Next financial reports.
+
+## MINT 06 / financial insights
+- Shared posted-entry reports, 7/14/30/90-day and wallet filters, net cash flow, income savings rate (undefined without income), expense distribution CSS donut, category drill-down, equal-length prior-period income/expense comparison. Internal transfers excluded. No forecasting, external data or financial advice. Build/device tests pending. Next showroom integration.
+
+## MINT 07 / showroom integration
+- Registered MINT as finance SIGNATURE app with bilingual metadata, lazy viewer route, emerald micro tokens and original SVG exhibit. Restored LEDGER ESSENTIAL tier. 25 demos on branch; main remains 24. No new dependencies. Build, budget and device verification pending. Next quality gate.

@@ -173,7 +173,18 @@
     "status": "ready",
     "brand": "LEDGER",
     "industry": "finance",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "mint",
+    "category": "app",
+    "en": "Personal wallets, savings and financial insights",
+    "fa": "کیف پول، اهداف پس‌انداز و گزارش مالی",
+    "color": "#9ce5c5",
+    "status": "ready",
+    "brand": "MINT",
+    "industry": "finance",
+    "tier": "SIGNATURE"
   },
   {
     "id": "fitness",

@@ -43,3 +43,5 @@
 .demo-viewport[data-product=runway]{--micro-accent:#b6a4d0;--micro-radius:6px;--micro-focus:#e1d9ff}
 
 .demo-viewport[data-product=couture]{--micro-accent:#d4bda1;--micro-radius:6px;--micro-focus:#f3e5cd}
+
+.demo-viewport[data-product=mint]{--micro-accent:#9ce5c5;--micro-radius:12px;--micro-focus:#e1fff0}
