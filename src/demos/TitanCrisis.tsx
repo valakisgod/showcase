@@ -1,12 +1,11 @@
-import {useState} from 'react';
+import type {Dispatch,SetStateAction} from 'react';
 import type {TitanEntity} from './Titan';
 export type Crisis={income:number;expense:number;asset:number;months:number};
 export const crisisPresets=[{en:'Slowdown',fa:'کندی اقتصاد',income:20,expense:10,asset:10,months:6},{en:'Recession',fa:'رکود',income:45,expense:25,asset:25,months:12},{en:'Severe crisis',fa:'بحران شدید',income:75,expense:50,asset:45,months:12}];
 export function simulateCrisis(rows:TitanEntity[],c:Crisis){
  return rows.map(e=>{const flow=e.income*(1-c.income/100)-e.expenses*(1+c.expense/100),loss=(e.assets-e.cash)*c.asset/100,points=Array.from({length:c.months+1},(_,i)=>e.cash+i*flow);return {...e,flow,loss,points,shortage:points.findIndex(v=>v<0),net:e.assets-e.liabilities-loss+c.months*flow}});
 }
-export function TitanCrisis({fa,scope}:{fa:boolean;scope:TitanEntity[]}){
- const [c,C]=useState<Crisis>(crisisPresets[0]);
+export function TitanCrisis({fa,scope,c,C}:{fa:boolean;scope:TitanEntity[];c:Crisis;C:Dispatch<SetStateAction<Crisis>>}){
  const rows=simulateCrisis(scope,c),points=Array.from({length:c.months+1},(_,i)=>rows.reduce((s,e)=>s+e.points[i],0)),lo=Math.min(0,...points),hi=Math.max(1,...points),y=(v:number)=>105-(v-lo)/(hi-lo)*95;
  const money=(v:number)=>new Intl.NumberFormat(fa?'fa-IR':'en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(v);
  const first=points.findIndex(v=>v<0),local=rows.filter(e=>e.shortage>=0).length;
