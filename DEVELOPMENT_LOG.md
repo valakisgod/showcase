@@ -970,3 +970,6 @@
 
 ## HELIX / Stage 05 Bilingual Guide
 - Added docs/exhibits/helix.md with equivalent FA/EN purpose, walkthrough, value, differentiation, slot identity, calendar lifecycle, navigation and limitations. Updated guide index (28 drafts including HELIX). Source-based draft; no guide UI integration. Next registry, lazy route, cover and CI.
+
+## HELIX / Stage 06 Integration candidate
+- Registered exhibit 037 and classified VITALIS Essential. Added lazy route, original SVG cover, scoped showroom and micro styles. No new dependencies. Guide included. Foundation CI and device acceptance pending; do not merge until CI passes. Next ASCLEPIUS Premium after merge.
