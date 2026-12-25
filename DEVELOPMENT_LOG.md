@@ -1119,3 +1119,6 @@ Added interactive fixed illustrative benchmark series with three periods, sample
 
 ### FORTUNE REFORGE stage 3
 Added side-by-side scenario comparisons (three presets, four temporary captures), load/remove controls and derived preset selection from shared shocks. Added before/after stacked allocation with class legends, preserving exact cent-based rebalance arithmetic. Updated bilingual guide. Captures are risk-view-local and reset on navigation. Next: integration verification, polish and CI; no merge yet.
+
+### FORTUNE REFORGE stage 4
+Verified analytics mount in source. Lifted captured scenario state and sequence to workspace parent so navigation retains captures; added simulation label, focus styles and compact navigation layout. Updated bilingual guide. Ready for CI; device visual acceptance remains pending. No new dependencies, no live financial data or execution.
