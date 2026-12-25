@@ -120,3 +120,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [AESCURA](aescura.md) — MASTERPIECE, guide draft 46; shared clinical network simulation. No guide UI changes.
 
 - [DOMINION](dominion.md) — MASTERPIECE, guide draft 47; corporate command, coupled capital, crisis and futures. No guide UI changes.
+
+- [AION — Temporal Command System (FA/EN)](aion.md) · 057 / MASTERPIECE / Booking
