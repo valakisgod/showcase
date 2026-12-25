@@ -739,3 +739,6 @@
 
 ## TITAN 05 / strategy core
 - Shared crisis settings with strategy sandbox; fixed baseline and two independently editable plans, income uplift, expense reduction and pre-shock noncash asset sale at book value, comparative cash trajectories, ending net worth, baseline delta and shortfall metrics. No source mutation, fees or automated recommendations. Build/browser tests pending. Next executive intelligence.
+
+## TITAN 06 / executive intelligence
+- Shared strategy plans and transfer history at root, extracted reusable strategy evaluator, added live selected-scope executive report with balance sheet, monthly flow, baseline crisis, strategy comparison, related transfer counts and gross volume, negative net worth and cash-flow observations. Transfer volume is not income; descriptive session-local report, no export or audit claims. Build/browser tests pending. Next showroom integration.
