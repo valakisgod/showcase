@@ -687,3 +687,6 @@
 
 ## CAPITAL 06 / showroom integration
 - Registered CAPITAL as finance PREMIUM app with bilingual metadata, lazy viewer route, champagne micro tokens, card styling and original schematic SVG exhibit. Branch 26/60, finance 3/5; main 25/60. No new dependencies. Build, performance budget and physical/browser acceptance pending. Next quality gate.
+
+## CAPITAL 07 / quality gate
+- Compared branch against main: 27 commits ahead, zero behind before this entry; 12 changed files, no package changes. Reviewed forecast and budget integration and viewer registration. Open PR for existing Foundation CI (test, build, bundle budget as configured); no claim of passing before results. Physical mobile and interactive browser acceptance remain pending.
