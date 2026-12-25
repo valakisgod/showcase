@@ -1015,3 +1015,6 @@
 
 ## SYNAPSE / Stage 05 Network Intelligence
 - Added all-center utilization ranking, department scope, highest-lowest percentage-point gap, booked/free/waiting counts and top three eligible destination slots ranked by specialty free capacity, then earliest time and center ID. Suggestions read-only; confirmation stays in referral engine. Shared visit state, original seed retained, bilingual, no dependencies. CI/device acceptance pending. Next Experience Polish.
+
+## SYNAPSE / Stage 06 Experience Polish
+- Four accessible workspaces (network, resources, referral, intelligence) with hidden mounted panels preserving selections/drafts, shared visit state, network shortcuts, decorative SVG hero, compact responsive navigation and finite reduced-motion-aware transitions. Existing matrix styling and seed unchanged. No dependencies; CI/device acceptance pending. Next Bilingual Guide.
