@@ -1221,3 +1221,6 @@ Created docs/exhibits/dominion.md with dedicated FA/EN instructions for all six 
 
 ## DOMINION / Stage 10 Integration
 Registered corporate MASTERPIECE exhibit 056, lazy viewer route, shared tier seal via registry, scoped accents, original SVG cover and guide index draft 47. Added four deterministic model tests covering conservation, invalid transfers, propagation and recovery. No guide UI changes. Foundation CI and browser acceptance pending; do not merge until green and owner approval.
+
+## AION / Stage 01 Temporal Engine
+Owner approved AION concept 057 MASTERPIECE booking: icy teal, deep navy, violet, temporal core. Added local seven-day model, 15-minute slots 08:00–20:00, three specialists, two rooms, one shared equipment resource, validated atomic placement/reschedule, overlap detection, earliest same-day candidate and daily metrics. Maximum 120 bookings, duration 15–120 minutes. No backend. UI, disruption/optimization and CI pending.
