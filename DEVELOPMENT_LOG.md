@@ -1110,3 +1110,6 @@ Implemented three original animated SVG artworks, bilingual descriptions, local 
 
 ## TITAN FORGE / ELITE inventory
 Implemented three-hub, three-SKU logistics with transit conservation, destination capacity reservation, manual arrival, supply orders and cancellation, shortage detection and redistribution suggestions. Animated routes with visibility/reduced-motion controls, bilingual guide draft 44, original cover, lazy route and inventory family integration. Added bundle-budget alias without changing limits. Candidate 53/60. CI and device validation pending; no new dependencies.
+
+## ELITE REFORGE — FORTUNE stage 1
+Owner selected FORTUNE, APEX and SYNAPSE for targeted upgrades. FORTUNE approved navy/silver/gold workspace concept. Stage 1 separates existing shared portfolio tools into five bilingual views and updates the scoped design system. Next: benchmark illustration, scenario comparison, concentration and rebalance presentation; verify local state continuity, tests and device rendering. No merge or CI verification yet.
