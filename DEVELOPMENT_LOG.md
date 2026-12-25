@@ -1218,3 +1218,6 @@ Verified all five prior workspace imports and renders in parent. Added six bilin
 
 ## DOMINION / Stage 09 Bilingual Guide
 Created docs/exhibits/dominion.md with dedicated FA/EN instructions for all six workspaces, model assumptions, limits, reset/session behavior and MASTERPIECE differentiation. Documentation only; no guide UI. Guide index, registry, lazy route, cover, model tests and CI remain for stage 10.
+
+## DOMINION / Stage 10 Integration
+Registered corporate MASTERPIECE exhibit 056, lazy viewer route, shared tier seal via registry, scoped accents, original SVG cover and guide index draft 47. Added four deterministic model tests covering conservation, invalid transfers, propagation and recovery. No guide UI changes. Foundation CI and browser acceptance pending; do not merge until green and owner approval.
