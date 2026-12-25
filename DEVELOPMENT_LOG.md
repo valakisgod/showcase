@@ -707,3 +707,6 @@
 
 ## FORTUNE 04 / risk lab
 - Live class-level one-step stress test, three illustrative presets and custom shocks from -100% to +100%, original/stressed values, absolute and percentage changes, paired bars and largest loss contribution. No mutation of holdings, zero-value guard, bilingual controls, no new dependencies. No probability, correlation, liquidity, tax or transaction-cost modeling. Build/browser tests pending. Next rebalancing sandbox.
+
+## FORTUNE 05 / rebalance engine
+- Lifted allocation targets to shared parent state; live hypothetical class-level redistribution with positive portfolio and 100% target validation, integer-cent largest-remainder allocation, conserved total and one-way turnover. No holdings mutation or trading; excludes fees, taxes and liquidity. Existing styles reused. Build/browser tests pending. Next wealth intelligence.
