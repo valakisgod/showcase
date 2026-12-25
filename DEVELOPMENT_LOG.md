@@ -891,3 +891,6 @@
 
 ## OMNIS / Stage 03 DIMENSION ENGINE
 - Dynamic distinct row/column axes (market, segment, month), sum or per-record mean, signed heat matrix, cell drilldown, selectable metric scatter and Pearson correlation with undefined handling. Shared filtered data, mounted module, responsive table, bilingual labels. No dependencies; CI and browser acceptance pending. Next FUTURE MATRIX.
+
+## OMNIS / Stage 04 FUTURE MATRIX
+- Shared filtered monthly history, five selectable metrics, three deterministic forecast models, 3/6/12 month horizon, three independent signed scenarios and monthly comparison, separate held-out MAE/RMSE. Profit forecasts revenue minus cost to preserve negative outcomes; missing months block forecasts rather than impute zero. Scenarios are not confidence intervals. Mounted bilingual module, no new dependencies. CI/browser acceptance pending. Next ANOMALY RADAR.
