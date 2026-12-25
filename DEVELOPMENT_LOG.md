@@ -1299,3 +1299,6 @@ Added pure bounded forecast for 1–30 days and 0–300% fixed illustrative dail
 
 ## LEVIATHAN / Stage 06 Crisis Simulator
 Added deterministic breadth-first alternate path analysis for a facility outage or bidirectional route closure, central-hub reachability, affected cargo, stranded and reroutable unit totals, separate hypothetical topology and reset. No live mutation or rerouting execution; route suggestions do not model capacity or transit time. CI and browser review pending.
+
+## LEVIATHAN / Stage 07 Network Optimizer
+Added deterministic greedy direct-link redistribution with adjustable 0–800 target per SKU/facility, projected deficit including inbound, donor protection, physical stock and destination capacity constraints, cargo-limit validation through dispatch, before/after deficit and proposed cargo list. Explicit review bound to network/target/ID; confirmed batch updates shared network atomically against expected state. Arrival remains manual; not global optimization or route-capacity modeling. Tests pending.
