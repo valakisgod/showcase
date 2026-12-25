@@ -264,6 +264,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "olympus",
+    "category": "app",
+    "en": "Human performance lab and parallel training simulations",
+    "fa": "آزمایشگاه عملکرد انسانی و شبیه‌سازی موازی تمرین",
+    "color": "#b7a4ff",
+    "status": "ready",
+    "brand": "OLYMPUS",
+    "industry": "fitness",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "analytics",
     "category": "dashboard",
     "en": "Analytics",
