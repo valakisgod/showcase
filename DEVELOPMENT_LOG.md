@@ -843,3 +843,6 @@
 
 ## OLYMPUS 02 / performance nexus
 - Shared atlas records drive total sets, repetitions and external volume, six-axis normalized radar, proportional region shares and selected-region comparison. Missing records distinguished from zero in text; radar treats missing as zero for plotting. No physiological scoring, no dependencies. CI/browser pending. Next training architect.
+
+## OLYMPUS 03 / training architect
+- Shared independent plan: up to eight phases, 1–12 weeks per phase, 1–14 weekly session templates and up to 24 regional targets per session. Editable names, sets/reps/external weight, confirmed phase/session deletion, stable IDs and cycle totals multiplied by phase duration. Separate from actual atlas records, session-local, no dependencies. CI/browser pending. Next recovery intelligence.
