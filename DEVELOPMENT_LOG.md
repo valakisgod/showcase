@@ -1296,3 +1296,6 @@ Connected reviewed dispatch, direct linked destinations, product and integer qua
 
 ## LEVIATHAN / Stage 05 Demand Forecast
 Added pure bounded forecast for 1–30 days and 0–300% fixed illustrative daily demand, optional all-inbound day-one arrival assumption, baseline/scenario stock curves, cumulative unmet demand, first shortage day and ranked 28-cell network exposure list with selection. No mutation, historical data or real prediction. CI and visual tests pending.
+
+## LEVIATHAN / Stage 06 Crisis Simulator
+Added deterministic breadth-first alternate path analysis for a facility outage or bidirectional route closure, central-hub reachability, affected cargo, stranded and reroutable unit totals, separate hypothetical topology and reset. No live mutation or rerouting execution; route suggestions do not model capacity or transit time. CI and browser review pending.
