@@ -1335,3 +1335,6 @@ Added derived artifact metadata for completed agents, six record categories, bil
 
 ## OMNIPOTENT / Stage 07 Governance (partial)
 Added bilingual sovereign approval chamber with eight-agent dependency matrix, existing Guardian approval transition, review tied to immutable mission reference, local decline and recorded approval history. Added scoped obsidian/amethyst responsive styling, keyboard focus and reduced-motion handling. Decline is temporary UI state, not an engine event. No independent permission overrides or revocation implemented. Parent mounting, localization of agent identifiers, model/UI tests and CI remain pending. No new dependencies. Main unchanged.
+
+### Stage 07 Sovereign Override
+Added optional per-mission suspended agent list, immutable suspend/restore transitions and bounded decision events. Existing ready/start gate blocks suspended agents; running tasks may settle normally and retry does not bypass the start gate. Governance controls require review against current mission reference. Approval remains separate from suspension; decline remains local. Parent mounting, localization, responsive verification and CI/tests pending.
