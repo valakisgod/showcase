@@ -7,3 +7,7 @@ Purpose: design training cycles and inspect plan-versus-actual differences. In C
 ## جزئیات تکمیلی / Additional mechanics
 اختلاف بار فقط برای دو هفته متوالی با ثبت کامل و تعداد جلسات مثبت نمایش داده می‌شود.
 Load change requires two consecutive weeks with complete records and positive session counts.
+
+## رفتار تکمیلی / Further verified behavior
+سناریوی A تنظیمات را ذخیره می‌کند نه نتایج ثابت؛ با برنامه جاری دوباره محاسبه می‌شود. سقف هفتگی ۳۰۰ ست و ۱۴ جلسه است. هفته بدون ثبت صفر محسوب نمی‌شود؛ درصد تحقق فقط نسبت عددی است. تقویم از تاریخ شروع میلادی و ترتیب هفته‌ها محاسبه می‌شود، اما ثبت عملکرد به شناسه هفته متصل است.
+Scenario A saves settings, not frozen results, and recalculates against the current plan. Weekly caps are 300 sets and 14 sessions. Unrecorded weeks are not zero; completion is a numerical ratio. Calendar dates follow Gregorian start and week order, while actual records remain attached to week IDs.
