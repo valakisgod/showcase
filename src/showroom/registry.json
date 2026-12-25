@@ -382,7 +382,40 @@
     "status": "ready",
     "brand": "MONOLITH",
     "industry": "corporate",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "vertex",
+    "category": "web",
+    "en": "Architecture studio and interactive project gallery",
+    "fa": "استودیو معماری و گالری تعاملی پروژه‌ها",
+    "color": "#b49b72",
+    "status": "ready",
+    "brand": "VERTEX",
+    "industry": "corporate",
+    "tier": "SIGNATURE"
+  },
+  {
+    "id": "stratum",
+    "category": "web",
+    "en": "Executive workspace and strategic project management",
+    "fa": "فضای مدیریت سازمانی و پروژه‌های استراتژیک",
+    "color": "#d8bf90",
+    "status": "ready",
+    "brand": "STRATUM",
+    "industry": "corporate",
+    "tier": "PREMIUM"
+  },
+  {
+    "id": "imperium",
+    "category": "web",
+    "en": "Executive scenario intelligence and resource strategy",
+    "fa": "مرکز تصمیم‌گیری سازمانی و شبیه‌سازی استراتژی منابع",
+    "color": "#d4b784",
+    "status": "ready",
+    "brand": "IMPERIUM",
+    "industry": "corporate",
+    "tier": "ELITE"
   },
   {
     "id": "booking",
@@ -393,7 +426,40 @@
     "status": "ready",
     "brand": "TEMPO",
     "industry": "booking",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "chronos",
+    "category": "app",
+    "en": "Interactive appointment booking and cancellation",
+    "fa": "رزرو تعاملی و لغو نوبت",
+    "color": "#60d9c9",
+    "status": "ready",
+    "brand": "CHRONOS",
+    "industry": "booking",
+    "tier": "SIGNATURE"
+  },
+  {
+    "id": "momentum",
+    "category": "app",
+    "en": "Advanced booking and capacity management",
+    "fa": "رزرو پیشرفته و مدیریت ظرفیت",
+    "color": "#ff8969",
+    "status": "ready",
+    "brand": "MOMENTUM",
+    "industry": "booking",
+    "tier": "PREMIUM"
+  },
+  {
+    "id": "synchron",
+    "category": "app",
+    "en": "Multi-resource scheduling and temporal intelligence",
+    "fa": "هماهنگی زمان و رزرو چندمنبعی",
+    "color": "#77d7ce",
+    "status": "ready",
+    "brand": "SYNCHRON",
+    "industry": "booking",
+    "tier": "ELITE"
   },
   {
     "id": "portfolio",
@@ -404,7 +470,40 @@
     "status": "ready",
     "brand": "AURA",
     "industry": "portfolio",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "echo",
+    "category": "web",
+    "en": "Independent designer portfolio and interactive artwork",
+    "fa": "پورتفولیوی طراح مستقل و آثار تعاملی",
+    "color": "#e99865",
+    "status": "ready",
+    "brand": "ECHO",
+    "industry": "portfolio",
+    "tier": "SIGNATURE"
+  },
+  {
+    "id": "muse",
+    "category": "web",
+    "en": "Immersive art exhibition and interactive portfolio",
+    "fa": "نمایشگاه هنری و پورتفولیوی تعاملی",
+    "color": "#a52b32",
+    "status": "ready",
+    "brand": "MUSE",
+    "industry": "portfolio",
+    "tier": "PREMIUM"
+  },
+  {
+    "id": "phantasma",
+    "category": "web",
+    "en": "Living generative art exhibition and cinematic portfolio",
+    "fa": "نمایشگاه هنر مولد زنده و نمونه‌کار سینمایی",
+    "color": "#c5a27e",
+    "status": "ready",
+    "brand": "PHANTASMA",
+    "industry": "portfolio",
+    "tier": "ELITE"
   },
   {
     "id": "inventory",
@@ -415,7 +514,40 @@
     "status": "ready",
     "brand": "ATLAS",
     "industry": "inventory",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "nexus-stock",
+    "category": "dashboard",
+    "en": "Industrial inventory and stock movements",
+    "fa": "مدیریت موجودی صنعتی و ورود و خروج",
+    "color": "#9bd1ae",
+    "status": "ready",
+    "brand": "NEXUS STOCK",
+    "industry": "inventory",
+    "tier": "SIGNATURE"
+  },
+  {
+    "id": "depot",
+    "category": "dashboard",
+    "en": "Multi-warehouse inventory and stock transfers",
+    "fa": "مدیریت چند انبار و انتقال موجودی",
+    "color": "#e7b85b",
+    "status": "ready",
+    "brand": "DEPOT",
+    "industry": "inventory",
+    "tier": "PREMIUM"
+  },
+  {
+    "id": "titan-forge",
+    "category": "dashboard",
+    "en": "Industrial logistics and supply intelligence",
+    "fa": "فرماندهی لجستیک صنعتی و هوشمندی تأمین",
+    "color": "#dca85c",
+    "status": "ready",
+    "brand": "TITAN FORGE",
+    "industry": "inventory",
+    "tier": "ELITE"
   },
   {
     "id": "assistant",
@@ -426,6 +558,39 @@
     "status": "ready",
     "brand": "SENTIENT",
     "industry": "assistant",
-    "tier": ""
+    "tier": "ESSENTIAL"
+  },
+  {
+    "id": "cortex",
+    "category": "app",
+    "en": "Intelligent workspace and workflow templates",
+    "fa": "فضای کاری هوشمند و الگوهای عملیاتی",
+    "color": "#a8bfff",
+    "status": "ready",
+    "brand": "CORTEX",
+    "industry": "assistant",
+    "tier": "SIGNATURE"
+  },
+  {
+    "id": "axiom",
+    "category": "app",
+    "en": "Mission workspace and task dependencies",
+    "fa": "مدیریت مأموریت و وابستگی وظایف",
+    "color": "#77e4db",
+    "status": "ready",
+    "brand": "AXIOM",
+    "industry": "assistant",
+    "tier": "PREMIUM"
+  },
+  {
+    "id": "neuralis",
+    "category": "app",
+    "en": "Collective intelligence and multi-agent mission control",
+    "fa": "هوشمندی جمعی و فرماندهی مأموریت چندعاملی",
+    "color": "#a6cfff",
+    "status": "ready",
+    "brand": "NEURALIS",
+    "industry": "assistant",
+    "tier": "ELITE"
   }
 ]

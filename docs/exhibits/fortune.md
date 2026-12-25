@@ -11,3 +11,7 @@ Rebalance requires positive value and targets totaling 100%; holdings remain unc
 ## رفتار تکمیلی / Further verified behavior
 تمرکز HHI مجموع مربع سهم طبقات به صورت کسری است؛ تعداد مؤثر طبقات معکوس آن است. شوک هر طبقه مستقل و یک‌باره بر ارزش جاری اعمال می‌شود. گزارش جابه‌جایی سرمایه مجموع خریدهای لازم برای رسیدن به اهداف معتبر است، نه مجموع خرید و فروش.
 HHI sums squared fractional class shares; effective classes are its reciprocal. Each class shock is independently applied once to current value. Reported capital moved sums required purchases for valid targets, not buys plus sells.
+
+## REFORGED / بازطراحی
+Five bilingual workspace views preserve shared holdings, targets and current shocks. Overview adds fixed illustrative benchmark indices (not holdings history) and live concentration metrics. Risk compares three presets and up to four captured shock arrays, recalculated against current holdings; captures persist across workspace navigation for the current session. Strategy shows current and target stacked allocations without executing trades.
+پنج نمای دوزبانه با خزانه، اهداف و شوک‌های مشترک. نمای کلی شاخص‌های فرضی ثابت و تحلیل زنده تمرکز دارد. ریسک سه سناریوی پیش‌فرض و حداکثر چهار شوک ذخیره‌شده را با موجودی فعلی مقایسه می‌کند؛ ذخیره‌های مقایسه در طول نشست با جابه‌جایی بین بخش‌ها حفظ می‌شوند. استراتژی ترکیب فعلی و هدف را بدون اجرای معامله نشان می‌دهد.

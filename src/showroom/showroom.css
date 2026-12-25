@@ -63,3 +63,35 @@
 .demo-card[data-demo=asclepius]{--exhibit-accent:#8ad9e3;background-color:#0d1721}
 
 .demo-card[data-demo=synapse]{--exhibit-accent:#b4a1e5;background-color:#11101e}
+
+.demo-card[data-demo=vertex]{--exhibit-accent:#b49b72;background-color:#151817}.demo-card[data-demo=vertex] .demo-device{background:#151817;color:#b49b72}.demo-card[data-demo=vertex] i{background:#343936;border:1px solid #777c72}.demo-card[data-demo=vertex] i:first-child{grid-column:span 3;background:linear-gradient(145deg,#151817 35%,#aaa99e 36% 65%,#525951 66%)}
+
+.demo-card[data-demo=chronos]{--exhibit-accent:#60d9c9;background-color:#101b29}.demo-card[data-demo=chronos] .demo-device{background:#101b29;color:#60d9c9}.demo-card[data-demo=chronos] i{background:#203e46;border:1px solid #60d9c9}.demo-card[data-demo=chronos] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#172636 0 16%,#60d9c9 16% 19%)}
+
+.demo-card[data-demo=echo]{--exhibit-accent:#e99865;background-color:#151311}.demo-card[data-demo=echo] .demo-device{background:#151311;color:#e99865}.demo-card[data-demo=echo] i{background:#29231e;border:1px solid #665044}.demo-card[data-demo=echo] i:first-child{grid-column:span 3;background:repeating-radial-gradient(ellipse at center,#a54c30 0 7px,#f6c6a1 8px 9px)}
+
+.demo-card[data-demo=nexus-stock]{--exhibit-accent:#9bd1ae;background-color:#111b20}.demo-card[data-demo=nexus-stock] .demo-device{background:#111b20;color:#9bd1ae}.demo-card[data-demo=nexus-stock] i{background:#1c2a2e;border:1px solid #40574d}.demo-card[data-demo=nexus-stock] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#20322e 0 28%,#9bd1ae 28% 30%)}
+
+.demo-card[data-demo=cortex]{--exhibit-accent:#a8bfff;background-color:#101321}.demo-card[data-demo=cortex] .demo-device{background:#101321;color:#a8bfff}.demo-card[data-demo=cortex] i{background:#1a2035;border:1px solid #46557d}.demo-card[data-demo=cortex] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#222c4c,#46557d)}
+
+.demo-card[data-demo=stratum]{--exhibit-accent:#d8bf90;background-color:#14171b}.demo-card[data-demo=stratum] .demo-device{background:#14171b;color:#d8bf90}.demo-card[data-demo=stratum] i{background:#20242a;border:1px solid #655b46}.demo-card[data-demo=stratum] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#20242a,#655b46)}
+
+.demo-card[data-demo=momentum]{--exhibit-accent:#ff8969;background-color:#141619}.demo-card[data-demo=momentum] .demo-device{background:#141619;color:#ff8969}.demo-card[data-demo=momentum] i{background:#22252a;border:1px solid #484b52}.demo-card[data-demo=momentum] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#22252a,#a65c4b)}
+
+.demo-card[data-demo=muse]{--exhibit-accent:#a52b32;background-color:#eae6dd}.demo-card[data-demo=muse] .demo-device{background:#eae6dd;color:#201e1c}.demo-card[data-demo=muse] i{background:#d3cdc1;border:1px solid #b8b0a3}.demo-card[data-demo=muse] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#17191c,#c5b9a2,#381619)}
+
+.demo-card[data-demo=depot]{--exhibit-accent:#e7b85b;background-color:#141b23}.demo-card[data-demo=depot] .demo-device{background:#141b23;color:#e7b85b}.demo-card[data-demo=depot] i{background:#202c38;border:1px solid #526778}.demo-card[data-demo=depot] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#202c38,#526778)}
+
+.demo-card[data-demo=axiom]{--exhibit-accent:#77e4db;background-color:#10131c}.demo-card[data-demo=axiom] .demo-device{background:#10131c;color:#77e4db}.demo-card[data-demo=axiom] i{background:#19212d;border:1px solid #344452}.demo-card[data-demo=axiom] i:first-child{grid-column:span 3;background:linear-gradient(90deg,#19212d,#214c4c)}
+
+.family-halls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-block:24px}.family-hall{display:grid;position:relative;text-align:start;gap:8px;padding:20px;border:1px solid;border-radius:20px;color:#f5eefc;min-width:0;overflow:hidden}.family-hall strong{font-size:clamp(16px,2vw,24px)}.family-hall small,.family-hall span{font-size:12px;color:#ddd2e8}.family-art{width:100%;height:100px;margin-block:8px}.family-number{letter-spacing:.15em}.family-progress{display:flex;gap:4px}.family-progress i{height:4px;flex:1;border-radius:4px}.family-heading{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-block:20px}.family-heading h3{margin:0;font-size:clamp(20px,3vw,34px)}.family-all{margin-block:8px 20px}.family-hall:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(hover:hover){.family-hall:hover{filter:brightness(1.13)}}@media(max-width:850px){.family-halls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.family-halls{grid-template-columns:1fr}.family-art{height:80px}}
+
+.demo-card[data-demo=imperium] .demo-device{background:#101419;color:#d4b784}.demo-card[data-demo=imperium] i{background:#d4b78444}.demo-card[data-demo=imperium] i:first-child{grid-column:span 3;background:linear-gradient(120deg,#343b42,#d4b784)}
+
+.demo-card[data-demo=synchron] .demo-device{background:#080f17;color:#77d7ce}.demo-card[data-demo=synchron] i{background:#347f81}.demo-card[data-demo=synchron] i:first-child{border-radius:50%;border:2px solid #77d7ce;background:radial-gradient(circle,#14252f 55%,#77d7ce 60%,#14252f 65%)}
+
+.demo-card[data-demo=phantasma] .demo-device{background:#08080d;color:#c5a27e}.demo-card[data-demo=phantasma] i{background:#c5a27e44}.demo-card[data-demo=phantasma] i:first-child{grid-column:span 3;background:radial-gradient(ellipse,#86694c,#28202e 55%,#08080d)}
+
+.demo-card[data-demo=titan-forge] .demo-device{background:#0b1014;color:#dca85c}.demo-card[data-demo=titan-forge] i{background:#dca85c44}.demo-card[data-demo=titan-forge] i:first-child{grid-column:span 3;background:linear-gradient(120deg,#26343e,#dca85c)}
+
+.demo-card[data-demo=neuralis] .demo-device{background:#080b14;color:#a6cfff}.demo-card[data-demo=neuralis] i{background:#708fbd55}.demo-card[data-demo=neuralis] i:first-child{grid-column:span 3;background:radial-gradient(circle,#a6cfff,#243658 35%,#080b14 70%)}

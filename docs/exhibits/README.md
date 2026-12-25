@@ -86,3 +86,33 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [ASCLEPIUS](asclepius.md) — PREMIUM, guide draft 29; shared operations, capacity and analytics definitions. Integration and CI pending. No guide UI changes.
 
 - [SYNAPSE](synapse.md) — ELITE, guide draft 30; multi-center capacity, transfer rules and destination ranking. Integration and CI pending. No guide UI changes.
+
+- [VERTEX](vertex.md) — SIGNATURE, guide draft 31; architecture gallery and simulated inquiry. No guide UI changes.
+
+- [CHRONOS](chronos.md) — SIGNATURE, guide draft 32; simulated appointment selection and cancellation. No guide UI changes.
+
+- [ECHO](echo.md) — SIGNATURE, guide draft 33; independent designer portfolio. No guide UI changes.
+
+- [NEXUS STOCK](nexus-stock.md) — SIGNATURE, guide draft 34; simulated inventory and movements. No guide UI changes.
+
+- [CORTEX](cortex.md) — SIGNATURE, guide draft 35; local workflow templates and request history. No guide UI changes.
+
+- [STRATUM](stratum.md) — PREMIUM, guide draft 36; executive dashboard and shared budget controls. No guide UI changes.
+
+- [MOMENTUM](momentum.md) — PREMIUM, guide draft 37; booking capacity, rescheduling and manual waitlist. No guide UI changes.
+
+- [MUSE](muse.md) — PREMIUM, guide draft 38; immersive vector exhibition, zoom, pan and personal collection. No guide UI changes.
+
+- [DEPOT](depot.md) — PREMIUM, guide draft 39; multi-warehouse inventory, transfers and movement history. No guide UI changes.
+
+- [AXIOM](axiom.md) — PREMIUM, guide draft 40; mission templates, task dependencies and activity history. No guide UI changes.
+
+- [IMPERIUM](imperium.md) — ELITE, guide draft 41; scenario comparison, resource allocation and illustrative forecasts. No guide UI changes.
+
+- [SYNCHRON](synchron.md) — ELITE, guide draft 42; multi-resource booking, priority waitlist and capacity orbit. No guide UI changes.
+
+- [PHANTASMA](phantasma.md) — ELITE, guide draft 43; procedural art, atmosphere, personal collection and cinema. No guide UI changes.
+
+- [TITAN FORGE](titan-forge.md) — ELITE, guide draft 44; shipment lifecycle, capacity reservations and supply intelligence. No guide UI changes.
+
+- [NEURALIS](neuralis.md) — ELITE, guide draft 45; simulated agents, dependencies, mission approval and revision. No guide UI changes.
