@@ -1030,3 +1030,6 @@
 
 ## AESCURA / Stage 01 Simulation Core
 - Added bounded integer edits (capacity 0–200, demand 0–300, teams 0–30), local utilization with zero-capacity undefined state, spare/unmet metrics, shared session-local React state, bilingual facility sliders and confirmed baseline reset. Teams independent of capacity. Navy/gold scoped CSS. Registration, CI and device tests pending. Next Command Center.
+
+## AESCURA / Stage 02 Eclipse Command Center — part 1
+Owner approved second Eclipse preview. Added shared-model animated six-facility topology, network/pressure views, accessible sector controls, aggregate demand/capacity and zero-capacity handling, scoped navy/gold styling, reduced-motion/offscreen handling. Preserved original seed and bounded inputs. Scenario controls and inspector polish pending; CI and visual acceptance pending. No new dependencies.
