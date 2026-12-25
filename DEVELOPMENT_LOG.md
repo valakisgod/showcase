@@ -1251,3 +1251,33 @@ Added dedicated FA/EN guide docs/exhibits/aion.md and indexed it. Covers six wor
 
 ## AION / Stage 10 Integration
 Registered 057 MASTERPIECE booking, lazy viewer route, automatic tier seal via registry, scoped accents, original SVG cover and four model tests. Main remains unchanged until PR approval and green CI. Manual browser/mobile review pending.
+
+## NOCTURNE / Stage 01 Exhibition Engine
+Started 058 MASTERPIECE portfolio from merged AION main. Four original artwork concepts, typed composition model with bounded light/angle/depth, three independently configurable layers (at least one visible), motion preference, six immutable local edition captures and deduplicated exhibition route. No external assets/dependencies or persistence. Rendering, controls, guide, integration and CI pending.
+
+## NOCTURNE / Stage 02 Living Artworks
+Added four distinct procedural SVG artworks, shared composition-driven renderer, independent layer visibility, palette, angle, depth and lighting inputs, unique gradient IDs, artwork-specific motion, offscreen/page-hidden pause and reduced-motion handling. Bilingual gallery shell with artwork selection. Controls and final integration pending; visual/CI verification pending.
+
+## NOCTURNE / Stage 03 Immersion Chamber
+Added dedicated in-view cinematic chamber with artwork-specific atmosphere, larger canvas, minimal controls, previous/next, motion toggle, arrow-key navigation and Escape handling. No nested native dialog or OS fullscreen. Reduced-motion transition. Selecting another artwork resets its composition to defaults; per-work editing and editions are later stages. Browser/keyboard interaction and CI pending.
+
+## NOCTURNE / Stage 04 Artist Control
+Added bilingual live illumination (0–100), rotation (-180–180), depth/scale (0–100), independent atmosphere/geometry/subject toggles with last-layer protection, motion toggle and restore original. Shared composition drives gallery and chamber; selecting another artwork still resets composition. Depth is SVG scaling, not 3D. No new dependencies. Browser and CI pending.
+
+## NOCTURNE / Stage 05 Exhibition Curator
+Added bilingual custom route editor with add/remove, bounded reorder, restore default, empty-route guard and curated chamber entry. Chamber previous/next and keyboard navigation follow selected order and wrap; normal entry uses all works. Route is session-only and does not delete artworks. Composition resets on artwork change as before. No new dependencies; browser and CI pending.
+
+## NOCTURNE / Stage 06 Personal Editions
+Added up to six independent session-only composition captures, monotonic IDs, selection, side-by-side static artwork and parameter comparison, restore through validated deep-copy composition update, and explicit removal confirmation. Captures survive chamber navigation via parent state. No persistent storage or image export. Browser and CI pending.
+
+## NOCTURNE / Stage 07 Cinematic Journey
+Added opt-in timed playback within chamber, 6/12/20/30-second dwell, pause/resume, per-art progress and route position, final-art stop, manual navigation pauses playback, hidden-document timer suspension and cleanup, keyed fade respecting reduced motion. Uses active curated or full route. No audio or OS fullscreen. Timer is approximate browser interval, not frame-accurate. Browser and CI pending.
+
+## NOCTURNE / Stage 08 Final Experience
+Unified gallery, studio, curator and editions into four responsive workspaces. Mounted hidden panels retain local selection; explicit hidden CSS pauses motion. Shared composition, route and capture counts; quick studio capture, restore-to-studio, same-work selection preserves edits, chamber opener focus restoration, native select/input arrow handling. Original vector brand mark. Other-work selection still resets composition unless captured. Browser and CI pending.
+
+## NOCTURNE / Stage 09 Bilingual Guide
+Added dedicated FA/EN guide covering all four workspaces, cinematic journey, controls, session-only state and implementation limitations. Indexed in exhibit documentation; no UI guide integration. Registry, cover, lazy route, tests and CI pending.
+
+## NOCTURNE / Stage 10 Integration
+Registered exhibit 058 as portfolio MASTERPIECE with lazy viewer route, original SVG cover, registry-driven tier seal and scoped theme selectors. Added four model tests for bounds, layer protection, independent captures, limits and curated order. Branch now contains 58 registry exhibits; main remains 57 pending PR and CI. Manual browser review pending.
