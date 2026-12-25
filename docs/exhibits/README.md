@@ -1,0 +1,27 @@
+# Exhibit guide audit / بررسی راهنمای نمونه‌ها
+
+Baseline: 36 registered exhibits after OMNIS PR #30. Documentation only; no UI changes.
+
+## Selection / انتخاب
+All PREMIUM, ELITE and MASTERPIECE exhibits are initial guide candidates. ESSENTIAL, SIGNATURE and untiered exhibits must also be reviewed for non-obvious controls or calculations. Candidate status is not a completed source audit.
+
+تمام نمونه‌های پیشرفته، پیچیده یا دارای تعامل غیرآشکار بررسی می‌شوند. انتخاب اولیه بر اساس سطح است و پس از بررسی کد اصلاح می‌شود.
+
+| Family | Priority candidates | Additional review |
+|---|---|---|
+| Fashion | ATELIER, RUNWAY, COUTURE | ÉLAN, MAISON |
+| Estate | HORIZON, OBSIDIAN, AETHER | AXIS, VERDANT |
+| Restaurant | PALATE, VELVET, AMBROSIA | EMBER, SAFFRON |
+| Finance | CAPITAL, FORTUNE, TITAN | LEDGER, MINT |
+| Fitness | KINETIC, APEX, OLYMPUS | PULSE, FORGE |
+| Analytics | PRISM, ORACLE, OMNIS | NEXORA, VECTOR |
+| Untiered | Review individually | VITALIS, MONOLITH, TEMPO, AURA, ATLAS, SENTIENT |
+
+## Guide contract / ساختار
+One Markdown file per selected exhibit, with equivalent Persian and English sections: purpose, implemented features, interaction walkthrough, business value, tier differentiation, technical behavior, limitations. Verify against source before marking complete. Distinguish synthetic/session-local behavior from production integrations. No UI work until owner approves dedicated guide design.
+
+## Progress
+- Registry inventory: complete (36).
+- Source audit and guide drafting: pending.
+- First batch: analytics.
+- Future exhibits: review and draft qualifying guides during development.
