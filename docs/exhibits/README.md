@@ -102,3 +102,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [MOMENTUM](momentum.md) — PREMIUM, guide draft 37; booking capacity, rescheduling and manual waitlist. No guide UI changes.
 
 - [MUSE](muse.md) — PREMIUM, guide draft 38; immersive vector exhibition, zoom, pan and personal collection. No guide UI changes.
+
+- [DEPOT](depot.md) — PREMIUM, guide draft 39; multi-warehouse inventory, transfers and movement history. No guide UI changes.
