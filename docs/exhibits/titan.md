@@ -7,3 +7,7 @@ Purpose: multi-entity financial command center for capital, liquidity, crisis an
 ## جزئیات تکمیلی / Additional mechanics
 شوک دارایی فقط بر دارایی غیرنقدی و یک‌باره اعمال می‌شود؛ جریان ماهانه و بدهی ثابت فرض می‌شوند. کسری نقدینگی اعتبار واقعی نیست.
 Asset shock is one-time and noncash only; monthly flow and debt are fixed. Negative cash is an unfunded gap, not real credit.
+
+## رفتار تکمیلی / Further verified behavior
+حداکثر ۲۰ مجموعه با نقدینگی حداکثر برابر دارایی. پیش‌بینی ساده جریان، نقدینگی آغازین به‌علاوه تعداد ماه ضربدر جریان خالص است. سناریوی فروش دارایی غیرنقدی ابتدا آن را به نقد تبدیل می‌کند و سپس بحران اعمال می‌شود؛ ارزش کل پیش از شوک ثابت است. گزارش انتقال‌های مرتبط با هر یک از طرفین دامنه را می‌شمارد.
+Up to 20 entities with cash no greater than assets. Simple flow projection is opening cash plus months times net flow. Strategy converts noncash assets into cash before applying crisis, preserving pre-shock total assets. Report counts transfers involving either endpoint in scope.
