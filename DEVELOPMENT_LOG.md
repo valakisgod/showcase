@@ -1212,3 +1212,6 @@ Added read-only reference, selected and adverse hypothetical paths over 3/6/12/2
 
 ## DOMINION / Stage 07 Sovereign Intelligence Reports
 Added five independent session-local live allocation captures, live/capture selection, six metric comparisons and six division differences (report minus live), clear captures and CSV export of selected fictional allocation and derived metrics. CSV uses stable English identifiers; browser download not yet verified. Responsive table, bilingual UI, no dependencies. CI and visual acceptance pending.
+
+## DOMINION / Stage 08 Sovereign Experience
+Verified all five prior workspace imports and renders in parent. Added six bilingual workspace controls, shared header and KPIs, hidden mounted panels preserving drafts/captures, responsive navigation and transform-only entrance with reduced-motion support. Added confirmed live allocation reset clearing transfer history; independent strategy/report captures intentionally survive reset. No new dependencies. Visual/browser and CI acceptance pending.
