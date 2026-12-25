@@ -1338,3 +1338,6 @@ Added bilingual sovereign approval chamber with eight-agent dependency matrix, e
 
 ### Stage 07 Sovereign Override
 Added optional per-mission suspended agent list, immutable suspend/restore transitions and bounded decision events. Existing ready/start gate blocks suspended agents; running tasks may settle normally and retry does not bypass the start gate. Governance controls require review against current mission reference. Approval remains separate from suspension; decline remains local. Parent mounting, localization, responsive verification and CI/tests pending.
+
+### Stage 07 Policy Engine
+Centralized start eligibility in pure policyBlocks, returning unknown agent, suspension, task status, dependency, approval and budget blockers. ready delegates to this evaluator; Governance displays all blockers and localized agent names. Fixed policy rules, not a configurable policy authoring system. Parent mounting and automated/browser verification pending; no new dependencies.
