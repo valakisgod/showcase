@@ -846,3 +846,6 @@
 
 ## OLYMPUS 03 / training architect
 - Shared independent plan: up to eight phases, 1–12 weeks per phase, 1–14 weekly session templates and up to 24 regional targets per session. Editable names, sets/reps/external weight, confirmed phase/session deletion, stable IDs and cycle totals multiplied by phase duration. Separate from actual atlas records, session-local, no dependencies. CI/browser pending. Next recovery intelligence.
+
+## OLYMPUS 04 / recovery intelligence
+- Independent session-local dated self-report journal (180 records max), one record per date, sleep hours and four 0–10 subjective scales. Explicit zero-initialized records, confirmed deletion, date selection, 7/14/30-record trends, mean and equal-size prior-window comparison. Missing dates excluded; no readiness score, medical inference or training advice. Responsive bilingual UI, no dependencies. CI/browser pending. Next simulation matrix.
