@@ -1380,3 +1380,6 @@ Registered OMNIPOTENT as assistant MASTERPIECE, bilingual ready entry, and conne
 
 ### Stage 12 CI correction
 PR #61 initial verify: 68/70 tests passed, including all five Omnipotent model tests. Missing catalog and viewer CSS identity tokens caused two failures. Added matching accent tokens without changing exhibit layout or seal. Reverification pending.
+
+### Stage 12 release asset correction
+CI passed 70/70 tests and build; budget failed because 59 SVG covers existed for 60 entries. Added lightweight static cover derived from existing OmnipotentNexus geometry and palette. No exhibit UI or seal changes. CI rerun pending.
