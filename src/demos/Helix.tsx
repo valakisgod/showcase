@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import './helix.css';
 import {HelixSchedule,type HelixVisit} from './HelixSchedule';
+import {HelixVisits} from './HelixVisits';
 const doctors=[
  {id:'morgan',en:'Dr. Morgan',fa:'دکتر مورگان',specialty:'Cardiology',specialtyFa:'قلب و عروق',initial:'M'},
  {id:'ellis',en:'Dr. Ellis',fa:'دکتر الیس',specialty:'Dermatology',specialtyFa:'پوست',initial:'E'},
@@ -22,6 +23,7 @@ export function Helix({fa}:{fa:boolean}){
  {!visible.length&&<p role="status">{t('No matching specialists.','متخصصی یافت نشد.')}</p>}
  <div className="helix-selection" aria-live="polite"><small>{t('Selected specialist','متخصص انتخاب‌شده')}</small><strong>{fa?doctor.fa:doctor.en}</strong><span>{fa?doctor.specialtyFa:doctor.specialty}</span></div>
  <HelixSchedule key={selected} fa={fa} doctor={selected} doctorName={fa?doctor.fa:doctor.en} visits={visits} onBook={v=>setVisits(prev=>prev.some(x=>x.id===v.id)?prev:[...prev,v])}/>
+ <HelixVisits fa={fa} visits={visits} name={id=>{const d=doctors.find(x=>x.id===id);return d?(fa?d.fa:d.en):id}} onCancel={id=>setVisits(prev=>prev.filter(v=>v.id!==id))} onMove={(id,date,time)=>setVisits(prev=>{const v=prev.find(x=>x.id===id);if(!v||prev.some(x=>x.id!==id&&x.doctor===v.doctor&&x.date===date&&x.time===time))return prev;return prev.map(x=>x.id===id?{...x,date,time,id:[x.doctor,date,time].join('/')}:x)})}/>
  <footer>{t('Fictional demonstration • No medical advice or real booking','نمونه فرضی • بدون توصیه پزشکی یا رزرو واقعی')}</footer>
  </section>;
 }
