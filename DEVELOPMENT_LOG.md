@@ -1353,3 +1353,6 @@ Added bilingual read-only event timeline, agent filter, manual event cursor, pre
 
 ## Stage 10 Unification / Living Interface (partial)
 Created Omnipotent parent with shared mission state, eight workspaces, per-mission strategy and guarded replacement callbacks. Parent accepts FA/EN language prop. Added state-reactive command surface, running pulse with reduced-motion support, responsive navigation and auto-height timeline rows. Site registry integration, full localization audit, tests and browser validation pending. Dedicated bilingual guide after completion; do not implement or replace MASTERPIECE seal until owner supplies original reference image.
+
+### Stage 10 Neural Pulse
+Added mission-derived idle/running/failed/complete core signal, animated energy lines only for running agents, and core wave rings. SVG animations pause offscreen and respect reduced motion. No new dependencies. Visual/browser performance and CI still unverified. Seal remains on hold pending owner image.
