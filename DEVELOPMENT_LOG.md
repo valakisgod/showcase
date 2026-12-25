@@ -1107,3 +1107,6 @@ Implemented five-day local resource scheduling with three specialists, two rooms
 
 ## PHANTASMA / ELITE portfolio
 Implemented three original animated SVG artworks, bilingual descriptions, local collection, light/angle/motion controls, three atmosphere presets, artwork transitions and immersive cinema dialog with navigation. Reduced-motion and visibility controls, original cover, guide draft 43, lazy route and portfolio family integration. Candidate 52/60. CI and device acceptance pending. No new dependencies; cinema is a dialog rather than OS fullscreen.
+
+## TITAN FORGE / ELITE inventory
+Implemented three-hub, three-SKU logistics with transit conservation, destination capacity reservation, manual arrival, supply orders and cancellation, shortage detection and redistribution suggestions. Animated routes with visibility/reduced-motion controls, bilingual guide draft 44, original cover, lazy route and inventory family integration. Added bundle-budget alias without changing limits. Candidate 53/60. CI and device validation pending; no new dependencies.
