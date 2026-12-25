@@ -1,0 +1,48 @@
+.omni-nexus{width:100%;max-height:470px;display:block}.omni-agent{cursor:pointer}.omni-agent:focus-visible{outline:2px solid #e6d3ff}.omni-orbit,.omni-reverse{transform-origin:250px 210px;animation:omni-spin 36s linear infinite}.omni-reverse{animation-direction:reverse;animation-duration:24s}.omni-stream{stroke-dasharray:3 8;animation:omni-flow 1.3s linear infinite}.omni-pulse{animation:omni-pulse 3s ease-in-out infinite}@keyframes omni-spin{to{transform:rotate(360deg)}}@keyframes omni-flow{to{stroke-dashoffset:-22}}@keyframes omni-pulse{50%{opacity:.35}}.omni-nexus[data-visible=false] *,html[data-page-hidden=true] .omni-nexus *{animation-play-state:paused!important}@media(prefers-reduced-motion:reduce){.omni-nexus *{animation:none!important}}
+.omni-missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}.omni-panel{background:linear-gradient(145deg,#1b1729,#101019);border:1px solid #443553;border-radius:8px;padding:12px;min-width:0}.omni-panel label,.omni-mission-row{display:grid;gap:6px;margin-block:8px}.omni-panel input,.omni-panel textarea,.omni-panel select{width:100%;min-width:0;background:#14101f;color:#e9ddff;border:1px solid #55446c;border-radius:5px;padding:8px;font:inherit}.omni-panel textarea{resize:vertical;min-height:60px}.omni-mission-row{width:100%;text-align:start;overflow-wrap:anywhere}.omni-mission-row[aria-pressed=true]{border-color:#d6baff}.omni-panel progress{width:100%;accent-color:#a88ae6}.omni-panel p{overflow-wrap:anywhere}
+
+.omni-workflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}.omni-graph{display:block;width:100%;max-height:480px}.omni-actions,.omni-execution-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-block:10px}.omni-actions button{min-width:0;white-space:normal;overflow-wrap:anywhere}.omni-execution-metrics span{padding:7px;background:#211831;border-radius:5px}
+
+.omni-strategies{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}.omni-strategies button{display:grid;gap:8px;text-align:start;padding:12px;white-space:normal}.omni-strategies button[aria-pressed=true]{border-color:#d6baff;background:#30213f}.omni-panel small{display:block;margin-top:10px;color:#b9a5d6}
+
+.omni-memory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}.omni-memory .omni-mission-row{padding:10px;border-inline-start:3px solid #a88ae6}
+
+.omnipotent-governance{position:relative;isolation:isolate;min-width:0;padding:clamp(12px,3vw,26px);border:1px solid #66517f;border-radius:12px;background:radial-gradient(ellipse at 85% 0%,#302044 0%,transparent 55%),linear-gradient(145deg,#191522,#0e0d15);color:#e9ddff;overflow-wrap:anywhere}
+.omnipotent-governance h2{margin-block:0 10px;color:#eee5ff;letter-spacing:.04em}
+.omnipotent-governance [role=status]{padding:12px;border-inline-start:3px solid #71d8cc;background:#1a2930;color:#a6e9df;border-radius:5px}
+.omnipotent-governance table{width:100%;border-collapse:collapse;table-layout:fixed;margin-block:16px;font-size:clamp(.72rem,2vw,.9rem)}
+.omnipotent-governance th,.omnipotent-governance td{text-align:start;padding:10px 6px;border-bottom:1px solid #493957;overflow-wrap:anywhere}
+.omnipotent-governance th{color:#c6a9ef;background:#21182e}
+.omnipotent-governance tbody tr:hover{background:#251b35}
+.omnipotent-governance button{margin:4px;padding:10px 14px;max-width:100%;white-space:normal;color:#eee5ff;background:#30213f;border:1px solid #8a70aa;border-radius:6px;cursor:pointer;font:inherit;transition:background .15s,border-color .15s}
+.omnipotent-governance button:hover:not(:disabled){background:#493263;border-color:#d6baff}
+.omnipotent-governance button:focus-visible{outline:2px solid #d6baff;outline-offset:3px}
+.omnipotent-governance button:disabled{opacity:.45;cursor:not-allowed}
+.omnipotent-governance>div{margin-block:12px;padding:14px;border:1px solid #6c5588;background:#21182e;border-radius:8px}
+.omnipotent-governance ol{max-height:180px;overflow:auto;padding-inline-start:24px}
+@media(max-width:480px){.omnipotent-governance th,.omnipotent-governance td{padding:8px 4px}.omnipotent-governance button{width:100%;margin-inline:0}}
+@media(prefers-reduced-motion:reduce){.omnipotent-governance button{transition:none}}
+
+.omni-cascade{display:block;width:100%;max-height:465px;background:radial-gradient(ellipse,#241a36,#101019);border:1px solid #443553;border-radius:10px}.omni-resilience article{margin-block:10px}.omni-resilience button{white-space:normal;overflow-wrap:anywhere}
+
+.omni-chronicle input[type=range]{accent-color:#b69be9;padding:0}.omni-chronicle-list{list-style:none;padding-inline-start:18px;border-inline-start:1px solid #69528f;max-height:420px;overflow:auto}.omni-chronicle-list li{position:relative;display:grid;gap:4px;padding:10px;margin-block:8px;background:#21182e;border:1px solid #443553;border-radius:6px}.omni-chronicle-list li:before{content:'';position:absolute;inset-inline-start:-24px;top:15px;width:9px;height:9px;border-radius:50%;background:#b69be9}.omni-chronicle-list li[data-action=fail]:before{background:#f08090}.omni-chronicle-list li[data-action=complete]:before{background:#71d8cc}.omni-chronicle-list li[data-action=suspend]:before{background:#e5b967}.omni-chronicle-list small{margin:0}
+
+.omni-unified{--omni-signal:#b69be9;position:relative;isolation:isolate;color:#eee5ff;background:radial-gradient(ellipse at 50% 0,#302044,#100d19 65%);border:1px solid #69528f;border-radius:20px;padding:clamp(12px,3vw,28px);line-height:1.65;overflow-wrap:anywhere}
+.omni-unified[data-state=failed]{--omni-signal:#f08090}.omni-unified[data-state=complete]{--omni-signal:#71d8cc}
+.omni-command{position:relative;border-block-end:1px solid var(--omni-signal);padding-block:12px 20px}
+.omni-command h2{letter-spacing:.14em;color:#eee5ff;font-size:clamp(1.2rem,4vw,2.4rem)}
+.omni-command-nav{display:flex;flex-wrap:wrap;gap:8px;margin-block:16px}
+.omni-command-nav button{flex:1 1 100px;min-height:44px;padding:10px;border:1px solid #69528f;border-radius:9px;background:#21182e;color:#eee5ff;line-height:1.5}
+.omni-command-nav button[aria-pressed=true]{border-color:var(--omni-signal);box-shadow:inset 0 -2px var(--omni-signal)}
+.omni-unified button:focus-visible{outline:2px solid #eee5ff;outline-offset:3px}
+.omni-unified .omni-nexus{display:block;width:100%;max-height:520px;filter:drop-shadow(0 0 14px var(--omni-signal))}
+.omni-unified[data-state=running] .omni-command{animation:omni-signal-pulse 2.8s ease-in-out infinite}
+@keyframes omni-signal-pulse{50%{border-block-end-color:transparent}}
+.omni-chronicle-list li{height:auto;min-height:76px;grid-template-columns:minmax(0,1fr);align-content:start;line-height:1.65;gap:6px;overflow-wrap:anywhere}
+.omni-chronicle-list li strong,.omni-chronicle-list li span,.omni-chronicle-list li small{display:block;position:static;white-space:normal;line-height:1.65;min-width:0}
+.omni-unified[lang=fa]{font-family:inherit;line-height:1.8}
+@media(prefers-reduced-motion:reduce){.omni-unified[data-state=running] .omni-command{animation:none}}
+
+.omni-energy{animation:omni-energy-flow 1.4s linear infinite;pointer-events:none}.omni-core-wave{transform-box:fill-box;transform-origin:center;animation:omni-core-wave 3s ease-out infinite;pointer-events:none}.omni-nexus[data-core=failed] .omni-core-wave{animation-duration:1.6s}.omni-nexus[data-core=idle] .omni-core-wave{animation:none;opacity:.35}@keyframes omni-energy-flow{to{stroke-dashoffset:-60}}@keyframes omni-core-wave{0%{transform:scale(.9);opacity:.85}100%{transform:scale(1.3);opacity:0}}.omni-nexus[data-visible=false] *{animation-play-state:paused!important}@media(prefers-reduced-motion:reduce){.omni-nexus *{animation:none!important}}
+
+.omni-workspace[hidden]{display:none!important}.omni-workspace[hidden] *{animation-play-state:paused!important}

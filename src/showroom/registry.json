@@ -647,5 +647,16 @@
     "brand": "NEURALIS",
     "industry": "assistant",
     "tier": "ELITE"
+  },
+  {
+    "id": "omnipotent",
+    "category": "app",
+    "en": "Eight-agent orchestration, governance and recovery simulation",
+    "fa": "شبیه‌سازی هماهنگی هشت عامل، حاکمیت و بازیابی",
+    "color": "#b69be9",
+    "status": "ready",
+    "brand": "OMNIPOTENT",
+    "industry": "assistant",
+    "tier": "MASTERPIECE"
   }
 ]

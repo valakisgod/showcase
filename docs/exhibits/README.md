@@ -126,3 +126,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [NOCTURNE — MASTERPIECE Portfolio / FA–EN](nocturne.md)
 
 - [LEVIATHAN — BLACK CITADEL](leviathan.md) — MASTERPIECE / Inventory — FA/EN logistics simulation guide.
+
+- [OMNIPOTENT — ABSOLUTE SOVEREIGN](omnipotent.md) — 060 / MASTERPIECE / FA–EN

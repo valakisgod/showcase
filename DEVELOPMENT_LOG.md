@@ -1314,3 +1314,72 @@ Added docs/exhibits/leviathan.md and indexed it in the exhibit guide directory. 
 
 ## LEVIATHAN / Stage 11 Integration
 Registered exhibit 059 in inventory MASTERPIECE, lazy viewer route, automatic tier seal, vector cover and selector hooks. Added model tests for conservation, invalid dispatch, forecast, alternate paths, optimizer capacity and snapshot independence. CI and manual browser/device review pending.
+
+## OMNIPOTENT / Stage 01 Cognitive Engine
+Approved DIVINE ARCHITECTURE concept: obsidian/amethyst/platinum/teal, eight-agent crystalline nexus and eight bilingual workspaces. Implemented local immutable mission state, dependency gates, independent concurrent running tasks, bounded compute budget, explicit simulated approval, failure and retry (maximum three attempts), and bounded event history. No external AI or real execution. Tests and visual nexus next; not registered yet.
+
+## OMNIPOTENT / Stage 02 Neural Nexus
+Approved ABSOLUTE SOVEREIGN refinement. Added state-driven SVG crystalline core, eight bilingual selectable agent nodes, readiness/running/completed/failed colors, animated active links, keyboard controls, visibility observer and reduced-motion CSS. No 3D dependency. Component not yet mounted; mission shell and controls next. Strategy comparison, recovery, memory, approval, snapshots and replay remain planned; CI and visual validation pending.
+
+## OMNIPOTENT / Stage 03 Mission Control
+Added independent mission record factory and bilingual queue/creation component, priority sorting, selected mission callback, bounded text fields, 80–300 compute budget, maximum 12 records in UI, review before creation and per-mission progress. Acceptance criteria and constraints are descriptive, not automatically evaluated. Parent state integration and workflow controls next; CI pending.
+
+## OMNIPOTENT / Stage 04 Workflow Engine
+Added bilingual interactive dependency DAG, per-agent inspector, start-ready batch and complete-running batch, selected task start/complete/failure/retry controls using immutable model transitions. Budget is checked sequentially for batch starts; independent tasks can remain running concurrently. Guardian approval is deliberately not bypassed; Governance UI pending. Manual simulation only; parent integration and CI pending.
+
+## OMNIPOTENT / Stage 05 Strategy Lab
+Added three advisory compute reserve targets (0/20/40), remaining task cost, available compute, feasibility and signed headroom comparison, bilingual responsive cards and reviewed selection tied to current engine reference. All strategies currently share the same DAG; reserves are not enforced and selection callback needs parent integration. Exhausted retries can prevent completion independently of budget. CI pending. Next: Memory Vault.
+
+## OMNIPOTENT / Stage 06 Memory Vault
+Added derived artifact metadata for completed agents, six record categories, bilingual search and filters, dependency provenance and reverse references. Records are derived from the selected mission state; no generated file contents, persistent storage or external evidence. Parent integration and CI pending. Next: Governance.
+
+## OMNIPOTENT / Stage 07 Governance (partial)
+Added bilingual sovereign approval chamber with eight-agent dependency matrix, existing Guardian approval transition, review tied to immutable mission reference, local decline and recorded approval history. Added scoped obsidian/amethyst responsive styling, keyboard focus and reduced-motion handling. Decline is temporary UI state, not an engine event. No independent permission overrides or revocation implemented. Parent mounting, localization of agent identifiers, model/UI tests and CI remain pending. No new dependencies. Main unchanged.
+
+### Stage 07 Sovereign Override
+Added optional per-mission suspended agent list, immutable suspend/restore transitions and bounded decision events. Existing ready/start gate blocks suspended agents; running tasks may settle normally and retry does not bypass the start gate. Governance controls require review against current mission reference. Approval remains separate from suspension; decline remains local. Parent mounting, localization, responsive verification and CI/tests pending.
+
+### Stage 07 Policy Engine
+Centralized start eligibility in pure policyBlocks, returning unknown agent, suspension, task status, dependency, approval and budget blockers. ready delegates to this evaluator; Governance displays all blockers and localized agent names. Fixed policy rules, not a configurable policy authoring system. Parent mounting and automated/browser verification pending; no new dependencies.
+
+## OMNIPOTENT / Stage 08 Resilience (partial)
+Added deterministic transitive dependency impact, failed-agent retry eligibility, remaining compute and aggregate immediate retry cost. Added bilingual reviewed individual retry workspace using existing immutable retry transition; no automatic execution or budget reservation. Impact excludes completed downstream tasks; estimate is not a full mission recovery forecast. Parent mounting, dedicated visual refinement and tests pending. Owner reiterated dedicated FA/EN guide and MASTERPIECE registry seal after completion; guide remains outside UI until separately approved.
+
+### Stage 08 Failure Cascade
+Added responsive static SVG dependency graph, failed/affected/complete/other state colors, and estimated remaining compute after all eligible retry starts. No automatic retry or guaranteed successful recovery. Parent mounting and tests/CI pending. Final dedicated FA/EN guide and registry-driven MASTERPIECE seal remain required.
+
+## OMNIPOTENT / Stage 09 Chronicle
+Added bilingual read-only event timeline, agent filter, manual event cursor, previous/next and live-follow controls, and cumulative compute at cursor including cost preceding retained history. Timeline covers bounded 100-event window, not complete historical state reconstruction; no timestamps, automatic playback or persistence. Parent should key workspace by mission ID to isolate cursor state. CSS timeline with action markers. Tests, browser and CI pending; final guide and MASTERPIECE seal required.
+
+## Stage 10 Unification / Living Interface (partial)
+Created Omnipotent parent with shared mission state, eight workspaces, per-mission strategy and guarded replacement callbacks. Parent accepts FA/EN language prop. Added state-reactive command surface, running pulse with reduced-motion support, responsive navigation and auto-height timeline rows. Site registry integration, full localization audit, tests and browser validation pending. Dedicated bilingual guide after completion; do not implement or replace MASTERPIECE seal until owner supplies original reference image.
+
+### Stage 10 Neural Pulse
+Added mission-derived idle/running/failed/complete core signal, animated energy lines only for running agents, and core wave rings. SVG animations pause offscreen and respect reduced motion. No new dependencies. Visual/browser performance and CI still unverified. Seal remains on hold pending owner image.
+
+### Stage 10 Final Experience / Workspace continuity
+Owner confirmed ABSOLUTE SOVEREIGN appearance is approved and must not be redesigned. Keep all eight workspaces mounted while switching tabs, with hidden panels excluded from layout and animations paused. Mission switch still remounts workspace state intentionally; mission engine and selected strategy remain independent. No seal changes. CI/browser verification and remaining integration pending.
+
+### Stage 10 Time Machine
+Added five independent session-only checkpoints per mission, deep-copy task/event/suspension state, saved/live metric comparison and explicit restore review bound to the current engine reference. Restore replaces engine including compute, attempts, approval and retained history; later history is discarded from live state. Mission metadata and advisory strategy are not restored. Checkpoints survive tab and mission switching, not page reload. Integrated within Chronicle without redesign or seal changes. Tests and browser verification pending.
+
+### Stage 10 Observatory
+Added read-only live diagnostics in recovery workspace: minimum remaining compute assuming running tasks succeed, signed budget headroom, cost of attempts beyond first, exhausted retry limits, pending agent policy blockers and unmet dependencies. Uses actual mission state and bilingual labels; no automatic changes or predictive AI. Extra attempt cost is not total failed-attempt cost. Approved appearance and seal unchanged. CI and browser verification pending.
+
+### Stage 10 Final Experience audit
+Isolated selected agent per mission, retaining shared selection between Nexus and Workflow. Checkpoint restore resets Chronicle cursor/filter via per-mission replay epoch; stale expected engine remains guarded. No redesign or seal change. Stage 10 implementation ready for guide preparation; comprehensive localization, automated tests and browser validation remain release gates. No claim of passing CI.
+
+## OMNIPOTENT / Stage 11 Bilingual Guide
+Added docs/exhibits/omnipotent.md and indexed it. Covers eight workspaces, Observatory, Time Machine, a reproducible 100-compute demonstration with one Researcher failure (92 compute), and local simulation limitations in FA/EN. Documentation only; approved appearance and seal unchanged. Registry, model tests, CI and browser review remain pending; seal changes await owner reference.
+
+## OMNIPOTENT / Stage 12 Final Integration (partial)
+Added five node:test model cases for dependency/concurrency, approval and 80-compute completion, failed-attempt accounting and retry limits, suspension/budget gates, bounded events and immutability. Tests authored, not executed or verified yet. Confirmed registry assistant category has four existing tiers and viewer uses lazy imports. Registry/cover/viewer integration pending. Existing TierSeal unchanged; owner reference remains pending.
+
+### Stage 12 Catalog integration
+Registered OMNIPOTENT as assistant MASTERPIECE, bilingual ready entry, and connected lazy DemoViewer import with explicit FA/EN prop. Catalog now includes exhibit 060 on development branch. Cover reference, CI, browser review and final merge pending. No changes to TierSeal or approved exhibit appearance.
+
+### Stage 12 CI correction
+PR #61 initial verify: 68/70 tests passed, including all five Omnipotent model tests. Missing catalog and viewer CSS identity tokens caused two failures. Added matching accent tokens without changing exhibit layout or seal. Reverification pending.
+
+### Stage 12 release asset correction
+CI passed 70/70 tests and build; budget failed because 59 SVG covers existed for 60 entries. Added lightweight static cover derived from existing OmnipotentNexus geometry and palette. No exhibit UI or seal changes. CI rerun pending.
