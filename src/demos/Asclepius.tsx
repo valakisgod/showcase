@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import {clinicMetrics,seedVisits,specialists,transitionVisit,bookSlot} from './AsclepiusModel';
 import './asclepius.css';
+import {AsclepiusAnalytics} from './AsclepiusAnalytics';
 import {AsclepiusMatrix} from './AsclepiusMatrix';
 import {AsclepiusFlow} from './AsclepiusFlow';
 export function Asclepius({fa}:{fa:boolean}){
@@ -17,5 +18,6 @@ export function Asclepius({fa}:{fa:boolean}){
  <section className="asc-panel"><h3>{t('Specialist overview','نمای متخصصان')}</h3>{specialists.map(d=>{const n=visits.filter(v=>v.doctor===d.id&&v.status!=='cancelled').length;return <div className="asc-specialist" key={d.id}><div><strong>{fa?d.fa:d.en}</strong><small>{fa?d.faDept:d.enDept}</small></div><span>{num(n)} {t('visits','نوبت')}</span></div>})}</section>
  <AsclepiusFlow fa={fa} visits={visits} onChange={(id,next)=>setVisits(prev=>transitionVisit(prev,id,next))}/>
  <AsclepiusMatrix fa={fa} visits={visits} onBook={(doctor,time)=>setVisits(prev=>bookSlot(prev,doctor,time))}/>
+ <AsclepiusAnalytics fa={fa} visits={visits}/>
  <footer>{t('Fictional operational demo · No patient records or clinical decisions','نمونه عملیاتی فرضی · بدون پرونده بیمار یا تصمیم بالینی')}</footer></section>
 }
