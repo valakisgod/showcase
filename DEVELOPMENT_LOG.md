@@ -980,3 +980,6 @@
 
 ## ASCLEPIUS / Stage 01 Operations Core
 - Added typed synthetic six-visit seed, three specialists, eight fixed slots each, derived status counts and booked-capacity metric (non-cancelled visits / 24 slots), specialist totals, bilingual responsive dark/cyan dashboard. Hero ECG-like SVG decorative only. No dependencies or real patient records. CI/integration pending. Next Patient Flow.
+
+## ASCLEPIUS / Stage 02 Patient Flow
+- Added status/specialist filters, chronological queue, check-in/start/complete/cancel with confirmation, retained cancelled records, shared derived metrics and guarded state transitions. One active visit per specialist; terminal states immutable. No new dependencies; CI and browser acceptance pending. Next Schedule Matrix.
