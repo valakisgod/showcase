@@ -1140,3 +1140,6 @@ Owner approved second animated topology concept. Added deep navy identity, hexag
 
 ### SYNAPSE REFORGE stage 2
 Added resource-cell occupancy instrument and exact eight-slot status grid from existing model; free metric cyan tint. Referral review now computes source/destination before/after capacity using the existing validated pure transfer function, without mutating visits until confirmation. Existing same-specialty eligibility retained. CI and visual acceptance pending. Next: analytics pressure simulation and operations history.
+
+### SYNAPSE REFORGE stage 3
+Added bounded 0–60 hypothetical slot requests, equal or single-center distribution, scoped capacity fit/excess and before/after bars. No real forecasting, clinical prioritization or visit mutation. Added last 30 confirmed local transfer events, recorded only when validated transfer changes state. Existing ranking preserved. CI and visual acceptance pending; next final polish and bilingual guide.
