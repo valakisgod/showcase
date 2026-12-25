@@ -59,3 +59,5 @@
 .demo-viewport[data-product=apex]{--micro-accent:#e3c36c;--micro-radius:8px;--micro-focus:#f4e3b2}
 
 .demo-viewport[data-product=olympus]{--micro-accent:#b7a4ff;--micro-radius:10px;--micro-focus:#eee7ff}
+
+.demo-viewport[data-product=vector]{--micro-accent:#73e5d2;--micro-radius:8px;--micro-focus:#e3f6f3}

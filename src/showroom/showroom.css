@@ -49,3 +49,5 @@
 .demo-card[data-demo=apex] .demo-device{background:#11120f;color:#e3c36c}.demo-card[data-demo=apex] i{background:#25251c;border:1px solid #76633b;border-radius:6px}.demo-card[data-demo=apex] i:first-child{grid-column:span 3;background:linear-gradient(145deg,#11120f 35%,#e3c36c 36% 38%,#34301e 39% 60%,#e3c36c 61% 63%,#11120f 64%)}
 
 .demo-card[data-demo=olympus] .demo-device{background:#100c19;color:#b7a4ff}.demo-card[data-demo=olympus] i{background:#21182f;border:1px solid #75649c;border-radius:8px}.demo-card[data-demo=olympus] i:first-child{grid-column:span 3;background:radial-gradient(circle,#ded2ff 0 5%,#6446a1 6% 14%,#100c19 15% 23%,#75649c 24% 25%,#100c19 26% 35%,#51416e 36% 37%,#21182f 38%)}
+
+.demo-card[data-demo=vector] .demo-device{background:#101d20;color:#73e5d2}.demo-card[data-demo=vector] i{background:#192d31;border:1px solid #47716e;border-radius:6px}.demo-card[data-demo=vector] i:first-child{grid-column:span 3;background:repeating-linear-gradient(90deg,#192d31 0 12%,#73e5d2 12% 16%,#192d31 16% 20%)}

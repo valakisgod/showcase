@@ -867,3 +867,6 @@
 
 ## EXPANSION VI / NEXORA ESSENTIAL
 - Upgrade existing analytics exhibit in place: period average, peak monthly value, equal-length prior-period absolute comparison (unavailable when insufficient data), average order value. Existing synthetic dataset, chart controls, bilingual monthly report and lazy route retained. No dependencies or new exhibit count. Proposed next tiers VECTOR, PRISM, ORACLE, OMNIS. CI and device acceptance pending.
+
+## EXPANSION VI / VECTOR SIGNATURE
+- 54 deterministic synthetic records across six months, three channels and three regions. Combined filters, live revenue/orders/visits/conversion, channel or region distributions, searchable sortable report (table search does not alter dashboard), reset controls. Bilingual responsive teal UI, original SVG cover, lazy route, registry exhibit 033, no dependencies. Main 32 until CI and merge; browser/device acceptance pending. Next PRISM.
