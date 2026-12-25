@@ -787,3 +787,7 @@
 
 ## FORGE 06 / quality gate initiated
 - Reviewed session snapshot, completed-set-only records, history selection and empty states. Clarified numeric input step and stale record selection. CI and physical browser/device acceptance pending; no merge before CI success.
+
+- FORGE PR #22 Foundation CI 51779669730 passed; merged 1913c379b74e46f75887cca312a045f055326ad6. Main 29/60. Browser/device acceptance pending.
+## KINETIC 01 / performance lab
+- Fitness PREMIUM, planned sample 30. Cyan lab identity, bilingual interactive front/rear muscle schematic, accessible group buttons and set/external load distribution using illustrative data. No dependencies. Next editable session dataset and derived metrics. Route/CI/browser pending.
