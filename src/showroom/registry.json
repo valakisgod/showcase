@@ -253,6 +253,17 @@
     "tier": "PREMIUM"
   },
   {
+    "id": "apex",
+    "category": "app",
+    "en": "Training periodization and scenario intelligence",
+    "fa": "مدیریت چرخه تمرین و تحلیل سناریوها",
+    "color": "#e3c36c",
+    "status": "ready",
+    "brand": "APEX",
+    "industry": "fitness",
+    "tier": "ELITE"
+  },
+  {
     "id": "analytics",
     "category": "dashboard",
     "en": "Analytics",
