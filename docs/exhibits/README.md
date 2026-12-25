@@ -88,3 +88,5 @@ All 27 drafts are available for editorial review. The branch comparison confirme
 - [SYNAPSE](synapse.md) — ELITE, guide draft 30; multi-center capacity, transfer rules and destination ranking. Integration and CI pending. No guide UI changes.
 
 - [VERTEX](vertex.md) — SIGNATURE, guide draft 31; architecture gallery and simulated inquiry. No guide UI changes.
+
+- [CHRONOS](chronos.md) — SIGNATURE, guide draft 32; simulated appointment selection and cancellation. No guide UI changes.
