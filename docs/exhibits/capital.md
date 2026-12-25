@@ -2,7 +2,7 @@
 ## فارسی
 هدف: تحلیل بودجه و برنامه‌ریزی جریان نقدی. بازه ۳ یا ۶ ماه را انتخاب و روی ماه‌ها برای مشاهده درآمد منهای هزینه بزنید. نرخ پس‌انداز نسبت جریان خالص به درآمد است. در بودجه، درآمد و هزینه‌های دسته‌بندی‌شده را تنظیم کنید؛ موجودی اولیه و داده بودجه به پیش‌بینی و گزارش منتقل می‌شوند. بخش سناریوها را برای مقایسه فرضیات بررسی کنید. برخلاف MINT، تمرکز بر بودجه و آینده مالی است. نمودار تاریخی از شش ماه ثابت نمونه استفاده می‌کند و ویرایش بودجه تاریخچه را تغییر نمی‌دهد. داده فرضی و محلی؛ بدون اتصال بانکی یا توصیه مالی.
 ## English
-Purpose: budget analysis and cash-flow planning. Select 3 or 6 months and inspect monthly income minus expenses. Savings rate is net flow divided by income. Edit income and categorized spending in Budget; opening balance and budget inputs feed Forecast and Report. Explore scenarios to compare assumptions. Unlike MINT, focuses on budgeting and future cash flow. Historical chart uses six fixed sample months; editing budget does not rewrite history. Synthetic local data; no banking connection or financial advice.
+Purpose: budget analysis and cash-flow planning. Select 3 or 6 months and inspect monthly income minus expenses. Savings rate is net flow divided by income. Edit income and categorized spending in Budget; budget inputs feed Report and can be explicitly copied into Forecast. Explore scenarios to compare assumptions. Unlike MINT, focuses on budgeting and future cash flow. Historical chart uses six fixed sample months; editing budget does not rewrite history. Synthetic local data; no banking connection or financial advice.
 
 ## جزئیات تکمیلی / Additional mechanics
 انتقال درآمد و هزینه بودجه به پیش‌بینی با دکمه اختصاصی انجام می‌شود، نه خودکار. رشد ماهانه مرکب است و مالیات و بازده سرمایه لحاظ نمی‌شوند.
