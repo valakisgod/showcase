@@ -710,3 +710,6 @@
 
 ## FORTUNE 05 / rebalance engine
 - Lifted allocation targets to shared parent state; live hypothetical class-level redistribution with positive portfolio and 100% target validation, integer-cent largest-remainder allocation, conserved total and one-way turnover. No holdings mutation or trading; excludes fees, taxes and liquidity. Existing styles reused. Build/browser tests pending. Next wealth intelligence.
+
+## FORTUNE 06 / wealth intelligence
+- Lifted stress shocks to parent state and added bilingual live descriptive report across holdings, allocation targets and risk shocks. Portfolio value, unrealized gain, cost-relative return, effective classes, stressed value, stress contribution and approximate turnover; invalid targets and zero denominators guarded. Turnover report approximate versus cent-rounded rebalance. Existing styles reused; no dependencies or historical/probabilistic claims. Build/browser tests pending. Next showroom integration.
