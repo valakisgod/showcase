@@ -1350,3 +1350,6 @@ Added responsive static SVG dependency graph, failed/affected/complete/other sta
 
 ## OMNIPOTENT / Stage 09 Chronicle
 Added bilingual read-only event timeline, agent filter, manual event cursor, previous/next and live-follow controls, and cumulative compute at cursor including cost preceding retained history. Timeline covers bounded 100-event window, not complete historical state reconstruction; no timestamps, automatic playback or persistence. Parent should key workspace by mission ID to isolate cursor state. CSS timeline with action markers. Tests, browser and CI pending; final guide and MASTERPIECE seal required.
+
+## Stage 10 Unification / Living Interface (partial)
+Created Omnipotent parent with shared mission state, eight workspaces, per-mission strategy and guarded replacement callbacks. Parent accepts FA/EN language prop. Added state-reactive command surface, running pulse with reduced-motion support, responsive navigation and auto-height timeline rows. Site registry integration, full localization audit, tests and browser validation pending. Dedicated bilingual guide after completion; do not implement or replace MASTERPIECE seal until owner supplies original reference image.
