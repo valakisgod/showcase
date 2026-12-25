@@ -7,3 +7,7 @@ Purpose: concept bespoke tailoring studio. Select fabric and color in Fabric, si
 ## جزئیات تکمیلی / Additional mechanics
 شش اندازه معتبر لازم است؛ ورودی اینچ به سانتی‌متر تبدیل می‌شود. آزادی دور سینه ۶، ۱۰ یا ۱۶ سانتی‌متر است. هزینه نمونه شامل دوخت پایه ۹۰ دلار، پارچه ۲٫۲ یا ۲٫۸ متر، جزئیات و اولویت ۴۵ دلار است؛ زمان ۱۴ یا ۷ روز. پرونده ثبت‌شده مستقل از ویرایش بعدی است و لغو وضعیت آن را تغییر می‌دهد.
 Six valid measurements required; inches convert to centimeters. Chest ease is 6, 10 or 16 cm. Estimate includes $90 base tailoring, 2.2 or 2.8 meters of fabric, options and $45 priority; 14 or 7 days. Confirmed dossiers retain a snapshot; cancellation changes status.
+
+## رفتار تکمیلی / Further verified behavior
+شش پارچه نمونه و پنج گروه طراحی با هزینه افزوده مستقل وجود دارد. مقایسه پیش‌نمایش، طرح پایه را با همان پارچه فعلی نشان می‌دهد، نه پارچه اولیه.
+Six sample fabrics and five design groups with independent fees are available. Preview comparison uses the base design with the current fabric, not the original fabric.
