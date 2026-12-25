@@ -704,3 +704,6 @@
 
 ## FORTUNE 03 / allocation engine
 - Live aggregation of holdings by six asset classes, largest allocation, HHI (0–10000 scale), effective class count (inverse HHI), editable concentration threshold and target weights with 100% validation, actual/target bars and percentage-point deviations. Empty portfolio guarded. Targets illustrative, session-local and independent of market risk; no recommendations. No dependencies. Build/browser tests pending. Next Risk Lab.
+
+## FORTUNE 04 / risk lab
+- Live class-level one-step stress test, three illustrative presets and custom shocks from -100% to +100%, original/stressed values, absolute and percentage changes, paired bars and largest loss contribution. No mutation of holdings, zero-value guard, bilingual controls, no new dependencies. No probability, correlation, liquidity, tax or transaction-cost modeling. Build/browser tests pending. Next rebalancing sandbox.
