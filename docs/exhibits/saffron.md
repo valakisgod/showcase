@@ -12,6 +12,6 @@ Three reservation steps: time, guests (1–8), review; seven days including toda
 منو پنج غذای نمونه در چهار دسته دارد؛ تصاویر SVG مفهومی هستند.
 The menu contains five sample dishes in four categories; SVG illustrations are conceptual.
 
-## رفتار تکمیلی / Further verified behavior
+## رفتار تکمیلی 2 / Further verified behavior 2
 کلید ادغام سفارش شناسه غذا و شناسه افزودنی‌های مرتب‌شده است؛ ترتیب انتخاب افزودنی‌ها تفاوتی ایجاد نمی‌کند. تغییر تعداد یا حذف ردیف مرور سفارش را بازنشانی می‌کند.
 Order merge key is dish ID plus sorted extra IDs; extra selection order is irrelevant. Quantity adjustment or removal resets review.
