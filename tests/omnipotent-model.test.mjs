@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const m=await import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(readFileSync(new URL('../src/demos/OmnipotentModel.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText).toString('base64'));
+const finish=(s,id)=>m.settle(m.start(s,id),id,true);
+test('dependency gates and concurrent execution',()=>{const seed=m.seedMission();assert.equal(m.start(seed,'builder'),seed);let s=finish(seed,'architect');s=m.start(m.start(s,'researcher'),'strategist');assert.equal(m.metrics(s).running,2);assert.equal(s.spent,30);assert.equal(seed.spent,0)});
+test('approval gate and complete mission cost',()=>{let s=m.seedMission();assert.equal(m.approve(s),s);for(const id of ['architect','researcher','analyst','strategist'])s=finish(s,id);assert.equal(m.start(s,'guardian'),s);s=m.approve(s);for(const id of ['guardian','builder','verifier','memory'])s=finish(s,id);assert.equal(m.metrics(s).complete,8);assert.equal(s.spent,80)});
+test('failure consumes budget and retry limit is enforced',()=>{let s=m.seedMission();for(let i=0;i<3;i++){s=m.settle(m.start(s,'architect'),'architect',false);if(i<2)s=m.retry(s,'architect')}assert.equal(s.spent,24);assert.equal(s.tasks.architect.attempts,3);assert.equal(m.retry(s,'architect'),s);assert.equal(m.start(s,'researcher'),s)});
+test('suspension and budget remain independent gates',()=>{let s=m.seedMission(8);s=m.setSuspended(s,'architect',true);assert.equal(m.start(s,'architect'),s);s=m.setSuspended(s,'architect',false);s=finish(s,'architect');assert.ok(m.policyBlocks(s,'researcher').includes('budget'));assert.equal(m.start(s,'researcher'),s)});
+test('event window bounded and source state immutable',()=>{const seed=m.seedMission();let s=seed;for(let i=0;i<120;i++)s=m.setSuspended(s,'architect',i%2===0);assert.equal(s.events.length,100);assert.equal(seed.events.length,0);assert.equal(s.spent,0)});
