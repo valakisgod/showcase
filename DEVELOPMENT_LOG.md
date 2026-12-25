@@ -815,3 +815,6 @@
 - KINETIC PR #23 CI 51782442354 passed; merged 2064f05e2f9185cb4cc5d13ad03c39bbb3f70045. Main 30/60; browser/device acceptance pending.
 ## APEX 01 / cycle architect
 - Fitness ELITE planned sample 31. Matte gold identity, bilingual editable illustrative 6-week cycle, four phase labels, weekly sets/sessions, selectable timeline and add/remove weeks (1–16). Session-local, no dependencies. No individualized training prescription. Next planned vs actual engine. CI/route/browser pending.
+
+## APEX 02 / planned vs actual engine
+- Independent weekly actual sets/sessions keyed by stable week ID, explicit start/clear, removal cleanup, planned/actual bars, absolute gaps and completion ratios, recorded-week-only aggregate. Unrecorded weeks excluded, zero plan ratio undefined. Bilingual session-local, no dependencies. CI/browser pending. Next training load intelligence.
