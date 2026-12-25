@@ -42,3 +42,5 @@
 .omni-chronicle-list li strong,.omni-chronicle-list li span,.omni-chronicle-list li small{display:block;position:static;white-space:normal;line-height:1.65;min-width:0}
 .omni-unified[lang=fa]{font-family:inherit;line-height:1.8}
 @media(prefers-reduced-motion:reduce){.omni-unified[data-state=running] .omni-command{animation:none}}
+
+.omni-energy{animation:omni-energy-flow 1.4s linear infinite;pointer-events:none}.omni-core-wave{transform-box:fill-box;transform-origin:center;animation:omni-core-wave 3s ease-out infinite;pointer-events:none}.omni-nexus[data-core=failed] .omni-core-wave{animation-duration:1.6s}.omni-nexus[data-core=idle] .omni-core-wave{animation:none;opacity:.35}@keyframes omni-energy-flow{to{stroke-dashoffset:-60}}@keyframes omni-core-wave{0%{transform:scale(.9);opacity:.85}100%{transform:scale(1.3);opacity:0}}.omni-nexus[data-visible=false] *{animation-play-state:paused!important}@media(prefers-reduced-motion:reduce){.omni-nexus *{animation:none!important}}
