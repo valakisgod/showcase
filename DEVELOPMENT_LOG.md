@@ -955,3 +955,6 @@
 ## CLINIC expansion / HELIX kickoff
 - PR #31 merged as initial guide drafts with owner approval. Future complex exhibits receive bilingual guides immediately after design/implementation; guide UI remains separate.
 - Proposed family: VITALIS Essential, HELIX Signature (037), ASCLEPIUS Premium, SYNAPSE Elite, AESCURA Masterpiece. HELIX scope: fictional specialist directory, appointment scheduling and appointment management, no medical diagnosis or real booking. FA/EN and RTL/LTR; lazy route, no new dependencies. Design proposal pending implementation and CI. Registry remains 36/60.
+
+## HELIX / Stage 01 Patient Experience
+- Added standalone Helix.tsx and scoped helix.css: original SVG hero, fictional three-specialist directory, bilingual name/specialty search, selection and empty state, responsive layout and keyboard focus. No dependencies. Scheduling, appointment management, guide, lazy registry integration and CI pending. Not yet accessible from showroom.
