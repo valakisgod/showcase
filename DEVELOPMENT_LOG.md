@@ -1374,3 +1374,6 @@ Added docs/exhibits/omnipotent.md and indexed it. Covers eight workspaces, Obser
 
 ## OMNIPOTENT / Stage 12 Final Integration (partial)
 Added five node:test model cases for dependency/concurrency, approval and 80-compute completion, failed-attempt accounting and retry limits, suspension/budget gates, bounded events and immutability. Tests authored, not executed or verified yet. Confirmed registry assistant category has four existing tiers and viewer uses lazy imports. Registry/cover/viewer integration pending. Existing TierSeal unchanged; owner reference remains pending.
+
+### Stage 12 Catalog integration
+Registered OMNIPOTENT as assistant MASTERPIECE, bilingual ready entry, and connected lazy DemoViewer import with explicit FA/EN prop. Catalog now includes exhibit 060 on development branch. Cover reference, CI, browser review and final merge pending. No changes to TierSeal or approved exhibit appearance.
