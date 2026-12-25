@@ -71,3 +71,5 @@
 .demo-viewport[data-product=helix]{--micro-accent:#327e6b;--micro-radius:12px;--micro-focus:#327e6b}
 
 .demo-viewport[data-product=asclepius]{--micro-accent:#8ad9e3;--micro-radius:10px;--micro-focus:#8ad9e3}
+
+.demo-viewport[data-product=synapse]{--micro-accent:#b4a1e5;--micro-radius:12px;--micro-focus:#d7cbff}
