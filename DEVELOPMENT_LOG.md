@@ -1242,3 +1242,6 @@ Added deterministic greedy earlier-slot compaction, bounded per-booking advance,
 
 ## AION / Stage 07 Temporal Intelligence
 Added seven-day aggregate report, specialist utilization comparison SVG, daily booking/minute/conflict metrics, five independent session-only booking snapshots, report-minus-live comparisons and CSV export with stable English columns. No backend or persistent storage. CSV download and browser behavior not yet verified; Foundation CI pending.
+
+## AION / Stage 08 Sovereign Experience
+Six bilingual workspaces with persistent mounted state, shared day selector and live KPIs, responsive navigation, scoped transitions and reduced-motion handling. Hidden command orbit explicitly pauses. Scheduler draft still resets on day change intentionally. Hardened earliest-slot input validation. No new dependencies. Browser/CI pending; guide and integration next.
