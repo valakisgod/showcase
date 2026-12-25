@@ -1308,3 +1308,6 @@ Added independent deep-copy network snapshots (five per session), selectable sna
 
 ## LEVIATHAN / Stage 09 Final Experience
 Unified seven operational workspaces with persistent mounted panels, shared live KPIs, responsive bilingual navigation, keyboard focus styling, simulation status, enhanced central spire, hidden-workspace animation pause and reduced-motion transitions. No new dependencies. Visual/device review and CI pending; guide and integration next.
+
+## LEVIATHAN / Stage 10 Bilingual Guide
+Added docs/exhibits/leviathan.md and indexed it in the exhibit guide directory. FA/EN instructions cover all seven workspaces, conservation, capacity reservations, hypothetical forecast/crisis assumptions, greedy optimization, snapshots, CSV and session-only limitations. Documentation only; no UI guide integration. Registry and CI next.
