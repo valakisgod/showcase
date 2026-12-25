@@ -1,0 +1,5 @@
+# OBSIDIAN — ELITE
+## فارسی
+هدف: ارائه مجموعه خصوصی اقامتگاه‌های لوکس با تجربه فضایی اختصاصی. اقامتگاه‌ها را مرور و با قلب به فهرست منتخب اضافه کنید؛ دکمه منتخب‌ها نمایش کارت‌ها را محدود می‌کند. اقامتگاه را انتخاب کنید تا بخش Tower مربوط به آن باز شود؛ تغییر اقامتگاه وضعیت داخلی Tower را از نو ایجاد می‌کند. برخلاف HORIZON، تمرکز بر ارائه اختصاصی معماری و مجموعه منتخب است، نه تحلیل محله. ارزش تجاری: نمایش پروژه‌های معماری و املاک لوکس. تصاویر، مشخصات و قیمت‌ها فرضی و وضعیت محلی است؛ جزئیات کنترل‌های Tower نیازمند تطبیق نهایی با زیرماژول است.
+## English
+Purpose: present a private collection of luxury residences with a bespoke spatial experience. Browse and shortlist residences using the heart control; Shortlist filters cards. Select a residence to open its Tower component; changing residence remounts that component. Unlike HORIZON, focuses on curated architectural presentation rather than neighborhood analysis. Business value: showcase luxury architecture and real estate. Fictional illustrations, specifications and prices; local state. Detailed Tower controls await final source cross-check.
