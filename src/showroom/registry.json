@@ -594,6 +594,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "leviathan",
+    "category": "dashboard",
+    "en": "Logistics command, demand scenarios and network optimization",
+    "fa": "فرماندهی لجستیک، سناریوهای تقاضا و بهینه‌سازی شبکه",
+    "color": "#e5c28b",
+    "status": "ready",
+    "brand": "LEVIATHAN",
+    "industry": "inventory",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "assistant",
     "category": "app",
     "en": "AI assistant",
