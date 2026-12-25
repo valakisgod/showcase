@@ -998,3 +998,5 @@
 
 ## ASCLEPIUS / Stage 07 Integration candidate
 - Registered exhibit 038, lazy route, scoped styles, original SVG cover and four model tests for capacity, transitions, booking and analytics. No new dependencies. Foundation CI and device acceptance pending. Next SYNAPSE Elite after merge.
+
+- CI #855: 37/38 tests passed; analytics strict floating-point equality differed by ~4e-15. Replaced two fractional percentage assertions with 1e-10 tolerance; production formula unchanged. Await fresh CI before merge.
