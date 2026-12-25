@@ -973,3 +973,30 @@
 
 ## HELIX / Stage 06 Integration candidate
 - Registered exhibit 037 and classified VITALIS Essential. Added lazy route, original SVG cover, scoped showroom and micro styles. No new dependencies. Guide included. Foundation CI and device acceptance pending; do not merge until CI passes. Next ASCLEPIUS Premium after merge.
+
+## ASCLEPIUS / Exhibit 038 kickoff
+- HELIX PR #32 merged after Foundation CI #819 success (94db2f4b66b9d3bcf9f2bc09d893bb638ee980f4); registry 37/60. Device acceptance pending.
+- Proposed PREMIUM single-clinic operations workspace: synthetic appointment queue, specialist schedule and capacity, operational metrics, shared local state, bilingual guide and lazy integration. No clinical decision support, real patient data or backend. Design and implementation pending.
+
+## ASCLEPIUS / Stage 01 Operations Core
+- Added typed synthetic six-visit seed, three specialists, eight fixed slots each, derived status counts and booked-capacity metric (non-cancelled visits / 24 slots), specialist totals, bilingual responsive dark/cyan dashboard. Hero ECG-like SVG decorative only. No dependencies or real patient records. CI/integration pending. Next Patient Flow.
+
+## ASCLEPIUS / Stage 02 Patient Flow
+- Added status/specialist filters, chronological queue, check-in/start/complete/cancel with confirmation, retained cancelled records, shared derived metrics and guarded state transitions. One active visit per specialist; terminal states immutable. No new dependencies; CI and browser acceptance pending. Next Schedule Matrix.
+
+## ASCLEPIUS / Stage 03 Schedule Matrix
+- Added single-day 8×3 specialist matrix, occupancy/status labels, selectable free slots, review and confirmation, unique synthetic IDs, state-level specialist/slot/conflict validation. Cancelled records release slots; completed visits retain occupancy. Shared queue and metrics update. No dependencies; CI/device acceptance pending. Next Performance Analytics.
+
+## ASCLEPIUS / Stage 04 Performance Analytics
+- Added live scoped completion/cancellation shares (all records denominator, undefined if empty), booked capacity excluding cancellations, fixed-slot distribution and independent whole-clinic specialist comparison. Single-day synthetic operational metrics only; no waiting duration or clinical quality inference. No dependencies; CI/device acceptance pending. Next Experience Polish.
+
+## ASCLEPIUS / Stage 05 Experience Polish
+- Four-view navigation (overview, flow, matrix, analytics), waiting-count indicator, overview shortcuts, mounted hidden workspaces preserve filters/drafts and shared visit state. Added scoped responsive controls, keyboard focus, finite entrance/press motion and reduced-motion override. No new dependencies. CI and device acceptance pending. Next bilingual guide.
+
+## ASCLEPIUS / Stage 06 Bilingual Guide
+- Added equivalent FA/EN guide covering purpose, four workspaces, guarded transitions, slot occupancy, metric denominators, differentiation and synthetic/session-local limitations. Indexed as draft 29. No runtime changes; integration and CI pending. Next Stage 07.
+
+## ASCLEPIUS / Stage 07 Integration candidate
+- Registered exhibit 038, lazy route, scoped styles, original SVG cover and four model tests for capacity, transitions, booking and analytics. No new dependencies. Foundation CI and device acceptance pending. Next SYNAPSE Elite after merge.
+
+- CI #855: 37/38 tests passed; analytics strict floating-point equality differed by ~4e-15. Replaced two fractional percentage assertions with 1e-10 tolerance; production formula unchanged. Await fresh CI before merge.
