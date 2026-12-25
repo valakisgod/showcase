@@ -879,3 +879,6 @@
 
 ## ORACLE ELITE / forecast core
 - Added deterministic historical mean, recursive 3-month moving mean and nonnegative linear trend forecasts, 3/6/12 month horizon, editable 12-month synthetic history, three independent percentage-adjustment scenarios, held-out multi-step backtest with MAE/RMSE and actual/predicted table. Golden eye identity, bilingual responsive CSS, no dependencies. Forecasts are illustrative, not guarantees. Next cover, lazy route, registry and quality gate; CI/device acceptance pending.
+
+## ORACLE ELITE / integration and quality gate
+- Added forecast unit tests (linear floor, historical and recursive moving mean, held-out MAE/RMSE), golden eye SVG cover, exhibit 035 registry, lazy route and scoped styles, finite reduced-motion-aware entrance. Main 34 until CI and merge; browser/device acceptance pending. Next OMNIS MASTERPIECE.
