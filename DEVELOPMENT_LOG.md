@@ -882,3 +882,28 @@
 
 ## ORACLE ELITE / integration and quality gate
 - Added forecast unit tests (linear floor, historical and recursive moving mean, held-out MAE/RMSE), golden eye SVG cover, exhibit 035 registry, lazy route and scoped styles, finite reduced-motion-aware entrance. Main 34 until CI and merge; browser/device acceptance pending. Next OMNIS MASTERPIECE.
+
+## OMNIS MASTERPIECE / Stage 01 DATA FORGE
+- ORACLE PR 29 merged after successful Foundation CI 51793970851. Main 35 exhibits. OMNIS branch adds shared typed synthetic dataset (108 rows), bounded editing, filter and aggregation helpers, missing-month handling, descriptive KPI and z-score anomaly helpers, bilingual data editor with search, add/edit/delete, confirmed restore and 500-row cap. Session-local; no dependencies. Module not mounted yet; next intelligence core and shared shell. CI and device acceptance pending.
+
+## OMNIS / Stage 02 INTELLIGENCE CORE
+- Shared state shell mounts DATA FORGE and INTELLIGENCE CORE with persistent hidden panels; global market/segment/3-6-12 month filters, eight descriptive KPIs, equal-length prior-period absolute deltas, signed monthly bars and month drilldown. Missing records and undefined ratios distinguished. Responsive base CSS, bilingual controls, no dependencies. Not yet registered in showroom; CI/browser acceptance pending. Next DIMENSION ENGINE.
+
+## OMNIS / Stage 03 DIMENSION ENGINE
+- Dynamic distinct row/column axes (market, segment, month), sum or per-record mean, signed heat matrix, cell drilldown, selectable metric scatter and Pearson correlation with undefined handling. Shared filtered data, mounted module, responsive table, bilingual labels. No dependencies; CI and browser acceptance pending. Next FUTURE MATRIX.
+
+## OMNIS / Stage 04 FUTURE MATRIX
+- Shared filtered monthly history, five selectable metrics, three deterministic forecast models, 3/6/12 month horizon, three independent signed scenarios and monthly comparison, separate held-out MAE/RMSE. Profit forecasts revenue minus cost to preserve negative outcomes; missing months block forecasts rather than impute zero. Scenarios are not confidence intervals. Mounted bilingual module, no new dependencies. CI/browser acceptance pending. Next ANOMALY RADAR.
+
+## OMNIS / Stage 05 ANOMALY RADAR
+- Shared filtered records, five metrics, adjustable absolute Z threshold 1–4, population mean/SD, month-angle and absolute-Z radius radar, ranked flagged records and inspection. Explicit insufficient/constant data and no-hit states. Descriptive flags, not fraud detection. CI/browser pending. Next COMMAND CENTER.
+- Owner requirement: after OMNIS completion audit all 36 exhibits and prepare separate bilingual FA/EN guides for advanced, complex or explanation-worthy samples; include purpose, features, controls, business value, differentiation, technical behavior and limitations. Proposed docs/exhibits/ location; no UI changes until dedicated guide design is agreed. Continue this practice for later exhibits.
+
+## OMNIS / Stage 06 COMMAND CENTER
+- Default overview with shared filtered KPIs, data coverage, five direct module links, monthly revenue signal and market distribution. Fixed three-month linear revenue projection and fixed |Z| >= 2 revenue flag summary explicitly distinguished from module-specific settings. Missing history and undefined variance handled. Responsive cards, no dependencies; CI and browser acceptance pending. Next cinematic experience.
+
+## OMNIS / Stage 07 CINEMATIC EXPERIENCE
+- Interactive orbital header, five module colors and active-state connectors, direct accessible module navigation and command return, layered radial lighting and scan texture, finite entrance animation, reduced-motion handling and pressed feedback. SVG/CSS only; no new dependencies or continuous animation. CI and browser acceptance pending. Next registry, cover and computational quality gate.
+
+## OMNIS / Stage 08 integration candidate
+- Registry exhibit 036, lazy route, original SVG cover, scoped showroom/micro styling, localized navigation and computational tests. Await Foundation CI before merge; physical/mobile acceptance pending. After merge audit all 36 exhibits for bilingual guides, without UI changes.
