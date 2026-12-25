@@ -1,0 +1,5 @@
+# SAFFRON — SIGNATURE
+## فارسی
+هدف: نمایش تجربه دیجیتال رستوران با منو و رزرو مستقل. از بخش کشف منو وارد انتخاب غذا شوید و سپس فرم رزرو را بررسی کنید. برخلاف EMBER، تجربه منو و رزرو در بخش‌های تخصصی جداگانه ارائه می‌شود. ارزش تجاری: معرفی هویت رستوران و نمایش مسیر انتخاب مشتری. رستوران و سفارش‌ها فرضی هستند؛ هیچ رزرو یا پرداخت واقعی انجام نمی‌شود.
+## English
+Purpose: demonstrate a restaurant experience with dedicated menu and reservation sections. Discover the menu, explore food selection, then inspect the reservation form. Unlike EMBER, menu and reservation are presented as specialized components. Business value: brand presentation and customer journey demonstration. Fictional restaurant and orders; no real reservation or payment.
