@@ -7,3 +7,7 @@ Purpose: build strength workouts and compare targets with logged execution. Add 
 ## جزئیات تکمیلی / Additional mechanics
 رکوردها فقط از ست‌های تکمیل‌شده در جلسات نگهداری‌شده محاسبه می‌شوند، نه تمام عمر ورزشکار.
 Records use completed sets in retained sessions only, not lifetime performance.
+
+## رفتار تکمیلی / Further verified behavior
+جلسه از برنامه اولیه کپی می‌شود؛ ست تکمیل‌شده تا بازکردن مجدد قابل ویرایش نیست. تاریخچه ۷، ۱۴ یا ۳۰ جلسه است و تغییر شاخص نسبت به جلسه قبلی مطلق است.
+Training snapshots the starting plan; completed sets are locked until undone. History windows are 7, 14 or 30 sessions, with absolute change versus the previous session.
