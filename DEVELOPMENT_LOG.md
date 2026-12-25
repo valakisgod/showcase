@@ -1024,3 +1024,6 @@
 
 ## SYNAPSE / Stage 08 Integration candidate
 - Registered exhibit 039, lazy route, scoped styles, original SVG cover and four model tests for seed, resource availability, transfer guards/conservation and analytics ranking. No dependencies. Foundation CI and device acceptance pending. Next AESCURA after merge.
+
+## AESCURA / MASTERPIECE / Exhibit 040 / Stage 01 kickoff
+- SYNAPSE PR #34 merged after Foundation CI #897 success. Created expansion/aescura from merge. Added six fictional facilities and aggregate operational metrics, separating local unmet demand and spare capacity. Proposed roadmap: simulation core, command center, resource allocation, disruption scenarios, capacity projections, reports, experience polish, bilingual guide, integration & CI. Fixed synthetic planning units, not clinical decisions. UI, tests and registration pending.
