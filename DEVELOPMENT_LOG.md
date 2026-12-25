@@ -1260,3 +1260,6 @@ Added four distinct procedural SVG artworks, shared composition-driven renderer,
 
 ## NOCTURNE / Stage 03 Immersion Chamber
 Added dedicated in-view cinematic chamber with artwork-specific atmosphere, larger canvas, minimal controls, previous/next, motion toggle, arrow-key navigation and Escape handling. No nested native dialog or OS fullscreen. Reduced-motion transition. Selecting another artwork resets its composition to defaults; per-work editing and editions are later stages. Browser/keyboard interaction and CI pending.
+
+## NOCTURNE / Stage 04 Artist Control
+Added bilingual live illumination (0–100), rotation (-180–180), depth/scale (0–100), independent atmosphere/geometry/subject toggles with last-layer protection, motion toggle and restore original. Shared composition drives gallery and chamber; selecting another artwork still resets composition. Depth is SVG scaling, not 3D. No new dependencies. Browser and CI pending.
