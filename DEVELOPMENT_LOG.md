@@ -1116,3 +1116,6 @@ Owner selected FORTUNE, APEX and SYNAPSE for targeted upgrades. FORTUNE approved
 
 ### FORTUNE REFORGE stage 2
 Added interactive fixed illustrative benchmark series with three periods, sample cursor and benchmark toggle; clearly independent of live holdings. Added live class concentration map, HHI and effective class count from shared holdings. CI and device checks pending. Next: risk scenario comparison and rebalance presentation.
+
+### FORTUNE REFORGE stage 3
+Added side-by-side scenario comparisons (three presets, four temporary captures), load/remove controls and derived preset selection from shared shocks. Added before/after stacked allocation with class legends, preserving exact cent-based rebalance arithmetic. Updated bilingual guide. Captures are risk-view-local and reset on navigation. Next: integration verification, polish and CI; no merge yet.
