@@ -977,3 +977,6 @@
 ## ASCLEPIUS / Exhibit 038 kickoff
 - HELIX PR #32 merged after Foundation CI #819 success (94db2f4b66b9d3bcf9f2bc09d893bb638ee980f4); registry 37/60. Device acceptance pending.
 - Proposed PREMIUM single-clinic operations workspace: synthetic appointment queue, specialist schedule and capacity, operational metrics, shared local state, bilingual guide and lazy integration. No clinical decision support, real patient data or backend. Design and implementation pending.
+
+## ASCLEPIUS / Stage 01 Operations Core
+- Added typed synthetic six-visit seed, three specialists, eight fixed slots each, derived status counts and booked-capacity metric (non-cancelled visits / 24 slots), specialist totals, bilingual responsive dark/cyan dashboard. Hero ECG-like SVG decorative only. No dependencies or real patient records. CI/integration pending. Next Patient Flow.
