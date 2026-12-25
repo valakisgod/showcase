@@ -209,6 +209,17 @@
     "tier": "ELITE"
   },
   {
+    "id": "titan",
+    "category": "app",
+    "en": "Multi-entity financial command and crisis simulation",
+    "fa": "مرکز فرماندهی مالی چندمجموعه‌ای و شبیه‌سازی بحران",
+    "color": "#a5d5ff",
+    "status": "ready",
+    "brand": "TITAN",
+    "industry": "finance",
+    "tier": "MASTERPIECE"
+  },
+  {
     "id": "fitness",
     "category": "app",
     "en": "Fitness",
