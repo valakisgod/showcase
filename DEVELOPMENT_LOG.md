@@ -986,3 +986,6 @@
 
 ## ASCLEPIUS / Stage 03 Schedule Matrix
 - Added single-day 8×3 specialist matrix, occupancy/status labels, selectable free slots, review and confirmation, unique synthetic IDs, state-level specialist/slot/conflict validation. Cancelled records release slots; completed visits retain occupancy. Shared queue and metrics update. No dependencies; CI/device acceptance pending. Next Performance Analytics.
+
+## ASCLEPIUS / Stage 04 Performance Analytics
+- Added live scoped completion/cancellation shares (all records denominator, undefined if empty), booked capacity excluding cancellations, fixed-slot distribution and independent whole-clinic specialist comparison. Single-day synthetic operational metrics only; no waiting duration or clinical quality inference. No dependencies; CI/device acceptance pending. Next Experience Polish.
