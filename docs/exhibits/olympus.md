@@ -1,0 +1,19 @@
+# OLYMPUS — MASTERPIECE
+## فارسی
+هدف: آزمایشگاه یکپارچه طراحی و تحلیل تمرین. در ATHLETE DIGITAL TWIN نمای جلو/پشت و یکی از شش ناحیه را انتخاب و ثبت دستی ست، تکرار هر ست و وزنه خارجی را آغاز کنید. حجم خارجی حاصل ضرب این سه مقدار است؛ ناحیه بدون ثبت با صفر ثبت‌شده متفاوت است. PERFORMANCE NEXUS مجموع‌ها، توزیع، رادار نرمال‌شده و مقایسه دو ناحیه را نشان می‌دهد. TRAINING ARCHITECT برنامه مستقل تا ۸ مرحله، ۱ تا ۱۲ هفته در هر مرحله، ۱ تا ۱۴ الگوی جلسه هفتگی و حداکثر ۲۴ هدف ناحیه‌ای در جلسه می‌سازد. RECOVERY INTELLIGENCE ثبت روزانه خواب و چهار مقیاس ذهنی را با پنجره ۷/۱۴/۳۰ ثبت (نه روز متوالی) بررسی می‌کند. SIMULATION MATRIX سه سناریوی مستقل برای تغییر ست، تکرار، وزنه و هفته دارد؛ محدوده مرحله یا کل برنامه را انتخاب کنید و با پایه مقایسه کنید. EVOLUTION ENGINE با اقدام صریح کاربر تصویر لحظه‌ای داده نواحی را ثبت می‌کند؛ روند ۵/۱۰/۲۰ تصویر، شاخص و ناحیه را انتخاب کنید. تصویر لحظه‌ای لزوماً جلسه تمرینی جداگانه نیست.
+تمایز: برخلاف APEX، نقشه بدن، تحلیل ناحیه‌ای، معماری برنامه، دفتر بازیابی و تصاویر تاریخی در یک محیط جمع شده‌اند؛ برنامه، ثبت نواحی و دفتر بازیابی مستقل‌اند و به صورت خودکار به یکدیگر تبدیل نمی‌شوند. سقف دفتر بازیابی ۱۸۰ تاریخ و تاریخچه ۱۰۰ تصویر است. داده دستی، محلی و موقت؛ بدون حسگر، تشخیص پزشکی، امتیاز آمادگی یا پیش‌بینی فیزیولوژیک. سناریوها نسخه تمرینی نیستند.
+## English
+Purpose: integrated training design and analysis laboratory. In ATHLETE DIGITAL TWIN choose front/rear and one of six regions, then add manual sets, reps per set and external weight. External volume multiplies these three values; missing records differ from recorded zero. PERFORMANCE NEXUS displays totals, distribution, normalized radar and two-region comparison. TRAINING ARCHITECT builds an independent plan with up to eight phases, 1–12 weeks per phase, 1–14 weekly session templates and up to 24 regional targets per session. RECOVERY INTELLIGENCE logs daily sleep and four subjective scales, reviewing 7/14/30 entries rather than consecutive days. SIMULATION MATRIX provides three independent scenarios adjusting sets, reps, weight and weeks; scope to a phase or full plan and compare with baseline. EVOLUTION ENGINE explicitly captures current regional data; choose a 5/10/20-snapshot window, metric and region. A snapshot is not necessarily a separate workout.
+Differentiation: unlike APEX, combines body atlas, regional analysis, plan architecture, recovery journal and historical snapshots. Plan, regional records and recovery journal are independent and do not automatically convert into each other. Recovery journal capped at 180 dates, history at 100 snapshots. Manual local session data; no sensors, medical diagnosis, readiness score or physiological prediction. Scenarios are not prescriptions.
+
+## جزئیات تکمیلی / Additional mechanics
+دفتر ریکاوری حداکثر ۱۸۰ ثبت دارد؛ بازه‌ها تعداد ثبت هستند نه روز متوالی.
+Recovery journal retains up to 180 records; windows count records, not consecutive days.
+
+## رفتار تکمیلی / Further verified behavior
+معمار تمرین حداکثر ۸ مرحله، ۱۴ الگوی جلسه هفتگی در هر مرحله و ۲۴ هدف در هر الگو دارد؛ مدت هر مرحله ۱ تا ۱۲ هفته است. سناریوها تعداد ست، تکرار و وزنه را تا ۵۰٪ و مدت را تا ۴ هفته تغییر می‌دهند؛ دامنه حذف‌شده غیرفعال است. تاریخچه حداکثر ۱۰۰ تصویر مستقل دارد و ناحیه فاقد داده از مقایسه حذف می‌شود.
+Architect supports up to 8 phases, 14 weekly session templates per phase and 24 targets per template; phases last 1–12 weeks. Scenarios vary sets, reps and weight by up to 50% and duration by up to 4 weeks; removed scopes are inactive. History holds up to 100 independent snapshots; missing regions are excluded from comparisons.
+
+## رفتار تکمیلی 2 / Further verified behavior 2
+رادار نسبت به بیشترین مقدار ناحیه (با کف ۱) نرمال می‌شود، نه معیار سلامت؛ اختلاف دو ناحیه علامت‌دار است و فقط با وجود هر دو ثبت نمایش داده می‌شود.
+Radar normalizes against the largest regional value (floor 1), not a health standard. Regional difference is signed and requires both records.

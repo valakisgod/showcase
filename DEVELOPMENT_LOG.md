@@ -907,3 +907,47 @@
 
 ## OMNIS / Stage 08 integration candidate
 - Registry exhibit 036, lazy route, original SVG cover, scoped showroom/micro styling, localized navigation and computational tests. Await Foundation CI before merge; physical/mobile acceptance pending. After merge audit all 36 exhibits for bilingual guides, without UI changes.
+
+## Exhibit guide documentation kickoff
+- OMNIS PR #30 merged after Foundation CI #646 success; main registry 36/60. Device acceptance pending.
+- Created docs/exhibit-guides branch and docs/exhibits/README.md with inventory of all 36, 18 priority candidates and 18 additional review candidates. Source audit and bilingual guides pending; analytics first. No UI changes.
+
+- Analytics review: OMNIS, ORACLE, PRISM and VECTOR bilingual guides drafted; VECTOR selected additionally because table search and bar normalization require explanation. NEXORA reviewed, no dedicated guide currently required (straightforward KPI/chart controls). OMNIS guide based on implementation history and reviewed forecast source; full module source cross-check still pending. Other families pending. No UI changes.
+
+- Fitness initial review: PULSE, FORGE, KINETIC, APEX, OLYMPUS entry components inspected. Four bilingual guides drafted; FORGE additionally selected for planned vs actual logging. PULSE currently does not require separate guide; planned reps/seconds already labeled. Detailed imported module cross-check pending for four guides. Total initial review 10/36, drafts 8. Next finance. No UI changes.
+
+- Finance initial review: all five entry components inspected. MINT, CAPITAL, FORTUNE and TITAN bilingual guide drafts registered; LEDGER currently needs no separate guide. Imported module cross-check pending; guides intentionally avoid unverified detailed controls. Total initial review 15/36, drafts 12. Next restaurant. No UI changes.
+
+- Restaurant initial review: five entry components inspected; SAFFRON, PALATE, VELVET and AMBROSIA bilingual drafts registered. EMBER currently needs no separate guide. Imported module cross-check pending, particularly SAFFRON selection justification and AMBROSIA quality behavior. Total initial review 20/36, drafts 16. Next estate. No UI changes.
+
+- Estate initial review: five entry components and VerdantCards, HorizonMap, HorizonInsights, ObsidianCollection, AetherPrivate, AetherSound inspected. Four bilingual drafts registered; AXIS currently needs no dedicated guide. Tower, viewing and quality submodule cross-check pending. Total initial review 25/36, drafts 20. Next fashion. No UI changes.
+
+- Fashion initial review: Fashion (ÉLAN), Maison, Atelier, Runway and Couture entry components inspected. Four bilingual drafts registered; ÉLAN currently needs no separate guide. Imported module cross-check pending. Total initial review 30/36, drafts 24. Next six untiered foundation exhibits. No UI changes.
+
+- Foundation review: all six complete entry sources inspected. TEMPO, ATLAS and SENTIENT bilingual guides registered for overlap logic, stock metrics and scripted AI behavior respectively. VITALIS, MONOLITH and AURA need no dedicated guide at present; reassess when expanded. Initial inventory review 36/36; 27 guide drafts, 9 exclusions. Imported module cross-check and final documentation quality gate pending. No UI changes.
+
+- Quality gate pass 01: all 27 guide files retrieved and both Persian and English headings verified. OMNIS Data, Intelligence, Dimensions, Radar and Command source cross-check completed; added numeric bounds, cell totals and radar threshold details. Remaining module audits and CI pending; no merge or UI changes.
+
+- Quality gate pass 02: inspected ForgeRecords, KineticBalance, ApexLoad, OlympusRecovery, MintRecurring, CapitalForecast, FortuneRebalance and TitanCrisis; eight bilingual guides supplemented, including explicit budget-to-forecast copy and manual recurring posting. Other imported modules remain pending. No UI changes or merge.
+
+- Quality gate pass 03: inspected SaffronReservation, PalateReservation, VelvetConcierge, useAmbrosiaQuality, VerdantCards, HorizonMap, ObsidianTower and useAetherQuality. Eight guides supplemented; distinct AUTO quality behavior documented. Other imported modules and CI pending. No UI changes or merge.
+
+- Quality gate pass 04: inspected MaisonLook, MaisonCart, AtelierOrder, AtelierMeasurements, RunwayDirector, RunwayGuests, CoutureConcierge and useCoutureQuality. Four bilingual guides supplemented. Remaining imported-module audit and CI pending; no UI changes or merge.
+
+- Quality gate pass 05: branch comparison verified 29 documentation-only files, no runtime changes, zero commits behind main at comparison. Added linked index for all 27 guides and nine exclusions. Exhaustive module audit remains pending; prepare draft PR, not ready for merge.
+
+- Final source verification 01: inspected ForgeHistory, ForgeTraining, KineticDashboard, KineticProgress, KineticData, ApexCommand, ApexScenario, ApexCalendar and ApexActual. Supplemented three bilingual guides. Direct module checks for FORGE, KINETIC and APEX complete; remaining families pending. PR #31 stays draft; no runtime changes.
+
+- Final source verification 02: reviewed visible source portions of OlympusCore, OlympusEvolution, OlympusMatrix, OlympusArchitect, OlympusNexus, MintInsights, MintGoals, MintTransactions and MintWallets. Added verified planning, snapshot, transfer, savings and reporting details to two guides. Output truncation prevents declaring exhaustive review; recheck Nexus, Insights and Transactions remaining portions. PR #31 remains draft; no runtime changes.
+
+- Final source verification 03: checked previously omitted Nexus, Insights and Transactions portions and calculation logic in CapitalBudget/Scenarios/Report, FortuneVault/Allocation/Risk/Report, TitanMatrix/Flow/Strategy/Report. Five guides supplemented. Remaining UI/control source portions and other families pending; PR #31 stays draft. No runtime changes.
+
+- Final source verification 04: reviewed initial source portions of SaffronMenu, PalateMap/Menu/Composer, VelvetRooms/Atmosphere/Tasting/Occasion, VerdantViewing and HorizonDetail. Five guides supplemented with verified interactions. Remaining source portions, nested SaffronOrder/PalateTableExperience/HorizonViewing and other modules pending. PR #31 stays draft; no runtime changes.
+
+- Final source verification 05: inspected initial portions of six Ambrosia modules, AetherInterior, SaffronOrder, PalateTableExperience and HorizonViewing. Five guides supplemented. Remaining source portions and Obsidian nested modules pending; PR #31 stays draft. No runtime changes.
+
+- Final source verification 06: retrieved 15 modules; fully inspected ObsidianPlan/Residence/Concierge and MaisonStudio, checked initial portions of ObsidianTower and ten fashion modules. Five guides supplemented. Remaining source portions and CI pending; PR #31 stays draft. No runtime changes.
+
+- Final source verification 07: rechecked presence of Persian and English sections in all 27 guides; disambiguated repeated headings in five guides, removed stale Tower review wording, aligned CAPITAL explicit forecast copy in both languages. Structural check complete, exhaustive source and semantic translation review still pending. No runtime changes; keep PR #31 draft.
+
+- Documentation final gate: compared main and docs/exhibit-guides (121 commits ahead, 0 behind, 29 Markdown-only files before gate updates). Consolidated current README status and bilingual release criteria. Exhaustive source/translation checks and CI remain open; no merge or runtime changes.

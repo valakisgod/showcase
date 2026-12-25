@@ -1,0 +1,13 @@
+# COUTURE — MASTERPIECE
+## فارسی
+هدف: خانه مد سینمایی برای خلق و نمایش طرح اختصاصی. کیفیت AUTO، ULTRA، BALANCED یا LITE را انتخاب کنید. در Gallery اثر را برگزینید؛ انتخاب اثر، طراحی Studio را به پیش‌فرض فرم و رنگ آن بازمی‌گرداند، اما مواد انتخابی جداگانه نگهداری می‌شوند. در Studio طرح و در Materials مواد را تنظیم کنید. Exhibition طرح و مواد مشترک را نمایش می‌دهد و Concierge انتخاب اثر، طرح و مواد را دریافت می‌کند. برخلاف RUNWAY، نمایش آثار با استودیوی طراحی و انتخاب مواد یکپارچه است. ارزش تجاری: معرفی خدمات طراحی اختصاصی و ثبت ترجیحات. تصاویر و طرح‌ها مفهومی‌اند، نه شبیه‌سازی فیزیکی پارچه یا الگوی تولید؛ عملکرد کیفیت روی دستگاه نیازمند آزمون است و خدمات واقعی ارائه نمی‌شود.
+## English
+Purpose: cinematic couture house for creating and presenting bespoke designs. Select AUTO, ULTRA, BALANCED or LITE quality. Choose a creation in Gallery; selecting it resets Studio design to defaults with its form and colors, while material selections remain separate. Configure design in Studio and materials in Materials. Exhibition receives shared design and materials; Concierge receives selected creation, design and materials. Unlike RUNWAY, integrates exhibition with design and material selection. Business value: showcase bespoke design services and capture preferences. Concept illustrations, not physical cloth simulation or production patterns; quality performance needs device testing and no real services are provided.
+
+## جزئیات تکمیلی / Additional mechanics
+پرونده نیازمند پنج اندازه معتبر است؛ هزینه شامل طراحی، مواد فعال، خدمات و اولویت ۳۵۰ دلار است. زمان نمونه ۳۰ یا ۱۴ روز؛ ثبت تکراری پرونده یکسان مسدود است. AUTO پس از دو بازه دوثانیه‌ای زیر ۴۵ FPS کیفیت را کاهش می‌دهد؛ ترجیح کاهش حرکت حتی در حالت دستی LITE را تحمیل می‌کند. پایش فقط هنگام مشاهده صحنه و فعال بودن صفحه است.
+Dossiers require five valid measurements; estimate includes design, active materials, services and $350 priority. Sample lead times are 30 or 14 days; duplicate identical dossiers are blocked. AUTO downgrades after two 2-second windows below 45 FPS; reduced motion forces LITE even in manual modes. Monitoring requires visible scenes and an active page.
+
+## رفتار تکمیلی / Further verified behavior
+شش متریال نمونه برای لایه بالا، پایین و رویه وجود دارد؛ هزینه رویه فقط در صورت فعال بودن آن محاسبه می‌شود. نمایش خودکار تالار هر شش ثانیه تغییر می‌کند و جهت لباس عوض می‌شود؛ خروج از محدوده دید یا مخفی شدن صفحه پخش و صدا را متوقف می‌کند.
+Six sample textiles serve top, bottom and overlay; overlay cost applies only when enabled. Exhibition autoplay changes hall and flips garment orientation every six seconds; leaving view or hiding the page stops playback and sound.
