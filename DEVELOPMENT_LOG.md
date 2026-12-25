@@ -1287,3 +1287,6 @@ Approved BLACK CITADEL visual direction: isometric six satellite facilities plus
 
 ## LEVIATHAN / Stage 02 Command Center
 Added original SVG isometric topology with seven selectable facilities, stock-dependent tower height, reservation-aware warning color, actual cargo route animation, keyboard selection, offscreen and reduced-motion handling. Connected shared network metrics and facility inspector to seed model. No shipment controls yet; seed has zero active cargo. Browser and CI pending.
+
+## LEVIATHAN / Stage 03 Inventory Matrix
+Added all 28 facility/SKU cells, on-hand and inbound counts, adjustable 0–800 shortage threshold, shortage-only facility filter, shared selection and per-SKU projected shortage inspector. Capacity band distinguishes occupied, inbound reserved and free space. Read-only derived inventory, no mutation or backend. Responsive horizontal table scroll; CI and visual tests pending.
