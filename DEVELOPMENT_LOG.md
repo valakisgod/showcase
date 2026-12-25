@@ -1036,3 +1036,5 @@
 
 ## CHRONOS / SIGNATURE
 - Approved concept; created expansion/chronos from main after VERTEX merge. Added bilingual booking component, responsive styles and dedicated bilingual guide. Five rolling dates, three service durations, simulated slot availability, local confirmation and cancellation. No backend or dependencies. Added cancellation beyond initial preview; dates now localized and rolling. Registry, lazy route, cover, identity tokens, guide index and CI pending. No tests run.
+
+- CHRONOS integration: registered after TEMPO (ESSENTIAL), added lazy viewer, scoped showroom and micro identity selectors, original SVG cover and guide index. Candidate 41/60. CI and device acceptance pending.
