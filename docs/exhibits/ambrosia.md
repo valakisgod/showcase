@@ -7,3 +7,7 @@ Purpose: compose a conceptual dining experience with visual worlds, sensory sett
 ## جزئیات تکمیلی / Additional mechanics
 AUTO با اطلاعات دستگاه آغاز می‌شود و پس از دو بازه دوثانیه‌ای زیر ۴۵ فریم بر ثانیه کیفیت را کاهش می‌دهد؛ کاهش حرکت همیشه LITE را تحمیل می‌کند. پایش فقط هنگام مشاهده صحنه و فعال بودن صفحه است.
 AUTO initializes from device hints and downgrades after two 2-second windows below 45 FPS; reduced motion always forces LITE. Monitoring requires visible scenes and an active page.
+
+## رفتار تکمیلی / Further verified behavior
+ظرفیت ECLIPSE دو تا شش، EDEN دو تا ده و ABYSS دو تا هشت نفر است. منو هفت مرحله دارد که دو مرحله اختیاری‌اند. زمان‌بندی شامل ۱۵ دقیقه ورود و ۱۰ دقیقه بدرقه است؛ وقفه‌ها به زمان اضافه می‌شوند. هزینه پرونده برابر قیمت جهان به‌علاوه قیمت منو برای هر مهمان ضربدر تعداد مهمان‌هاست. تاریخ باید آینده و حداکثر ۹۰ روز جلوتر باشد؛ سکانس سورپرایز باید فعال باشد.
+ECLIPSE seats 2–6, EDEN 2–10, ABYSS 2–8. Seven menu stages include two optional stages. Timeline adds 15 minutes for arrival, 10 for farewell and configured pauses. Dossier estimate is world price plus per-guest menu price times party size. Date/time must be future within 90 days; surprise scene must be active.
