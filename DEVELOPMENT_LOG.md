@@ -1110,3 +1110,6 @@ Implemented three original animated SVG artworks, bilingual descriptions, local 
 
 ## TITAN FORGE / ELITE inventory
 Implemented three-hub, three-SKU logistics with transit conservation, destination capacity reservation, manual arrival, supply orders and cancellation, shortage detection and redistribution suggestions. Animated routes with visibility/reduced-motion controls, bilingual guide draft 44, original cover, lazy route and inventory family integration. Added bundle-budget alias without changing limits. Candidate 53/60. CI and device validation pending; no new dependencies.
+
+## NEURALIS / ELITE assistant
+Implemented four simulated agents with explicit dependencies, 20 priority-sorted local missions, enabled-agent control, approval/revision, per-mission activity (40), current-state network metrics and animated neural core. Bilingual guide draft 45, original SVG cover, lazy route and assistant family integration. Candidate 54/60; ELITE 12/12 after merge. CI and device acceptance pending. No new dependencies or real AI connection.
