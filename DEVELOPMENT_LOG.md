@@ -1009,3 +1009,6 @@
 
 ## SYNAPSE / Stage 03 Resource Matrix
 - Derived per-center/department capacity, booked, waiting and free times from shared visits. Added all-network 4x3 selectable matrix with three metric modes, intensity shading and selected-cell details. Read-only availability, not booking or referral yet. Bilingual, responsive, no dependencies. CI/device acceptance pending. Next Referral Engine.
+
+## SYNAPSE / Stage 04 Referral Engine
+- Added same-specialty cross-center destination options for scheduled/waiting visits, guarded atomic state update, source slot release, destination scheduled status, review and confirmation. Shared metrics/map/matrix update from same visit state. Preserved original seed and matrix design. Synthetic session-local workflow, no clinical referral. CI/device acceptance pending. Next Network Intelligence.
