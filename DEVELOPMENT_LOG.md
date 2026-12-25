@@ -1215,3 +1215,6 @@ Added five independent session-local live allocation captures, live/capture sele
 
 ## DOMINION / Stage 08 Sovereign Experience
 Verified all five prior workspace imports and renders in parent. Added six bilingual workspace controls, shared header and KPIs, hidden mounted panels preserving drafts/captures, responsive navigation and transform-only entrance with reduced-motion support. Added confirmed live allocation reset clearing transfer history; independent strategy/report captures intentionally survive reset. No new dependencies. Visual/browser and CI acceptance pending.
+
+## DOMINION / Stage 09 Bilingual Guide
+Created docs/exhibits/dominion.md with dedicated FA/EN instructions for all six workspaces, model assumptions, limits, reset/session behavior and MASTERPIECE differentiation. Documentation only; no guide UI. Guide index, registry, lazy route, cover, model tests and CI remain for stage 10.
