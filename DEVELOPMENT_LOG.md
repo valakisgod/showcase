@@ -888,3 +888,6 @@
 
 ## OMNIS / Stage 02 INTELLIGENCE CORE
 - Shared state shell mounts DATA FORGE and INTELLIGENCE CORE with persistent hidden panels; global market/segment/3-6-12 month filters, eight descriptive KPIs, equal-length prior-period absolute deltas, signed monthly bars and month drilldown. Missing records and undefined ratios distinguished. Responsive base CSS, bilingual controls, no dependencies. Not yet registered in showroom; CI/browser acceptance pending. Next DIMENSION ENGINE.
+
+## OMNIS / Stage 03 DIMENSION ENGINE
+- Dynamic distinct row/column axes (market, segment, month), sum or per-record mean, signed heat matrix, cell drilldown, selectable metric scatter and Pearson correlation with undefined handling. Shared filtered data, mounted module, responsive table, bilingual labels. No dependencies; CI and browser acceptance pending. Next FUTURE MATRIX.
