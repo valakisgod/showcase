@@ -684,3 +684,6 @@
 
 ## CAPITAL 05 / intelligence report
 - Lifted budget rows, budget income and forecast opening balance to Capital root. Live report: surplus, savings rate, cash coverage assuming zero income, budget variance, sorted expense composition and overspending observations. Explicit forecast button copies budget income and actual spending without changing growth assumptions; no automatic overwrite. Forecast expense bound raised to 600000 to accommodate six categories. Historical data and scenarios remain independent. Session-local, no financial advice. Build/browser checks pending. Next showroom integration.
+
+## CAPITAL 06 / showroom integration
+- Registered CAPITAL as finance PREMIUM app with bilingual metadata, lazy viewer route, champagne micro tokens, card styling and original schematic SVG exhibit. Branch 26/60, finance 3/5; main 25/60. No new dependencies. Build, performance budget and physical/browser acceptance pending. Next quality gate.
