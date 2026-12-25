@@ -1048,3 +1048,5 @@
 - Created expansion/nexus-stock after ECHO merge. Bilingual inventory simulation, search/filter, live metrics, bounded integer adjustments and 30-entry session history. Scoped CSS and bilingual guide added. Registry, lazy route, cover, identity, guide index and CI pending. No tests yet.
 
 - NEXUS STOCK integrated after ATLAS (ESSENTIAL): registry, lazy route, original SVG cover, scoped identity selectors and guide index. Candidate 43/60. CI and device acceptance pending.
+
+- Initial CI build succeeded but bundle budget failed because the hyphenated registry ID resolved to Nexus-stock.tsx. Added explicit NexusStock alias; all existing budget limits and lazy-entry checks unchanged. Recheck pending.
