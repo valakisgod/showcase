@@ -951,3 +951,7 @@
 - Final source verification 07: rechecked presence of Persian and English sections in all 27 guides; disambiguated repeated headings in five guides, removed stale Tower review wording, aligned CAPITAL explicit forecast copy in both languages. Structural check complete, exhaustive source and semantic translation review still pending. No runtime changes; keep PR #31 draft.
 
 - Documentation final gate: compared main and docs/exhibit-guides (121 commits ahead, 0 behind, 29 Markdown-only files before gate updates). Consolidated current README status and bilingual release criteria. Exhaustive source/translation checks and CI remain open; no merge or runtime changes.
+
+## CLINIC expansion / HELIX kickoff
+- PR #31 merged as initial guide drafts with owner approval. Future complex exhibits receive bilingual guides immediately after design/implementation; guide UI remains separate.
+- Proposed family: VITALIS Essential, HELIX Signature (037), ASCLEPIUS Premium, SYNAPSE Elite, AESCURA Masterpiece. HELIX scope: fictional specialist directory, appointment scheduling and appointment management, no medical diagnosis or real booking. FA/EN and RTL/LTR; lazy route, no new dependencies. Design proposal pending implementation and CI. Registry remains 36/60.
