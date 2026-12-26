@@ -1426,3 +1426,11 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Kept card depth, subtle floating, family icon motion, and the deep-sea identity.
 - Added a lighter mobile fallback: decorative motion is mostly static while layout and interactions remain intact.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #68, commit `a36d430`).
+
+
+## 2026-12-26 — Render Budget Pass
+
+- Added `content-visibility:auto` and intrinsic sizes to showroom cards and family halls so offscreen content can be skipped by the browser.
+- Tightened the motion observer window from 160px to 80px around the viewport.
+- Reduced the static card shadow footprint slightly.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #69, commit `2ccb78c`).
