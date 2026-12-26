@@ -1623,3 +1623,5 @@ FINAL INTEGRATION pass 3: both checks passed after keyboard changes. Touch input
 Mobile QA after PR89: user screenshots show collapsed feed (vertical border only), narrow discovery grid and placeholder thumbnails. Explicit width/min-width/box-sizing added to Explore shell, frame, grid, cards and dock. Likely cause: mobile disables aspect-ratio while frame contains only absolute children and auto margins. Actual device confirmation and artwork-specific thumbnails pending.
 
 Native Explore shell: user confirmed artwork rendering and requested Instagram-style isolated scrolling. Fixed viewport shell with persistent header/exit and dock, flexible feed height, locked body scroll, touch-only feed navigation, independent scrollable discovery list. Existing immersive mode retained. No changes to scene artwork. Device QA and fresh CI pending.
+
+LIVING COVERS: reuse actual scene factories for six static 180x320 discovery previews at selected timeline positions, no extra animation loops or external assets. Native shell PR91 merged after both checks passed. Cover rendering, bundle budget and mobile QA pending.
