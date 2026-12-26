@@ -4,7 +4,7 @@ export function pixelRatio(dpr:number,quality:number){return Math.max(1,Math.min
 export function frameDelta(previous:number,now:number){return Math.max(0,Math.min(50,now-previous))}
 export function loopProgress(time:number,duration:number){return duration>0?(time%duration)/duration:0}
 export function mountScene(canvas:HTMLCanvasElement,scene:Scene,seconds:number,onProgress:(p:number)=>void){
- const ctx=canvas.getContext('2d',{alpha:false});if(!ctx)return {dispose:()=>{},pause:(_:boolean)=>{}};
+ const ctx=canvas.getContext('2d',{alpha:false});if(!ctx)return {dispose:()=>{},pause:(_:boolean)=>{},interact:(_x:number,_y:number)=>{}};
  const motion=matchMedia('(prefers-reduced-motion: reduce)');let raf=0,last=0,time=0,width=1,height=1,quality=1,visible=true,paused=false,dead=false,slow=0,reported=-1;
  const pointer={x:.5,y:.5,active:false};
  const resize=()=>{const rect=canvas.getBoundingClientRect();width=Math.max(1,rect.width);height=Math.max(1,rect.height);const ratio=pixelRatio(devicePixelRatio,quality);canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);ctx.setTransform(ratio,0,0,ratio,0,0)};
@@ -17,5 +17,5 @@ export function mountScene(canvas:HTMLCanvasElement,scene:Scene,seconds:number,o
  const move=(e:PointerEvent)=>{const rect=canvas.getBoundingClientRect();pointer.x=Math.max(0,Math.min(1,(e.clientX-rect.left)/Math.max(1,rect.width)));pointer.y=Math.max(0,Math.min(1,(e.clientY-rect.top)/Math.max(1,rect.height)));if(!active()&&visible&&!document.hidden)render()};
  const down=(e:PointerEvent)=>{pointer.active=true;move(e)};const up=()=>{pointer.active=false;if(!active()&&visible&&!document.hidden)render()};
  canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerdown',down);canvas.addEventListener('pointerleave',up);window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up);document.addEventListener('visibilitychange',sync);motion.addEventListener('change',sync);resize();render();sync();
- return {pause:(value:boolean)=>{paused=value;sync()},dispose:()=>{dead=true;if(raf)cancelAnimationFrame(raf);observer.disconnect();size.disconnect();canvas.removeEventListener('pointermove',move);canvas.removeEventListener('pointerdown',down);canvas.removeEventListener('pointerleave',up);window.removeEventListener('pointerup',up);window.removeEventListener('pointercancel',up);document.removeEventListener('visibilitychange',sync);motion.removeEventListener('change',sync);scene.dispose?.()}};
+ return {interact:(x:number,y:number)=>{if(dead)return;pointer.x=x;pointer.y=y;pointer.active=true;render();pointer.active=false;render()},pause:(value:boolean)=>{paused=value;sync()},dispose:()=>{dead=true;if(raf)cancelAnimationFrame(raf);observer.disconnect();size.disconnect();canvas.removeEventListener('pointermove',move);canvas.removeEventListener('pointerdown',down);canvas.removeEventListener('pointerleave',up);window.removeEventListener('pointerup',up);window.removeEventListener('pointercancel',up);document.removeEventListener('visibilitychange',sync);motion.removeEventListener('change',sync);scene.dispose?.()}};
 }
