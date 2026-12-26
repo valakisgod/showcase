@@ -181,3 +181,22 @@
  .family-halls>.family-hall{content-visibility:visible;contain:layout style;contain-intrinsic-size:none}
  .family-hall .family-art{flex-shrink:0;overflow:visible}
 }
+
+/* Desktop ocean track on the touch-first family grid. */
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .family-halls{gap:14px;padding-block:8px}
+ .family-halls>.family-hall{animation:ocean-hall-float 8.5s ease-in-out infinite!important;transform-style:preserve-3d}
+ .family-halls>.family-hall:nth-child(3n){animation-delay:-2.7s!important}
+ .family-halls>.family-hall:nth-child(3n+2){animation-delay:-5.1s!important}
+ .family-halls::before{display:block!important;animation:underwater-current 19s ease-in-out infinite;filter:none;opacity:.16}
+ .family-halls>.family-hall::before{display:block!important;animation:ocean-card-surface 18s ease-in-out infinite;opacity:.28;mix-blend-mode:normal}
+ .family-halls>.family-hall:active{animation-play-state:paused!important;scale:.97}
+ .family-halls>.family-hall[data-motion-offscreen=true],
+ .family-halls>.family-hall[data-motion-offscreen=true]::before,
+ html[data-page-hidden=true] .family-halls>.family-hall,
+ html[data-page-hidden=true] .family-halls>.family-hall::before,
+ html[data-page-hidden=true] .family-halls::before{animation-play-state:paused!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .family-halls>.family-hall,.family-halls>.family-hall::before,.family-halls::before{animation:none!important}
+}
