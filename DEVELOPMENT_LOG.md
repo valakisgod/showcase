@@ -1591,3 +1591,31 @@ Final QA: CI budget failure isolated to DesignLab auxiliary static gzip (19,743 
 Final QA checkpoint: both verify jobs passed at 100f732; 70/70 tests, DesignLab 9,841 bytes gzip, lazy viewer 10,688 bytes, both below 16,384. Added document visibility gate to gallery overlay motion; internal external SVG animation lifecycle and device visual QA still unverified. Rerun required for latest commit.
 
 Design Lab immersive viewer: removed all lower purple viewer controls and commission actions on mobile and desktop. Open directly into interactive work; retain artwork-specific controls, scenario studio and top Back/native dialog dismissal. Original artwork remains in gallery; switching works requires returning to gallery. Await CI and device QA.
+
+LIVING EXPLORE / MIX approved: foundation branch adds isolated lazy bilingual route, six initial catalog entries, vertical swipe/keyboard navigation, nonrepeating chaos selection, session-only saves, discovery filters, immersive overlay. Posters are explicitly structural placeholders; no finished artwork, portal transition, sound or engine yet. Keep existing bundle limits and verify before merge.
+
+MIRAGE ENGINE phase: Canvas 2D scene contract, bounded frame delta and pixel ratio, adaptive quality after sustained slow frames, visibility/intersection/reduced-motion gates, pointer input, pause, progress without React frame updates, cleanup on scene change. One diagnostic scene mounted at a time; six palettes are engine tests, not final artwork. No device performance claim; CI pending.
+
+VISUAL IDENTITY phase: refined cinematic frame, glass action rail, bilingual discovery search, local persistent bookmarks, bottom feed/discover/chaos/saved dock, desktop wheel navigation, immersive scroll lock and minimal overlay. Gallery thumbnails remain abstract placeholders pending artwork creation. Portal, sharing and audio not yet implemented. One engine CI passed and one was running at start; latest changes require fresh CI and visual QA.
+
+FIRST CREATIONS 01: Hello, Stranger implemented as original procedural Canvas 2D illustration: layered forest, moonlight, path, walking and waving yellow-coat character, blinking and touch-responsive fireflies. 12-second loop; reduced-motion static greeting pose. Stylized 2D, not photorealistic/3D. Remaining five scenes diagnostic only; CI and visual QA pending.
+
+FIRST CREATIONS 02: Death Is Waiting — procedural gothic throne hall, layered arches, eclipse, perspective floor, seated hooded figure, timed head lift, touch-responsive eyes and fog, candle flicker, subtle camera zoom and vignette. Adaptive fog count; no external assets. Stylized 2D; visual and device QA pending.
+
+FIRST CREATIONS 03: Little God — 20-second procedural planetary formation, projected rotating sphere, staged oceans/continents/life/city lights, touch energy rings and up to 24 user-created settlements during civilization phase. Settlements reset on loop and disposal. Adaptive point count, no external assets. User requests progressive improvement across works in visual, narrative, interaction and engineering complexity. Visual QA and device performance unverified.
+
+FIRST CREATIONS 04: Monday Forever — procedural office, skeleton character, clock, steam, three touch-selectable narrative branches (coffee, overtime, escape), bilingual canvas labels and loop reset. Canvas choices currently pointer-only; accessible keyboard/DOM alternatives and visual QA remain pending. No audio or external assets.
+
+FIRST CREATIONS 05: The Eye — procedural iris, pointer tracking, blinking, three nested realities (eye, galaxy, core), center-triggered transitions, reverse navigation, adaptive detail and reduced-motion transition handling. State persists across playback loops until leaving scene. Bilingual canvas labels; keyboard alternatives and device QA pending.
+
+FIRST CREATIONS 06: Checkmate — 20-second procedural perspective chess battlefield, depth-sorted opposing armies, camera zoom, three tactical narrative branches, piece movement/fading and adaptive collision particles. Bilingual choices; stylized chess pieces rather than fully articulated humanoid characters. All six initial scenes now implemented, not yet visually certified. Next: consolidated CI, accessible choices, portal and sensory polish.
+
+PORTAL SYSTEM: keyed world entry across feed, discovery and chaos, six scene-specific portal colors, lightweight opacity/transform transition, reduced-motion bypass, pointer-transparent overlay, one mounted engine. Localized chaos dock and reset filters when opening saved collection. Visual QA pending; no dual-scene rendering.
+
+SENSORY SYSTEM: original procedural Web Audio oscillator signatures for six worlds, explicit opt-in, per-world note sequences and touch tones, stop on discovery/hidden document/world change/unmount, optional 12ms vibration on supported devices with reduced-motion bypass. No audio assets. Simple synthesized motifs rather than finished cinematic scores; browser/device audio and vibration QA pending. Audio not yet linked to engine pause.
+
+FINAL INTEGRATION pass 1: prior CI 71/71 tests passed, TypeScript build failed TS2339 due to exhaustive registry narrowing obsolete diagnostic fallback to never. Replaced with typed exhaustive scene factory map, removed obsolete diagnostic label, linked audio to engine pause and reset pause on world change. Fresh CI required; no merge yet.
+
+FINAL INTEGRATION pass 2: both checks passed at 80a25e9; Explore gzip 15356/16384 bytes. Added focusable canvas and keyboard interaction (Enter, Space, 1–3), moved captions away from lower narrative controls, compacted action rail. Fresh CI and real device verification required. Touch gesture arbitration remains pending.
+
+FINAL INTEGRATION pass 3: both checks passed after keyboard changes. Touch input now commits on pointerup only within 12px travel, cancels on pointer cancellation or leave; mouse interaction remains immediate. Sensory feedback moved to click. Fresh CI and device gesture validation pending.
