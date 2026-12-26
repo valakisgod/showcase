@@ -1473,3 +1473,15 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Preserved pointer-reactive motion, bilingual copy, responsive behavior, and reduced-motion support.
 - Live visual verification passed after publish.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #73, commit `175c2c2`).
+
+
+## 2026-12-26 — Card Camera Transitions
+
+- Added a shared camera-style enter/exit transition to demo viewers.
+- The transition origin is calculated from the selected card that opened the viewer.
+- Opening zooms from that card into the demo; closing reverses back toward the same origin.
+- Exit unmount is delayed only for the short 260ms transition window.
+- Uses transform, opacity, and backdrop opacity only; no video, canvas, blur, or global animation loop.
+- Reduced-motion users receive an immediate accessible state.
+- Live verification confirmed a demo opens and closes correctly.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #74, commit `06558e2`).
