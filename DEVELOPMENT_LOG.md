@@ -1416,3 +1416,13 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Connected the background rhythm to the floating cards so the gallery reads as one underwater environment.
 - Preserved reduced-motion support and kept the effect CSS-only/lightweight.
 - Validation: Foundation CI and GitHub Pages publish passed after merge (PR #67).
+
+
+## 2026-12-26 — Performance Pass: smoother deep sea gallery
+
+- Removed card-level `backdrop-filter` compositing, which was the most expensive visual layer.
+- Reduced continuous background motion and disabled the heavier underwater current animation.
+- Softened per-card blur/aura layers and removed animated device glow filters.
+- Kept card depth, subtle floating, family icon motion, and the deep-sea identity.
+- Added a lighter mobile fallback: decorative motion is mostly static while layout and interactions remain intact.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #68, commit `a36d430`).
