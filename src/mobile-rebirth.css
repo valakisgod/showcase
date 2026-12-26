@@ -200,3 +200,28 @@
 @media(prefers-reduced-motion:reduce){
  .family-halls>.family-hall,.family-halls>.family-hall::before,.family-halls::before{animation:none!important}
 }
+
+/* Living hero: independent node rhythms and a gentle floating headline. */
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .cinematic:has(.void-stage[data-motion=on]){animation:mobile-hero-float 9s ease-in-out infinite}
+ .cinematic:has(.void-stage[data-motion=on]) .cinematic-frame{animation:hero-frame-breathe 8s ease-in-out infinite}
+ .cinematic:has(.void-stage[data-motion=on]) .gateway-status-live i{animation:gateway-live-pulse 2.4s ease-in-out infinite}
+}
+@keyframes mobile-hero-float{0%,100%{translate:0 0}50%{translate:0 -4px}}
+.void-stage[data-motion=on] .void-art-fashion i{animation:hero-fashion-wave 3.8s ease-in-out infinite;transform-origin:center}
+.void-stage[data-motion=on] .void-art-fashion i:nth-child(2){animation-delay:-.8s}
+.void-stage[data-motion=on] .void-art-fashion i:nth-child(3){animation-delay:-1.6s}
+.void-stage[data-motion=on] .void-art-fashion i:nth-child(4){animation-delay:-2.4s}
+.void-stage[data-motion=on] .void-art-assistant i:first-child{animation:hero-core-pulse 3s ease-in-out infinite}
+.void-stage[data-motion=on] .void-art-assistant i:not(:first-child){animation:hero-signal 2.8s ease-in-out infinite;transform-origin:center}
+.void-stage[data-motion=on] .void-art-assistant i:nth-child(3){animation-delay:-.7s}
+.void-stage[data-motion=on] .void-art-assistant i:nth-child(4){animation-delay:-1.4s}
+.void-stage[data-motion=on] .void-art-analytics i{animation:hero-chart 3.2s ease-in-out infinite;transform-origin:bottom}
+.void-stage[data-motion=on] .void-art-analytics i:nth-child(2){animation-delay:-.7s}
+.void-stage[data-motion=on] .void-art-analytics i:nth-child(3){animation-delay:-1.4s}
+.void-stage[data-motion=on] .void-art-analytics i:nth-child(4){animation-delay:-2.1s}
+@keyframes hero-fashion-wave{0%,100%{transform:translateY(0) scale(.96);opacity:.24}50%{transform:translateY(-3px) scale(1.04);opacity:.65}}
+@keyframes hero-core-pulse{0%,100%{transform:scale(.88);opacity:.65}50%{transform:scale(1.08);opacity:1}}
+@keyframes hero-signal{0%,100%{transform:scaleX(.55);opacity:.24}50%{transform:scaleX(1);opacity:.7}}
+@keyframes hero-chart{0%,100%{transform:scaleY(.65);opacity:.35}50%{transform:scaleY(1);opacity:.85}}
+@media(prefers-reduced-motion:reduce){.cinematic,.cinematic-frame,.gateway-status-live i,.void-stage .void-art i{animation:none!important}}
