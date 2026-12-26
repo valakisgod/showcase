@@ -1635,3 +1635,5 @@ User changed primary landing to Living Explore. Shared three-world navigation re
 Explore modular loading phase 1: split engine and scene factories from shell via shared lazy import, retain existing artwork and cover rendering. No budget increase. PR93 merged after both checks passed. Verify incremental chunks and device loading before further scene-level splitting.
 
 Independent Worlds phase 2: six dynamic scene imports, cancellation guard for rapid navigation, pause state preserved during loading, localized loading/error status. Discovery intentionally requests visible gallery entries (currently all six), each rendered once. No scene changes. CI and device QA pending.
+
+Visible Covers: defer scene import and single-frame drawing until cover intersects viewport plus 160px margin. Disconnect observer after first draw; cancel stale imports on unmount or language change. PR95 merged after both checks passed. CI and mobile QA pending.
