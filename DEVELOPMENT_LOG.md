@@ -1581,3 +1581,5 @@ Polish pass 1: original artwork presentation motion with per-work palette and gr
 Polish II initial: 12 MASTERPIECE exhibits receive an additional scenario comparison panel with three domain-themed illustrative presets each. Panel is independent of main concept controls; deeper integration and meaningful metric labels remain pending. No merge or visual verification yet.
 
 Masterpiece immersion: lifted scenario state to viewer and connected six concept components to domain-specific presets (account/track, scene, dashboard metrics/range, energy/mode, palette, spacing/radius). Values remain illustrative; some presets reuse existing controls rather than distinct assets. CI and visual QA pending.
+
+Polish IV: all 24 original SVG artworks now include targeted internal CSS animations and reduced-motion media rules. Original geometry retained. Internal SVG animation visibility is not controlled by parent CSS; offscreen behavior and visual quality require browser verification. No merge yet.
