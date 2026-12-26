@@ -115,3 +115,17 @@
 @container demo (max-width:350px){
  .demo-viewport :is(.aion-kpis,.leviathan-metrics,.obsidian-dossier-grid){grid-template-columns:minmax(0,1fr)}
 }
+
+/* Finance, fitness and intelligence: mobile-first instruments and readable metrics. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.capital-budget-list .capital-fields,.fortune-allocation,.titan-hero,.titan-editor,.mint-wallet-grid,.mint-wallet-tools,.mint-form-grid,.mint-entry,.mint-goal-grid,.mint-insight-grid,.olympus-layout,.olympus-target-fields,.olympus-recovery-fields,.olympus-orbital,.apex-editor,.apex-comparison,.apex-instrument,.kinetic-map,.kinetic-fields,.forge-fields,.omnis-command-grid,.oracle-scenarios){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.titan-metrics,.mint-kpis,.olympus-core-stats,.apex-command-stats,.kinetic-kpis,.forge-metrics,.omnis-kpis,.oracle-history,.prism-kpis,.vector-kpis){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.olympus-core-nav,.apex-module-nav,.kinetic-nav){display:flex;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.olympus-core-nav,.apex-module-nav,.kinetic-nav)>*{flex:0 0 auto;min-width:88px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.omnis-controls,.oracle-controls,.prism-controls,.vector-filters){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.fortune-assets button,.fortune-stack-legend,.capital-report-row,.mint-category-row,.vector-bar){min-width:0;overflow-wrap:anywhere}
+ .demo-viewport .olympus-matrix-grid{grid-template-columns:minmax(0,1fr)}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.titan-metrics,.mint-kpis,.olympus-core-stats,.apex-command-stats,.kinetic-kpis,.forge-metrics,.omnis-kpis,.oracle-history,.prism-kpis,.vector-kpis){grid-template-columns:minmax(0,1fr)}
+}
