@@ -1536,3 +1536,5 @@ Restored existing per-family SVG motion on mobile, slower orbital rings and ligh
 
 ## Mobile Native 60 — foundation
 Shared narrow-screen layout safeguards for all registered exhibits, actual mobile frame sizing, touch controls and local table overflow; targeted Horizon and Omnipotent layout refinements. Individual exhibit visual verification remains pending; not a 60/60 certification.
+
+- Reviewed CSS and refined narrow layouts for Aether, Obsidian, Ambrosia, Velvet, Couture, Runway, Atelier, Maison, Aion and Leviathan. Preserved dense specialist matrices and seat maps. Device verification pending.
