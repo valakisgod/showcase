@@ -1,12 +1,12 @@
 import type {Scene} from './engine';
 export function chessScene(fa:boolean):Scene{
-let choice=0,held=false,prev=0;
+let choice=0,held=false,selectedAt=-1;
 return {draw(c,f){
-const {width:w,height:h,time:t,pointer:q,quality}=f;const p=f.reduced?.55:f.progress;
-if(p<prev)choice=0;prev=p;
+const {width:w,height:h,time:t,pointer:q,quality}=f;let p=f.reduced?.55:f.progress;
+if(selectedAt>=0&&t-selectedAt>5)choice=0;
 const s=Math.min(w/360,h/640),ox=(w-360*s)/2,oy=(h-640*s)/2;
 const px=(q.x*w-ox)/s,py=(q.y*h-oy)/s;
-if(q.active&&!held&&py>520&&py<578&&px>=15&&px<345&&p<.72)choice=1+Math.floor((px-15)/110);held=q.active;
+if(q.active&&!held&&py>520&&py<578&&px>=15&&px<345){choice=1+Math.floor((px-15)/110);selectedAt=t;}held=q.active;if(choice)p=Math.min(.94,.40+Math.max(0,t-selectedAt)*.18);
 const plan=choice||1,advance=Math.max(0,Math.min(1,(p-.34)/.34)),end=Math.max(0,Math.min(1,(p-.72)/.18));
 c.fillStyle='#080911';c.fillRect(0,0,w,h);c.save();c.translate(ox,oy);c.scale(s,s);
 const poly=(pts:number[][],color:string)=>{c.fillStyle=color;c.beginPath();pts.forEach(([a,b],i)=>i?c.lineTo(a,b):c.moveTo(a,b));c.closePath();c.fill()};
