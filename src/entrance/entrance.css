@@ -76,3 +76,54 @@
     background:#100b19;
   }
 }
+
+
+/* SHOWROOM GATEWAY — hero metrics and command-deck hierarchy */
+.gateway-status{
+  position:absolute;
+  inset-inline:clamp(24px,5vw,70px);
+  bottom:22px;
+  z-index:3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(12px,2.4vw,28px);
+  color:#bba6d8;
+  font-size:9px;
+  letter-spacing:.14em;
+  white-space:nowrap;
+  pointer-events:none;
+}
+.gateway-status span{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.gateway-status-live{
+  color:#e4d7f5;
+}
+.gateway-status-live i{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:#8dffcf;
+  box-shadow:0 0 10px #8dffcf;
+  animation:gateway-live-pulse 2.4s ease-in-out infinite;
+}
+@keyframes gateway-live-pulse{
+  0%,100%{opacity:.55;transform:scale(.85)}
+  50%{opacity:1;transform:scale(1.15)}
+}
+@media(max-width:800px){
+  .gateway-status{
+    inset-inline:24px;
+    bottom:16px;
+    gap:10px 16px;
+    flex-wrap:wrap;
+    white-space:normal;
+    line-height:1.4;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .gateway-status-live i{animation:none}
+}
