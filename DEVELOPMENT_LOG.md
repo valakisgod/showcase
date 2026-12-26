@@ -1532,3 +1532,7 @@ Touch-first two-column families, horizontal snap gallery, compact hero, full-scr
 
 ## Mobile living icons
 Restored existing per-family SVG motion on mobile, slower orbital rings and lightweight exhibit visual motion. Offscreen, hidden page and open demo pause rules; reduced motion respected. Card compositing remains disabled. CI and device performance verification pending.
+
+
+## Mobile Native 60 — foundation
+Shared narrow-screen layout safeguards for all registered exhibits, actual mobile frame sizing, touch controls and local table overflow; targeted Horizon and Omnipotent layout refinements. Individual exhibit visual verification remains pending; not a 60/60 certification.
