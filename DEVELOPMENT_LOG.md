@@ -1627,3 +1627,5 @@ Native Explore shell: user confirmed artwork rendering and requested Instagram-s
 LIVING COVERS: reuse actual scene factories for six static 180x320 discovery previews at selected timeline positions, no extra animation loops or external assets. Native shell PR91 merged after both checks passed. Cover rendering, bundle budget and mobile QA pending.
 
 Instant choices: Monday no longer waits for the final 32% of its loop; choices react immediately and persist for three seconds. Chess accepts choices at any timeline position and starts a five-second branch sequence. Move action rail away from lower canvas choices. Mobile validation pending; existing tight bundle budget retained.
+
+User confirmed native covers on phone. Removed duplicate header Chaos and Feed/Discover buttons, refined exit ring and tap feedback. PR93 first CI passed 71 tests but exceeded auxiliary gzip budget by 41 bytes; simplified header and overlay CSS, rerun pending.
