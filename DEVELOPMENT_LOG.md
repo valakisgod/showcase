@@ -1560,3 +1560,6 @@ Enabled visible mobile gateway motion independently of hidden heavy scene, added
 
 ## Highest tier first
 Showroom exhibits now sort from MASTERPIECE to ESSENTIAL across family and all-exhibit views, preserving filters and tier definitions. CI pending.
+
+## Living Museum — foundation
+Six animated hall selectors, floating hero artwork, alternating MASTERPIECE/ELITE labels, mobile snap gallery and browser history for viewer. Existing 24 SVGs retained. Individual interactive concepts, visibility gating and visual QA remain pending; tier labels describe target design, not completed functionality.
