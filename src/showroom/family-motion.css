@@ -1,0 +1,48 @@
+
+/* Twelve individual CSS/SVG micro-scenes; no animation libraries or layout changes. */
+.family-art{overflow:visible;contain:paint}
+.family-art .family-details{pointer-events:none}
+.family-art .family-ring-outer{transform-box:view-box;transform-origin:48px 48px;animation:family-breathe 8s ease-in-out infinite}
+.family-art .family-ring-inner{stroke-dasharray:3 13;transform-box:view-box;transform-origin:48px 48px;animation:family-orbit 32s linear infinite}
+.family-art .family-move{stroke:var(--family-ink);fill:none}
+.family-art--fashion .fashion-stitch{animation:family-draw 5.2s linear infinite}
+.family-art--fashion .fashion-shine{animation:family-flash 4.7s ease-in-out infinite}
+.family-art--estate .estate-window{fill:var(--family-ink);animation:family-window 4.5s ease-in-out infinite}
+.family-art--estate .estate-roof{animation:family-draw 7s linear infinite}
+.family-art--restaurant .restaurant-steam{animation:family-steam 3.1s ease-in-out infinite}
+.family-art--restaurant .restaurant-glint{animation:family-flash 4s ease-in-out infinite}
+.family-art--finance .finance-line{stroke-dasharray:95;animation:family-trade 4.3s ease-in-out infinite}
+.family-art--finance .finance-point{fill:var(--family-ink);animation:family-flash 4.3s ease-in-out infinite}
+.family-art--fitness .fitness-lift{transform-box:fill-box;transform-origin:center;animation:family-lift 3.8s ease-in-out infinite}
+.family-art--fitness .fitness-energy{animation:family-flash 3.8s ease-in-out infinite}
+.family-art--analytics .analytics-trace{stroke-dasharray:110;animation:family-trade 5s ease-in-out infinite}
+.family-art--analytics .analytics-node{fill:var(--family-ink);animation:family-flash 5s ease-in-out infinite}
+.family-art--clinic .clinic-pulse{stroke-dasharray:120;animation:family-ecg 3.2s linear infinite}
+.family-art--corporate .corporate-latch{transform-box:fill-box;transform-origin:center;animation:family-latch 5s ease-in-out infinite}
+.family-art--corporate .corporate-signal{animation:family-flash 5s ease-in-out infinite}
+.family-art--booking .booking-date{fill:var(--family-ink);animation:family-calendar 4s steps(1,end) infinite}
+.family-art--booking .booking-tick{stroke-dasharray:28;animation:family-trade 4s ease-in-out infinite}
+.family-art--portfolio .portfolio-sun{fill:var(--family-ink);transform-box:fill-box;transform-origin:center;animation:family-sun 6s ease-in-out infinite}
+.family-art--portfolio .portfolio-land{stroke-dasharray:160;animation:family-trade 6s ease-in-out infinite}
+.family-art--inventory .inventory-route{stroke-dasharray:5 10;animation:family-conveyor 3.8s linear infinite}
+.family-art--inventory .inventory-package{fill:var(--family-ink);animation:family-flash 3.8s ease-in-out infinite}
+.family-art--assistant .assistant-links{stroke-dasharray:8 12;animation:family-conveyor 4s linear infinite}
+.family-art--assistant .assistant-core{fill:var(--family-ink);transform-box:fill-box;transform-origin:center;animation:family-core 3s ease-in-out infinite}
+.family-art--assistant .assistant-spark{fill:var(--family-ink);animation:family-flash 3s ease-in-out infinite}
+@keyframes family-breathe{50%{opacity:.5;transform:scale(1.035)}}
+@keyframes family-orbit{to{transform:rotate(360deg)}}
+@keyframes family-draw{0%,100%{stroke-dashoffset:0;opacity:.35}50%{stroke-dashoffset:-32;opacity:1}}
+@keyframes family-flash{0%,60%,100%{opacity:.15}72%,82%{opacity:1}}
+@keyframes family-window{0%,35%,100%{opacity:.09}45%,80%{opacity:.55}}
+@keyframes family-steam{0%{opacity:0;transform:translateY(7px)}55%{opacity:.85}100%{opacity:0;transform:translateY(-9px)}}
+@keyframes family-trade{0%{stroke-dashoffset:110;opacity:.2}55%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:-25;opacity:.2}}
+@keyframes family-lift{0%,100%{transform:translateY(0)}40%,60%{transform:translateY(-7px)}}
+@keyframes family-ecg{0%{stroke-dashoffset:120;opacity:.4}60%,80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:-120;opacity:.3}}
+@keyframes family-latch{0%,25%,100%{transform:translateY(0)}45%,70%{transform:translateY(-5px)}}
+@keyframes family-calendar{0%,30%,100%{opacity:.08}31%,70%{opacity:.35}}
+@keyframes family-sun{0%,100%{transform:scale(.7);opacity:.2}45%,75%{transform:scale(1.12);opacity:.8}}
+@keyframes family-conveyor{to{stroke-dashoffset:-48}}
+@keyframes family-core{0%,100%{transform:scale(.7);opacity:.45}50%{transform:scale(1.25);opacity:.9}}
+.family-art[data-live=false] *, .family-art[data-live=false]{animation-play-state:paused!important}
+@media (hover:hover) and (pointer:fine){.family-hall:hover .family-art .family-ring-inner{animation-duration:12s}.family-hall:hover .family-art .family-outline{filter:drop-shadow(0 0 3px var(--family-ink))}}
+@media (prefers-reduced-motion:reduce){.family-art *, .family-art{animation:none!important;transition:none!important}}
