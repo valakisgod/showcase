@@ -1407,3 +1407,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Added a subtle animated field behind the showroom to support the floating-sea atmosphere.
 - Preserved viewport pausing, bilingual structure, and reduced-motion behavior.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #66).
+
+
+## 2026-12-26 — Deep Sea Background identity
+
+- Added a deep-water shell gradient that moves from surface light into lower-ocean darkness.
+- Added animated caustic light, underwater rings, and shared currents behind family halls and the exhibit grid.
+- Connected the background rhythm to the floating cards so the gallery reads as one underwater environment.
+- Preserved reduced-motion support and kept the effect CSS-only/lightweight.
+- Validation: Foundation CI and GitHub Pages publish passed after merge (PR #67).
