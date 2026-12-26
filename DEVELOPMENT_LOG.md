@@ -1528,3 +1528,7 @@ Touch-first two-column families, horizontal snap gallery, compact hero, full-scr
 ## Mobile Rebirth II — Cinematic Worlds
 - Mobile-only family entry/return camera motion, scroll-driven cover flow with native swipe and accessible member indicators; existing landing layout preserved.
 - Pending CI and device validation; browser Back from demo still requires visual verification. No measured performance claims.
+
+
+## Mobile living icons
+Restored existing per-family SVG motion on mobile, slower orbital rings and lightweight exhibit visual motion. Offscreen, hidden page and open demo pause rules; reduced motion respected. Card compositing remains disabled. CI and device performance verification pending.
