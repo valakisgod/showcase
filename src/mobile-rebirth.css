@@ -1,0 +1,41 @@
+/* Mobile Rebirth: touch-first shell; desktop presentation remains intact. */
+@media (max-width: 720px), (pointer:coarse) and (max-width:1000px){
+ body{background:#100e1b; background-attachment:scroll}
+ body::before,body::after,.showroom::before,.family-halls::before,.showroom-grid::before,.showroom-grid::after{display:none!important}
+ .cinematic{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding:24px 16px 48px;gap:12px;margin-block:16px;animation:none;transform:none;will-change:auto;box-shadow:0 12px 30px #0005;background:radial-gradient(ellipse at 50% 20%,#392353,#100e1b 70%)}
+ .cinematic .living-scene{display:none}
+ .cinematic-copy{order:2;text-align:center;padding:0;animation:none;width:100%}
+ .cinematic-copy h1{font-size:clamp(34px,10vw,56px);margin:10px auto;line-height:1.12}
+ .cinematic-copy p{margin:8px auto}
+ .cinematic-copy .eyebrow{font-size:10px}
+ .cinematic .entrance-cta{margin:12px auto 0}
+ .cinematic-frame,.gateway-status-live i{animation:none}
+ .cinematic-signature,.cinematic-index{display:none}
+ .gateway-status{position:static;order:3;gap:8px;font-size:9px}
+ .family-halls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .family-halls>.family-hall{min-width:0;min-height:0;padding:12px;gap:6px;contain-intrinsic-size:auto 155px;transform:none;animation:none!important;box-shadow:0 8px 18px #0005;transition:transform .16s ease}
+ .family-hall strong{font-size:clamp(13px,4vw,18px);overflow-wrap:anywhere}
+ .family-hall small,.family-hall>span{font-size:10px}
+ .family-hall .family-art{height:56px;width:100%;margin:0}
+ .family-hall .family-orbit{animation:none!important}
+ .family-hall .family-path{animation:none!important;stroke-dasharray:none;stroke-dashoffset:0;opacity:1;transition:transform .18s ease}
+ .family-hall:active{transform:scale(.97)}
+ .family-hall:active .family-path{transform:scale(1.13) rotate(-5deg)}
+ .family-hall::before,.family-hall::after,.demo-card::before,.demo-card::after,.demo-art::before,.demo-art::after{display:none!important}
+ .showroom-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:9%;padding:12px 9% 20px;overscroll-behavior-inline:contain;align-items:stretch}
+ .showroom-grid>.demo-card{flex:0 0 100%;min-width:0;scroll-snap-align:center;content-visibility:visible;contain:layout paint;animation:none!important;transform:none;filter:none;box-shadow:0 10px 24px #0006}
+ .showroom-grid .demo-art{min-height:0;height:clamp(150px,48vw,220px);animation:none!important;transform:none;filter:none;perspective:none}
+ .showroom-grid .demo-art *{animation:none!important;filter:none}
+ .showroom-grid .demo-copy{transform:none;padding:14px}
+ .showroom-grid .demo-card:active .exhibit-visual{transform:scale(1.025);transition:transform .16s}
+ .demo-viewer .demo-stage,.demo-viewer .demo-stage[data-device=mobile]{height:100dvh;padding:0;display:block;background:#100e1b;overflow:auto}
+ .demo-viewer .demo-stage .demo-device-frame{width:100%;height:auto;min-height:100%;padding:0;border:0;border-radius:0;background:none;box-shadow:none;display:block}
+ .demo-viewer .demo-device-frame::before,.demo-viewer .demo-device-speaker,.demo-viewer .demo-workspace-overlay .demo-toolbar{display:none!important}
+ .demo-viewer .demo-stage .demo-device-screen{width:100%;height:auto;min-height:100%;overflow:visible;border:0;border-radius:0;box-shadow:none}
+ .demo-viewer .demo-stage .demo-viewport{width:100%;max-width:none;padding:0 0 env(safe-area-inset-bottom);min-height:100dvh}
+ .demo-viewer .demo-workspace-overlay .exhibit-tier-detail{top:8px;left:auto;inset-inline-end:8px;opacity:.7;filter:none}
+ .demo-viewer .demo-workspace-overlay .exhibit-tier-detail>*{transform:scale(.38);transform-origin:top right}
+ .demo-viewer[open][data-camera-phase=entering]{animation:mobile-rebirth-enter .22s ease-out both}
+ @keyframes mobile-rebirth-enter{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){.family-hall,.family-path,.exhibit-visual{transition:none!important}.demo-viewer[open][data-camera-phase=entering]{animation:none!important}}
