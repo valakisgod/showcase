@@ -76,3 +76,27 @@
 @media(prefers-reduced-motion:reduce){
  .family-hall .family-art *, .showroom-grid .demo-card .exhibit-visual{animation:none!important;stroke-dashoffset:0;opacity:1}
 }
+
+/* Mobile Native: preserve each product's visual system and existing container queries. */
+@container demo (max-width:480px){
+ .demo-viewport > :where(div,main,section,article){min-width:0;max-width:100%;border-radius:0;padding-inline:clamp(10px,3cqw,16px)}
+ .demo-viewport :where(header,nav,footer,fieldset,form,section,article,aside){min-width:0;max-width:100%;box-sizing:border-box}
+ .demo-viewport :where(h1,h2,h3,p,label,legend,button){overflow-wrap:break-word}
+ .demo-viewport :where(h1){font-size:clamp(26px,8cqw,38px);line-height:1.16}
+ .demo-viewport :where(h2){font-size:clamp(20px,6cqw,28px)}
+ .demo-viewport :where(img,video,canvas,svg){max-inline-size:100%}
+ .demo-viewport :where(input:not([type=checkbox]):not([type=radio]),select,textarea){max-inline-size:100%;min-inline-size:0;font-size:16px}
+ .demo-viewport :where(button){max-inline-size:100%;white-space:normal;min-height:44px}
+ .demo-viewport :where(nav){flex-wrap:wrap;gap:6px}
+ .demo-viewport :where(table){display:block;max-inline-size:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+ .demo-viewport :where(dialog[open]){max-inline-size:calc(100cqw - 16px);max-block-size:90dvh;overflow:auto}
+ .demo-viewport :is(.horizon-hero,.horizon-ranges,.horizon-property-grid,.horizon-insight-grid,.omni-missions,.omni-workflow,.omni-memory){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport .omni-command-nav button{flex:1 1 42%;min-width:0}
+ .demo-viewport .omni-actions{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .demo-viewer .demo-stage[data-device=mobile] .demo-device-frame{height:auto;min-height:100%;width:100%;max-width:none;padding:0}
+ .demo-viewer .demo-stage[data-device=mobile] .demo-device-screen{height:auto;min-height:100%;overflow:visible}
+ .demo-viewer .demo-stage{overscroll-behavior:contain}
+ .demo-viewer .demo-viewport{padding-block-end:max(16px,env(safe-area-inset-bottom))}
+}
