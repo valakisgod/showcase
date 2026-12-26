@@ -1461,3 +1461,15 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Touch and reduced-motion behavior remains calm and static; gallery cards are untouched.
 - Live verification confirmed pointer variables and tilt update correctly on the published site.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #72, commit `a863c9b`).
+
+
+## 2026-12-26 — Hero Showroom Gateway Redesign
+
+- Reframed the main hero card as the entry gateway to Showcase instead of a standard display card.
+- Added a compact live status rail for 60 experiences, 12 worlds, and showroom readiness.
+- Added a gateway header and node indicator to the three featured worlds.
+- Turned the featured cards into layered gateway nodes with stronger depth hierarchy.
+- Added architectural inner framing and restrained console lighting without introducing heavy background effects.
+- Preserved pointer-reactive motion, bilingual copy, responsive behavior, and reduced-motion support.
+- Live visual verification passed after publish.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #73, commit `175c2c2`).
