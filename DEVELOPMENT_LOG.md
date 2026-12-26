@@ -1617,3 +1617,5 @@ SENSORY SYSTEM: original procedural Web Audio oscillator signatures for six worl
 FINAL INTEGRATION pass 1: prior CI 71/71 tests passed, TypeScript build failed TS2339 due to exhaustive registry narrowing obsolete diagnostic fallback to never. Replaced with typed exhaustive scene factory map, removed obsolete diagnostic label, linked audio to engine pause and reset pause on world change. Fresh CI required; no merge yet.
 
 FINAL INTEGRATION pass 2: both checks passed at 80a25e9; Explore gzip 15356/16384 bytes. Added focusable canvas and keyboard interaction (Enter, Space, 1–3), moved captions away from lower narrative controls, compacted action rail. Fresh CI and real device verification required. Touch gesture arbitration remains pending.
+
+FINAL INTEGRATION pass 3: both checks passed after keyboard changes. Touch input now commits on pointerup only within 12px travel, cancels on pointer cancellation or leave; mouse interaction remains immediate. Sensory feedback moved to click. Fresh CI and device gesture validation pending.
