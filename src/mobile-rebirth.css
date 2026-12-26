@@ -16,11 +16,8 @@
  .family-halls>.family-hall{min-width:0;min-height:0;padding:12px;gap:6px;contain-intrinsic-size:auto 155px;transform:none;animation:none!important;box-shadow:0 8px 18px #0005;transition:transform .16s ease}
  .family-hall strong{font-size:clamp(13px,4vw,18px);overflow-wrap:anywhere}
  .family-hall small,.family-hall>span{font-size:10px}
- .family-hall .family-art{height:56px;width:100%;margin:0}
- .family-hall .family-orbit{animation-timing-function:linear}
- .family-hall .family-path{transition:transform .18s ease}
+ .family-hall .family-art{height:clamp(76px,24vw,100px);width:100%;margin-block:4px}
  .family-hall:active{transform:scale(.97)}
- .family-hall:active .family-path{transform:scale(1.13) rotate(-5deg)}
  .family-hall::before,.family-hall::after,.demo-card::before,.demo-card::after,.demo-art::before,.demo-art::after{display:none!important}
  .showroom-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:9%;padding:12px 9% 20px;overscroll-behavior-inline:contain;align-items:stretch}
  .showroom-grid>.demo-card{flex:0 0 100%;min-width:0;scroll-snap-align:center;content-visibility:visible;contain:layout paint;animation:none!important;transform:none;filter:none;box-shadow:0 10px 24px #0006}
@@ -65,9 +62,6 @@
  .family-hall[data-motion-offscreen=true] .family-art *,
  html[data-page-hidden=true] .family-hall .family-art *,
  html[data-demo-open=true] .family-hall .family-art *{animation-play-state:paused!important}
- .family-hall .family-orbit-outer{animation-duration:20s!important}
- .family-hall .family-orbit-inner{animation-duration:16s!important}
- .family-hall .family-path{animation-delay:0s}
  .showroom-grid .demo-card .exhibit-visual{animation:living-visual 9s ease-in-out infinite!important}
  .showroom-grid .demo-card[data-motion-offscreen=true] .exhibit-visual,
  html[data-demo-open=true] .showroom-grid .exhibit-visual,
@@ -180,4 +174,10 @@
 @container demo (max-width:350px){
  .demo-viewport :is(.ax-metrics,.nexora-kpis,.pulse-summary-grid){grid-template-columns:minmax(0,1fr)}
  .demo-viewport :is(.verdant-times,.palate-res-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Match desktop SVG animation cascade; only the card shell is simplified. */
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .family-halls>.family-hall{content-visibility:visible;contain:layout style;contain-intrinsic-size:none}
+ .family-hall .family-art{flex-shrink:0;overflow:visible}
 }
