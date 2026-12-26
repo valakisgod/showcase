@@ -1591,3 +1591,5 @@ Final QA: CI budget failure isolated to DesignLab auxiliary static gzip (19,743 
 Final QA checkpoint: both verify jobs passed at 100f732; 70/70 tests, DesignLab 9,841 bytes gzip, lazy viewer 10,688 bytes, both below 16,384. Added document visibility gate to gallery overlay motion; internal external SVG animation lifecycle and device visual QA still unverified. Rerun required for latest commit.
 
 Design Lab immersive viewer: removed all lower purple viewer controls and commission actions on mobile and desktop. Open directly into interactive work; retain artwork-specific controls, scenario studio and top Back/native dialog dismissal. Original artwork remains in gallery; switching works requires returning to gallery. Await CI and device QA.
+
+LIVING EXPLORE / MIX approved: foundation branch adds isolated lazy bilingual route, six initial catalog entries, vertical swipe/keyboard navigation, nonrepeating chaos selection, session-only saves, discovery filters, immersive overlay. Posters are explicitly structural placeholders; no finished artwork, portal transition, sound or engine yet. Keep existing bundle limits and verify before merge.
