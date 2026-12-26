@@ -1,7 +1,8 @@
-import {useState,type CSSProperties} from 'react';
+import {useEffect,useState,type CSSProperties} from 'react';
 const themes={forma:'#c9b9a2',terra:'#9dc4a5',vector:'#82b9ff',noir:'#d9b477'};
-export function WebConcept({id,fa}:{id:string;fa:boolean}){
+export function WebConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
  const [active,setActive]=useState(0),[detail,setDetail]=useState(false),[count,setCount]=useState(0);
+ useEffect(()=>{if(id==='forma'||id==='vector')setActive(scenario);},[id,scenario]);
  const t=(en:string,per:string)=>fa?per:en;
  const names=id==='forma'?['MONOLITH','COURTYARD','HORIZON']:id==='terra'?['ALPINE','DESERT','COAST']:id==='vector'?['INTERFACE','SYSTEMS','MOTION']:['NO. 01','NO. 02','NO. 03'];
  const ink=themes[id as keyof typeof themes];if(!ink)return null;
