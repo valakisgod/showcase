@@ -1523,3 +1523,8 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 
 ## Mobile Rebirth — 2026-12-26
 Touch-first two-column families, horizontal snap gallery, compact hero, full-screen phone workspace without artificial frame or close controls. Family routes participate in browser history. Reduced background compositing. Pending CI and physical A16 verification, including RTL and back/forward. No measured performance claim yet.
+
+
+## Mobile Rebirth II — Cinematic Worlds
+- Mobile-only family entry/return camera motion, scroll-driven cover flow with native swipe and accessible member indicators; existing landing layout preserved.
+- Pending CI and device validation; browser Back from demo still requires visual verification. No measured performance claims.
