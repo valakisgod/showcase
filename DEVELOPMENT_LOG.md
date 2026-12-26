@@ -1585,3 +1585,5 @@ Masterpiece immersion: lifted scenario state to viewer and connected six concept
 Polish IV: all 24 original SVG artworks now include targeted internal CSS animations and reduced-motion media rules. Original geometry retained. Internal SVG animation visibility is not controlled by parent CSS; offscreen behavior and visual quality require browser verification. No merge yet.
 
 Polish V: ELITE controls refined: ORBIT pending filter, MUSE size selection and bag decrement, TERRA saved destinations, NOIR collection decrement, SENTINEL selected-node latency, STRIDE completion-linked metrics, ECLIPSE/NEBULA scene scale, NEXUM/KINETIC motion duration, CRYSTAL/RIOT token reset. Local demo state only. ECLIPSE scale is not true layer depth; browser and CI verification pending. No merge.
+
+Final QA: CI budget failure isolated to DesignLab auxiliary static gzip (19,743 bytes vs 16,384 limit). All listed other budgets passed. Lazy-load DesignViewer with localized Suspense fallback; retain original budget. Await rerun and device QA.
