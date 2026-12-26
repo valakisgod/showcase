@@ -1538,3 +1538,5 @@ Restored existing per-family SVG motion on mobile, slower orbital rings and ligh
 Shared narrow-screen layout safeguards for all registered exhibits, actual mobile frame sizing, touch controls and local table overflow; targeted Horizon and Omnipotent layout refinements. Individual exhibit visual verification remains pending; not a 60/60 certification.
 
 - Reviewed CSS and refined narrow layouts for Aether, Obsidian, Ambrosia, Velvet, Couture, Runway, Atelier, Maison, Aion and Leviathan. Preserved dense specialist matrices and seat maps. Device verification pending.
+
+- Reviewed and refined Capital, Fortune, Titan, Mint, Olympus, Apex, Kinetic, Forge, Omnis, Oracle, Prism and Vector: narrow forms, KPI layouts, scrollable module navigation. 24 exhibits with targeted CSS changes; visual QA pending.
