@@ -1512,3 +1512,10 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Kept the controls available while the demo itself receives the full viewport and scroll area.
 - Added a compact mobile layout for the dock without changing the demo's own content.
 - Validation: Foundation CI and GitHub Pages publish pending.
+
+
+## 2026-12-26 — Workspace Dock Layering Hotfix
+
+- Raised the tier seal above the floating control capsule so it remains fully visible and readable.
+- Kept the dock compact and non-layout-consuming.
+- Validation: Foundation CI and GitHub Pages publish pending.
