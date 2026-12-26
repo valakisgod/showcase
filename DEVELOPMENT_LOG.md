@@ -1542,3 +1542,5 @@ Shared narrow-screen layout safeguards for all registered exhibits, actual mobil
 - Reviewed and refined Capital, Fortune, Titan, Mint, Olympus, Apex, Kinetic, Forge, Omnis, Oracle, Prism and Vector: narrow forms, KPI layouts, scrollable module navigation. 24 exhibits with targeted CSS changes; visual QA pending.
 
 - Reviewed and refined Aescura, Synapse, Asclepius, Helix, Vitalis, Dominion, Imperium, Stratum, Vertex, Monolith, Synchron and Momentum: touch navigation, booking slots, metrics and panel reflow. 36 targeted exhibits; visual QA pending.
+
+- Reviewed and refined Chronos, Tempo, Nocturne, Phantasma, Muse, Echo, Aura, Titan Forge, Depot, Nexus Stock, Atlas and Neuralis. 48 targeted exhibits; visual QA pending.
