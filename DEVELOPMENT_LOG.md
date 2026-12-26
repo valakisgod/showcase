@@ -1549,3 +1549,5 @@ Shared narrow-screen layout safeguards for all registered exhibits, actual mobil
 
 ## Mobile family icon parity
 Removed mobile-specific orbital timing and path overrides, enlarged SVG artwork and disabled content-visibility skipping for family cards only. Existing per-family keyframes and offscreen pause retained. Real-device comparison pending.
+
+- Mobile family cards now reuse desktop ocean-hall-float, staggered phases, underwater-current and surface animation; retain two-column layout, omit blurred aura, pause offscreen and respect reduced motion. Device performance pending.
