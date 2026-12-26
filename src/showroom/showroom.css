@@ -185,3 +185,55 @@
   .demo-card .exhibit-floor,.demo-card .demo-device{animation:none!important;transition:none!important}
   .demo-card:hover,.demo-card:focus-within{filter:none}
 }
+
+
+/* OCEAN MOTION PASS — deeper cards, soft waves, and active icon rhythm */
+.showroom{position:relative;isolation:isolate}
+.showroom::before{content:"";position:absolute;inset:5% -5% 0;border-radius:48% 52% 0 0;background:radial-gradient(ellipse at 18% 24%,#ffffff08,transparent 28%),radial-gradient(ellipse at 82% 56%,#8d63d012,transparent 34%),repeating-radial-gradient(ellipse at 50% 110%,transparent 0 46px,#ffffff05 47px 49px,transparent 50px 92px);opacity:.7;filter:blur(1px);pointer-events:none;z-index:-1;animation:ocean-field 16s ease-in-out infinite}
+.family-hall::before,.demo-card::before{background:radial-gradient(ellipse at 18% 115%,#ffffff0d 0 18%,transparent 42%),radial-gradient(ellipse at 88% -12%,var(--motion-color) 0,transparent 42%);background-size:140% 140%;opacity:.48;animation:ocean-card-surface 8s ease-in-out infinite;mix-blend-mode:screen}
+.family-hall::after,.demo-card::after{inset:8% 5%;opacity:.12;filter:blur(26px);animation:ocean-aura 6s ease-in-out infinite}
+.family-hall,.demo-card{transform-style:preserve-3d;animation:ocean-card-float 8.5s ease-in-out infinite}
+.family-hall:nth-child(3n),.demo-card:nth-child(3n){animation-delay:-2.7s}
+.family-hall:nth-child(3n+2),.demo-card:nth-child(3n+2){animation-delay:-5.1s}
+.family-hall{animation-name:ocean-hall-float}
+.demo-card{box-shadow:0 24px 48px #0007,0 0 30px -20px var(--motion-color)}
+.demo-art{transform-style:preserve-3d;perspective:1200px}
+.demo-art::before,.demo-art::after{content:"";position:absolute;z-index:0;pointer-events:none;border-radius:999px;filter:blur(18px);mix-blend-mode:screen}
+.demo-art::before{width:42%;height:34%;inset-inline-start:5%;inset-block-start:17%;background:var(--motion-color);opacity:.13;animation:ocean-blob-one 7s ease-in-out infinite}
+.demo-art::after{width:32%;height:28%;inset-inline-end:7%;inset-block-end:13%;background:#ffffff;opacity:.07;animation:ocean-blob-two 9s ease-in-out infinite}
+.demo-art>.exhibit-index,.demo-art>.demo-device,.demo-art>.exhibit-floor{z-index:2}
+.demo-device{transform:translateZ(28px) rotateY(-16deg) rotateZ(-4deg) translateY(-12px);box-shadow:18px 30px 38px #0009,0 0 22px -16px var(--motion-color)}
+.demo-copy{transform:translateZ(12px)}
+.demo-card:hover .demo-device{transform:translateZ(42px) rotateY(0deg) translateY(-18px) scale(1.045)}
+.demo-card:focus-within .demo-device{transform:translateZ(42px) rotateY(0deg) translateY(-18px) scale(1.045)}
+.demo-card .exhibit-floor{animation-duration:3.6s}
+.family-orbit-outer{animation-duration:10s!important}
+.family-orbit-inner{animation-duration:7s!important}
+.family-path{animation-duration:3.8s!important}
+[data-family=fashion] .family-path{animation-duration:3.2s!important}
+[data-family=estate] .family-path{animation-duration:3.5s!important}
+[data-family=restaurant] .family-path{animation-duration:2.9s!important}
+[data-family=finance] .family-path{animation-duration:3.4s!important}
+[data-family=fitness] .family-path{animation-duration:2.5s!important}
+[data-family=analytics] .family-path{animation-duration:3s!important}
+[data-family=clinic] .family-path{animation-duration:2s!important}
+[data-family=corporate] .family-path{animation-duration:3.2s!important}
+[data-family=booking] .family-path{animation-duration:2.8s!important}
+[data-family=portfolio] .family-path{animation-duration:3.6s!important}
+[data-family=inventory] .family-path{animation-duration:4s!important}
+[data-family=assistant] .family-path{animation-duration:4.5s!important}
+@keyframes ocean-field{0%,100%{transform:translate3d(-1%,0,0) scale(1)}50%{transform:translate3d(1.5%,-1%,0) scale(1.035)}}
+@keyframes ocean-card-surface{0%,100%{background-position:0 0,100% 100%;opacity:.34}50%{background-position:55% 35%,45% 65%;opacity:.62}}
+@keyframes ocean-aura{0%,100%{transform:scale(.82) translate3d(-2%,2%,0);opacity:.07}50%{transform:scale(1.12) translate3d(3%,-3%,0);opacity:.18}}
+@keyframes ocean-card-float{0%,100%{transform:translate3d(0,0,0) rotateZ(0deg)}33%{transform:translate3d(-1px,-5px,0) rotateZ(-.22deg)}67%{transform:translate3d(2px,-2px,0) rotateZ(.18deg)}}
+@keyframes ocean-hall-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-4px,0)}}
+@keyframes ocean-blob-one{0%,100%{transform:translate3d(-8%,8%,0) scale(.8);opacity:.08}50%{transform:translate3d(22%,-18%,0) scale(1.25);opacity:.2}}
+@keyframes ocean-blob-two{0%,100%{transform:translate3d(10%,0,0) scale(.72);opacity:.05}50%{transform:translate3d(-20%,12%,0) scale(1.2);opacity:.14}}
+.family-hall[data-motion-offscreen=true],.demo-card[data-motion-offscreen=true],
+.family-hall[data-motion-offscreen=true] *, .demo-card[data-motion-offscreen=true] *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){
+  .showroom::before,.family-hall::before,.family-hall::after,.demo-card::before,.demo-card::after,
+  .family-hall,.demo-card,.demo-art::before,.demo-art::after,.family-orbit,.family-path,
+  .demo-card .exhibit-floor{animation:none!important}
+  .demo-device,.demo-card:hover .demo-device,.demo-card:focus-within .demo-device{transform:none;transition:none}
+}
