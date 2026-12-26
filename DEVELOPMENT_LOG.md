@@ -1386,3 +1386,6 @@ CI passed 70/70 tests and build; budget failed because 59 SVG covers existed for
 
 ### OMNIPOTENT responsive hotfix
 User screenshot showed collapsed Persian header columns. Scoped grid header and width safeguards to Omnipotent; named container query handles mobile preview independently of browser width. Existing visual identity and seal preserved. CI and visual retest pending.
+
+### Family halls — living icon motion / حرکت آیکون‌های خانواده
+Added 12 bespoke SVG micro-animations directly around the existing family pictograms: fashion stitch, estate window, restaurant steam, finance trend, fitness lift, analytics trace, clinic ECG, corporate latch, booking date, portfolio sun, inventory conveyor and assistant core. Preserved approved cards, colors, category navigation and icon silhouettes. CSS-only motion, no new dependencies; pause outside viewport with one IntersectionObserver and respect prefers-reduced-motion. Desktop hover accent without requiring hover to run; touch compatibility. Next: verify CI, review desktop/mobile motion and performance, merge after approval.
