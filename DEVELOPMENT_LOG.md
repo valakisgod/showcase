@@ -1629,3 +1629,5 @@ LIVING COVERS: reuse actual scene factories for six static 180x320 discovery pre
 Instant choices: Monday no longer waits for the final 32% of its loop; choices react immediately and persist for three seconds. Chess accepts choices at any timeline position and starts a five-second branch sequence. Move action rail away from lower canvas choices. Mobile validation pending; existing tight bundle budget retained.
 
 User confirmed native covers on phone. Removed duplicate header Chaos and Feed/Discover buttons, refined exit ring and tap feedback. PR93 first CI passed 71 tests but exceeded auxiliary gzip budget by 41 bytes; simplified header and overlay CSS, rerun pending.
+
+User changed primary landing to Living Explore. Shared three-world navigation replaces exit and redundant header buttons; selected destination collapses to icon, reduced-motion respected. Explicit #live and #design-lab routes preserved. Prior PR93 failed size gate; removed obsolete exit styles. Fresh CI and mobile QA pending.
