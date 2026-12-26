@@ -344,3 +344,17 @@
     contain-intrinsic-size:100% 520px;
   }
 }
+
+
+/* BACKGROUND LIGHTENING — let the cards carry the motion */
+.showroom::before{
+  opacity:.24;
+  filter:none;
+  animation:none;
+}
+.showroom-grid::before,.family-halls::before{
+  opacity:.16;
+}
+.showroom-grid::after{
+  opacity:.16;
+}
