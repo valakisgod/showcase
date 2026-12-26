@@ -131,3 +131,52 @@ body::after{
     opacity:1;
   }
 }
+
+
+/* CAMERA PORTAL CORRECTION — keep the entering phase alive long enough to read as a card-to-viewer move. */
+.demo-viewer[open][data-camera-phase=entering]{
+  will-change:transform,opacity;
+  animation:camera-portal-enter .46s cubic-bezier(.12,.86,.2,1) both;
+}
+.demo-viewer[open][data-camera-phase=exiting]{
+  will-change:transform,opacity;
+  animation:camera-portal-exit .26s cubic-bezier(.68,.02,.86,.24) both;
+}
+.demo-viewer[open][data-camera-phase=entering]::backdrop{
+  animation:camera-portal-backdrop-in .46s ease-out both;
+}
+.demo-viewer[open][data-camera-phase=exiting]::backdrop{
+  animation:camera-portal-backdrop-out .26s ease-in both;
+}
+@keyframes camera-portal-enter{
+  0%{opacity:0;transform:perspective(1400px) scale(.06) rotateX(12deg) rotateZ(-.6deg)}
+  26%{opacity:.78;transform:perspective(1400px) scale(.42) rotateX(7deg) rotateZ(-.25deg)}
+  74%{opacity:1;transform:perspective(1400px) scale(1.035) rotateX(.6deg) rotateZ(.03deg)}
+  100%{opacity:1;transform:perspective(1400px) scale(1) rotateX(0) rotateZ(0)}
+}
+@keyframes camera-portal-exit{
+  0%{opacity:1;transform:perspective(1400px) scale(1) rotateX(0) rotateZ(0)}
+  24%{opacity:1;transform:perspective(1400px) scale(1.03) rotateX(.8deg) rotateZ(.05deg)}
+  100%{opacity:0;transform:perspective(1400px) scale(.06) rotateX(12deg) rotateZ(-.6deg)}
+}
+@keyframes camera-portal-backdrop-in{
+  0%{opacity:0}
+  24%{opacity:.35}
+  100%{opacity:1}
+}
+@keyframes camera-portal-backdrop-out{
+  0%{opacity:1}
+  100%{opacity:0}
+}
+@media(max-width:720px){
+  .demo-viewer[open][data-camera-phase=entering]{animation-duration:.36s}
+}
+@media(prefers-reduced-motion:reduce){
+  .demo-viewer[open][data-camera-phase=entering],
+  .demo-viewer[open][data-camera-phase=exiting],
+  .demo-viewer[open][data-camera-phase=entering]::backdrop,
+  .demo-viewer[open][data-camera-phase=exiting]::backdrop{
+    animation:none;
+    will-change:auto;
+  }
+}
