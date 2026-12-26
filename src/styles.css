@@ -72,3 +72,62 @@ body::after{
 @media(max-width:720px){
   body::after{opacity:.08}
 }
+
+
+/* CAMERA TRANSITIONS — enter and exit from the selected card */
+.demo-viewer[open][data-camera-phase=entering]{
+  transform-origin:calc(50% + var(--camera-delta-x,0px)) calc(50% + var(--camera-delta-y,0px));
+  animation:camera-enter .42s cubic-bezier(.16,.84,.24,1) both;
+}
+.demo-viewer[open][data-camera-phase=open]{
+  transform-origin:50% 50%;
+  animation:none;
+  opacity:1;
+  transform:none;
+}
+.demo-viewer[open][data-camera-phase=exiting]{
+  transform-origin:calc(50% + var(--camera-delta-x,0px)) calc(50% + var(--camera-delta-y,0px));
+  animation:camera-exit .26s cubic-bezier(.6,.05,.8,.25) both;
+  pointer-events:none;
+}
+.demo-viewer[open][data-camera-phase=entering]::backdrop{
+  animation:camera-backdrop-in .42s ease-out both;
+}
+.demo-viewer[open][data-camera-phase=open]::backdrop{
+  opacity:1;
+}
+.demo-viewer[open][data-camera-phase=exiting]::backdrop{
+  animation:camera-backdrop-out .26s ease-in both;
+}
+@keyframes camera-enter{
+  0%{opacity:0;transform:perspective(1400px) scale(.16) rotateX(7deg)}
+  68%{opacity:1;transform:perspective(1400px) scale(.94) rotateX(1deg)}
+  100%{opacity:1;transform:perspective(1400px) scale(1) rotateX(0)}
+}
+@keyframes camera-exit{
+  0%{opacity:1;transform:perspective(1400px) scale(1) rotateX(0)}
+  100%{opacity:0;transform:perspective(1400px) scale(.16) rotateX(7deg)}
+}
+@keyframes camera-backdrop-in{
+  from{opacity:0}
+  to{opacity:1}
+}
+@keyframes camera-backdrop-out{
+  from{opacity:1}
+  to{opacity:0}
+}
+@media(max-width:720px){
+  .demo-viewer[open][data-camera-phase=entering]{animation-duration:.3s}
+  .demo-viewer[open][data-camera-phase=exiting]{animation-duration:.2s}
+}
+@media(prefers-reduced-motion:reduce){
+  .demo-viewer[open][data-camera-phase=entering],
+  .demo-viewer[open][data-camera-phase=open],
+  .demo-viewer[open][data-camera-phase=exiting],
+  .demo-viewer[open][data-camera-phase=entering]::backdrop,
+  .demo-viewer[open][data-camera-phase=exiting]::backdrop{
+    animation:none;
+    transform:none;
+    opacity:1;
+  }
+}
