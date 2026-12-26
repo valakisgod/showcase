@@ -1397,3 +1397,13 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Validation: Foundation CI passed (npm test, npm run build, and npm run budget).
 - Branch/PR: feature/living-gallery-motion / PR #65 (draft; awaiting visual review before merge).
 - Next: inspect the live interaction on desktop and mobile, then merge if the motion remains smooth.
+
+
+## 2026-12-26 — Ocean Motion refinement
+
+- Replaced the slow linear card reflection with layered ocean-like surface waves.
+- Increased the motion rhythm of all family icons by one level.
+- Added deeper 3D card elevation, independent floating, and soft blurred internal fragments.
+- Added a subtle animated field behind the showroom to support the floating-sea atmosphere.
+- Preserved viewport pausing, bilingual structure, and reduced-motion behavior.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #66).
