@@ -1485,3 +1485,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Reduced-motion users receive an immediate accessible state.
 - Live verification confirmed a demo opens and closes correctly.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #74, commit `06558e2`).
+
+
+## 2026-12-26 — Camera Portal Correction
+
+- Fixed the camera transition timing so the viewer remains in its entering phase for the full animation instead of switching to the stable state on the next animation frame.
+- Strengthened the card-origin motion with a short portal-style scale, depth tilt, overshoot, and synchronized backdrop reveal; exit reverses toward the selected card.
+- Kept the implementation CSS/transform-only with no blur, canvas, video, or animation loop.
+- Preserved reduced-motion behavior and delayed unmount only for the existing short exit window.
+- Validation: Foundation CI and GitHub Pages publish pending.
