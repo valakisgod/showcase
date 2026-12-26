@@ -129,3 +129,20 @@
 @container demo (max-width:350px){
  .demo-viewport :is(.titan-metrics,.mint-kpis,.olympus-core-stats,.apex-command-stats,.kinetic-kpis,.forge-metrics,.omnis-kpis,.oracle-history,.prism-kpis,.vector-kpis){grid-template-columns:minmax(0,1fr)}
 }
+
+/* Healthcare, enterprise and scheduling: preserve workflows on touch screens. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.aes-allocation-pair,.aes-disruption-stages,.syn-shortcuts,.syn-transfer-impact,.asc-hero,.asc-comparison,.asc-shortcuts,.helix-hero,.vitalis-hero,.dom-transfer,.vertex-grid,.mono-choice>div,.syn-layout,.st-layout,.mo-layout){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.syn-kpis,.syn-resource-instrument,.asc-metrics,.asc-report-kpis,.vertex-stats,.st-metrics,.mo-metrics){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.aes-workspaces,.synapse .syn-nav,.asc-nav,.helix-nav,.dom-workspaces,.helix-days,.st-modes,.mo-days){display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.aes-workspaces,.synapse .syn-nav,.asc-nav,.helix-nav,.dom-workspaces,.helix-days,.st-modes,.mo-days)>*{flex:0 0 auto;min-width:76px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.helix-slots,.vitalis-slots,.syn-slots){grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .demo-viewport .imp-comparison{grid-template-columns:minmax(0,1fr);gap:8px}
+ .demo-viewport :is(.stratum,.momentum) header{flex-wrap:wrap}
+ .demo-viewport :is(.st-panel,.mo-panel){padding:12px}
+ .demo-viewport .mo-actions>*{flex:1 1 120px}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.syn-kpis,.syn-resource-instrument,.asc-metrics,.asc-report-kpis,.vertex-stats,.st-metrics,.mo-metrics){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.helix-slots,.vitalis-slots,.syn-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
