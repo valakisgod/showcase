@@ -44,3 +44,35 @@
     transform:none;
   }
 }
+
+
+/* REACTIVE HERO MOTION — pointer response without React re-renders */
+.cinematic{
+  --hero-tilt-x:0deg;
+  --hero-tilt-y:0deg;
+  --hero-glow-x:50%;
+  --hero-glow-y:50%;
+  --hero-hover-scale:1;
+  transform:perspective(1400px) rotateX(var(--hero-tilt-y)) rotateY(var(--hero-tilt-x)) translate3d(0,0,0) scale(var(--hero-hover-scale));
+  background:radial-gradient(ellipse at var(--hero-glow-x) var(--hero-glow-y),#a875ff20 0%,transparent 34%),#100b19;
+  animation:hero-card-shadow 14s ease-in-out infinite;
+  transition:transform .18s cubic-bezier(.2,.8,.2,1),background .18s ease,box-shadow .55s ease;
+}
+@keyframes hero-card-shadow{
+  0%,100%{box-shadow:0 26px 70px #0008,0 0 0 1px #b88cff18}
+  50%{box-shadow:0 32px 78px #0009,0 0 34px -24px #a875ff66}
+}
+@media(hover:hover) and (pointer:fine){
+  .cinematic:hover{
+    animation-play-state:paused;
+    transform:perspective(1400px) rotateX(var(--hero-tilt-y)) rotateY(var(--hero-tilt-x)) translate3d(0,-4px,8px) scale(var(--hero-hover-scale));
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .cinematic{
+    animation:none;
+    transition:none;
+    transform:none;
+    background:#100b19;
+  }
+}
