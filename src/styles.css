@@ -358,3 +358,11 @@ body::after{
 @media(prefers-reduced-motion:reduce){
   .demo-workspace-overlay .demo-toolbar{backdrop-filter:none}
 }
+
+
+/* DOCK LAYERING HOTFIX — keep the tier seal visibly above the control capsule. */
+.demo-workspace-overlay .demo-toolbar{z-index:2}
+.demo-workspace-overlay .exhibit-tier-detail{
+  z-index:3;
+  top:7px;
+}
