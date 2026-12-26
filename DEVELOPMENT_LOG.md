@@ -1583,3 +1583,5 @@ Polish II initial: 12 MASTERPIECE exhibits receive an additional scenario compar
 Masterpiece immersion: lifted scenario state to viewer and connected six concept components to domain-specific presets (account/track, scene, dashboard metrics/range, energy/mode, palette, spacing/radius). Values remain illustrative; some presets reuse existing controls rather than distinct assets. CI and visual QA pending.
 
 Polish IV: all 24 original SVG artworks now include targeted internal CSS animations and reduced-motion media rules. Original geometry retained. Internal SVG animation visibility is not controlled by parent CSS; offscreen behavior and visual quality require browser verification. No merge yet.
+
+Polish V: ELITE controls refined: ORBIT pending filter, MUSE size selection and bag decrement, TERRA saved destinations, NOIR collection decrement, SENTINEL selected-node latency, STRIDE completion-linked metrics, ECLIPSE/NEBULA scene scale, NEXUM/KINETIC motion duration, CRYSTAL/RIOT token reset. Local demo state only. ECLIPSE scale is not true layer depth; browser and CI verification pending. No merge.
