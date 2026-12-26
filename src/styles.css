@@ -58,3 +58,17 @@ body::after{
 @media(prefers-reduced-motion:reduce){
   body::before,body::after{animation:none}
 }
+
+
+/* BACKGROUND LIGHTENING — keep the deep gradient, remove excess ambient paint */
+body::before{
+  display:none;
+}
+body::after{
+  opacity:.14;
+  mix-blend-mode:normal;
+  animation:none;
+}
+@media(max-width:720px){
+  body::after{opacity:.08}
+}
