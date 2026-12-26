@@ -1,5 +1,5 @@
 import type {Scene} from './engine';
-export function mondayScene():Scene{
+export function mondayScene(fa:boolean):Scene{
 let choice=0,held=false,previous=0;
 return {draw(c,f){
 const {width:w,height:h,time:t,progress:p,pointer:q}=f;
@@ -25,5 +25,5 @@ rect(25,371,310,14,'#796052');rect(37,385,10,73,'#403342');rect(315,385,10,73,'#
 if(choice===2&&ending){for(let i=0;i<12;i++){const a=(i*67+t*75)%360,b=170+(i*31+t*40)%200;c.save();c.translate(a,b);c.rotate(t+i);rect(-9,-12,18,24,'#e4d7bd');c.restore()}}
 if(run){rect(301,226,41,198,'#b7a16d');}
 if(choice===1&&ending){for(let i=0;i<8;i++){const a=i*2.4+t*3;oval(cx+Math.cos(a)*50,cy-45+Math.sin(a)*50,2,2,'#ffe0a0')}}
-c.restore();
+c.textAlign='center';c.font='bold 14px sans-serif';c.fillStyle='#e7d6b9';c.fillText(fa?'دوشنبه، ساعت ۹ صبح':'MONDAY / 09:00',180,55);const labels=fa?['قهوه','اضافه‌کاری','فرار']:['COFFEE','OVERTIME','ESCAPE'];for(let i=0;i<3;i++){rect(20+i*107,485,102,65,choice===i+1?'#795644':'#332b3e');c.fillStyle='#fff0d6';c.font='12px sans-serif';c.fillText(labels[i],71+i*107,523)}c.fillStyle='#d9c6a9';c.font='13px sans-serif';c.fillText(ending?(fa?['باز هم دوشنبه!','قهوه ابدی!','کار تمام نمی‌شود!','فردا دوباره برگرد!'][choice]:['MONDAY AGAIN!','ETERNAL COFFEE!','WORK NEVER ENDS!','SEE YOU TOMORROW!'][choice]):(fa?'سرنوشتش را انتخاب کن':'CHOOSE HIS FATE'),180,580);c.restore();
 },dispose(){choice=0;held=false}}}
