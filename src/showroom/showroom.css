@@ -107,3 +107,81 @@
 [data-demo=leviathan]{--demo-accent:#e5c28b}
 
 [data-demo=omnipotent]{--demo-accent:#b69be9}
+
+
+/* LIVING GALLERY — lightweight, motion-aware gallery polish */
+[data-family=fashion]{--motion-color:#c6a78e}
+[data-family=estate]{--motion-color:#85b6c4}
+[data-family=restaurant]{--motion-color:#dca36b}
+[data-family=finance]{--motion-color:#b3a1ef}
+[data-family=fitness]{--motion-color:#b5cc78}
+[data-family=analytics]{--motion-color:#80aaf0}
+[data-family=clinic]{--motion-color:#80d3bd}
+[data-family=corporate]{--motion-color:#c6cddd}
+[data-family=booking]{--motion-color:#e4a0ba}
+[data-family=portfolio]{--motion-color:#df987e}
+[data-family=inventory]{--motion-color:#d8bd79}
+[data-family=assistant]{--motion-color:#a7a0ff}
+
+.family-hall,.demo-card{isolation:isolate;will-change:box-shadow,filter}
+.family-hall::before,.demo-card::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(112deg,transparent 25%,#fff0 43%,#ffffff14 50%,#fff0 59%,transparent 76%);background-size:230% 100%;animation:living-sheen 8s ease-in-out infinite;z-index:3}
+.family-hall::after,.demo-card::after{content:"";position:absolute;inset:12% 8%;border-radius:50%;background:radial-gradient(circle,var(--motion-color),transparent 68%);opacity:.08;filter:blur(20px);pointer-events:none;animation:living-aura 5.5s ease-in-out infinite;z-index:-1}
+.family-hall>*,.demo-card>*{position:relative;z-index:1}
+.family-art{overflow:visible}
+.family-orbit{transform-box:fill-box;transform-origin:center;stroke-dasharray:2 8;animation:family-orbit 18s linear infinite}
+.family-orbit-inner{animation-direction:reverse;animation-duration:13s}
+.family-path{transform-box:fill-box;transform-origin:center;stroke-dasharray:260;animation:family-trace 6s ease-in-out infinite}
+.family-hall:hover .family-orbit-outer,.family-hall:focus-visible .family-orbit-outer{animation-duration:7s}
+.family-hall:hover .family-path,.family-hall:focus-visible .family-path{animation-duration:2.4s}
+
+[data-family=fashion] .family-path{animation-name:fashion-sway;animation-duration:4.8s}
+[data-family=estate] .family-path{animation-name:family-trace}
+[data-family=restaurant] .family-path{animation-name:restaurant-sway;animation-duration:4s}
+[data-family=finance] .family-path{animation-name:family-trace;animation-duration:5.2s}
+[data-family=fitness] .family-path{animation-name:fitness-pulse;animation-duration:3.2s}
+[data-family=analytics] .family-path{animation-name:family-trace;animation-duration:4.4s}
+[data-family=clinic] .family-path{animation-name:clinic-pulse;animation-duration:2.4s}
+[data-family=corporate] .family-path{animation-name=corporate-shift;animation-duration:5s}
+[data-family=booking] .family-path{animation-name:booking-tick;animation-duration:4.2s}
+[data-family=portfolio] .family-path{animation-name=portfolio-drift;animation-duration:5.6s}
+[data-family=inventory] .family-path{animation-name=inventory-turn;animation-duration:7s}
+[data-family=assistant] .family-path{animation-name=assistant-core;animation-duration:8s}
+
+.demo-card{animation:card-arrive .2s ease-out both,living-card-breathe 6.5s ease-in-out infinite}
+.demo-art{animation:living-art-breathe 7s ease-in-out infinite}
+.demo-card .exhibit-visual{animation:living-visual 9s ease-in-out infinite}
+.demo-card .exhibit-floor{animation:living-floor 5s ease-in-out infinite}
+.demo-card .demo-device{animation:living-device-glow 5s ease-in-out infinite}
+.demo-card:hover,.demo-card:focus-within{filter:brightness(1.06)}
+.demo-card:hover .exhibit-visual,.demo-card:focus-within .exhibit-visual{opacity:.78}
+.demo-card:hover .demo-art,.demo-card:focus-within .demo-art{animation-duration:3.4s}
+.demo-card:hover .demo-device,.demo-card:focus-within .demo-device{animation-duration:2.8s}
+
+.family-hall[data-motion-offscreen=true],.demo-card[data-motion-offscreen=true],
+.family-hall[data-motion-offscreen=true] *, .demo-card[data-motion-offscreen=true] *{animation-play-state:paused!important}
+
+@keyframes living-sheen{0%,55%{background-position:220% 0}78%,100%{background-position:-80% 0}}
+@keyframes living-aura{0%,100%{transform:scale(.88);opacity:.05}50%{transform:scale(1.08);opacity:.15}}
+@keyframes family-orbit{to{transform:rotate(360deg)}}
+@keyframes family-trace{0%,100%{stroke-dashoffset:260;opacity:.5}45%,78%{stroke-dashoffset:0;opacity:1}}
+@keyframes fashion-sway{0%,100%{transform:rotate(-1.5deg) translateX(-1px)}50%{transform:rotate(1.5deg) translateX(2px)}}
+@keyframes restaurant-sway{0%,100%{transform:rotate(0deg) translateY(0)}50%{transform:rotate(2deg) translateY(-2px)}}
+@keyframes fitness-pulse{0%,100%{transform:scale(.97);opacity:.65}50%{transform:scale(1.035);opacity:1}}
+@keyframes clinic-pulse{0%,100%{transform:scale(.97);opacity:.6}35%{transform:scale(1.04);opacity:1}55%{transform:scale(.99)}}
+@keyframes corporate-shift{0%,100%{transform:translateX(-1px)}50%{transform:translateX(2px)}}
+@keyframes booking-tick{0%,100%{stroke-dashoffset:130;opacity:.55}42%,75%{stroke-dashoffset:0;opacity:1}}
+@keyframes portfolio-drift{0%,100%{transform:translate(-1px,1px)}50%{transform:translate(2px,-2px)}}
+@keyframes inventory-turn{0%,100%{transform:rotateY(-2deg)}50%{transform:rotateY(2deg)}}
+@keyframes assistant-core{0%,100%{transform:rotate(0deg) scale(.98)}50%{transform:rotate(2deg) scale(1.03)}}
+@keyframes living-card-breathe{0%,100%{box-shadow:0 14px 30px #0004,0 0 0 0 color-mix(in srgb,var(--motion-color) 0%,transparent)}50%{box-shadow:0 17px 34px #0006,0 0 24px -16px var(--motion-color)}}
+@keyframes living-art-breathe{0%,100%{filter:saturate(.96) brightness(.98)}50%{filter:saturate(1.08) brightness(1.04)}}
+@keyframes living-visual{0%,100%{transform:scale(1);opacity:.58}50%{transform:scale(1.025);opacity:.68}}
+@keyframes living-floor{0%,100%{transform:rotateX(35deg) scale(.96);opacity:.55}50%{transform:rotateX(35deg) scale(1.03);opacity:.9}}
+@keyframes living-device-glow{0%,100%{filter:drop-shadow(0 12px 16px #0006)}50%{filter:drop-shadow(0 14px 20px color-mix(in srgb,var(--motion-color) 25%,#0006))}}
+
+@media(prefers-reduced-motion:reduce){
+  .family-hall::before,.family-hall::after,.demo-card::before,.demo-card::after,
+  .family-orbit,.family-path,.demo-card,.demo-art,.demo-card .exhibit-visual,
+  .demo-card .exhibit-floor,.demo-card .demo-device{animation:none!important;transition:none!important}
+  .demo-card:hover,.demo-card:focus-within{filter:none}
+}

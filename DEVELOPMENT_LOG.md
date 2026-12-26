@@ -1386,3 +1386,14 @@ CI passed 70/70 tests and build; budget failed because 59 SVG covers existed for
 
 ### OMNIPOTENT responsive hotfix
 User screenshot showed collapsed Persian header columns. Scoped grid header and width safeguards to Omnipotent; named container query handles mobile preview independently of browser width. Existing visual identity and seal preserved. CI and visual retest pending.
+
+
+## 2026-12-26 — Living Gallery motion pass
+
+- Added lightweight, family-specific motion hooks to all 12 family SVG icons in the showroom.
+- Added ambient sheen, aura, floor pulse, visual drift, and device glow to exhibit cards.
+- Added IntersectionObserver-based pausing for family halls and demo cards outside the viewport.
+- Preserved prefers-reduced-motion behavior and the existing bilingual gallery structure.
+- Validation: Foundation CI passed (npm test, npm run build, and npm run budget).
+- Branch/PR: feature/living-gallery-motion / PR #65 (draft; awaiting visual review before merge).
+- Next: inspect the live interaction on desktop and mobile, then merge if the motion remains smooth.
