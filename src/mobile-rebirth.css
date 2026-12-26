@@ -146,3 +146,22 @@
  .demo-viewport :is(.syn-kpis,.syn-resource-instrument,.asc-metrics,.asc-report-kpis,.vertex-stats,.st-metrics,.mo-metrics){grid-template-columns:minmax(0,1fr)}
  .demo-viewport :is(.helix-slots,.vitalis-slots,.syn-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Booking, creative studios, inventory and intelligence. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.chronos-services,.tempo-services,.tempo-hero,.nocturne-sliders,.nocturne-edition-compare,.aura-grid,.tf-controls,.dp-fields){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.nocturne-layers,.tf-metrics,.dp-metrics,.ns-metrics,.atlas-kpis,.neu-metrics){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.chronos-days,.tempo-days,.nocturne .nocturne-tabs,.mu-thumbs,.echo-tabs){display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.chronos-days,.tempo-days,.nocturne .nocturne-tabs,.mu-thumbs,.echo-tabs)>*{flex:0 0 auto;min-width:72px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.chronos-times,.tempo-slots){grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .demo-viewport .mu-thumbs>*{flex-basis:96px}
+ .demo-viewport :is(.muse header,.mu-caption,.phantasma aside label){flex-wrap:wrap}
+ .demo-viewport :is(.phantasma article,.phantasma aside,.phantasma header,.phantasma nav){padding-inline:12px}
+ .demo-viewport .phantasma aside input[type=range]{flex:1 1 100%}
+ .demo-viewport .echo dialog{padding:16px}
+ .demo-viewport .mu-frame{padding:8px}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.tf-metrics,.dp-metrics,.ns-metrics,.atlas-kpis,.neu-metrics){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.chronos-times,.tempo-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
