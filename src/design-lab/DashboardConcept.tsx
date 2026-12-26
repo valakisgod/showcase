@@ -1,10 +1,11 @@
-import {useState,type CSSProperties} from 'react';
+import {useEffect,useState,type CSSProperties} from 'react';
 const themes={prism:'#b39aff',sentinel:'#69e0b5',folio:'#e1bc7d',stride:'#84b9ff'};
-export function DashboardConcept({id,fa}:{id:string;fa:boolean}){
+export function DashboardConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
  const [range,setRange]=useState(0),[selected,setSelected]=useState(0),[resolved,setResolved]=useState<number[]>([]);
+ useEffect(()=>{if(id==='prism'||id==='folio')setRange(scenario);},[id,scenario]);
  const t=(en:string,per:string)=>fa?per:en;const ink=themes[id as keyof typeof themes];if(!ink)return null;
  const labels=id==='prism'?[t('Revenue','درآمد'),t('Conversion','تبدیل'),t('Visitors','بازدید')]:id==='sentinel'?[t('Availability','دسترس‌پذیری'),t('Latency','تأخیر'),t('Nodes','گره‌ها')]:id==='folio'?[t('Income','درآمد'),t('Expenses','هزینه'),t('Balance','مانده')]:[t('Completed','تکمیل'),t('In progress','در جریان'),t('Backlog','در انتظار')];
- const values=id==='prism'?['$84.2K','4.8%','12.6K']:id==='sentinel'?['99.9%','24 ms','08']:id==='folio'?['$42,800','$18,200','$24,600']:['12','08','04'];
+ const values=id==='prism'?[['$84.2K','4.8%','12.6K'],['$112K','6.8%','18.2K'],['$62K','2.8%','8.4K']][scenario]:id==='sentinel'?['99.9%','24 ms','08']:id==='folio'?[['$42,800','$18,200','$24,600'],['$58,000','$34,000','$24,000'],['$36,000','$12,000','$24,000']][scenario]:['12','08','04'];
  const rows=id==='prism'?[t('Organic','طبیعی'),t('Direct','مستقیم'),t('Referral','ارجاع')]:id==='sentinel'?[t('Gateway','درگاه'),t('Database','پایگاه داده'),t('Worker','پردازشگر')]:id==='folio'?[t('Studio invoice','فاکتور استودیو'),t('Hosting','میزبانی'),t('Equipment','تجهیزات')]:[t('Research','پژوهش'),t('Prototype','نمونه اولیه'),t('Review','بازبینی')];
  const points=Array.from({length:9},(_,i)=>({x:i*40,y:105-((i*17+range*23+selected*13)%73)}));
  return <section className={'museum-dash museum-dash-'+id} style={{'--concept-ink':ink} as CSSProperties}>
