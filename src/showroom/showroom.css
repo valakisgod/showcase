@@ -237,3 +237,14 @@
   .demo-card .exhibit-floor{animation:none!important}
   .demo-device,.demo-card:hover .demo-device,.demo-card:focus-within .demo-device{transform:none;transition:none}
 }
+
+
+/* UNDERWATER CURRENT — the background shares the cards' motion */
+.showroom-grid,.family-halls{position:relative;isolation:isolate}
+.showroom-grid::before,.family-halls::before{content:"";position:absolute;inset:-8% -5%;z-index:-2;pointer-events:none;border-radius:48%;background:repeating-radial-gradient(ellipse at 50% 108%,transparent 0 34px,#8cbad50b 35px 37px,transparent 38px 76px);filter:blur(.3px);opacity:.85;animation:underwater-current 19s ease-in-out infinite}
+.showroom-grid::after{content:"";position:absolute;inset:-5% -3%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 15% 50%,#8bc9db12,transparent 31%),radial-gradient(ellipse at 85% 22%,#bca1ff12,transparent 29%);filter:blur(16px);animation:underwater-glow 11s ease-in-out infinite}
+.family-halls::before{inset:-4% -4%;opacity:.5}
+.showroom-grid>.demo-card,.family-halls>.family-hall{backdrop-filter:blur(2px)}
+@keyframes underwater-current{0%,100%{transform:translate3d(-1.5%,0,0) scale(.98);opacity:.48}50%{transform:translate3d(1.5%,-1.5%,0) scale(1.04);opacity:.9}}
+@keyframes underwater-glow{0%,100%{transform:translate3d(-2%,2%,0) scale(.9);opacity:.5}50%{transform:translate3d(3%,-2%,0) scale(1.12);opacity:1}}
+@media(prefers-reduced-motion:reduce){.showroom-grid::before,.showroom-grid::after,.family-halls::before{animation:none}}
