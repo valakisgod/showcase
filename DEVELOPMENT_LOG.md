@@ -1631,3 +1631,5 @@ Instant choices: Monday no longer waits for the final 32% of its loop; choices r
 User confirmed native covers on phone. Removed duplicate header Chaos and Feed/Discover buttons, refined exit ring and tap feedback. PR93 first CI passed 71 tests but exceeded auxiliary gzip budget by 41 bytes; simplified header and overlay CSS, rerun pending.
 
 User changed primary landing to Living Explore. Shared three-world navigation replaces exit and redundant header buttons; selected destination collapses to icon, reduced-motion respected. Explicit #live and #design-lab routes preserved. Prior PR93 failed size gate; removed obsolete exit styles. Fresh CI and mobile QA pending.
+
+Explore modular loading phase 1: split engine and scene factories from shell via shared lazy import, retain existing artwork and cover rendering. No budget increase. PR93 merged after both checks passed. Verify incremental chunks and device loading before further scene-level splitting.
