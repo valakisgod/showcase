@@ -1563,3 +1563,5 @@ Showroom exhibits now sort from MASTERPIECE to ESSENTIAL across family and all-e
 
 ## Living Museum — foundation
 Six animated hall selectors, floating hero artwork, alternating MASTERPIECE/ELITE labels, mobile snap gallery and browser history for viewer. Existing 24 SVGs retained. Individual interactive concepts, visibility gating and visual QA remain pending; tier labels describe target design, not completed functionality.
+
+Mobile UI batch: ONYX account/range switching, ORBIT task completion, ECHO visual-only playback and track selection, MUSE garment selection and bag count. Original SVG remains selectable. Four interactive concepts implemented; visual and CI verification pending, 20 concepts remaining.
