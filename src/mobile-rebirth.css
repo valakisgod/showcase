@@ -165,3 +165,19 @@
  .demo-viewport :is(.tf-metrics,.dp-metrics,.ns-metrics,.atlas-kpis,.neu-metrics){grid-template-columns:minmax(0,1fr)}
  .demo-viewport :is(.chronos-times,.tempo-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Final exhibit batch: storefronts, dining, personal finance and AI. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.sentient-workspace,.fashion-hero,.axis-hero,.axis-filters,.axis-grid,.verdant-hero,.verdant-grid,.verdant-detail-layout,.ember-hero,.ember-menu,.saffron-hero,.saffron-menu-grid,.saffron-res-summary,.palate-hero,.palate-floor,.palate-experience-grid,.palate-menu-grid,.ledger-insights,.pulse-hero){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.ax-metrics,.fashion-grid,.pulse-summary-grid,.nexora-kpis,.pulse-durations,.ember-times){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.verdant-detail-tabs,.verdant-days,.palate-res-days,.cx-modes){display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.verdant-detail-tabs,.verdant-days,.palate-res-days,.cx-modes)>*{flex:0 0 auto;min-width:76px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.verdant-times,.palate-res-slots){grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .demo-viewport :is(.saffron-res-steps,.palate-composer-summary){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.cortex header,.cx-line){flex-wrap:wrap}
+ .demo-viewport .cx-panel{padding:12px;min-width:0}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.ax-metrics,.nexora-kpis,.pulse-summary-grid){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.verdant-times,.palate-res-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
