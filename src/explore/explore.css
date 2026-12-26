@@ -20,4 +20,6 @@
 
 .explore-grid .explore-poster canvas{display:block;width:100%;height:100%;object-fit:cover}.explore-grid .explore-poster b{padding:4px 7px;border-radius:8px;background:#090611b8}
 
-.explore-frame:has([data-world=monday]) .explore-actions,.explore-frame:has([data-world=chess]) .explore-actions{top:8%;bottom:auto;transform:none}.explore-frame:has([data-world=monday]) .explore-actions button,.explore-frame:has([data-world=chess]) .explore-actions button{width:32px;height:32px}
+.explore-frame:has([data-world=monday],[data-world=chess]) .explore-actions{top:8%;bottom:auto;transform:none}
+
+.explore-home{display:grid;place-items:center;line-height:1;padding:0;border:1px solid #9869d5;background:radial-gradient(circle,#38224f,#10091b);box-shadow:0 0 12px #a76bff44;transition:transform .18s}.explore-home:active{transform:rotate(90deg) scale(.86)}
