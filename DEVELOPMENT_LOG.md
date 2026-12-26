@@ -1519,3 +1519,7 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Raised the tier seal above the floating control capsule so it remains fully visible and readable.
 - Kept the dock compact and non-layout-consuming.
 - Validation: Foundation CI and GitHub Pages publish pending.
+
+
+## Mobile Rebirth — 2026-12-26
+Touch-first two-column families, horizontal snap gallery, compact hero, full-screen phone workspace without artificial frame or close controls. Family routes participate in browser history. Reduced background compositing. Pending CI and physical A16 verification, including RTL and back/forward. No measured performance claim yet.
