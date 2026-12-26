@@ -100,3 +100,18 @@
  .demo-viewer .demo-stage{overscroll-behavior:contain}
  .demo-viewer .demo-viewport{padding-block-end:max(16px,env(safe-area-inset-bottom))}
 }
+
+/* Native product refinements: retain original artwork, controls and palettes. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.obsidian-hero,.obsidian-tower-layout,.obsidian-plan-layout,.ambrosia-sensory-grid,.ambrosia-course-grid,.ambrosia-director-grid,.ambrosia-guests-grid,.velvet-room-detail,.velvet-studio,.velvet-occasion-grid,.velvet-concierge-grid,.couture-hero,.couture-gallery-stage,.couture-studio-grid,.couture-material-grid,.couture-concierge-grid,.runway-look-stage,.runway-light-grid,.runway-backstage-grid,.atelier-hero,.atelier-fabric-detail,.atelier-comparison,.atelier-designer-layout,.atelier-measure-layout,.atelier-order-details,.maison-hero,.maison-look-layout,.aion-fields){grid-template-columns:minmax(0,1fr);gap:12px}
+ .demo-viewport :is(.aether-dossier,.obsidian-dossier-grid,.obsidian-materials,.obsidian-residence-tabs,.couture-gallery-list,.runway-look-grid,.atelier-fabrics,.maison-look-board,.aion-kpis,.leviathan-metrics){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.aether-scene-track,.aion-workspaces,.leviathan-nav){display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:8px;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.aether-scene-track,.aion-workspaces,.leviathan-nav)>*{flex:0 0 auto;min-width:88px;max-width:70%;scroll-snap-align:start}
+ .demo-viewport :is(.ambrosia-world-options,.velvet-room-grid,.velvet-course-options){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.ambrosia-world-options,.velvet-room-grid) button{grid-template-columns:minmax(64px,88px) minmax(0,1fr)}
+ .demo-viewport .runway-cue{grid-template-columns:minmax(0,1fr) auto}
+ .demo-viewport .leviathan-transfer-preview{grid-template-columns:minmax(0,1fr);text-align:center}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.aion-kpis,.leviathan-metrics,.obsidian-dossier-grid){grid-template-columns:minmax(0,1fr)}
+}
