@@ -1,10 +1,10 @@
 import {useEffect,useState,type CSSProperties} from 'react';
 const palettes={roast:['#e4ad73','#a8c49b','#f2d9b8'],nexum:['#83baff','#a89aff','#69e0c8'],velour:['#e6c6a1','#d5a5bb','#c6b7ed'],kinetic:['#d4f66b','#ff815e','#8ecbff']};
 export function BrandConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
- const [palette,setPalette]=useState(0),[format,setFormat]=useState(0),[paused,setPaused]=useState(false);
+ const [palette,setPalette]=useState(0),[format,setFormat]=useState(0),[paused,setPaused]=useState(false),[speed,setSpeed]=useState(1);
  useEffect(()=>{if(id==='roast'||id==='velour')setPalette(scenario);},[id,scenario]);
  const t=(en:string,per:string)=>fa?per:en;const colors=palettes[id as keyof typeof palettes];if(!colors)return null;
- return <section className={'museum-brand museum-brand-'+id} data-paused={paused} style={{'--concept-ink':colors[palette]} as CSSProperties}>
+ return <section className={'museum-brand museum-brand-'+id} data-paused={paused} style={{'--concept-ink':colors[palette],'--brand-speed':speed+'s'} as CSSProperties}>
  <header><b>{id.toUpperCase()}®</b><small>{t('IDENTITY IN MOTION','هویت در حرکت')}</small></header>
  <div className="museum-brand-stage" data-format={format}>
  <svg viewBox="0 0 360 260" role="img" aria-label={id.toUpperCase()}>
@@ -12,6 +12,6 @@ export function BrandConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:
  </svg><div className="museum-brand-wordmark">{id.toUpperCase()}<small>{id==='roast'?'SPECIALTY COFFEE':id==='nexum'?'CONNECTED FUTURES':id==='velour'?'EAU DE PARFUM':'MOVE WITHOUT LIMITS'}</small></div></div>
  <div className="museum-brand-swatches">{colors.map((c,i)=><button key={c} aria-label={t('Palette','پالت')+' '+(i+1)} aria-pressed={palette===i} onClick={()=>setPalette(i)} style={{background:c}}/>)}</div>
  <div className="museum-tabs">{[t('Signature','نشان'),t('Campaign','کمپین'),t('Monochrome','تک‌رنگ')].map((x,i)=><button key={x} aria-pressed={format===i} onClick={()=>setFormat(i)}>{x}</button>)}</div>
- <button aria-pressed={paused} onClick={()=>setPaused(p=>!p)}>{paused?t('Resume motion','ادامه حرکت'):t('Pause motion','توقف حرکت')}</button>
+ {(id==='nexum'||id==='kinetic')&&<label>{t('Motion duration','مدت حرکت')}<input type="range" min="1" max="5" step="0.5" value={speed} onChange={e=>setSpeed(Number(e.target.value))}/></label>}<button aria-pressed={paused} onClick={()=>setPaused(p=>!p)}>{paused?t('Resume motion','ادامه حرکت'):t('Pause motion','توقف حرکت')}</button>
  </section>
 }
