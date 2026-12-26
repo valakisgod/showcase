@@ -76,3 +76,108 @@
 @media(prefers-reduced-motion:reduce){
  .family-hall .family-art *, .showroom-grid .demo-card .exhibit-visual{animation:none!important;stroke-dashoffset:0;opacity:1}
 }
+
+/* Mobile Native: preserve each product's visual system and existing container queries. */
+@container demo (max-width:480px){
+ .demo-viewport > :where(div,main,section,article){min-width:0;max-width:100%;border-radius:0;padding-inline:clamp(10px,3cqw,16px)}
+ .demo-viewport :where(header,nav,footer,fieldset,form,section,article,aside){min-width:0;max-width:100%;box-sizing:border-box}
+ .demo-viewport :where(h1,h2,h3,p,label,legend,button){overflow-wrap:break-word}
+ .demo-viewport :where(h1){font-size:clamp(26px,8cqw,38px);line-height:1.16}
+ .demo-viewport :where(h2){font-size:clamp(20px,6cqw,28px)}
+ .demo-viewport :where(img,video,canvas,svg){max-inline-size:100%}
+ .demo-viewport :where(input:not([type=checkbox]):not([type=radio]),select,textarea){max-inline-size:100%;min-inline-size:0;font-size:16px}
+ .demo-viewport :where(button){max-inline-size:100%;white-space:normal;min-height:44px}
+ .demo-viewport :where(nav){flex-wrap:wrap;gap:6px}
+ .demo-viewport :where(table){display:block;max-inline-size:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+ .demo-viewport :where(dialog[open]){max-inline-size:calc(100cqw - 16px);max-block-size:90dvh;overflow:auto}
+ .demo-viewport :is(.horizon-hero,.horizon-ranges,.horizon-property-grid,.horizon-insight-grid,.omni-missions,.omni-workflow,.omni-memory){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport .omni-command-nav button{flex:1 1 42%;min-width:0}
+ .demo-viewport .omni-actions{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .demo-viewer .demo-stage[data-device=mobile] .demo-device-frame{height:auto;min-height:100%;width:100%;max-width:none;padding:0}
+ .demo-viewer .demo-stage[data-device=mobile] .demo-device-screen{height:auto;min-height:100%;overflow:visible}
+ .demo-viewer .demo-stage{overscroll-behavior:contain}
+ .demo-viewer .demo-viewport{padding-block-end:max(16px,env(safe-area-inset-bottom))}
+}
+
+/* Native product refinements: retain original artwork, controls and palettes. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.obsidian-hero,.obsidian-tower-layout,.obsidian-plan-layout,.ambrosia-sensory-grid,.ambrosia-course-grid,.ambrosia-director-grid,.ambrosia-guests-grid,.velvet-room-detail,.velvet-studio,.velvet-occasion-grid,.velvet-concierge-grid,.couture-hero,.couture-gallery-stage,.couture-studio-grid,.couture-material-grid,.couture-concierge-grid,.runway-look-stage,.runway-light-grid,.runway-backstage-grid,.atelier-hero,.atelier-fabric-detail,.atelier-comparison,.atelier-designer-layout,.atelier-measure-layout,.atelier-order-details,.maison-hero,.maison-look-layout,.aion-fields){grid-template-columns:minmax(0,1fr);gap:12px}
+ .demo-viewport :is(.aether-dossier,.obsidian-dossier-grid,.obsidian-materials,.obsidian-residence-tabs,.couture-gallery-list,.runway-look-grid,.atelier-fabrics,.maison-look-board,.aion-kpis,.leviathan-metrics){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.aether-scene-track,.aion-workspaces,.leviathan-nav){display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:8px;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.aether-scene-track,.aion-workspaces,.leviathan-nav)>*{flex:0 0 auto;min-width:88px;max-width:70%;scroll-snap-align:start}
+ .demo-viewport :is(.ambrosia-world-options,.velvet-room-grid,.velvet-course-options){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.ambrosia-world-options,.velvet-room-grid) button{grid-template-columns:minmax(64px,88px) minmax(0,1fr)}
+ .demo-viewport .runway-cue{grid-template-columns:minmax(0,1fr) auto}
+ .demo-viewport .leviathan-transfer-preview{grid-template-columns:minmax(0,1fr);text-align:center}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.aion-kpis,.leviathan-metrics,.obsidian-dossier-grid){grid-template-columns:minmax(0,1fr)}
+}
+
+/* Finance, fitness and intelligence: mobile-first instruments and readable metrics. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.capital-budget-list .capital-fields,.fortune-allocation,.titan-hero,.titan-editor,.mint-wallet-grid,.mint-wallet-tools,.mint-form-grid,.mint-entry,.mint-goal-grid,.mint-insight-grid,.olympus-layout,.olympus-target-fields,.olympus-recovery-fields,.olympus-orbital,.apex-editor,.apex-comparison,.apex-instrument,.kinetic-map,.kinetic-fields,.forge-fields,.omnis-command-grid,.oracle-scenarios){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.titan-metrics,.mint-kpis,.olympus-core-stats,.apex-command-stats,.kinetic-kpis,.forge-metrics,.omnis-kpis,.oracle-history,.prism-kpis,.vector-kpis){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.olympus-core-nav,.apex-module-nav,.kinetic-nav){display:flex;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.olympus-core-nav,.apex-module-nav,.kinetic-nav)>*{flex:0 0 auto;min-width:88px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.omnis-controls,.oracle-controls,.prism-controls,.vector-filters){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.fortune-assets button,.fortune-stack-legend,.capital-report-row,.mint-category-row,.vector-bar){min-width:0;overflow-wrap:anywhere}
+ .demo-viewport .olympus-matrix-grid{grid-template-columns:minmax(0,1fr)}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.titan-metrics,.mint-kpis,.olympus-core-stats,.apex-command-stats,.kinetic-kpis,.forge-metrics,.omnis-kpis,.oracle-history,.prism-kpis,.vector-kpis){grid-template-columns:minmax(0,1fr)}
+}
+
+/* Healthcare, enterprise and scheduling: preserve workflows on touch screens. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.aes-allocation-pair,.aes-disruption-stages,.syn-shortcuts,.syn-transfer-impact,.asc-hero,.asc-comparison,.asc-shortcuts,.helix-hero,.vitalis-hero,.dom-transfer,.vertex-grid,.mono-choice>div,.syn-layout,.st-layout,.mo-layout){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.syn-kpis,.syn-resource-instrument,.asc-metrics,.asc-report-kpis,.vertex-stats,.st-metrics,.mo-metrics){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.aes-workspaces,.synapse .syn-nav,.asc-nav,.helix-nav,.dom-workspaces,.helix-days,.st-modes,.mo-days){display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.aes-workspaces,.synapse .syn-nav,.asc-nav,.helix-nav,.dom-workspaces,.helix-days,.st-modes,.mo-days)>*{flex:0 0 auto;min-width:76px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.helix-slots,.vitalis-slots,.syn-slots){grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .demo-viewport .imp-comparison{grid-template-columns:minmax(0,1fr);gap:8px}
+ .demo-viewport :is(.stratum,.momentum) header{flex-wrap:wrap}
+ .demo-viewport :is(.st-panel,.mo-panel){padding:12px}
+ .demo-viewport .mo-actions>*{flex:1 1 120px}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.syn-kpis,.syn-resource-instrument,.asc-metrics,.asc-report-kpis,.vertex-stats,.st-metrics,.mo-metrics){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.helix-slots,.vitalis-slots,.syn-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Booking, creative studios, inventory and intelligence. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.chronos-services,.tempo-services,.tempo-hero,.nocturne-sliders,.nocturne-edition-compare,.aura-grid,.tf-controls,.dp-fields){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.nocturne-layers,.tf-metrics,.dp-metrics,.ns-metrics,.atlas-kpis,.neu-metrics){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.chronos-days,.tempo-days,.nocturne .nocturne-tabs,.mu-thumbs,.echo-tabs){display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.chronos-days,.tempo-days,.nocturne .nocturne-tabs,.mu-thumbs,.echo-tabs)>*{flex:0 0 auto;min-width:72px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.chronos-times,.tempo-slots){grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .demo-viewport .mu-thumbs>*{flex-basis:96px}
+ .demo-viewport :is(.muse header,.mu-caption,.phantasma aside label){flex-wrap:wrap}
+ .demo-viewport :is(.phantasma article,.phantasma aside,.phantasma header,.phantasma nav){padding-inline:12px}
+ .demo-viewport .phantasma aside input[type=range]{flex:1 1 100%}
+ .demo-viewport .echo dialog{padding:16px}
+ .demo-viewport .mu-frame{padding:8px}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.tf-metrics,.dp-metrics,.ns-metrics,.atlas-kpis,.neu-metrics){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.chronos-times,.tempo-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Final exhibit batch: storefronts, dining, personal finance and AI. */
+@container demo (max-width:480px){
+ .demo-viewport :is(.sentient-workspace,.fashion-hero,.axis-hero,.axis-filters,.axis-grid,.verdant-hero,.verdant-grid,.verdant-detail-layout,.ember-hero,.ember-menu,.saffron-hero,.saffron-menu-grid,.saffron-res-summary,.palate-hero,.palate-floor,.palate-experience-grid,.palate-menu-grid,.ledger-insights,.pulse-hero){grid-template-columns:minmax(0,1fr);gap:10px}
+ .demo-viewport :is(.ax-metrics,.fashion-grid,.pulse-summary-grid,.nexora-kpis,.pulse-durations,.ember-times){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .demo-viewport :is(.verdant-detail-tabs,.verdant-days,.palate-res-days,.cx-modes){display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scroll-snap-type:x proximity;padding-block:4px 10px;overscroll-behavior-inline:contain}
+ .demo-viewport :is(.verdant-detail-tabs,.verdant-days,.palate-res-days,.cx-modes)>*{flex:0 0 auto;min-width:76px;max-width:75%;scroll-snap-align:start}
+ .demo-viewport :is(.verdant-times,.palate-res-slots){grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .demo-viewport :is(.saffron-res-steps,.palate-composer-summary){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.cortex header,.cx-line){flex-wrap:wrap}
+ .demo-viewport .cx-panel{padding:12px;min-width:0}
+}
+@container demo (max-width:350px){
+ .demo-viewport :is(.ax-metrics,.nexora-kpis,.pulse-summary-grid){grid-template-columns:minmax(0,1fr)}
+ .demo-viewport :is(.verdant-times,.palate-res-slots){grid-template-columns:repeat(2,minmax(0,1fr))}
+}

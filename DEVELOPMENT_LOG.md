@@ -1532,3 +1532,17 @@ Touch-first two-column families, horizontal snap gallery, compact hero, full-scr
 
 ## Mobile living icons
 Restored existing per-family SVG motion on mobile, slower orbital rings and lightweight exhibit visual motion. Offscreen, hidden page and open demo pause rules; reduced motion respected. Card compositing remains disabled. CI and device performance verification pending.
+
+
+## Mobile Native 60 — foundation
+Shared narrow-screen layout safeguards for all registered exhibits, actual mobile frame sizing, touch controls and local table overflow; targeted Horizon and Omnipotent layout refinements. Individual exhibit visual verification remains pending; not a 60/60 certification.
+
+- Reviewed CSS and refined narrow layouts for Aether, Obsidian, Ambrosia, Velvet, Couture, Runway, Atelier, Maison, Aion and Leviathan. Preserved dense specialist matrices and seat maps. Device verification pending.
+
+- Reviewed and refined Capital, Fortune, Titan, Mint, Olympus, Apex, Kinetic, Forge, Omnis, Oracle, Prism and Vector: narrow forms, KPI layouts, scrollable module navigation. 24 exhibits with targeted CSS changes; visual QA pending.
+
+- Reviewed and refined Aescura, Synapse, Asclepius, Helix, Vitalis, Dominion, Imperium, Stratum, Vertex, Monolith, Synchron and Momentum: touch navigation, booking slots, metrics and panel reflow. 36 targeted exhibits; visual QA pending.
+
+- Reviewed and refined Chronos, Tempo, Nocturne, Phantasma, Muse, Echo, Aura, Titan Forge, Depot, Nexus Stock, Atlas and Neuralis. 48 targeted exhibits; visual QA pending.
+
+- Reviewed and refined Axiom, Cortex, Sentient, Fashion, Axis, Verdant, Ember, Saffron, Palate, Ledger, Pulse and Nexora. All 60 registered exhibits now have targeted CSS refinements plus the shared foundation. Automated checks and real-device visual/interaction QA remain required; no certification of 60/60 visual success yet.
