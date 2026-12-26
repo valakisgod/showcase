@@ -1,0 +1,10 @@
+export const works=[
+{id:'hello',name:'Hello, Stranger',fa:'سلام، غریبه',genre:'Fantasy',genreFa:'فانتزی',seconds:12},
+{id:'death',name:'Death Is Waiting',fa:'مرگ منتظر است',genre:'Dark',genreFa:'تاریک',seconds:15},
+{id:'planet',name:'Little God',fa:'خدای کوچک',genre:'Fantasy',genreFa:'فانتزی',seconds:20},
+{id:'monday',name:'Monday Forever',fa:'دوشنبه ابدی',genre:'Comedy',genreFa:'طنز',seconds:10},
+{id:'eye',name:'The Eye',fa:'چشم',genre:'Surreal',genreFa:'سوررئال',seconds:15},
+{id:'chess',name:'Checkmate',fa:'کیش و مات',genre:'Dark',genreFa:'تاریک',seconds:20}
+] as const;
+export type Work=typeof works[number];
+export function nextWork(index:number,count:number,chaos:boolean,random=Math.random){if(count<2)return 0;return chaos?(index+1+Math.min(count-2,Math.floor(random()*(count-1))))%count:(index+1)%count}
