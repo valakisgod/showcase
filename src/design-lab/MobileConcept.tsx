@@ -1,7 +1,8 @@
-import {useState,type CSSProperties} from 'react';
+import {useEffect,useState,type CSSProperties} from 'react';
 const copy={onyx:{color:'#c6ad79',title:'ONYX PRIVATE'},orbit:{color:'#ad96ff',title:'ORBIT'},echo:{color:'#ef91b8',title:'ECHO'},muse:{color:'#d7aa8d',title:'MUSE'}};
-export function MobileConcept({id,fa}:{id:string;fa:boolean}){
+export function MobileConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
  const [step,setStep]=useState(0),[selected,setSelected]=useState(0),[playing,setPlaying]=useState(false),[done,setDone]=useState<number[]>([]),[bag,setBag]=useState(0);
+ useEffect(()=>{if(id==='onyx'||id==='echo'){setSelected(scenario);setStep(scenario);}},[id,scenario]);
  const t=(en:string,ar:string)=>fa?ar:en;const theme=copy[id as keyof typeof copy];if(!theme)return null;
  const tasks=[t('Design review','بازبینی طراحی'),t('Studio meeting','جلسه استودیو'),t('Build prototype','ساخت نمونه'),t('Evening walk','پیاده‌روی')];
  const tracks=['MIDNIGHT','AFTERGLOW','NO SIGNAL'];const pieces=[t('Silk coat','کت ابریشمی'),t('Studio bag','کیف استودیو'),t('Linen set','ست لینن')];
