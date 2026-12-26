@@ -39,3 +39,23 @@
  @keyframes mobile-rebirth-enter{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
 }
 @media (prefers-reduced-motion:reduce){.family-hall,.family-path,.exhibit-visual{transition:none!important}.demo-viewer[open][data-camera-phase=entering]{animation:none!important}}
+
+/* Cinematic Worlds: native scroll drives inexpensive 3D surfaces. */
+.mobile-cover-nav{display:none}
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .showroom-grid:not([data-hall=all]){gap:10px;padding-inline:15%;scroll-padding-inline:15%;perspective:850px;isolation:isolate;align-items:stretch}
+ .showroom-grid:not([data-hall=all])>.demo-card{flex-basis:100%;overflow:hidden;transform:perspective(850px) rotateY(calc(var(--cover-offset,0) * -22deg)) scale(calc(1 - var(--cover-depth,0) * .13));transform-origin:center;opacity:calc(1 - var(--cover-depth,0) * .27);box-shadow:0 12px 24px #0007;border-radius:20px;scroll-snap-stop:always}
+ .showroom-grid:not([data-hall=all]) .demo-art{height:clamp(170px,52vw,250px);background-size:cover}
+ .showroom-grid:not([data-hall=all]) .demo-copy{padding:14px;display:flex;flex-direction:column;gap:8px}
+ .showroom-grid:not([data-hall=all]) .demo-copy h3{margin:0;font-size:clamp(20px,6vw,30px)}
+ .showroom-grid:not([data-hall=all]) .demo-copy button{margin-top:auto;min-height:44px}
+ .mobile-cover-nav{display:flex;justify-content:center;align-items:center;gap:4px;padding:4px 0 16px}
+ .mobile-cover-nav button{width:32px;height:40px;padding:0;border:0;background:transparent;display:grid;place-items:center}
+ .mobile-cover-nav button::after{content:"";width:7px;height:7px;border-radius:8px;background:#77628e}
+ .mobile-cover-nav button[aria-current=true]::after{width:20px;background:#d6baff}
+ .family-heading{gap:10px}
+ .family-heading h3{font-size:clamp(23px,7vw,34px)}
+ .demo-viewer[open][data-camera-phase=entering]{animation:mobile-world-enter .34s cubic-bezier(.2,.8,.2,1) both;transform-origin:calc(50% + var(--camera-delta-x,0px)) calc(50% + var(--camera-delta-y,0px))}
+ @keyframes mobile-world-enter{from{opacity:0;transform:scale(.24)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.showroom-grid:not([data-hall=all])>.demo-card{transform:none;opacity:1}.demo-viewer[open][data-camera-phase=entering]{animation:none!important}}
