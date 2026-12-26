@@ -1619,3 +1619,5 @@ FINAL INTEGRATION pass 1: prior CI 71/71 tests passed, TypeScript build failed T
 FINAL INTEGRATION pass 2: both checks passed at 80a25e9; Explore gzip 15356/16384 bytes. Added focusable canvas and keyboard interaction (Enter, Space, 1–3), moved captions away from lower narrative controls, compacted action rail. Fresh CI and real device verification required. Touch gesture arbitration remains pending.
 
 FINAL INTEGRATION pass 3: both checks passed after keyboard changes. Touch input now commits on pointerup only within 12px travel, cancels on pointer cancellation or leave; mouse interaction remains immediate. Sensory feedback moved to click. Fresh CI and device gesture validation pending.
+
+Mobile QA after PR89: user screenshots show collapsed feed (vertical border only), narrow discovery grid and placeholder thumbnails. Explicit width/min-width/box-sizing added to Explore shell, frame, grid, cards and dock. Likely cause: mobile disables aspect-ratio while frame contains only absolute children and auto margins. Actual device confirmation and artwork-specific thumbnails pending.
