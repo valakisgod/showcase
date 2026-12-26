@@ -1560,3 +1560,32 @@ Enabled visible mobile gateway motion independently of hidden heavy scene, added
 
 ## Highest tier first
 Showroom exhibits now sort from MASTERPIECE to ESSENTIAL across family and all-exhibit views, preserving filters and tier definitions. CI pending.
+
+## Living Museum — foundation
+Six animated hall selectors, floating hero artwork, alternating MASTERPIECE/ELITE labels, mobile snap gallery and browser history for viewer. Existing 24 SVGs retained. Individual interactive concepts, visibility gating and visual QA remain pending; tier labels describe target design, not completed functionality.
+
+Mobile UI batch: ONYX account/range switching, ORBIT task completion, ECHO visual-only playback and track selection, MUSE garment selection and bag count. Original SVG remains selectable. Four interactive concepts implemented; visual and CI verification pending, 20 concepts remaining.
+
+Web Design batch: FORMA architectural scene selection, TERRA landscape exploration, VECTOR animated orbital graphics and service navigation, NOIR product selection and collection counter. Eight of 24 interactive concepts implemented; original artwork preserved. CI and device visual review pending.
+
+Dashboard batch: PRISM animated line chart, SENTINEL pulsing infrastructure node map, FOLIO and STRIDE animated bars, metric/range selection and review states. All data simulated; 12/24 interactive concepts implemented. Motion reduction supported; visual QA and CI pending. Final pass must audit actual artwork motion and offscreen animation gating.
+
+Experimental batch: PHANTOM radar scan, ECLIPSE drifting glass layers, SINGULARITY rotating core, NEBULA orbital scene. Mode, energy, rotation and pause controls; SVG simulation, not real 3D or AI. 16/24 implemented, CI and visual QA pending.
+
+Brand Identity batch: ROAST rising steam and coffee packaging, NEXUM rotating orbital mark, VELOUR floating fragrance and light glint, KINETIC moving sports mark. Palette, presentation mode and pause controls. 20/24 concepts implemented; CI and visual QA pending.
+
+Design Systems batch: ZENITH, CRYSTAL, FRAMEWORK and RIOT with live color, theme, radius and spacing tokens, animated component illustrations, local form, switch, feedback and progress controls. All 24 concepts now have interactive implementations. Final artwork animation audit, tier differentiation, navigation, automated tests and visual QA remain pending.
+
+Polish pass 1: original artwork presentation motion with per-work palette and grouped motion variants; IntersectionObserver pauses offscreen thumbnails; gallery pauses behind viewer and on hidden page. Fixed hash routing to retain #design-lab and history state, visible Back control and disabled image zoom in live mode. Original SVG internals remain unchanged; bespoke internal artwork motion and deeper tier differentiation still pending. No device verification yet.
+
+Polish II initial: 12 MASTERPIECE exhibits receive an additional scenario comparison panel with three domain-themed illustrative presets each. Panel is independent of main concept controls; deeper integration and meaningful metric labels remain pending. No merge or visual verification yet.
+
+Masterpiece immersion: lifted scenario state to viewer and connected six concept components to domain-specific presets (account/track, scene, dashboard metrics/range, energy/mode, palette, spacing/radius). Values remain illustrative; some presets reuse existing controls rather than distinct assets. CI and visual QA pending.
+
+Polish IV: all 24 original SVG artworks now include targeted internal CSS animations and reduced-motion media rules. Original geometry retained. Internal SVG animation visibility is not controlled by parent CSS; offscreen behavior and visual quality require browser verification. No merge yet.
+
+Polish V: ELITE controls refined: ORBIT pending filter, MUSE size selection and bag decrement, TERRA saved destinations, NOIR collection decrement, SENTINEL selected-node latency, STRIDE completion-linked metrics, ECLIPSE/NEBULA scene scale, NEXUM/KINETIC motion duration, CRYSTAL/RIOT token reset. Local demo state only. ECLIPSE scale is not true layer depth; browser and CI verification pending. No merge.
+
+Final QA: CI budget failure isolated to DesignLab auxiliary static gzip (19,743 bytes vs 16,384 limit). All listed other budgets passed. Lazy-load DesignViewer with localized Suspense fallback; retain original budget. Await rerun and device QA.
+
+Final QA checkpoint: both verify jobs passed at 100f732; 70/70 tests, DesignLab 9,841 bytes gzip, lazy viewer 10,688 bytes, both below 16,384. Added document visibility gate to gallery overlay motion; internal external SVG animation lifecycle and device visual QA still unverified. Rerun required for latest commit.
