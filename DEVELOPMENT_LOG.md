@@ -1587,3 +1587,5 @@ Polish IV: all 24 original SVG artworks now include targeted internal CSS animat
 Polish V: ELITE controls refined: ORBIT pending filter, MUSE size selection and bag decrement, TERRA saved destinations, NOIR collection decrement, SENTINEL selected-node latency, STRIDE completion-linked metrics, ECLIPSE/NEBULA scene scale, NEXUM/KINETIC motion duration, CRYSTAL/RIOT token reset. Local demo state only. ECLIPSE scale is not true layer depth; browser and CI verification pending. No merge.
 
 Final QA: CI budget failure isolated to DesignLab auxiliary static gzip (19,743 bytes vs 16,384 limit). All listed other budgets passed. Lazy-load DesignViewer with localized Suspense fallback; retain original budget. Await rerun and device QA.
+
+Final QA checkpoint: both verify jobs passed at 100f732; 70/70 tests, DesignLab 9,841 bytes gzip, lazy viewer 10,688 bytes, both below 16,384. Added document visibility gate to gallery overlay motion; internal external SVG animation lifecycle and device visual QA still unverified. Rerun required for latest commit.
