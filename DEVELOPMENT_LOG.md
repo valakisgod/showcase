@@ -1544,3 +1544,5 @@ Shared narrow-screen layout safeguards for all registered exhibits, actual mobil
 - Reviewed and refined Aescura, Synapse, Asclepius, Helix, Vitalis, Dominion, Imperium, Stratum, Vertex, Monolith, Synchron and Momentum: touch navigation, booking slots, metrics and panel reflow. 36 targeted exhibits; visual QA pending.
 
 - Reviewed and refined Chronos, Tempo, Nocturne, Phantasma, Muse, Echo, Aura, Titan Forge, Depot, Nexus Stock, Atlas and Neuralis. 48 targeted exhibits; visual QA pending.
+
+- Reviewed and refined Axiom, Cortex, Sentient, Fashion, Axis, Verdant, Ember, Saffron, Palate, Ledger, Pulse and Nexora. All 60 registered exhibits now have targeted CSS refinements plus the shared foundation. Automated checks and real-device visual/interaction QA remain required; no certification of 60/60 visual success yet.
