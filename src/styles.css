@@ -268,3 +268,93 @@ body::after{
   .demo-stage[data-device=mobile] .demo-device-screen{border-radius:23px}
 }
 @media(prefers-reduced-motion:reduce){.demo-viewer .demo-toolbar{box-shadow:none}}
+
+
+/* WORKSPACE CONTROL DOCK — keep seal and view controls inside the live workspace. */
+.demo-stage{
+  height:100dvh;
+  padding:82px clamp(10px,2vw,28px) 28px;
+}
+.demo-workspace-overlay{
+  position:fixed;
+  inset:0;
+  z-index:40;
+  pointer-events:none;
+}
+.demo-workspace-overlay .demo-toolbar{
+  position:absolute;
+  top:16px;
+  inset-inline:22px;
+  min-height:0;
+  margin:0;
+  padding:7px 10px;
+  border:1px solid #79639c88;
+  border-radius:999px;
+  background:#100b19d9;
+  box-shadow:0 12px 30px #0006,0 0 24px -16px #b58aff;
+  backdrop-filter:blur(8px);
+  pointer-events:auto;
+}
+.demo-workspace-overlay .demo-toolbar button{
+  padding:8px 14px;
+  border-radius:999px;
+}
+.demo-workspace-overlay .demo-toolbar .demo-close{
+  inline-size:38px;
+  block-size:38px;
+  margin-inline-start:auto;
+}
+.demo-workspace-overlay .exhibit-tier-detail{
+  position:absolute;
+  top:10px;
+  left:50%;
+  transform:translateX(-50%);
+  display:grid;
+  place-items:center;
+  pointer-events:none;
+  filter:drop-shadow(0 10px 18px #0008);
+}
+.demo-workspace-overlay .exhibit-tier-detail > *{
+  transform:scale(.72);
+  transform-origin:top center;
+}
+.demo-stage[data-device=mobile]{
+  height:100dvh;
+  padding:82px 12px 12px;
+}
+@media(max-width:600px){
+  .demo-stage{
+    height:100dvh;
+    padding:72px 8px 12px;
+  }
+  .demo-workspace-overlay .demo-toolbar{
+    top:10px;
+    inset-inline:10px;
+    padding:5px 7px;
+  }
+  .demo-workspace-overlay .demo-toolbar button{
+    padding:7px 11px;
+    font-size:12px;
+  }
+  .demo-workspace-overlay .demo-toolbar .demo-close{
+    inline-size:34px;
+    block-size:34px;
+  }
+  .demo-workspace-overlay .exhibit-tier-detail{
+    top:52px;
+  }
+  .demo-workspace-overlay .exhibit-tier-detail > *{
+    transform:scale(.58);
+  }
+  .demo-stage[data-device=mobile]{
+    height:100dvh;
+    padding:84px 8px 10px;
+  }
+  .demo-stage[data-device=mobile] .demo-device-frame{
+    height:calc(100dvh - 98px);
+    min-height:0;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .demo-workspace-overlay .demo-toolbar{backdrop-filter:none}
+}
