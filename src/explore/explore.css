@@ -11,3 +11,6 @@
 @media(prefers-reduced-motion:reduce){.explore-world-enter .engine-stage{animation:none}.explore-portal{display:none}}
 
 .engine-stage canvas:focus-visible{outline:2px solid #cbb3ff;outline-offset:-3px}.explore-stage[data-world=monday]~.explore-caption,.explore-stage[data-world=chess]~.explore-caption,.explore-stage[data-world=eye]~.explore-caption{top:48px;bottom:auto}.explore-actions{gap:6px}.explore-actions button{width:40px;height:40px}
+
+/* Explicit inline sizing: mobile height must not collapse an auto-width absolute-child frame. */
+.explore{width:100%;min-width:0;box-sizing:border-box}.explore-frame{width:100%;min-width:0;box-sizing:border-box}.explore-grid{width:100%;min-width:0}.explore-grid button{width:100%;min-width:0;box-sizing:border-box}.explore-dock{width:100%;box-sizing:border-box}.explore[data-immersive=true] .explore-frame{width:100%;margin:0}.explore-grid .explore-poster{width:100%;min-width:0}
