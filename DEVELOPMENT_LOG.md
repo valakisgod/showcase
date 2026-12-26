@@ -1589,3 +1589,5 @@ Polish V: ELITE controls refined: ORBIT pending filter, MUSE size selection and 
 Final QA: CI budget failure isolated to DesignLab auxiliary static gzip (19,743 bytes vs 16,384 limit). All listed other budgets passed. Lazy-load DesignViewer with localized Suspense fallback; retain original budget. Await rerun and device QA.
 
 Final QA checkpoint: both verify jobs passed at 100f732; 70/70 tests, DesignLab 9,841 bytes gzip, lazy viewer 10,688 bytes, both below 16,384. Added document visibility gate to gallery overlay motion; internal external SVG animation lifecycle and device visual QA still unverified. Rerun required for latest commit.
+
+Design Lab immersive viewer: removed all lower purple viewer controls and commission actions on mobile and desktop. Open directly into interactive work; retain artwork-specific controls, scenario studio and top Back/native dialog dismissal. Original artwork remains in gallery; switching works requires returning to gallery. Await CI and device QA.
