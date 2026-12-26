@@ -1503,3 +1503,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Added #experience-<id> history entries so browser Back/Forward reopen or close the selected experience naturally.
 - Kept the demo viewer scrollable and keyboard/focus accessible while preserving the existing lightweight camera transition.
 - Validation: Foundation CI and GitHub Pages publish pending.
+
+
+## 2026-12-26 — Workspace Control Dock
+
+- Removed the separate vertical space consumed by the tier seal and Desktop/Mobile/Close controls.
+- Moved both into a floating workspace dock layered inside the fullscreen experience.
+- Kept the controls available while the demo itself receives the full viewport and scroll area.
+- Added a compact mobile layout for the dock without changing the demo's own content.
+- Validation: Foundation CI and GitHub Pages publish pending.
