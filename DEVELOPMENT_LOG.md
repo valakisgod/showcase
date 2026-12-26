@@ -1443,3 +1443,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Disabled the remaining ambient showroom wave animation.
 - Reduced static grid and hall background haze while preserving card motion and depth.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #70, commit `62320fb`).
+
+
+## 2026-12-26 — Hero Card Presence
+
+- Gave the main cinematic headline card its own motion rhythm instead of reusing gallery-card behavior.
+- Added slow breathing depth, a soft frame pulse, and a restrained desktop hover approach.
+- Kept the effect isolated to the hero and added reduced-motion safeguards.
+- Live verification confirmed the hero animation is active at low amplitude; no additional background layer was introduced.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #71, commit `95fdd95`).
