@@ -248,3 +248,82 @@
 @keyframes underwater-current{0%,100%{transform:translate3d(-1.5%,0,0) scale(.98);opacity:.48}50%{transform:translate3d(1.5%,-1.5%,0) scale(1.04);opacity:.9}}
 @keyframes underwater-glow{0%,100%{transform:translate3d(-2%,2%,0) scale(.9);opacity:.5}50%{transform:translate3d(3%,-2%,0) scale(1.12);opacity:1}}
 @media(prefers-reduced-motion:reduce){.showroom-grid::before,.showroom-grid::after,.family-halls::before{animation:none}}
+
+
+/* PERFORMANCE PASS — keep depth, remove expensive per-card compositing */
+.showroom-grid>.demo-card,.family-halls>.family-hall{
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+.showroom-grid::before,.family-halls::before{
+  animation:none;
+  filter:none;
+  opacity:.34;
+}
+.showroom-grid::after{
+  animation:none;
+  filter:none;
+  opacity:.28;
+}
+.showroom-grid>.demo-card,.family-halls>.family-hall{
+  will-change:auto;
+}
+.family-hall::before,.demo-card::before{
+  animation-duration:18s;
+  opacity:.28;
+  mix-blend-mode:normal;
+}
+.family-hall::after,.demo-card::after{
+  filter:blur(12px);
+  animation-duration:14s;
+  opacity:.07;
+  mix-blend-mode:normal;
+}
+.demo-art::before,.demo-art::after{
+  filter:blur(10px);
+  animation-duration:14s;
+  mix-blend-mode:normal;
+  opacity:.07;
+}
+.demo-card .demo-device{
+  animation:none;
+}
+.demo-card .exhibit-floor{
+  animation-duration:8s;
+}
+.family-orbit-outer{animation-duration:16s!important}
+.family-orbit-inner{animation-duration:12s!important}
+.demo-card,.family-hall{
+  contain:layout paint;
+}
+@media(max-width:720px){
+  .showroom-grid::before,.showroom-grid::after,.family-halls::before{display:none}
+  .family-hall::before,.demo-card::before{
+    animation:none;
+    opacity:.16;
+  }
+  .family-hall::after,.demo-card::after,
+  .demo-art::before,.demo-art::after{
+    animation:none;
+    filter:none;
+    opacity:.04;
+  }
+  .family-hall,.demo-card,
+  .demo-card .exhibit-visual,.demo-card .exhibit-floor,
+  .demo-card .demo-device{
+    animation:none;
+  }
+  .demo-card .demo-device,
+  .demo-card:hover .demo-device,
+  .demo-card:focus-within .demo-device{
+    transform:none;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .family-hall::before,.family-hall::after,.demo-card::before,.demo-card::after,
+  .demo-art::before,.demo-art::after,.family-orbit-outer,.family-orbit-inner,
+  .demo-card .exhibit-floor,.demo-card .demo-device{
+    animation:none!important;
+    transition:none!important;
+  }
+}
