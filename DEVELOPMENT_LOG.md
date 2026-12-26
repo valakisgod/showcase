@@ -1571,3 +1571,5 @@ Web Design batch: FORMA architectural scene selection, TERRA landscape explorati
 Dashboard batch: PRISM animated line chart, SENTINEL pulsing infrastructure node map, FOLIO and STRIDE animated bars, metric/range selection and review states. All data simulated; 12/24 interactive concepts implemented. Motion reduction supported; visual QA and CI pending. Final pass must audit actual artwork motion and offscreen animation gating.
 
 Experimental batch: PHANTOM radar scan, ECLIPSE drifting glass layers, SINGULARITY rotating core, NEBULA orbital scene. Mode, energy, rotation and pause controls; SVG simulation, not real 3D or AI. 16/24 implemented, CI and visual QA pending.
+
+Brand Identity batch: ROAST rising steam and coffee packaging, NEXUM rotating orbital mark, VELOUR floating fragrance and light glint, KINETIC moving sports mark. Palette, presentation mode and pause controls. 20/24 concepts implemented; CI and visual QA pending.
