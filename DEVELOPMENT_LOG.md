@@ -1554,3 +1554,6 @@ Removed mobile-specific orbital timing and path overrides, enlarged SVG artwork 
 
 ## Reconcile pending PRs 63 and 64
 Recovered nine bilingual guides and twelve SVG micro-scenes on current main without reverting mobile navigation or card layout. Documentation remains separate from UI; CI and visual QA pending.
+
+## Living hero
+Enabled visible mobile gateway motion independently of hidden heavy scene, added three distinct icon rhythms and subtle 4px mobile headline float. Intersection and page visibility pause, reduced-motion support. Existing layout retained; CI and device QA pending.
