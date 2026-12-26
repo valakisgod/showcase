@@ -1434,3 +1434,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Tightened the motion observer window from 160px to 80px around the viewport.
 - Reduced the static card shadow footprint slightly.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #69, commit `2ccb78c`).
+
+
+## 2026-12-26 — Background Lightening Pass
+
+- Removed the large fixed underwater ring layer.
+- Kept the deep gradient and a very soft static surface light.
+- Disabled the remaining ambient showroom wave animation.
+- Reduced static grid and hall background haze while preserving card motion and depth.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #70, commit `62320fb`).
