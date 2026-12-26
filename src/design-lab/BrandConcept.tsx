@@ -1,7 +1,8 @@
-import {useState,type CSSProperties} from 'react';
+import {useEffect,useState,type CSSProperties} from 'react';
 const palettes={roast:['#e4ad73','#a8c49b','#f2d9b8'],nexum:['#83baff','#a89aff','#69e0c8'],velour:['#e6c6a1','#d5a5bb','#c6b7ed'],kinetic:['#d4f66b','#ff815e','#8ecbff']};
-export function BrandConcept({id,fa}:{id:string;fa:boolean}){
+export function BrandConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
  const [palette,setPalette]=useState(0),[format,setFormat]=useState(0),[paused,setPaused]=useState(false);
+ useEffect(()=>{if(id==='roast'||id==='velour')setPalette(scenario);},[id,scenario]);
  const t=(en:string,per:string)=>fa?per:en;const colors=palettes[id as keyof typeof palettes];if(!colors)return null;
  return <section className={'museum-brand museum-brand-'+id} data-paused={paused} style={{'--concept-ink':colors[palette]} as CSSProperties}>
  <header><b>{id.toUpperCase()}®</b><small>{t('IDENTITY IN MOTION','هویت در حرکت')}</small></header>
