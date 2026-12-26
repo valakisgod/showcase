@@ -17,8 +17,8 @@
  .family-hall strong{font-size:clamp(13px,4vw,18px);overflow-wrap:anywhere}
  .family-hall small,.family-hall>span{font-size:10px}
  .family-hall .family-art{height:56px;width:100%;margin:0}
- .family-hall .family-orbit{animation:none!important}
- .family-hall .family-path{animation:none!important;stroke-dasharray:none;stroke-dashoffset:0;opacity:1;transition:transform .18s ease}
+ .family-hall .family-orbit{animation-timing-function:linear}
+ .family-hall .family-path{transition:transform .18s ease}
  .family-hall:active{transform:scale(.97)}
  .family-hall:active .family-path{transform:scale(1.13) rotate(-5deg)}
  .family-hall::before,.family-hall::after,.demo-card::before,.demo-card::after,.demo-art::before,.demo-art::after{display:none!important}
@@ -59,3 +59,20 @@
  @keyframes mobile-world-enter{from{opacity:0;transform:scale(.24)}to{opacity:1;transform:none}}
 }
 @media(prefers-reduced-motion:reduce){.showroom-grid:not([data-hall=all])>.demo-card{transform:none;opacity:1}.demo-viewer[open][data-camera-phase=entering]{animation:none!important}}
+
+/* Restore the desktop's individual SVG icon rhythms, not card compositing. */
+@media (max-width:720px), (pointer:coarse) and (max-width:1000px){
+ .family-hall[data-motion-offscreen=true] .family-art *,
+ html[data-page-hidden=true] .family-hall .family-art *,
+ html[data-demo-open=true] .family-hall .family-art *{animation-play-state:paused!important}
+ .family-hall .family-orbit-outer{animation-duration:20s!important}
+ .family-hall .family-orbit-inner{animation-duration:16s!important}
+ .family-hall .family-path{animation-delay:0s}
+ .showroom-grid .demo-card .exhibit-visual{animation:living-visual 9s ease-in-out infinite!important}
+ .showroom-grid .demo-card[data-motion-offscreen=true] .exhibit-visual,
+ html[data-demo-open=true] .showroom-grid .exhibit-visual,
+ html[data-page-hidden=true] .showroom-grid .exhibit-visual{animation-play-state:paused!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .family-hall .family-art *, .showroom-grid .demo-card .exhibit-visual{animation:none!important;stroke-dashoffset:0;opacity:1}
+}
