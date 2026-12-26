@@ -35,3 +35,26 @@ main>article{position:relative;background:linear-gradient(180deg,#08101b08,#071a
 @keyframes deep-sea-rings{0%,100%{transform:translate3d(-1%,-1%,0) scale(.98);opacity:.48}50%{transform:translate3d(1%,1.5%,0) scale(1.05);opacity:.78}}
 @keyframes deep-sea-caustics{0%,100%{background-position:0 0,220% 0;transform:rotate(-1deg) scale(1)}50%{background-position:0 0,-20% 0;transform:rotate(1deg) scale(1.04)}}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+
+/* PERFORMANCE PASS — preserve the sea, reduce compositing cost */
+body::before{
+  opacity:.34;
+  animation:none;
+}
+body::after{
+  opacity:.28;
+  mix-blend-mode:normal;
+  animation:deep-sea-caustics-lite 34s ease-in-out infinite;
+}
+@keyframes deep-sea-caustics-lite{
+  0%,100%{background-position:0 0,180% 0;transform:rotate(-.5deg)}
+  50%{background-position:0 0,20% 0;transform:rotate(.5deg)}
+}
+@media(max-width:720px){
+  body::before{opacity:.2}
+  body::after{opacity:.16;animation:none}
+}
+@media(prefers-reduced-motion:reduce){
+  body::before,body::after{animation:none}
+}
