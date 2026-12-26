@@ -1,7 +1,8 @@
-import {useState,type CSSProperties} from 'react';
+import {useEffect,useState,type CSSProperties} from 'react';
 const colors={zenith:['#777d8a','#9279d4','#4d9d90'],crystal:['#a6c8ff','#d6a5ff','#7be0d5'],framework:['#6199e8','#5bbda1','#e0a55c'],riot:['#e4ff52','#ff83b5','#7bdcff']};
-export function SystemConcept({id,fa}:{id:string;fa:boolean}){
+export function SystemConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
  const [palette,setPalette]=useState(0),[dark,setDark]=useState(id!=='zenith'&&id!=='riot'),[radius,setRadius]=useState(id==='riot'?0:12),[density,setDensity]=useState(12),[enabled,setEnabled]=useState(true),[progress,setProgress]=useState(65),[tab,setTab]=useState(0),[name,setName]=useState(''),[notice,setNotice]=useState(false);
+ useEffect(()=>{if(id==='zenith'||id==='framework'){setDensity([8,16,24][scenario]);setRadius([4,12,20][scenario]);}},[id,scenario]);
  const t=(en:string,per:string)=>fa?per:en;const inks=colors[id as keyof typeof colors];if(!inks)return null;
  return <section className={'museum-system museum-system-'+id} data-dark={dark} style={{'--concept-ink':inks[palette],'--sys-radius':radius+'px','--sys-density':density+'px'} as CSSProperties}>
  <header><b>{id.toUpperCase()} / SYSTEM</b><button aria-pressed={dark} onClick={()=>setDark(d=>!d)}>{dark?t('Light','روشن'):t('Dark','تاریک')}</button></header>
