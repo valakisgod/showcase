@@ -1579,3 +1579,5 @@ Design Systems batch: ZENITH, CRYSTAL, FRAMEWORK and RIOT with live color, theme
 Polish pass 1: original artwork presentation motion with per-work palette and grouped motion variants; IntersectionObserver pauses offscreen thumbnails; gallery pauses behind viewer and on hidden page. Fixed hash routing to retain #design-lab and history state, visible Back control and disabled image zoom in live mode. Original SVG internals remain unchanged; bespoke internal artwork motion and deeper tier differentiation still pending. No device verification yet.
 
 Polish II initial: 12 MASTERPIECE exhibits receive an additional scenario comparison panel with three domain-themed illustrative presets each. Panel is independent of main concept controls; deeper integration and meaningful metric labels remain pending. No merge or visual verification yet.
+
+Masterpiece immersion: lifted scenario state to viewer and connected six concept components to domain-specific presets (account/track, scene, dashboard metrics/range, energy/mode, palette, spacing/radius). Values remain illustrative; some presets reuse existing controls rather than distinct assets. CI and visual QA pending.
