@@ -1494,3 +1494,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Kept the implementation CSS/transform-only with no blur, canvas, video, or animation loop.
 - Preserved reduced-motion behavior and delayed unmount only for the existing short exit window.
 - Validation: Foundation CI and GitHub Pages publish pending.
+
+
+## 2026-12-26 — Fullscreen Experiences and Browser Navigation
+
+- Promoted each selected demo from a constrained preview dialog to a full-viewport workspace.
+- Added a desktop workspace mode and a framed mobile-device mode for reviewing responsive concepts on Windows.
+- Added #experience-<id> history entries so browser Back/Forward reopen or close the selected experience naturally.
+- Kept the demo viewer scrollable and keyboard/focus accessible while preserving the existing lightweight camera transition.
+- Validation: Foundation CI and GitHub Pages publish pending.
