@@ -1569,3 +1569,5 @@ Mobile UI batch: ONYX account/range switching, ORBIT task completion, ECHO visua
 Web Design batch: FORMA architectural scene selection, TERRA landscape exploration, VECTOR animated orbital graphics and service navigation, NOIR product selection and collection counter. Eight of 24 interactive concepts implemented; original artwork preserved. CI and device visual review pending.
 
 Dashboard batch: PRISM animated line chart, SENTINEL pulsing infrastructure node map, FOLIO and STRIDE animated bars, metric/range selection and review states. All data simulated; 12/24 interactive concepts implemented. Motion reduction supported; visual QA and CI pending. Final pass must audit actual artwork motion and offscreen animation gating.
+
+Experimental batch: PHANTOM radar scan, ECLIPSE drifting glass layers, SINGULARITY rotating core, NEBULA orbital scene. Mode, energy, rotation and pause controls; SVG simulation, not real 3D or AI. 16/24 implemented, CI and visual QA pending.
