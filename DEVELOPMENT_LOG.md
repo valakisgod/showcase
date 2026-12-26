@@ -1452,3 +1452,12 @@ User screenshot showed collapsed Persian header columns. Scoped grid header and 
 - Kept the effect isolated to the hero and added reduced-motion safeguards.
 - Live verification confirmed the hero animation is active at low amplitude; no additional background layer was introduced.
 - Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #71, commit `95fdd95`).
+
+
+## 2026-12-26 — Reactive Hero Motion
+
+- Added lightweight pointer tracking to the headline card with a small 3D tilt and a soft pointer-following light spot.
+- Batched pointer updates through `requestAnimationFrame` and wrote CSS variables directly to avoid React re-renders.
+- Touch and reduced-motion behavior remains calm and static; gallery cards are untouched.
+- Live verification confirmed pointer variables and tilt update correctly on the published site.
+- Validation: Foundation CI and GitHub Pages publish both passed after merge (PR #72, commit `a863c9b`).
