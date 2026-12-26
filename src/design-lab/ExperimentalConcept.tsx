@@ -1,7 +1,8 @@
-import {useState,type CSSProperties} from 'react';
+import {useEffect,useState,type CSSProperties} from 'react';
 const colors={phantom:'#61e8da',eclipse:'#c5a6ff',singularity:'#f5a2cf',nebula:'#86b8ff'};
-export function ExperimentalConcept({id,fa}:{id:string;fa:boolean}){
+export function ExperimentalConcept({id,fa,scenario=0}:{id:string;fa:boolean;scenario?:number}){
  const [mode,setMode]=useState(0),[power,setPower]=useState(65),[paused,setPaused]=useState(false),[angle,setAngle]=useState(0);
+ useEffect(()=>{if(id==='phantom'||id==='singularity'){setMode(scenario);setPower((id==='phantom'?[72,95,24]:[42,78,96])[scenario]);}},[id,scenario]);
  const t=(en:string,per:string)=>fa?per:en;const ink=colors[id as keyof typeof colors];if(!ink)return null;
  const modes=id==='phantom'?[t('Scan','پویش'),t('Network','شبکه'),t('Focus','تمرکز')]:id==='eclipse'?[t('Workspace','فضای کار'),t('Layers','لایه‌ها'),t('Focus','تمرکز')]:id==='singularity'?[t('Observe','مشاهده'),t('Process','پردازش'),t('Synthesize','ترکیب')]:[t('Orbit','مدار'),t('Surface','سطح'),t('Deep space','فضای دور')];
  return <section className={'museum-experiment museum-experiment-'+id} style={{'--concept-ink':ink,'--exp-power':power/100} as CSSProperties} data-paused={paused}>
