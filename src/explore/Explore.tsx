@@ -12,7 +12,7 @@ export function Explore({fa}:{fa:boolean}){
  const [index,setIndex]=useState(linkedIndex),[chaos,setChaos]=useState(false),[immersive,setImmersive]=useState(false),[discover,setDiscover]=useState(false),[genre,setGenre]=useState('All');
  const [paused,setPaused]=useState(false),[reveal,setReveal]=useState(false),[hoveredAction,setHoveredAction]=useState(''),[orbitPoint,setOrbitPoint]=useState({x:170,y:220}),[exiting,setExiting]=useState(false),[heartBurst,setHeartBurst]=useState<{x:number;y:number;id:number}|null>(null);
  const holdTimer=useRef<ReturnType<typeof setTimeout>|null>(null),exitTimer=useRef<ReturnType<typeof setTimeout>|null>(null),burstTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
- const pointer=useRef<{id:number;x:number;y:number;time:number;corner:boolean;held:boolean;moved:boolean}|null>(null),suppressSwipe=useRef(false),lastTap=useRef<{x:number;y:number;time:number}|null>(null);
+ const pointer=useRef<{id:number;x:number;y:number;time:number;corner:boolean;held:boolean;moved:boolean}|null>(null),suppressSwipe=useRef(false);
  const cancelHold=()=>{if(holdTimer.current!==null){clearTimeout(holdTimer.current);holdTimer.current=null}};
  const closeReveal=()=>{cancelHold();pointer.current=null;setReveal(false);setHoveredAction('')};
  const enterImmersive=()=>{setExiting(false);closeReveal();setImmersive(true)};
@@ -20,7 +20,7 @@ export function Explore({fa}:{fa:boolean}){
  useEffect(()=>()=>{cancelHold();if(exitTimer.current!==null)clearTimeout(exitTimer.current);if(burstTimer.current!==null)clearTimeout(burstTimer.current)},[]);
  const start=useRef<number|null>(null);const wheelAt=useRef(0);const [search,setSearch]=useState('');useEffect(()=>{const old=document.body.style.overflow;document.body.style.overflow='hidden';return()=>{document.body.style.overflow=old}},[]);
  const work=works[index];const likes=useLikes(work.id);
- useEffect(()=>{setPaused(false);audio.current?.pause(false);closeReveal();setHeartBurst(null);lastTap.current=null},[work.id]);
+ useEffect(()=>{setPaused(false);audio.current?.pause(false);closeReveal();setHeartBurst(null)},[work.id]);
  const likeFromOrbit=()=>{if(!likes.state||likes.busy)return;setHeartBurst({x:orbitPoint.x,y:orbitPoint.y,id:Date.now()});if(burstTimer.current!==null)clearTimeout(burstTimer.current);burstTimer.current=setTimeout(()=>setHeartBurst(null),650);if(!likes.state.liked)void likes.toggle()};
  const performAction=(action:string)=>{if(action==='like')likeFromOrbit();if(action==='share')void share();if(action==='pause'){const next=!paused;setPaused(next);audio.current?.pause(next)}};
  const onStagePointerDown=(e:PointerEvent<HTMLDivElement>)=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(!(e.target instanceof HTMLCanvasElement))return;
@@ -35,16 +35,10 @@ export function Explore({fa}:{fa:boolean}){
  const dx=e.clientX-p.x,dy=e.clientY-p.y;
  if(immersive&&p.corner&&dx>85&&dy>65){suppressSwipe.current=true;exitImmersive();return}
  if(p.held){const target=document.elementFromPoint(e.clientX,e.clientY);const action=target instanceof Element?target.closest('[data-immersive-action]')?.getAttribute('data-immersive-action'):null;closeReveal();if(action)performAction(action);return}
- if(p.moved||Math.hypot(dx,dy)>20||Date.now()-p.time>300){lastTap.current=null;return}
- /* Canvas double-tap intentionally disabled to protect scene-specific interactions. */
+ if(p.moved||Math.hypot(dx,dy)>20||Date.now()-p.time>300)return
+ /* Native canvas taps pass through to the artwork; no global double-tap handler. */
  };
 
- const orbitButtons=useRef<Record<string,HTMLButtonElement|null>>({});
- const orbitPositions=()=>{const rect=document.querySelector('.explore-frame')?.getBoundingClientRect();if(!rect)return [];
- const right=orbitPoint.x>rect.width/2;const up=orbitPoint.y>rect.height/2;
- const angles=right?[135,180,225]:[45,0,-45];
- return ['pause','share','like'].map((id,i)=>({id,x:Math.max(34,Math.min(rect.width-34,orbitPoint.x+Math.cos(angles[i]*Math.PI/180)*95)),y:Math.max(34,Math.min(rect.height-34,orbitPoint.y+(up?-1:1)*Math.sin(angles[i]*Math.PI/180)*95))}));
- };
  const [orbitCoords,setOrbitCoords]=useState<{id:string;x:number;y:number}[]>([]);
  const beginSafeOrbit=(x:number,y:number,pointerId:number)=>{const rect=document.querySelector('.explore-frame')?.getBoundingClientRect();if(!rect)return;const local={x:Math.max(36,Math.min(rect.width-36,x-rect.left)),y:Math.max(36,Math.min(rect.height-36,y-rect.top))};
  pointer.current={id:pointerId,x,y,time:Date.now(),corner:false,held:false,moved:false};setOrbitPoint(local);cancelHold();
