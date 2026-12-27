@@ -32,3 +32,12 @@ test('safe hold on sound reveals semicircular share pause and animated like',()=
  assert.match(css,/orbit-heart-float/);
  assert.match(css,/prefers-reduced-motion:reduce/);
 });
+
+test('mobile orbit menu has visible tap opener and enabled action hit targets',()=>{
+ const jsx=read('src/explore/Explore.tsx'),css=read('src/explore/explore.css');
+ assert.match(jsx,/className="orbit-open-button"/);
+ assert.match(jsx,/aria-expanded=\{reveal\}/);
+ assert.match(jsx,/showOrbitAt\(rect.left\+rect.width\/2,rect.top\+rect.height\/2\)/);
+ assert.match(css,/\.immersive-orbs\.orbit-radial\[data-open=true\] button\{pointer-events:auto\}/);
+ assert.match(css,/touch-action:none/);
+});
