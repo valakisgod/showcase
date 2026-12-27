@@ -197,3 +197,14 @@
 @keyframes orbit-appear{from{opacity:0;scale:.5}to{opacity:1;scale:1}}
 @keyframes orbit-heart-float{0%,100%{scale:1;filter:brightness(1)}50%{scale:1.09;filter:brightness(1.25)}}
 @media(prefers-reduced-motion:reduce){.explore[data-immersive=true] .immersive-orbs.orbit-radial button,.explore[data-immersive=true] .immersive-orbs.orbit-radial button.orbit-like{animation:none}}
+
+
+/* Mobile reliability: long-press must not become browser selection/scroll.
+   An explicit opener provides a discoverable tap alternative. */
+.explore[data-immersive=true] .immersive-sound{z-index:14;display:grid;justify-items:center;gap:8px}
+.explore[data-immersive=true] .immersive-sound button{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.explore[data-immersive=true] .immersive-sound .orbit-open-button{width:32px;height:32px;font-size:19px;opacity:.72;border-color:#ac8acf66}
+.explore[data-immersive=true] .immersive-sound .orbit-open-button[aria-expanded=true]{opacity:1;color:#e3b4ff;box-shadow:0 0 15px #ae78ec99}
+.explore[data-immersive=true] .immersive-orbs.orbit-radial{z-index:15}
+.explore[data-immersive=true] .immersive-orbs.orbit-radial[data-open=true] button{pointer-events:auto}
+.explore[data-immersive=true] .immersive-orbs.orbit-radial button{touch-action:none}
