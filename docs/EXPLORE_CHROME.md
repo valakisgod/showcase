@@ -1,0 +1,26 @@
+# Explore Mobile Chrome / پوسته موبایل اکسپلور
+
+## فارسی
+- نوار ناوبری اصلی یک کپسول شیشه‌ای سه‌بخشی است. بخش فعال به آیکون دایره‌ای جمع می‌شود؛ دو بخش دیگر برچسب کوتاه دارند. رفتار جابه‌جایی با hash قبلی حفظ شده است.
+- دکمه زبان در همان ردیف بالا به صورت orb دایره‌ای ۴۴ پیکسلی نمایش داده می‌شود. `FA` زبان فارسی و `EN` انگلیسی را نشان می‌دهد. چرخش فقط هنگام تغییر زبان است.
+- امضای `SHOWCASE / LIVING ART · EXPLORE ∞` روی یک ردیف ظریف آمده است؛ فضای صفحه برای خود اثر آزادتر است.
+- برچسب `LIVE ART / ###` داخل کارت باقی می‌ماند. عنوان، ژانر و راهنمای تعامل پس از ۳٫۸ ثانیه آرام محو می‌شوند؛ لمس برچسب اطلاعات را دوباره نمایش می‌دهد. کاربر می‌تواند با لمس دوباره آن‌ها را جمع کند. در reduced motion اطلاعات خودکار جمع نمی‌شوند.
+- ستون پنج Orb سمت اثر، لایک و شمارنده، pause، navigation dock، حالت سینمایی، لمس و gesture آثار حفظ می‌شوند.
+- در RTL جای nav و orb زبان به صورت آینه‌ای قرار می‌گیرند.
+- تست‌های متنی در `tests/explore-chrome.test.mjs` برای label، collapse، safe area و اطلاعات اثر اضافه شده‌اند.
+
+## English
+- The main three-destination navigator is a lightweight floating glass capsule. The active destination stays compact as a round icon; the other two keep short labels. Existing hash routes and active collapse behavior are preserved.
+- A 44px FA/EN language orb shares the top row with the navigation, rotates only on selection, and retains accessible language switching labels.
+- `SHOWCASE / LIVING ART · EXPLORE ∞` occupies a single subtle editorial row; the artwork fills the reclaimed vertical space.
+- The artwork's `LIVE ART / ###` chip remains available. Title, genre and interaction hint gently hide after 3.8 seconds and can be reopened or closed with the chip. Reduced-motion mode keeps details available until manually collapsed.
+- Existing five floating action orbs, likes, pause, lower Explore dock, immersive mode, gesture interaction and scene content remain untouched.
+- The top controls mirror under RTL, with viewport safe-area offsets.
+- Source regression coverage lives in `tests/explore-chrome.test.mjs`.
+
+## Manual visual QA / آزمایش ظاهری موردنیاز
+1. At 320, 360, 393 and 430 CSS-pixel viewport widths, ensure navbar and language orb never overlap, and browser UI does not cover the artwork.
+2. Check both FA/RTL and EN/LTR, including language rotation, the active icon pill, and all three destinations.
+3. Switch between works including Death Sells Flowers; verify details fade and can be reopened without interrupting the canvas interaction.
+4. Verify screen heights around 550px, reduced-motion setting and screen-reader labels/focus indicators.
+5. Confirm the five floating side orbs and number of likes do not shift on scene changes.
