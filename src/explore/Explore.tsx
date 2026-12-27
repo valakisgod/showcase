@@ -65,7 +65,7 @@ export function Explore({fa}:{fa:boolean}){
  {heartBurst&&<div key={heartBurst.id} className="explore-double-heart" style={{left:heartBurst.x,top:heartBurst.y}} aria-hidden="true">♥</div>}
  {immersive&&<><button type="button" className="explore-exit" aria-label={fa?'خروج از تمام صفحه':'Exit immersive mode'} onClick={exitImmersive}><span aria-hidden="true">↙</span></button>
  <div className="immersive-sound"><button type="button" aria-label={fa?'صدا':'Sound'} aria-pressed={sound} onClick={()=>void toggleSound()}><OrbIcon kind="sound"/></button></div>
- <div className="immersive-orbs" data-open={reveal} aria-hidden={!reveal} onTouchStart={e=>e.stopPropagation()} onTouchEnd={e=>e.stopPropagation()}>
+ <div className="immersive-orbs" data-open={reveal} aria-hidden={!reveal} onTouchStart={e=>e.stopPropagation()}>
  <button type="button" data-immersive-action="orbit" data-selected={hoveredAction==='orbit'} disabled={typeof navigator.vibrate!=='function'} aria-label={fa?'لرزش':'Haptics'} aria-pressed={haptic} onClick={()=>performAction('orbit')}><OrbIcon kind="orbit"/></button>
  <button type="button" data-immersive-action="share" data-selected={hoveredAction==='share'} aria-label={fa?'اشتراک اثر':'Share artwork'} onClick={()=>performAction('share')}><OrbIcon kind="share"/></button>
  <button type="button" data-immersive-action="pause" data-selected={hoveredAction==='pause'} aria-label={paused?(fa?'ادامه پخش':'Resume artwork'):(fa?'توقف پخش':'Pause artwork')} onClick={()=>performAction('pause')}>{paused?'▶':'Ⅱ'}</button>
