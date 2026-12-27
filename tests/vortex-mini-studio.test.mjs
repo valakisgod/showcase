@@ -8,7 +8,7 @@ test('Studio is a compact attached popover, not the oversized full overlay',()=>
  assert.match(css,/\.vortex-studio-shell\{[^}]*inset-inline-end:12px/);
  assert.match(css,/\.explore \.vortex-studio-trigger\{width:44px;height:44px/);
  assert.match(css,/\.vortex-studio-panel\{[^}]*inset-inline-end:52px/);
- assert.match(css,/\.vortex-studio-panel\{[^}]*top:calc\(100% \+ 7px\)/);
+ assert.match(css,/\.vortex-studio-panel\{[^}]*top:calc\(100% \+ 8px\)/);
  assert.match(css,/\.vortex-studio-shell\[data-open=true\]::after/);
  assert.match(css,/\.vortex-studio-row\{display:grid;grid-template-columns:45px minmax\(0,1fr\)/);
  assert.match(css,/max-height:min\(214px,46dvh\)/);
