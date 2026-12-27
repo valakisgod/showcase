@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const js=ts.transpileModule(read('src/explore/PrisonerScene.ts'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+const {advanceTime,prisonerScene}=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+test('time reverses, pauses and clamps',()=>{assert.equal(advanceTime(0,12,1),1);assert.equal(advanceTime(1,12,-1),0);assert.equal(advanceTime(.5,12,0),.5);assert.equal(advanceTime(.5,12,3),1)});
+test('reduced motion can dissolve and restore',()=>{const texts=[],g={addColorStop(){}};const ctx=new Proxy({}, {get(_,k){if(k==='createRadialGradient')return ()=>g;if(k==='fillText')return v=>texts.push(v);return ()=>{}},set(){return true}});const scene=prisonerScene(false);let time=0;for(const x of [300,300,60,60,60,60])for(const active of [true,false])scene.draw(ctx,{width:360,height:640,time:time+=.05,progress:0,quality:.65,reduced:true,pointer:{x:x/360,y:536/640,active}});assert.ok(texts.includes('Only sand remains.'));assert.equal(texts.filter(x=>x.endsWith('%')).at(-1),'100%')});
+test('independent scene registration',()=>{assert.match(read('src/explore/works.ts'),/id:'prisoner'/);assert.match(read('src/explore/EngineStage.tsx'),/prisoner:.*import\('\.\/PrisonerScene'\)/);assert.match(read('src/explore/sound.ts'),/prisoner:\{notes:/)});
