@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import worker from '../likes-worker/index.js';
+const origin='https://example.com',id='12345678-1234-1234-1234-123456789abc';
+test('idempotent like and unlike',async()=>{const rows=new Set();const env={SITE_ORIGIN:origin,DB:{prepare(sql){return {bind(a,b){return {async run(){if(sql.startsWith('INSERT'))rows.add(a+':'+b);else rows.delete(a+':'+b)},async first(){return {count:[...rows].filter(x=>x.startsWith(b+':')).length,liked:rows.has(b+':'+a)?1:0}}}}}}}};const send=async(method,liked)=>{const r=await worker.fetch(new Request('https://api.example.com/likes/hello',{method,headers:{Origin:origin,'X-Visitor':id,'Content-Type':'application/json'},...(method==='PUT'?{body:JSON.stringify({liked})}:{})}),env);assert.equal(r.status,200);return r.json()};assert.deepEqual(await send('GET'),{count:0,liked:false});assert.deepEqual(await send('PUT',true),{count:1,liked:true});assert.deepEqual(await send('PUT',true),{count:1,liked:true});assert.deepEqual(await send('PUT',false),{count:0,liked:false})});
+test('rail has no artwork-specific position or saved controls',()=>{const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');assert.doesNotMatch(read('src/explore/explore.css'),/:has\([^{}]+\) \.explore-actions/);assert.doesNotMatch(read('src/explore/Explore.tsx'),/toggleSave|onlySaved|Next artwork|Previous artwork/);assert.match(read('src/explore/Explore.tsx'),/aria-live="polite"/)});
