@@ -1,0 +1,3 @@
+# Anonymous likes / لایک ناشناس
+Create a D1 database, bind it as DB in wrangler.toml with its actual database_id, set SITE_ORIGIN to the exact deployed website origin, execute schema.sql remotely, and deploy the Worker. Set VITE_LIKES_API to the deployed Worker URL (without trailing slash) in the website build environment and rebuild. No accounts required. Until configured, the UI shows an unavailable count rather than fabricated data.
+One UUID per browser storage, one row per artwork and UUID. Clearing storage or generating UUIDs can bypass this limit; production abuse protection/rate limiting remains necessary. Counts update immediately on local interaction and poll every 15 seconds.
