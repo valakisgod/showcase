@@ -1679,3 +1679,5 @@ IMPOSSIBLE WORLDS / 023 The God of Chance: three independently randomized laws w
 025 The Black Sun: 12 orbiting bodies, softened central gravity, substep integration, three mass levels, capture radius, reset, adaptive stars, bilingual controls and independent audio. Stylized Newtonian model, not relativistic simulation. User reported all tested Explore works excellent; exact device/build coverage unspecified. PR115 merged after green CI. New CI and visual QA pending.
 
 026 Painter of Reality: tap-to-spawn three species, capped 40 agents, local attraction/repulsion, boundary reflection, clear, bilingual controls and audio. Tap-based, not freehand recognition. PR116 merged after green CI. Shared integration reconciled; CI pending.
+
+027 The Mirror That Lies: four reflection modes, bounded pose history, delayed/rebellious/autonomous motion, progressive cracks and escaping duplicate, bilingual controls and audio. Stylized avatar, no camera. Branch stacked on reconciled PR117; CI and visual QA pending.
