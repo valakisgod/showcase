@@ -1687,3 +1687,5 @@ PR118 CI green but merge conflict (405). Recreated integration from merged main 
 PR119 green and merged; PR117/118 closed as superseded. 028 Architect of Nightmares: procedural perspective room, breathing geometry, camera inversion, animated portal and pointer-tracking eyes, adaptive detail, bilingual controls, synthesized audio. Visual illusion only, not physical gravity or navigable portal. CI and visual QA pending.
 
 PR120 green and merged. 029 Ocean Above: inverted procedural ocean, layered desert, two whale silhouettes, four reversible water states, adaptive particles, bilingual controls and synthesized audio. Stylized waves, not fluid simulation. CI and visual QA pending.
+
+PR121 merged green. Floating Orbs: fixed rail, removed artwork-specific offsets and arrows, five custom icons, removed Saved, anonymous like/unlike with optimistic count and polling, D1 worker schema and deployment guide. Worker not provisioned; VITE_LIKES_API required; no fake counts. CI and mobile QA pending. Browser identity is not proof of unique human; abuse protection pending.
