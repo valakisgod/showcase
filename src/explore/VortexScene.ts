@@ -7,25 +7,32 @@ export const VORTEX_TITLES=[
  {en:'Phantom Motion',fa:'حرکت خیالی'},
  {en:'Reality Warp',fa:'پیچش واقعیت'},
 ] as const;
+export const VORTEX_GUIDES=[
+ {fa:'به نقطهٔ مرکزی نگاه کن؛ هر زمان خواستی توقف کن.',en:'Focus on the center dot; stop whenever you wish.'},
+ {fa:'حلقه‌ها عمق را شبیه‌سازی می‌کنند؛ با جهت، حس حرکت عوض می‌شود.',en:'The rings suggest depth; reverse to change the motion.'},
+ {fa:'این‌ها دایره‌های واقعی‌اند؛ راهنما ساختار را آشکار می‌کند.',en:'These are real circles; the guide reveals their geometry.'},
+ {fa:'الگو کاملاً ثابت است؛ حرکت احتمالی از ادراک بیننده است.',en:'The pattern is completely static; any apparent motion is perceptual.'},
+ {fa:'موج‌های ظریف حلقه‌ها را خم می‌کنند؛ حرکت اختیاری است.',en:'Gentle waves bend the rings; animation is optional.'},
+] as const;
 export function vortexMotionAllowed(reduced:boolean,playing:boolean){return playing&&!reduced}
 export function vortexRingRadius(index:number,total:number,phase:number){return 12+(index+phase)*Math.min(190/Math.max(1,total),14)}
 export function vortexScene(kind:VortexKind,fa:boolean):Scene{
  let playing=false,held=false,phase=0,direction=1,speed=.38,showGuide=false,last=0;
- const name=VORTEX_TITLES[kind];
+ const name=VORTEX_TITLES[kind],guide=VORTEX_GUIDES[kind],staticPattern=kind===2||kind===3;
  return {draw(c,f){
   const dt=Math.max(0,Math.min(.05,f.time-last));last=f.time;
   const scale=Math.min(f.width/360,f.height/640),ox=(f.width-360*scale)/2,oy=(f.height-640*scale)/2;
   const x=(f.pointer.x*f.width-ox)/scale,y=(f.pointer.y*f.height-oy)/scale;
   const tap=f.pointer.active&&!held;held=f.pointer.active;
   if(tap){
-   if(y>495&&y<560){if(x<124){playing=false}else if(x<245){playing=!playing}else{direction*=-1}}
+   if(y>495&&y<560){if(x<124){playing=false;phase=0}else if(x<245){if(staticPattern)showGuide=!showGuide;else if(!f.reduced)playing=!playing}else{if(staticPattern)showGuide=!showGuide;else direction*=-1}}
    else if(y>565){showGuide=!showGuide}
-   else if(y>105&&y<490){if(kind===2||kind===3)showGuide=!showGuide;else if(x<115)speed=Math.max(.15,speed-.12);else if(x>245)speed=Math.min(.7,speed+.12);else playing=!playing}
+   else if(y>105&&y<490){if(staticPattern)showGuide=!showGuide;else if(x<115)speed=Math.max(.15,speed-.12);else if(x>245)speed=Math.min(.7,speed+.12);else playing=!playing}
   }
-  if(vortexMotionAllowed(f.reduced,playing))phase+=dt*speed*direction;
+  if(vortexMotionAllowed(f.reduced,playing)&&!staticPattern)phase+=dt*speed*direction;
   c.fillStyle='#0d1020';c.fillRect(0,0,f.width,f.height);c.save();c.translate(ox,oy);c.scale(scale,scale);
   c.fillStyle='#e7e5ff';c.textAlign='center';c.font='bold 17px sans-serif';c.fillText(fa?name.fa:name.en,180,57);
-  c.fillStyle='#b9b7d5';c.font='11px sans-serif';c.fillText(fa?'برای شروع، پخش را لمس کن':'Tap Play to start',180,82);
+  c.fillStyle='#b9b7d5';c.font='11px sans-serif';c.fillText(staticPattern?(fa?'الگوی ثابت — بدون انیمیشن':'Static pattern — no animation'):(fa?'برای حرکت، پخش را لمس کن':'Tap Play for motion'),180,82);
   c.save();c.translate(180,296);
   c.beginPath();c.arc(0,0,158,0,Math.PI*2);c.clip();
   c.fillStyle='#12162c';c.fillRect(-160,-160,320,320);
@@ -53,9 +60,10 @@ export function vortexScene(kind:VortexKind,fa:boolean):Scene{
   c.beginPath();c.arc(180,296,4,0,Math.PI*2);c.fillStyle='#fff7e2';c.fill();
   c.strokeStyle='#696d93';c.lineWidth=1;c.strokeRect(20,136,320,320);
   const control=(cx:number,label:string,selected:boolean)=>{c.fillStyle=selected?'#594c92':'#282b4b';c.beginPath();c.roundRect(cx-49,508,98,42,12);c.fill();c.fillStyle='#f8f6ff';c.font='bold 12px sans-serif';c.fillText(label,cx,534)};
-  control(70,fa?'توقف':'Stop',!playing);control(180,playing?(fa?'مکث':'Pause'):(fa?'پخش':'Play'),playing);control(290,fa?'جهت':'Reverse',false);
-  c.fillStyle='#b5b2ce';c.font='11px sans-serif';c.fillText(fa?'لمس پایین: راهنما / کنترل سرعت: چپ و راست تصویر':'Bottom: guide / image sides: speed',180,577);
-  c.fillStyle='#b5b2ce';c.font='10px sans-serif';c.fillText(showGuide?(fa?'راهنما روشن است':'Guide enabled'):(fa?'در صورت ناراحتی فوراً توقف کن':'Stop immediately if uncomfortable'),180,597);
+  control(70,fa?'توقف':'Stop',!playing);control(180,staticPattern?(fa?'راهنما':'Guide'):playing?(fa?'مکث':'Pause'):(fa?'پخش':'Play'),playing);control(290,staticPattern?(fa?'ساختار':'Reveal'):(fa?'جهت':'Reverse'),false);
+  c.fillStyle='#b5b2ce';c.font='11px sans-serif';c.fillText(fa?guide.fa:guide.en,180,577);
+  c.fillStyle='#b5b2ce';c.font='10px sans-serif';c.fillText(showGuide?(fa?'راهنما روشن است؛ برای بستن دوباره لمس کن':'Guide on; tap again to hide'):(fa?'در صورت ناراحتی فوراً توقف کن':'Stop immediately if uncomfortable'),180,597);
+  if(!staticPattern){c.fillStyle='#a9c5e8';c.font='10px sans-serif';c.fillText((fa?'سرعت ':'Speed ')+Math.round(speed*100)+'%  '+(direction===1?'↻':'↺'),180,484)}
   if(f.reduced){c.fillStyle='#f5cda9';c.fillText(fa?'حالت کاهش حرکت فعال است':'Reduced motion enabled',180,618)}
   c.restore();
  }};
