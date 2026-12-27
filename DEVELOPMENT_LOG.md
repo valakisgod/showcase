@@ -1675,3 +1675,5 @@ IMPOSSIBLE WORLDS / 022 The Soul Auction: fictional 60-year budget, three unique
 IMPOSSIBLE WORLDS / 023 The God of Chance: three independently randomized laws with 27 reachable combinations, miniature procedural universe, symbolic gravity offsets, variable animation clock, light palettes, reset, adaptive detail, bilingual keyboard/touch controls and independent synthesized audio. Each roll selects one of the two alternative states, not a physical dice simulation. PR113 merged after CI success. New CI and mobile QA pending.
 
 024 The Prisoner of Time: reversible bounded particle dissolution, four time controls, reduced motion steps, adaptive detail, bilingual UI and independent audio. Existing Broken Time scene preserved. PR114 merged after green CI. New CI and device QA pending.
+
+026 Painter of Reality: tap-to-spawn three creature shapes, capped 40 agents, local attraction/repulsion, boundary reflection, clear, bilingual controls and audio. Tap-based, not freehand recognition; reduced motion static. Branch started independently while PR116 CI pending; reconcile integration before merge.
