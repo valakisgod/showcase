@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const js=ts.transpileModule(read('src/explore/NightmareScene.ts'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+const {approach,gaze,nightmareScene}=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+test('transitions bounded and reversible',()=>{assert.equal(approach(0,1,1),1);assert.equal(approach(1,0,1),0);assert.ok(approach(0,1,.05)>0);assert.equal(approach(.5,1,-1),.5)});
+test('gaze tracks direction and remains bounded',()=>{assert.deepEqual(gaze(0,0,10,0),[4,0]);assert.deepEqual(gaze(0,0,0,0),[0,0]);assert.ok(Math.hypot(...gaze(0,0,100,100))<=4.000001)});
+test('all four modes render in both motion settings',()=>{const texts=[];const ctx=new Proxy({}, {get(_,k){if(k==='fillText')return v=>texts.push(v);return ()=>{}},set(){return true}});for(const reduced of [true,false]){const scene=nightmareScene(false);let time=0;for(const x of [60,140,220,300])for(const active of [true,false])scene.draw(ctx,{width:360,height:640,time:time+=.05,progress:0,quality:.65,reduced,pointer:{x:x/360,y:536/640,active}})}assert.ok(texts.includes('Watch'))});
