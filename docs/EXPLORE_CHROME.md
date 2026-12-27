@@ -43,3 +43,33 @@
 - Immersive mode preserves its existing hide-playback-control behavior.
 
 **Verification:** Automated checks: `tests/explore-pause-orb.test.mjs`, existing Foundation CI build and bundle budget; phone alignment and touch behavior require real-device observation.
+
+
+## Cinematic Dive — Fullscreen gestures / ژست‌های حالت سینمایی
+
+### فارسی
+- ورود با لمس Orb حالت سینمایی، با نزدیک‌شدن نرم دوربین (scale/opacity/brightness) و بدون ساخت دوباره صحنه انجام می‌شود؛ خروج با حرکت معکوس.
+- دکمه متنی Back حذف شده و یک دکمه خروج کوچک، نیمه‌شفاف و قابل‌دسترسی در گوشه **فیزیکی چپ بالا** قرار دارد.
+- خروج ژستی فقط با کشیدن از محدوده ۷۶×۷۶ پیکسل بالای چپ به سمت مرکز (حداقل ۸۵ پیکسل راست و ۶۵ پیکسل پایین) انجام می‌شود؛ سوایپ عمودی عادی برای جابه‌جایی آثار حفظ شده است.
+- دو لمس متوالی با فاصله کمتر از ۳۳۰ میلی‌ثانیه روی خود canvas، اگر اثر هنوز لایک نشده باشد آن را لایک می‌کند؛ اگر قبلاً لایک شده باشد فقط قلب واکنشی ظاهر می‌شود. حذف لایک از دکمه قلب در حالت Explore انجام می‌شود.
+- نگه‌داشتن ۳۵۰ میلی‌ثانیه روی canvas، سه Orb لرزش، اشتراک‌گذاری و توقف/ادامه را نشان می‌دهد. بدون برداشتن انگشت، کاربر به سمت Orb می‌کشد و با رهاکردن روی آن عمل اجرا می‌شود؛ رهاکردن بیرون از Orb کاری انجام نمی‌دهد.
+- دکمه صدا در حالت تمام‌صفحه همیشه به صورت محو روی همان محور سمت راست در دسترس است و با لمس مستقیم قطع/وصل می‌شود.
+- رویدادهای لمس روی دکمه‌ها از ناوبری سوایپی جدا هستند؛ انیمیشن در reduced motion حذف می‌شود. کنترل با کیبورد و دکمه خروج همچنان ممکن است.
+- محدودیت: تشخیص دو لمس روی canvas است، نه روی دکمه‌های اثر؛ برخی آثار با دو لمس متوالی ممکن است دو تعامل درون‌صحنه‌ای نیز دریافت کنند. برای حل قطعی این مورد باید API موتور صحنه‌ها هماهنگ شود.
+
+### English
+- The immersive orb performs a compositor-only camera dive; exit reverses the movement without remounting the active artwork.
+- Replaces the large Back pill with a subtle accessible control in the **physical upper-left** corner.
+- A corner-to-center gesture starts within the upper-left 76×76 px area and travels at least 85px right and 65px down. Ordinary vertical artwork swipes remain available.
+- Two canvas taps within 330ms trigger an animated heart and like the work only if not already liked; unlike remains available through the Explore heart control.
+- Holding the canvas for 350ms reveals three floating actions: haptics, share and play/pause. Drag onto an action and release to execute; releasing outside cancels.
+- Sound stays dimly visible on the right, with direct mute/unmute access.
+- Action touch handling is isolated from feed swipe; reduced-motion users do not receive camera/heart animation. Keyboard and exit-button access remain.
+- Limitation: double taps on interactive canvases may still count as two native artwork interactions. A full fix would require scene-engine gesture arbitration.
+
+### Manual QA
+- Android Chrome and in-app browser, FA/EN and RTL/LTR; immersive entry/exit camera transitions and fixed upper-left exit.
+- Swipe vertically to next/previous artworks while immersive; corner-to-center should exit without changing the selected work.
+- Double-tap an unliked work; verify Supabase count changes once. Double-tap an already-liked work; verify no unlike.
+- Long-press canvas, drag without lifting to each action, release outside to cancel; confirm pause resumes audio and scene.
+- Sound orb stays dim and tappable; test reduced motion, narrow/short screens, and accidental touches during scene interactions.

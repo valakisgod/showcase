@@ -7,9 +7,9 @@ test('pause and resume retain the scene and audio coordination',()=>{
  const engine=read('src/explore/EngineStage.tsx');
  const explore=read('src/explore/Explore.tsx');
  assert.match(engine,/className="engine-pause" data-paused=\{paused\}/);
- assert.match(engine,/setPaused\(next\);onPause\?\.\(next\)/);
+ assert.match(engine,/onPause\?\.\(next\)/);
  assert.match(engine,/runtime\.current\?\.pause\(paused\)/);
- assert.match(explore,/onPause=\{paused=>audio\.current\?\.pause\(paused\)\}/);
+ assert.match(explore,/paused=\{paused\} onPause=\{next=>\{setPaused\(next\);audio\.current\?\.pause\(next\)\}\}/);
  assert.match(engine,/aria-label=\{paused\?\(fa\?'ادامه پخش':'Resume artwork'\):\(fa\?'توقف پخش':'Pause artwork'\)\}/);
 });
 
