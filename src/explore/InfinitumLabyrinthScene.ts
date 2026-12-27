@@ -56,7 +56,7 @@ export function infinitumLabyrinthScene(fa:boolean):Scene{
    turnFrom=angle;turnTo=angle+labyrinthTurn(depth,choice);
    phase=.0001;
   }
-  if(phase>0){phase+=dt/(f.reduced?.15:1.08);if(phase>=1){depth=to;angle=turnTo;phase=0}}
+  if(phase>0){phase+=dt/(f.reduced?.15:1.08);if(phase>=1){depth=to;angle=((turnTo+Math.PI)%(Math.PI*2)+Math.PI*2)%(Math.PI*2)-Math.PI;phase=0}}
   c.fillStyle='#070915';c.fillRect(0,0,f.width,f.height);c.save();c.translate(ox+180*s,oy+320*s);c.scale(s,s);
   const k=phase?labyrinthEase(phase):0;
   c.rotate(f.reduced?0:phase?turnFrom+(turnTo-turnFrom)*k:angle);
