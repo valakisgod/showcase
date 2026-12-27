@@ -20,7 +20,7 @@ test('static illusion caches stay bounded through repeated palette/shape touches
 });
 test('native Studio updates the existing canvas instead of remounting scenes',()=>{
  const stage=read('src/explore/EngineStage.tsx'),engine=read('src/explore/engine.ts'),css=read('src/explore/explore.css');
- for(const token of ['const studioRef=useRef<VortexStudioSettings>','studioRef.current=next','runtime.current?.refresh()','factory(fa,isVortex?studioRef.current:undefined)','className="vortex-studio-shell"','aria-pressed={studioValue.palette===i}','aria-pressed={studioValue.density===i}','aria-pressed={studioValue.shape===i}','onTouchStart={e=>e.stopPropagation()}'])assert.ok(stage.includes(token),token);
+ for(const token of ['const studioRef=useRef<VortexStudioSettings>','Object.assign(studioRef.current,next)','runtime.current?.refresh()','factory(fa,isVortex?studioRef.current:undefined)','className="vortex-studio-shell"','aria-pressed={studioValue.palette===i}','aria-pressed={studioValue.density===i}','aria-pressed={studioValue.shape===i}','onTouchStart={e=>e.stopPropagation()}'])assert.ok(stage.includes(token),token);
  assert.match(engine,/refresh:\(\)=>\{if\(!dead&&visible&&!document.hidden\)render\(\)\}/);
  assert.match(css,/\.vortex-studio-panel\{/);
  assert.match(css,/\.vortex-studio-choices button\[aria-pressed=true\]/);
