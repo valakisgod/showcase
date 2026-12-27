@@ -1,4 +1,9 @@
 export const works=[
+{id:'vortexSpiral',name:'VORTEX: Hypnotic Spiral',fa:'ورتکس: مارپیچ هیپنوتیک',genre:'Optical Illusion',genreFa:'خطای دید',seconds:35},
+{id:'vortexTunnel',name:'VORTEX: Breathing Tunnel',fa:'ورتکس: تونل تنفسی',genre:'Optical Illusion',genreFa:'خطای دید',seconds:35},
+{id:'vortexMaze',name:'VORTEX: Impossible Maze',fa:'ورتکس: هزارتوی ناممکن',genre:'Optical Illusion',genreFa:'خطای دید',seconds:35},
+{id:'vortexPhantom',name:'VORTEX: Phantom Motion',fa:'ورتکس: حرکت خیالی',genre:'Optical Illusion',genreFa:'خطای دید',seconds:35},
+{id:'vortexWarp',name:'VORTEX: Reality Warp',fa:'ورتکس: پیچش واقعیت',genre:'Optical Illusion',genreFa:'خطای دید',seconds:35},
 {id:'chubiNinja',name:'CHUBI: The Clumsy Ninja',fa:'چوبی: نینجای پخمه',genre:'Comedy',genreFa:'طنز',seconds:25},
 {id:'chubiDuel',name:'CHUBI: The Legendary Duel',fa:'چوبی: دوئل افسانه‌ای',genre:'Comedy',genreFa:'طنز',seconds:25},
 {id:'chubiSleep',name:'CHUBI: The Sleepy Guardian',fa:'چوبی: نگهبان خواب‌آلود',genre:'Comedy',genreFa:'طنز',seconds:25},
