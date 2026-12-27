@@ -4,7 +4,7 @@ export function pixelRatio(dpr:number,quality:number){return Math.max(1,Math.min
 export function frameDelta(previous:number,now:number){return Math.max(0,Math.min(50,now-previous))}
 export function loopProgress(time:number,duration:number){return duration>0?(time%duration)/duration:0}
 export function mountScene(canvas:HTMLCanvasElement,scene:Scene,seconds:number,onProgress:(p:number)=>void){
- const ctx=canvas.getContext('2d',{alpha:false});if(!ctx)return {dispose:()=>{},pause:(_:boolean)=>{},interact:(_x:number,_y:number)=>{}};
+ const ctx=canvas.getContext('2d',{alpha:false});if(!ctx)return {dispose:()=>{},pause:(_:boolean)=>{},interact:(_x:number,_y:number)=>{},refresh:()=>{}};
  const motion=matchMedia('(prefers-reduced-motion: reduce)');let raf=0,last=0,time=0,width=1,height=1,quality=1,visible=true,paused=false,dead=false,slow=0,reported=-1;
  const pointer={x:.5,y:.5,active:false};let touch:{id:number;x:number;y:number;moved:boolean}|null=null;
  const resize=()=>{const rect=canvas.getBoundingClientRect();width=Math.max(1,rect.width);height=Math.max(1,rect.height);const ratio=pixelRatio(devicePixelRatio,quality);canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);ctx.setTransform(ratio,0,0,ratio,0,0)};
