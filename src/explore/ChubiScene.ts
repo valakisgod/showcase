@@ -10,7 +10,10 @@ export const CHUBI_MEMBERS=[
 export type ChubiVariant=0|1|2|3|4;
 export function chubiReaction(variant:ChubiVariant,tap:number){return (tap+(variant*3))%4}
 export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
- let action=0,started=-100,last=0,held=false,wind=0,hatTilt=0,cheek=0,hop=0;
+ let action=0,started=-100,last=0,held=false,wind=0,hatTilt=0,cheek=0;
+ let cheekSpring=0,cheekVelocity=0,hatSpring=0,hatVelocity=0,capeSpring=0,capeVelocity=0;
+ let score=0,streak=0,escapeStep=0,commandIndex=0,duelSide=0,awakeUntil=-100;
+ const spring=(value:number,velocity:number,target:number,dt:number):[number,number]=>{const step=Math.min(.05,dt);const v=(velocity+(target-value)*42*step)*Math.exp(-8*step);return [value+v*step,v]};
  const member=CHUBI_MEMBERS[variant];
  return {draw(c,f){
   const dt=Math.max(0,Math.min(.06,f.time-last));last=f.time;
@@ -19,14 +22,21 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const tapped=f.pointer.active&&!held;held=f.pointer.active;
   if(tapped&&x>35&&x<325&&y>155&&y<525){
    action++;started=f.time;
+   if(variant===0){cheekVelocity+=y>300&&y<425?160:0;hatVelocity+=y<300?120:0;capeVelocity+=x>210?100:-100;score++}
+   if(variant===1){const side=x<180?0:1;if(side!==duelSide){streak++;score+=streak}else{streak=0}duelSide=side;cheekVelocity+=110}
+   if(variant===2){awakeUntil=f.time+3;score++;hatVelocity+=140}
+   if(variant===3){escapeStep=(escapeStep+1)%4;score++;capeVelocity+=escapeStep===3?-150:90}
+   if(variant===4){commandIndex=(commandIndex+1)%4;score++;hatVelocity+=85}
    if(variant===0){cheek=y>300&&y<425?1:0;hatTilt=y<300?1:0;wind=x>210?1:-1}
    else{cheek=variant===1?1:0;hatTilt=variant===2?1:0;wind=variant===3?-1:1}
   }
   const elapsed=f.time-started,react=Math.max(0,1-elapsed/1.5);
+  if(!f.reduced){[cheekSpring,cheekVelocity]=spring(cheekSpring,cheekVelocity,0,dt);[hatSpring,hatVelocity]=spring(hatSpring,hatVelocity,0,dt);[capeSpring,capeVelocity]=spring(capeSpring,capeVelocity,0,dt)}else{cheekSpring=0;hatSpring=0;capeSpring=0}
+  const awake=variant===2&&f.time<awakeUntil;
   const wobble=f.reduced?0:Math.sin(elapsed*17)*react;
   const bob=f.reduced?0:Math.sin(f.time*2.2)*2;
-  const jump=variant===3&&react>0?Math.sin((1-react)*Math.PI)*55:variant===1&&react>0?Math.sin((1-react)*Math.PI*2)*16:0;
-  const slump=variant===2&&react===0?13:0;
+  const jump=variant===3&&react>0?Math.sin((1-react)*Math.PI)*(escapeStep===3?18:75):variant===1&&react>0?Math.sin((1-react)*Math.PI*2)*16:0;
+  const slump=variant===2&&!awake?13:0;
   const command=variant===4&&react>0;
   c.fillStyle=['#251c46','#38243c','#183348','#29354c','#493044'][variant];c.fillRect(0,0,f.width,f.height);
   c.save();c.translate(ox,oy);c.scale(s,s);
@@ -39,7 +49,7 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   c.fillStyle='#17132699';c.beginPath();c.ellipse(180,511,113,18,0,0,Math.PI*2);c.fill();
   c.save();c.translate(180,387+bob-jump+slump);c.rotate(wobble*.11+(variant===1?react*.23:0));
   // Cape is drawn behind the character and ripples independently.
-  const wave=f.reduced?0:Math.sin(f.time*4)*12;
+  const wave=f.reduced?0:Math.sin(f.time*4)*12+Math.max(-24,Math.min(24,capeSpring));
   c.fillStyle='#a97ce2';c.strokeStyle='#e3b8ff';c.lineWidth=3;
   c.beginPath();c.moveTo(-52,-56);c.quadraticCurveTo(-127+wave,-16,-113+wave+wind*react*25,105);c.quadraticCurveTo(-28+wave,124,3,68);c.closePath();c.fill();c.stroke();
   c.fillStyle='#7d4bb2';c.beginPath();c.moveTo(52,-56);c.quadraticCurveTo(126-wave,3,111-wave+wind*react*26,106);c.quadraticCurveTo(38,121,0,68);c.closePath();c.fill();
@@ -50,17 +60,17 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   c.fillStyle='#f4c9a7';c.strokeStyle='#ad796a';c.lineWidth=2;
   c.beginPath();c.ellipse(0,-54,87,83,0,0,Math.PI*2);c.fill();c.stroke();
   // Cheeks are deliberately oversized, dangling and springy.
-  const jiggle=f.reduced?0:Math.sin(elapsed*22)*react*cheek*9;
+  const jiggle=f.reduced?0:Math.sin(elapsed*22)*react*cheek*9+Math.max(-18,Math.min(18,cheekSpring));
   for(const sign of [-1,1]){
    c.fillStyle='#f0b09d';c.beginPath();c.ellipse(sign*66,-30+jiggle,31,42+cheek*react*5,sign*.15,0,Math.PI*2);c.fill();
    c.fillStyle='#f58c9b88';c.beginPath();c.ellipse(sign*65,-20+jiggle,19,17,0,0,Math.PI*2);c.fill();
   }
   c.fillStyle='#1b1a2b';
-  if(variant===2&&react===0){for(const sign of [-1,1]){c.strokeStyle='#2e2430';c.lineWidth=3;c.beginPath();c.arc(sign*27,-71,9,0,Math.PI);c.stroke()}}
+  if(variant===2&&!awake){for(const sign of [-1,1]){c.strokeStyle='#2e2430';c.lineWidth=3;c.beginPath();c.arc(sign*27,-71,9,0,Math.PI);c.stroke()}}
   else{for(const sign of [-1,1]){c.beginPath();c.ellipse(sign*27,-72,5,7,0,0,Math.PI*2);c.fill()}}
   c.strokeStyle='#6f4a56';c.lineWidth=2;c.beginPath();c.arc(0,-37,7,0,Math.PI);c.stroke();
   // Oversized samurai hat with independent wobble.
-  c.save();c.translate(0,-112);c.rotate((f.reduced?0:Math.sin(f.time*2.7)*.035)+hatTilt*react*.3+wobble*.08);
+  c.save();c.translate(0,-112);c.rotate((f.reduced?0:Math.sin(f.time*2.7)*.035)+hatTilt*react*.3+wobble*.08+Math.max(-.4,Math.min(.4,hatSpring/180)));
   c.fillStyle='#b98c52';c.strokeStyle='#e9c891';c.lineWidth=4;
   c.beginPath();c.moveTo(-122,13);c.quadraticCurveTo(0,-126,122,13);c.quadraticCurveTo(0,43,-122,13);c.closePath();c.fill();c.stroke();
   c.strokeStyle='#8c603b';c.lineWidth=2;for(let i=-2;i<=2;i++){c.beginPath();c.moveTo(i*19,-36);c.lineTo(i*44,18);c.stroke()}c.restore();
@@ -68,8 +78,15 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   c.save();c.translate(78,20);c.rotate(variant===1&&react>0?-react*.7:-.2);c.fillStyle='#a7774e';c.fillRect(-6,-123,12,155);c.fillStyle='#e3c18b';c.fillRect(-3,-155,6,40);c.fillStyle='#543b3c';c.fillRect(-16,9,32,8);c.restore();
   if(variant===3&&react>.35){c.strokeStyle='#f9d5a5';c.lineWidth=3;c.beginPath();c.moveTo(-110,-80);c.lineTo(-110,-175);c.stroke()}
   c.restore();
-  if(command){c.fillStyle='#f9e4b7';c.font='bold 22px sans-serif';c.textAlign='center';c.fillText(['!','✦','!!','★'][chubiReaction(variant,action)],180,170)}
-  if(variant===2&&react===0){c.fillStyle='#e4d7ff';c.font='bold 25px sans-serif';c.fillText('Z z z',236,227)}
+  if(command){c.fillStyle='#f9e4b7';c.font='bold 22px sans-serif';c.textAlign='center';c.fillText(['!','✦','!!','★'][commandIndex],180,170)}
+  if(variant===2&&!awake){c.fillStyle='#e4d7ff';c.font='bold 25px sans-serif';c.fillText('Z z z',236,227)}
+  // Tiny progress feedback keeps each vignette playable without covering the character.
+  c.textAlign='center';c.font='bold 12px sans-serif';c.fillStyle='#ffe2a9';
+  const status=variant===0?(fa?'شیطنت':'Mischief'):variant===1?(fa?'کمبو':'Combo'):variant===2?(fa?'بیدارباش':'Wake-ups'):variant===3?(fa?'پرش':'Jumps'):(fa?'فرمان':'Orders');
+  c.fillText(status+'  '+score,180,125);
+  if(variant===1&&streak>1)c.fillText((fa?'زنجیره ':'CHAIN ')+streak,180,147);
+  if(variant===3&&escapeStep===3&&react>0)c.fillText(fa?'شنل گیر کرد!':'CAPE STUCK!',180,165);
+  if(variant===4&&react>0)c.fillText((fa?['ایست!','حمله!','چای بیار!','بخواب!']:['HALT!','ATTACK!','TEA TIME!','NAP!'])[commandIndex],180,205);
   c.textAlign='center';c.fillStyle='#fff0fb';c.font='bold 16px sans-serif';c.fillText(fa?member.fa:member.en,180,80);
   c.fillStyle='#f0d7fa';c.font='12px sans-serif';c.fillText(fa?member.hintFa:member.hintEn,180,565);
   c.restore();
