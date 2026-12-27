@@ -46,3 +46,6 @@
 .explore-poster[data-world=mangekyo]{--world:#ef5365}
 
 .explore-poster[data-world=eraser]{--world:#a8d7bf}
+
+.explore-poster[data-world=shadow]{--world:#d5b58c}
+.explore-frame:has([data-world=shadow]) .explore-actions{top:8%;bottom:auto;transform:none}
