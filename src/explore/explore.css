@@ -30,3 +30,5 @@
 
 .explore-poster[data-world=flowers]{--world:#ed7695}
 .explore-frame:has([data-world=flowers]) .explore-actions{top:8%;bottom:auto;transform:none}
+
+.explore-poster[data-world=god]{--world:#d5c9a0}
