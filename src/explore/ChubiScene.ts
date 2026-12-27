@@ -9,10 +9,13 @@ export const CHUBI_MEMBERS=[
 ] as const;
 export type ChubiVariant=0|1|2|3|4;
 export function chubiReaction(variant:ChubiVariant,tap:number){return (tap+(variant*3))%4}
+export function chubiBeat(t:number){const x=Math.max(0,Math.min(1,t));return x*x*(3-2*x)}
+export function chubiTumble(t:number){const x=Math.max(0,Math.min(1,t));return x<.3?chubiBeat(x/.3)*.2:x<.8?.2+chubiBeat((x-.3)/.5)*Math.PI*1.6:(1-chubiBeat((x-.8)/.2))*(Math.PI*1.6+.2)}
 export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
  let action=0,started=-100,last=0,held=false,wind=0,hatTilt=0,cheek=0;
  let cheekSpring=0,cheekVelocity=0,hatSpring=0,hatVelocity=0,capeSpring=0,capeVelocity=0;
  let score=0,streak=0,escapeStep=0,commandIndex=0,duelSide=0,awakeUntil=-100;
+ let tumbleAt=-100,starAt=-100,hatPopAt=-100,escapeSnagAt=-100;
  const spring=(value:number,velocity:number,target:number,dt:number):[number,number]=>{const step=Math.min(.05,dt);const v=(velocity+(target-value)*42*step)*Math.exp(-8*step);return [value+v*step,v]};
  const member=CHUBI_MEMBERS[variant];
  return {draw(c,f){
@@ -22,11 +25,11 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const tapped=f.pointer.active&&!held;held=f.pointer.active;
   if(tapped&&x>35&&x<325&&y>155&&y<525){
    action++;started=f.time;
-   if(variant===0){cheekVelocity+=y>300&&y<425?160:0;hatVelocity+=y<300?120:0;capeVelocity+=x>210?100:-100;score++}
-   if(variant===1){const side=x<180?0:1;if(side!==duelSide){streak++;score+=streak}else{streak=0}duelSide=side;cheekVelocity+=110}
-   if(variant===2){awakeUntil=f.time+3;score++;hatVelocity+=140}
-   if(variant===3){escapeStep=(escapeStep+1)%4;score++;capeVelocity+=escapeStep===3?-150:90}
-   if(variant===4){commandIndex=(commandIndex+1)%4;score++;hatVelocity+=85}
+   if(variant===0){cheekVelocity+=y>300&&y<425?160:0;hatVelocity+=y<300?120:0;capeVelocity+=x>210?100:-100;score++;if(y<300)hatPopAt=f.time}
+   if(variant===1){const side=x<180?0:1;if(side!==duelSide){streak++;score+=streak}else{streak=0;tumbleAt=f.time;starAt=f.time}duelSide=side;cheekVelocity+=110}
+   if(variant===2){awakeUntil=f.time+3;score++;hatVelocity+=140;starAt=f.time}
+   if(variant===3){escapeStep=(escapeStep+1)%4;score++;capeVelocity+=escapeStep===3?-150:90;if(escapeStep===3)escapeSnagAt=f.time}
+   if(variant===4){commandIndex=(commandIndex+1)%4;score++;hatVelocity+=85;starAt=f.time}
    if(variant===0){cheek=y>300&&y<425?1:0;hatTilt=y<300?1:0;wind=x>210?1:-1}
    else{cheek=variant===1?1:0;hatTilt=variant===2?1:0;wind=variant===3?-1:1}
   }
@@ -38,6 +41,10 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const jump=variant===3&&react>0?Math.sin((1-react)*Math.PI)*(escapeStep===3?18:75):variant===1&&react>0?Math.sin((1-react)*Math.PI*2)*16:0;
   const slump=variant===2&&!awake?13:0;
   const command=variant===4&&react>0;
+  const tumbleElapsed=f.time-tumbleAt,tumble=variant===1&&tumbleElapsed>=0&&tumbleElapsed<1.6&&!f.reduced?chubiTumble(tumbleElapsed/1.6):0;
+  const hatPop=variant===0&&f.time-hatPopAt>=0&&f.time-hatPopAt<1.25&&!f.reduced?Math.sin(Math.PI*(f.time-hatPopAt)/1.25)*48:0;
+  const snag=variant===3&&f.time-escapeSnagAt>=0&&f.time-escapeSnagAt<1.4;
+  const sparkle=f.time-starAt>=0&&f.time-starAt<1.3;
   c.fillStyle=['#251c46','#38243c','#183348','#29354c','#493044'][variant];c.fillRect(0,0,f.width,f.height);
   c.save();c.translate(ox,oy);c.scale(s,s);
   const g=c.createRadialGradient(180,275,10,180,320,290);g.addColorStop(0,['#6d4a9d','#9c536f','#527b9a','#617f9d','#9e6d9d'][variant]+'bb');g.addColorStop(1,'#11142600');c.fillStyle=g;c.fillRect(0,0,360,640);
@@ -47,7 +54,7 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
    c.fillStyle=i%2?'#ffcadb88':'#d5bbff88';c.beginPath();c.ellipse(px,py,4,2,i*.5,0,Math.PI*2);c.fill();
   }
   c.fillStyle='#17132699';c.beginPath();c.ellipse(180,511,113,18,0,0,Math.PI*2);c.fill();
-  c.save();c.translate(180,387+bob-jump+slump);c.rotate(wobble*.11+(variant===1?react*.23:0));
+  c.save();c.translate(180+Math.sin(tumble)*32,387+bob-jump+slump+(tumble?Math.sin(Math.min(1,tumbleElapsed/1.6)*Math.PI)*62:0));c.rotate(wobble*.11+(variant===1?react*.23:0)+tumble);
   // Cape is drawn behind the character and ripples independently.
   const wave=f.reduced?0:Math.sin(f.time*4)*12+Math.max(-24,Math.min(24,capeSpring));
   c.fillStyle='#a97ce2';c.strokeStyle='#e3b8ff';c.lineWidth=3;
@@ -70,14 +77,16 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   else{for(const sign of [-1,1]){c.beginPath();c.ellipse(sign*27,-72,5,7,0,0,Math.PI*2);c.fill()}}
   c.strokeStyle='#6f4a56';c.lineWidth=2;c.beginPath();c.arc(0,-37,7,0,Math.PI);c.stroke();
   // Oversized samurai hat with independent wobble.
-  c.save();c.translate(0,-112);c.rotate((f.reduced?0:Math.sin(f.time*2.7)*.035)+hatTilt*react*.3+wobble*.08+Math.max(-.4,Math.min(.4,hatSpring/180)));
+  c.save();c.translate(0,-112-hatPop);c.rotate((f.reduced?0:Math.sin(f.time*2.7)*.035)+hatTilt*react*.3+wobble*.08+Math.max(-.4,Math.min(.4,hatSpring/180)));
   c.fillStyle='#b98c52';c.strokeStyle='#e9c891';c.lineWidth=4;
   c.beginPath();c.moveTo(-122,13);c.quadraticCurveTo(0,-126,122,13);c.quadraticCurveTo(0,43,-122,13);c.closePath();c.fill();c.stroke();
   c.strokeStyle='#8c603b';c.lineWidth=2;for(let i=-2;i<=2;i++){c.beginPath();c.moveTo(i*19,-36);c.lineTo(i*44,18);c.stroke()}c.restore();
   // Wooden sword, proudly held despite its enormous size.
   c.save();c.translate(78,20);c.rotate(variant===1&&react>0?-react*.7:-.2);c.fillStyle='#a7774e';c.fillRect(-6,-123,12,155);c.fillStyle='#e3c18b';c.fillRect(-3,-155,6,40);c.fillStyle='#543b3c';c.fillRect(-16,9,32,8);c.restore();
-  if(variant===3&&react>.35){c.strokeStyle='#f9d5a5';c.lineWidth=3;c.beginPath();c.moveTo(-110,-80);c.lineTo(-110,-175);c.stroke()}
+  if(variant===3&&(react>.35||snag)){c.strokeStyle='#f9d5a5';c.lineWidth=3;c.beginPath();c.moveTo(-110,-80);c.lineTo(-110,-175);c.stroke()}
   c.restore();
+  if(sparkle&&!f.reduced){for(let i=0;i<6;i++){const a=i*Math.PI/3+f.time*2,rad=42+(f.time-starAt)*55;c.fillStyle=i%2?'#ffe5a0':'#ffb8dc';c.beginPath();c.arc(180+Math.cos(a)*rad,276+Math.sin(a)*rad,4,0,Math.PI*2);c.fill()}}
+  if(variant===1&&tumbleElapsed>0&&tumbleElapsed<1.6){c.fillStyle='#ffe9ba';c.font='bold 15px sans-serif';c.textAlign='center';c.fillText(fa?'وای شکمم!':'MY BELLY!',180,180)}
   if(command){c.fillStyle='#f9e4b7';c.font='bold 22px sans-serif';c.textAlign='center';c.fillText(['!','✦','!!','★'][commandIndex],180,170)}
   if(variant===2&&!awake){c.fillStyle='#e4d7ff';c.font='bold 25px sans-serif';c.fillText('Z z z',236,227)}
   // Tiny progress feedback keeps each vignette playable without covering the character.
