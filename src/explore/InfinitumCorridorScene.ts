@@ -53,7 +53,7 @@ export function infinitumCorridorScene(fa:boolean):Scene{
   if(phase>0){phase+=dt/(f.reduced?.15:.85);if(phase>=1){depth=to;phase=0}}
   c.fillStyle='#070914';c.fillRect(0,0,f.width,f.height);c.save();c.translate(ox+180*s,oy+320*s);c.scale(s,s);
   const k=phase?corridorEase(phase):0;
-  const d=phase&&k>.53?to:from||depth;
+  const d=phase?(k>.53?to:from):depth;
   const angle=(phase?corridorRoll(from)+(corridorRoll(to)-corridorRoll(from))*k:corridorRoll(depth));
   c.rotate(f.reduced?0:angle);
   const scale=phase?1+Math.sin(k*Math.PI)*2.1:1;
