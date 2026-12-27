@@ -7,9 +7,9 @@ import {createSound} from './sound';
 const engineModule=()=>import('./EngineStage');
 const EngineStage=lazy(()=>engineModule().then(m=>({default:m.EngineStage})));
 const ArtworkCover=lazy(()=>engineModule().then(m=>({default:m.ArtworkCover})));
-const linkedIndex=()=>Math.max(0,works.findIndex(w=>location.hash==='#explore/'+w.id));
+const linkedIndex=()=>{const direct=works.findIndex(w=>location.hash==='#explore/'+w.id);return direct>=0?direct:Math.floor(Math.random()*works.length)};
 export function Explore({fa}:{fa:boolean}){
- const [index,setIndex]=useState(linkedIndex),[chaos,setChaos]=useState(false),[immersive,setImmersive]=useState(false),[discover,setDiscover]=useState(false),[genre,setGenre]=useState('All');
+ const [index,setIndex]=useState(linkedIndex),[immersive,setImmersive]=useState(false),[discover,setDiscover]=useState(false),[genre,setGenre]=useState('All');
  const [paused,setPaused]=useState(false),[reveal,setReveal]=useState(false),[hoveredAction,setHoveredAction]=useState(''),[orbitPoint,setOrbitPoint]=useState({x:170,y:220}),[exiting,setExiting]=useState(false),[heartBurst,setHeartBurst]=useState<{x:number;y:number;id:number}|null>(null);
  const holdTimer=useRef<ReturnType<typeof setTimeout>|null>(null),exitTimer=useRef<ReturnType<typeof setTimeout>|null>(null),burstTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
  const pointer=useRef<{id:number;x:number;y:number;time:number;corner:boolean;held:boolean;moved:boolean}|null>(null),suppressSwipe=useRef(false);
@@ -53,14 +53,17 @@ export function Explore({fa}:{fa:boolean}){
  const [shareStatus,setShareStatus]=useState('');const [shareUrl,setShareUrl]=useState('');
  useEffect(()=>{const sync=()=>{if(location.hash==='#explore'||location.hash.startsWith('#explore/')){setIndex(linkedIndex());setDiscover(false)}};window.addEventListener('hashchange',sync);return()=>window.removeEventListener('hashchange',sync)},[]);
  useEffect(()=>{setShareStatus('');setShareUrl('')},[work.id,discover]);
+ useEffect(()=>{let wasHidden=false;const onVisibility=()=>{if(document.hidden){wasHidden=true;return}if(wasHidden){wasHidden=false;if(!location.hash||location.hash==='#explore')setIndex(i=>nextWork(i,works.length,true))}};document.addEventListener('visibilitychange',onVisibility);return()=>document.removeEventListener('visibilitychange',onVisibility)},[]);
+
  const share=async()=>{const url=new URL(location.href);url.hash='explore/'+work.id;const value=url.href;try{if(navigator.share){await navigator.share({title:fa?work.fa:work.name,url:value});return}await navigator.clipboard.writeText(value);setShareStatus(fa?'لینک کپی شد':'Link copied')}catch(e){if(e instanceof DOMException&&e.name==='AbortError')return;setShareUrl(value)}};
  const audio=useRef<ReturnType<typeof createSound>|null>(null);const [sound,setSound]=useState(false),[haptic,setHaptic]=useState(false),[soundError,setSoundError]=useState(false);const soundRequest=useRef(0);
  useEffect(()=>()=>{soundRequest.current++;audio.current?.dispose();audio.current=null},[]);
  useEffect(()=>{audio.current?.world(discover?'':work.id)},[discover,work.id]);
  const toggleSound=async()=>{const request=++soundRequest.current;if(sound){audio.current?.disable();setSound(false);return}try{if(!audio.current)audio.current=createSound();const a=audio.current;a.world(discover?'':work.id);await a.enable();if(request!==soundRequest.current){a.disable();return}setSound(true);setSoundError(false)}catch{if(request===soundRequest.current){setSound(false);setSoundError(true)}}};
  const sensoryTouch=()=>{audio.current?.touch();if(haptic&&typeof navigator.vibrate==='function'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)navigator.vibrate(12)};
- const next=()=>setIndex(i=>nextWork(i,works.length,chaos));
- useEffect(()=>{const key=(e:KeyboardEvent)=>{if(e.target instanceof HTMLElement&&e.target.closest('button,input,select'))return;if(discover)return;if(e.key==='ArrowDown'){e.preventDefault();setIndex(i=>nextWork(i,works.length,chaos))}if(e.key==='ArrowUp'){e.preventDefault();setIndex(i=>(i+works.length-1)%works.length)}if(e.key==='Escape'&&immersive)exitImmersive()};window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key)},[chaos,discover,immersive]);
+ const next=()=>setIndex(i=>nextWork(i,works.length,true));
+ const randomPrevious=()=>setIndex(i=>nextWork(i,works.length,true));
+ useEffect(()=>{const key=(e:KeyboardEvent)=>{if(e.target instanceof HTMLElement&&e.target.closest('button,input,select'))return;if(discover)return;if(e.key==='ArrowDown'){e.preventDefault();setIndex(i=>nextWork(i,works.length,true))}if(e.key==='ArrowUp'){e.preventDefault();randomPrevious()}if(e.key==='Escape'&&immersive)exitImmersive()};window.addEventListener('keydown',key);return()=>window.removeEventListener('keydown',key)},[discover,immersive]);
 
  return <section className="explore" data-immersive={immersive} data-exiting={exiting} data-reveal={reveal} data-discover={discover} aria-label={fa?'اکسپلور زنده':'Living Explore'}>
  <header className="explore-head"><div className="explore-wordmark"><small>SHOWCASE / LIVING ART</small><strong>EXPLORE ∞</strong></div></header>
@@ -76,6 +79,6 @@ export function Explore({fa}:{fa:boolean}){
  <div className="immersive-sound"><button type="button" aria-label={fa?'صدا؛ نگه‌دار برای منوی هلالی':'Sound; hold for orbit menu'} aria-pressed={sound} onPointerDown={e=>{e.stopPropagation();beginSafeOrbit(e.clientX,e.clientY,e.pointerId);e.currentTarget.setPointerCapture(e.pointerId)}} onPointerMove={onSafeOrbitMove} onPointerUp={e=>{const held=!!pointer.current?.held;onSafeOrbitEnd(e);if(!held&&!pointer.current?.moved)void toggleSound()}} onPointerCancel={closeReveal} onContextMenu={e=>e.preventDefault()}><OrbIcon kind="sound"/></button><button type="button" className="orbit-open-button" aria-label={fa?'باز کردن منوی هلالی':'Open orbit menu'} aria-expanded={reveal} onClick={e=>{e.stopPropagation();if(reveal)closeReveal();else{const rect=e.currentTarget.getBoundingClientRect();showOrbitAt(rect.left+rect.width/2,rect.top+rect.height/2)}}}>✦</button></div>
  <div className="immersive-orbs orbit-radial" data-open={reveal} aria-hidden={!reveal} style={{left:0,top:0,right:'auto'}}>{orbitCoords.map(o=><button key={o.id} type="button" className={o.id==='like'?'orbit-like':''} data-immersive-action={o.id} data-selected={hoveredAction===o.id} style={{position:'absolute',left:o.x,top:o.y,transform:'translate(-50%,-50%)'}} aria-label={o.id==='like'?(fa?'لایک':'Like'):o.id==='share'?(fa?'اشتراک اثر':'Share artwork'):(paused?(fa?'ادامه پخش':'Resume artwork'):(fa?'توقف پخش':'Pause artwork'))} onClick={()=>{performAction(o.id);closeReveal()}}>{o.id==='like'?<OrbIcon kind="heart"/>:o.id==='share'?<OrbIcon kind="share"/>:(paused?'▶':'Ⅱ')}</button>)}</div></>}
  </div>}
- <nav className="explore-dock" aria-label={fa?'ناوبری اکسپلور':'Explore navigation'}><button aria-pressed={!discover} onClick={()=>{setDiscover(false)}}>◎ <span>{fa?'آثار':'Feed'}</span></button><button aria-pressed={discover} onClick={()=>{setDiscover(true)}}>▦ <span>{fa?'کشف':'Discover'}</span></button><button aria-pressed={chaos} onClick={()=>{setChaos(v=>!v);setDiscover(false)}}>⤨ <span>{fa?'آشوب':'Chaos'}</span></button></nav>
+ <nav className="explore-dock" aria-label={fa?'ناوبری اکسپلور':'Explore navigation'}><button aria-pressed={!discover} onClick={()=>{setDiscover(false)}}>◎ <span>{fa?'آثار':'Feed'}</span></button><button aria-pressed={discover} onClick={()=>{setDiscover(true)}}>▦ <span>{fa?'کشف':'Discover'}</span></button><button aria-label={fa?'اثر تصادفی بعدی':'Shuffle to a random artwork'} onClick={()=>{setDiscover(false);next()}}>⤨ <span>{fa?'تصادفی':'Shuffle'}</span></button></nav>
  </section>
 }
