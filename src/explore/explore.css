@@ -208,3 +208,26 @@
 .explore[data-immersive=true] .immersive-orbs.orbit-radial{z-index:15}
 .explore[data-immersive=true] .immersive-orbs.orbit-radial[data-open=true] button{pointer-events:auto}
 .explore[data-immersive=true] .immersive-orbs.orbit-radial button{touch-action:none}
+
+
+/* Dual Portal: a quiet navigation dock that awakens on touch/focus. */
+.explore-dock.explore-dual-portal{gap:7px;padding:5px;background:linear-gradient(130deg,#171021ed,#100b1bed);border:1px solid #a87be044;box-shadow:0 10px 32px #0007;backdrop-filter:blur(16px)}
+.explore-dual-portal .explore-portal-tab{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:7px;row-gap:0;text-align:start;justify-items:start;min-height:57px;padding:7px 12px;border:1px solid transparent;opacity:.72;transition:opacity .2s ease,background .2s ease,border-color .2s ease,transform .2s ease}
+.explore-dual-portal .explore-portal-tab[aria-pressed=true]{opacity:1;background:linear-gradient(120deg,#4e2d71,#322049);border-color:#b994ef66;box-shadow:inset 0 1px #ffffff18}
+.explore-dual-portal .explore-portal-tab:focus-visible,.explore-dual-portal .explore-portal-tab:active{opacity:1;outline:2px solid #e3c6ff;outline-offset:1px}
+.explore-dual-portal .explore-portal-symbol{grid-row:1/3;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-size:1.35rem;color:#d9b8ff}
+.explore-dual-portal .explore-portal-label{font-size:.77rem;font-weight:700;color:#f5eaff;line-height:1.25}
+.explore-dual-portal .explore-portal-tab small{font-size:.56rem;color:#c2add8;line-height:1.25}
+.explore-atlas-heading{display:grid;gap:3px;min-width:0}
+.explore-atlas-eyebrow{font-size:.57rem;letter-spacing:.18em;color:#bf9cf3;font-weight:700}
+.explore-atlas-heading h2{margin:0}
+.explore-atlas-heading p{margin:0;font-size:.73rem;color:#b9a8d0}
+.explore-atlas-grid .explore-atlas-card{position:relative;overflow:hidden;text-align:start;border:1px solid #8e69bb55;background:linear-gradient(150deg,#1b1229,#100b1b);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.explore-atlas-grid .explore-atlas-card:active{transform:scale(.975)}
+.explore-atlas-grid .explore-atlas-card:focus-visible{outline:2px solid #dcbaff;outline-offset:2px}
+.explore-atlas-grid .explore-atlas-card .explore-poster{border-radius:14px;overflow:hidden}
+.explore-atlas-grid .explore-atlas-card strong,.explore-atlas-grid .explore-atlas-card small{display:block}
+.explore-atlas-enter{position:absolute;inset-inline-end:11px;bottom:12px;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#6b429b88;color:#f6e8ff;font-size:1rem}
+@media(hover:hover){.explore-dual-portal .explore-portal-tab:hover{opacity:1;transform:translateY(-1px)}.explore-atlas-grid .explore-atlas-card:hover{transform:translateY(-3px);border-color:#c49af3;box-shadow:0 12px 26px #0006}}
+@media(max-width:380px){.explore-dual-portal .explore-portal-tab{padding:6px;column-gap:4px;grid-template-columns:26px minmax(0,1fr)}.explore-dual-portal .explore-portal-symbol{width:26px;height:26px}.explore-dual-portal .explore-portal-tab small{font-size:.5rem}}
+@media(prefers-reduced-motion:reduce){.explore-dual-portal .explore-portal-tab,.explore-atlas-grid .explore-atlas-card{transition:none}}
