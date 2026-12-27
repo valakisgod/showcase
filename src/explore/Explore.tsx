@@ -22,7 +22,7 @@ export function Explore({fa}:{fa:boolean}){
  const work=works[index];const likes=useLikes(work.id);
  useEffect(()=>{setPaused(false);audio.current?.pause(false);closeReveal();setHeartBurst(null);lastTap.current=null},[work.id]);
  const doubleLike=(x:number,y:number)=>{if(!likes.state||likes.busy)return;setHeartBurst({x,y,id:Date.now()});if(burstTimer.current!==null)clearTimeout(burstTimer.current);burstTimer.current=setTimeout(()=>setHeartBurst(null),650);if(!likes.state.liked)void likes.toggle()};
- const performAction=(action:string)=>{if(action==='orbit'&&typeof navigator.vibrate==='function')setHaptic(v=>!v);if(action==='share')void share();if(action==='pause'){setPaused(v=>{audio.current?.pause(!v);return !v})}};
+ const performAction=(action:string)=>{if(action==='orbit'&&typeof navigator.vibrate==='function')setHaptic(v=>!v);if(action==='share')void share();if(action==='pause'){const next=!paused;setPaused(next);audio.current?.pause(next)}};
  const onStagePointerDown=(e:PointerEvent<HTMLDivElement>)=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(!(e.target instanceof HTMLCanvasElement))return;
  pointer.current={id:e.pointerId,x:e.clientX,y:e.clientY,time:Date.now(),corner:e.clientX<76&&e.clientY<76,held:false,moved:false};
  if(immersive){cancelHold();holdTimer.current=setTimeout(()=>{if(pointer.current?.id===e.pointerId&&!pointer.current.moved&&!pointer.current.corner){pointer.current.held=true;setReveal(true)}},350)}
