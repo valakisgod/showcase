@@ -19,7 +19,7 @@ test('VORTEX preserves static illusions while caching their geometry',()=>{
 });
 test('all animated VORTEX scenes have depth geometry without flashing',()=>{
  const src=read('src/explore/VortexScene.ts');
- assert.match(src,/Five layered continuous spiral arms/);
+ assert.match(src,/Bounded 3–7 ribbons/);
  assert.match(src,/Nested perspective rings/);
  assert.match(src,/Deformed concentric rings/);
  assert.match(src,/c\.createRadialGradient/);
