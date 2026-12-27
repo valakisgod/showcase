@@ -24,3 +24,22 @@
 3. Switch between works including Death Sells Flowers; verify details fade and can be reopened without interrupting the canvas interaction.
 4. Verify screen heights around 550px, reduced-motion setting and screen-reader labels/focus indicators.
 5. Confirm the five floating side orbs and number of likes do not shift on scene changes.
+
+
+## Pause / Play orb (December 27, 2026)
+
+### فارسی
+- دکمه توقف/ادامه بالای ستون کناری می‌ماند اما با همان قطر ۴۶ پیکسل، گرادیان شیشه‌ای، خط دور، درخشش و فاصله از لبه Floating Orbs طراحی می‌شود. در صفحه‌های کوتاه، قطر کل خانواده ۳۶ پیکسل است.
+- یک متغیر مشترک برای قطر و فاصله افقی، هم‌محوری دکمه بالایی با دکمه‌های ستون را در LTR و RTL حفظ می‌کند.
+- آیکون‌های اختصاصی SVG برای توقف (دو خط) و ادامه (مثلث) با واکنش کوتاه به تغییر حالت جایگزین نویسه‌های متنی قبلی شده‌اند؛ در reduced motion حرکت حذف می‌شود.
+- توقف/ادامه موتور اثر و هماهنگ‌سازی صدای همان اثر حفظ شده و لمس دکمه رویداد سوایپ بین آثار را تحریک نمی‌کند.
+- در حالت سینمایی پنهان‌بودن دکمه همچنان طبق طراحی پیشین باقی می‌ماند.
+
+### English
+- The playback control remains above the side column, but now shares the Floating Orbs family: 46px diameter, glass gradient, outline, glow and edge alignment; the whole family uses 36px on short screens.
+- Shared edge and diameter CSS variables keep the top orb centered on the same axis as the right-side rail in both LTR and RTL.
+- Original SVG play and pause shapes replace text glyphs, with a tiny state-change reaction that respects reduced-motion preference.
+- Playback engine and scene audio pause together; touch events do not accidentally trigger scene-swipe navigation.
+- Immersive mode preserves its existing hide-playback-control behavior.
+
+**Verification:** Automated checks: `tests/explore-pause-orb.test.mjs`, existing Foundation CI build and bundle budget; phone alignment and touch behavior require real-device observation.
