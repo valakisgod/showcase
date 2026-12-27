@@ -9,6 +9,7 @@ export const CHUBI_MEMBERS=[
 ] as const;
 export type ChubiVariant=0|1|2|3|4;
 export function chubiReaction(variant:ChubiVariant,tap:number){return (tap+(variant*3))%4}
+export function chubiMood(variant:ChubiVariant,active:boolean,beat:number){return variant===0?(active?'surprised':'proud'):variant===1?(active?'dizzy':'determined'):variant===2?(active?'startled':'sleepy'):variant===3?(active?'panicked':'hopeful'):(beat%4===2?'hungry':active?'bossy':'smug')}
 export function chubiBeat(t:number){const x=Math.max(0,Math.min(1,t));return x*x*(3-2*x)}
 export function chubiTumble(t:number){const x=Math.max(0,Math.min(1,t));return x<.3?chubiBeat(x/.3)*.2:x<.8?.2+chubiBeat((x-.3)/.5)*Math.PI*1.6:(1-chubiBeat((x-.8)/.2))*(Math.PI*1.6+.2)}
 export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
@@ -45,6 +46,8 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const hatPop=variant===0&&f.time-hatPopAt>=0&&f.time-hatPopAt<1.25&&!f.reduced?Math.sin(Math.PI*(f.time-hatPopAt)/1.25)*48:0;
   const snag=variant===3&&f.time-escapeSnagAt>=0&&f.time-escapeSnagAt<1.4;
   const sparkle=f.time-starAt>=0&&f.time-starAt<1.3;
+  const mood=chubiMood(variant,variant===2?awake:react>0,commandIndex);
+  const armLift=f.reduced?0:react*Math.sin(Math.min(1,elapsed/1.5)*Math.PI)*40;
   c.fillStyle=['#251c46','#38243c','#183348','#29354c','#493044'][variant];c.fillRect(0,0,f.width,f.height);
   c.save();c.translate(ox,oy);c.scale(s,s);
   const g=c.createRadialGradient(180,275,10,180,320,290);g.addColorStop(0,['#6d4a9d','#9c536f','#527b9a','#617f9d','#9e6d9d'][variant]+'bb');g.addColorStop(1,'#11142600');c.fillStyle=g;c.fillRect(0,0,360,640);
@@ -60,6 +63,13 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   c.fillStyle='#a97ce2';c.strokeStyle='#e3b8ff';c.lineWidth=3;
   c.beginPath();c.moveTo(-52,-56);c.quadraticCurveTo(-127+wave,-16,-113+wave+wind*react*25,105);c.quadraticCurveTo(-28+wave,124,3,68);c.closePath();c.fill();c.stroke();
   c.fillStyle='#7d4bb2';c.beginPath();c.moveTo(52,-56);c.quadraticCurveTo(126-wave,3,111-wave+wind*react*26,106);c.quadraticCurveTo(38,121,0,68);c.closePath();c.fill();
+  // Character-specific gestures: duelist guard, startled wave, dangling escape and royal decree.
+  for(const sign of [-1,1]){
+   const lift=variant===1?armLift*(sign===duelSide*2-1?1:-.35):variant===2&&awake?armLift:variant===3?armLift*.8:variant===4&&command?armLift:armLift*.35;
+   c.save();c.translate(sign*70,-8);c.rotate(sign*(.25-lift/85));
+   c.fillStyle='#353b54';c.beginPath();c.ellipse(sign*11,21,19,44,sign*.15,0,Math.PI*2);c.fill();
+   c.fillStyle='#f4c9a7';c.beginPath();c.arc(sign*14,52,15,0,Math.PI*2);c.fill();c.restore();
+  }
   // Tiny feet and plump body.
   c.fillStyle='#20253c';c.beginPath();c.ellipse(-43,102,31,16,-.16,0,Math.PI*2);c.ellipse(43,102,31,16,.16,0,Math.PI*2);c.fill();
   c.fillStyle='#34394f';c.strokeStyle='#14182a';c.lineWidth=4;c.beginPath();c.ellipse(0,18,84,100,0,0,Math.PI*2);c.fill();c.stroke();
@@ -73,9 +83,11 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
    c.fillStyle='#f58c9b88';c.beginPath();c.ellipse(sign*65,-20+jiggle,19,17,0,0,Math.PI*2);c.fill();
   }
   c.fillStyle='#1b1a2b';
-  if(variant===2&&!awake){for(const sign of [-1,1]){c.strokeStyle='#2e2430';c.lineWidth=3;c.beginPath();c.arc(sign*27,-71,9,0,Math.PI);c.stroke()}}
+  if(mood==='dizzy'){c.strokeStyle='#35233d';c.lineWidth=3;for(const sign of [-1,1]){c.beginPath();c.moveTo(sign*19-7,-79);c.lineTo(sign*19+7,-65);c.moveTo(sign*19+7,-79);c.lineTo(sign*19-7,-65);c.stroke()}}
+  else if(mood==='panicked'||mood==='startled'){for(const sign of [-1,1]){c.fillStyle='#fff9ef';c.beginPath();c.ellipse(sign*27,-72,13,16,0,0,Math.PI*2);c.fill();c.fillStyle='#252035';c.beginPath();c.arc(sign*27,-72,5,0,Math.PI*2);c.fill()}}
+  else if(variant===2&&!awake){for(const sign of [-1,1]){c.strokeStyle='#2e2430';c.lineWidth=3;c.beginPath();c.arc(sign*27,-71,9,0,Math.PI);c.stroke()}}
   else{for(const sign of [-1,1]){c.beginPath();c.ellipse(sign*27,-72,5,7,0,0,Math.PI*2);c.fill()}}
-  c.strokeStyle='#6f4a56';c.lineWidth=2;c.beginPath();c.arc(0,-37,7,0,Math.PI);c.stroke();
+  c.strokeStyle='#6f4a56';c.lineWidth=2;c.beginPath();if(mood==='panicked'||mood==='startled'||mood==='hungry'){c.ellipse(0,-34,7,11,0,0,Math.PI*2)}else if(mood==='proud'||mood==='smug'){c.arc(0,-40,9,0,Math.PI)}else{c.arc(0,-37,7,0,Math.PI)}c.stroke();
   // Oversized samurai hat with independent wobble.
   c.save();c.translate(0,-112-hatPop);c.rotate((f.reduced?0:Math.sin(f.time*2.7)*.035)+hatTilt*react*.3+wobble*.08+Math.max(-.4,Math.min(.4,hatSpring/180)));
   c.fillStyle='#b98c52';c.strokeStyle='#e9c891';c.lineWidth=4;
@@ -95,6 +107,9 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   c.fillText(status+'  '+score,180,125);
   if(variant===1&&streak>1)c.fillText((fa?'زنجیره ':'CHAIN ')+streak,180,147);
   if(variant===3&&escapeStep===3&&react>0)c.fillText(fa?'شنل گیر کرد!':'CAPE STUCK!',180,165);
+  if(variant===0&&react>0)c.fillText(fa?'من خیلی ترسناکم!':'I AM TERRIFYING!',180,183);
+  if(variant===2&&awake)c.fillText(fa?'من بیدارم! ...فکر کنم':'I AM AWAKE! ...MAYBE',180,190);
+  if(variant===3&&react>0&&escapeStep!==3)c.fillText(fa?'هیچ‌کس منو ندید!':'NOBODY SAW ME!',180,190);
   if(variant===4&&react>0)c.fillText((fa?['ایست!','حمله!','چای بیار!','بخواب!']:['HALT!','ATTACK!','TEA TIME!','NAP!'])[commandIndex],180,205);
   c.textAlign='center';c.fillStyle='#fff0fb';c.font='bold 16px sans-serif';c.fillText(fa?member.fa:member.en,180,80);
   c.fillStyle='#f0d7fa';c.font='12px sans-serif';c.fillText(fa?member.hintFa:member.hintEn,180,565);
