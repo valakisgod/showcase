@@ -23,7 +23,9 @@ export const works=[
 {id:'auction',name:'The Soul Auction',fa:'حراج روح‌ها',genre:'Dark',genreFa:'تاریک',seconds:25},
 {id:'chance',name:'The God of Chance',fa:'خدای احتمالات',genre:'Surreal',genreFa:'سوررئال',seconds:25},
 {id:'prisoner',name:'The Prisoner of Time',fa:'زندانی زمان',genre:'Dark',genreFa:'تاریک',seconds:25},
-{id:'blackSun',name:'The Black Sun',fa:'خورشید سیاه',genre:'Surreal',genreFa:'سوررئال',seconds:25}
+{id:'blackSun',name:'The Black Sun',fa:'خورشید سیاه',genre:'Surreal',genreFa:'سوررئال',seconds:25},
+{id:'painter',name:'The Painter of Reality',fa:'نقاش واقعیت',genre:'Fantasy',genreFa:'فانتزی',seconds:25},
+{id:'lyingMirror',name:'The Mirror That Lies',fa:'آینه‌ای که دروغ می‌گوید',genre:'Dark',genreFa:'تاریک',seconds:25}
 ] as const;
 export type Work=typeof works[number];
 export function nextWork(index:number,count:number,chaos:boolean,random=Math.random){if(count<2)return 0;return chaos?(index+1+Math.min(count-2,Math.floor(random()*(count-1))))%count:(index+1)%count}
