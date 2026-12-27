@@ -10,7 +10,7 @@ const ArtworkCover=lazy(()=>engineModule().then(m=>({default:m.ArtworkCover})));
 const linkedIndex=()=>Math.max(0,works.findIndex(w=>location.hash==='#explore/'+w.id));
 export function Explore({fa}:{fa:boolean}){
  const [index,setIndex]=useState(linkedIndex),[chaos,setChaos]=useState(false),[immersive,setImmersive]=useState(false),[discover,setDiscover]=useState(false),[genre,setGenre]=useState('All');
- const [paused,setPaused]=useState(false),[reveal,setReveal]=useState(false),[hoveredAction,setHoveredAction]=useState(''),[exiting,setExiting]=useState(false),[heartBurst,setHeartBurst]=useState<{x:number;y:number;id:number}|null>(null);
+ const [paused,setPaused]=useState(false),[reveal,setReveal]=useState(false),[hoveredAction,setHoveredAction]=useState(''),[orbitPoint,setOrbitPoint]=useState({x:170,y:220}),[exiting,setExiting]=useState(false),[heartBurst,setHeartBurst]=useState<{x:number;y:number;id:number}|null>(null);
  const holdTimer=useRef<ReturnType<typeof setTimeout>|null>(null),exitTimer=useRef<ReturnType<typeof setTimeout>|null>(null),burstTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
  const pointer=useRef<{id:number;x:number;y:number;time:number;corner:boolean;held:boolean;moved:boolean}|null>(null),suppressSwipe=useRef(false),lastTap=useRef<{x:number;y:number;time:number}|null>(null);
  const cancelHold=()=>{if(holdTimer.current!==null){clearTimeout(holdTimer.current);holdTimer.current=null}};
@@ -21,11 +21,11 @@ export function Explore({fa}:{fa:boolean}){
  const start=useRef<number|null>(null);const wheelAt=useRef(0);const [search,setSearch]=useState('');useEffect(()=>{const old=document.body.style.overflow;document.body.style.overflow='hidden';return()=>{document.body.style.overflow=old}},[]);
  const work=works[index];const likes=useLikes(work.id);
  useEffect(()=>{setPaused(false);audio.current?.pause(false);closeReveal();setHeartBurst(null);lastTap.current=null},[work.id]);
- const doubleLike=(x:number,y:number)=>{if(!likes.state||likes.busy)return;setHeartBurst({x,y,id:Date.now()});if(burstTimer.current!==null)clearTimeout(burstTimer.current);burstTimer.current=setTimeout(()=>setHeartBurst(null),650);if(!likes.state.liked)void likes.toggle()};
- const performAction=(action:string)=>{if(action==='orbit'&&typeof navigator.vibrate==='function')setHaptic(v=>!v);if(action==='share')void share();if(action==='pause'){const next=!paused;setPaused(next);audio.current?.pause(next)}};
+ const likeFromOrbit=()=>{if(!likes.state||likes.busy)return;setHeartBurst({x:orbitPoint.x,y:orbitPoint.y,id:Date.now()});if(burstTimer.current!==null)clearTimeout(burstTimer.current);burstTimer.current=setTimeout(()=>setHeartBurst(null),650);if(!likes.state.liked)void likes.toggle()};
+ const performAction=(action:string)=>{if(action==='like')likeFromOrbit();if(action==='share')void share();if(action==='pause'){const next=!paused;setPaused(next);audio.current?.pause(next)}};
  const onStagePointerDown=(e:PointerEvent<HTMLDivElement>)=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(!(e.target instanceof HTMLCanvasElement))return;
  pointer.current={id:e.pointerId,x:e.clientX,y:e.clientY,time:Date.now(),corner:e.clientX<76&&e.clientY<76,held:false,moved:false};
- if(immersive){cancelHold();holdTimer.current=setTimeout(()=>{if(pointer.current?.id===e.pointerId&&!pointer.current.moved&&!pointer.current.corner){pointer.current.held=true;setReveal(true)}},350)}
+ /* Canvas long-press intentionally disabled: scene pointer interactions always take priority. */
  };
  const onStagePointerMove=(e:PointerEvent<HTMLDivElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;const distance=Math.hypot(e.clientX-p.x,e.clientY-p.y);
  if(distance>14){p.moved=true;if(!p.held)cancelHold()}
@@ -36,9 +36,22 @@ export function Explore({fa}:{fa:boolean}){
  if(immersive&&p.corner&&dx>85&&dy>65){suppressSwipe.current=true;exitImmersive();return}
  if(p.held){const target=document.elementFromPoint(e.clientX,e.clientY);const action=target instanceof Element?target.closest('[data-immersive-action]')?.getAttribute('data-immersive-action'):null;closeReveal();if(action)performAction(action);return}
  if(p.moved||Math.hypot(dx,dy)>20||Date.now()-p.time>300){lastTap.current=null;return}
- const last=lastTap.current,now=Date.now();if(last&&now-last.time<330&&Math.hypot(e.clientX-last.x,e.clientY-last.y)<48){lastTap.current=null;const rect=e.currentTarget.getBoundingClientRect();doubleLike(e.clientX-rect.left,e.clientY-rect.top)}else lastTap.current={x:e.clientX,y:e.clientY,time:now};
+ /* Canvas double-tap intentionally disabled to protect scene-specific interactions. */
  };
 
+ const orbitButtons=useRef<Record<string,HTMLButtonElement|null>>({});
+ const orbitPositions=()=>{const rect=document.querySelector('.explore-frame')?.getBoundingClientRect();if(!rect)return [];
+ const right=orbitPoint.x>rect.width/2;const up=orbitPoint.y>rect.height/2;
+ const angles=right?[135,180,225]:[45,0,-45];
+ return ['pause','share','like'].map((id,i)=>({id,x:Math.max(34,Math.min(rect.width-34,orbitPoint.x+Math.cos(angles[i]*Math.PI/180)*95)),y:Math.max(34,Math.min(rect.height-34,orbitPoint.y+(up?-1:1)*Math.sin(angles[i]*Math.PI/180)*95))}));
+ };
+ const [orbitCoords,setOrbitCoords]=useState<{id:string;x:number;y:number}[]>([]);
+ const beginSafeOrbit=(x:number,y:number,pointerId:number)=>{const rect=document.querySelector('.explore-frame')?.getBoundingClientRect();if(!rect)return;const local={x:Math.max(36,Math.min(rect.width-36,x-rect.left)),y:Math.max(36,Math.min(rect.height-36,y-rect.top))};
+ pointer.current={id:pointerId,x,y,time:Date.now(),corner:false,held:false,moved:false};setOrbitPoint(local);cancelHold();
+ holdTimer.current=setTimeout(()=>{if(pointer.current?.id!==pointerId||pointer.current.moved)return;pointer.current.held=true;const right=local.x>rect.width/2;const up=local.y>rect.height/2;const angles=right?[135,180,225]:[45,0,-45];setOrbitCoords(['pause','share','like'].map((id,i)=>({id,x:Math.max(34,Math.min(rect.width-34,local.x+Math.cos(angles[i]*Math.PI/180)*95)),y:Math.max(34,Math.min(rect.height-34,local.y+(up?-1:1)*Math.sin(angles[i]*Math.PI/180)*95))})));setReveal(true)},350);
+ };
+ const onSafeOrbitMove=(e:PointerEvent<HTMLButtonElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;if(!p.held&&Math.hypot(e.clientX-p.x,e.clientY-p.y)>14){p.moved=true;cancelHold()}if(p.held){const rect=document.querySelector('.explore-frame')?.getBoundingClientRect();if(!rect)return;const x=e.clientX-rect.left,y=e.clientY-rect.top;const hit=orbitCoords.find(o=>Math.hypot(x-o.x,y-o.y)<34);setHoveredAction(hit?.id||'')}};
+ const onSafeOrbitEnd=(e:PointerEvent<HTMLButtonElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;const wasHeld=p.held;const rect=document.querySelector('.explore-frame')?.getBoundingClientRect();const hit=wasHeld&&rect?orbitCoords.find(o=>Math.hypot(e.clientX-rect.left-o.x,e.clientY-rect.top-o.y)<34):null;closeReveal();if(hit)performAction(hit.id)};
  const [introOpen,setIntroOpen]=useState(true),[introCycle,setIntroCycle]=useState(0);
  useEffect(()=>{setIntroOpen(true);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const timeout=window.setTimeout(()=>setIntroOpen(false),3800);return()=>window.clearTimeout(timeout)},[work.id,introCycle]);
  const [shareStatus,setShareStatus]=useState('');const [shareUrl,setShareUrl]=useState('');
@@ -64,12 +77,8 @@ export function Explore({fa}:{fa:boolean}){
  <aside className="explore-actions" onTouchStart={e=>e.stopPropagation()} onTouchEnd={e=>e.stopPropagation()}><button data-orb="sound" aria-label={fa?'صدا':'Sound'} aria-pressed={sound} onClick={()=>void toggleSound()}><OrbIcon kind="sound"/></button><button data-orb="orbit" disabled={typeof navigator.vibrate!=='function'} aria-label={fa?'لرزش':'Haptics'} aria-pressed={haptic} onClick={()=>setHaptic(v=>!v)}><OrbIcon kind="orbit"/></button><div className="explore-like"><button data-orb="heart" aria-label={likes.state?.liked?(fa?'پس گرفتن لایک':'Unlike'):(fa?'پسندیدن':'Like')} aria-pressed={!!likes.state?.liked} disabled={!likes.state||likes.busy} onClick={()=>void likes.toggle()}><span key={likes.pulse} className={likes.pulse?'orb-pulse':''}><OrbIcon kind="heart"/></span></button><span className="like-counter" aria-live="polite" title={likes.error?(fa?'خطای اتصال':'Connection error'):undefined}><span key={work.id+':'+likes.state?.count}>{likes.state?likes.state.count.toLocaleString(fa?'fa-IR':'en-US'):'—'}</span></span></div><button data-orb="share" aria-label={fa?'اشتراک اثر':'Share artwork'} onClick={()=>void share()}><OrbIcon kind="share"/></button><button data-orb="dimension" aria-label={fa?'حالت سینمایی':'Immersive mode'} onClick={enterImmersive}><OrbIcon kind="dimension"/></button></aside>{shareStatus&&<span role="status" className="explore-share-status">{shareStatus}</span>}{shareUrl&&<div className="explore-share-status"><input aria-label={fa?'لینک اثر':'Artwork link'} readOnly value={shareUrl} onFocus={e=>e.target.select()}/><button onClick={()=>setShareUrl('')}>×</button></div>}{soundError&&<span role="status" className="explore-hint">{fa?'صدا در دسترس نیست':'Audio unavailable'}</span>}<div className="explore-swipe-hint" aria-hidden="true">⌃</div>
  {heartBurst&&<div key={heartBurst.id} className="explore-double-heart" style={{left:heartBurst.x,top:heartBurst.y}} aria-hidden="true">♥</div>}
  {immersive&&<><button type="button" className="explore-exit" aria-label={fa?'خروج از تمام صفحه':'Exit immersive mode'} onClick={exitImmersive}><span aria-hidden="true">↙</span></button>
- <div className="immersive-sound"><button type="button" aria-label={fa?'صدا':'Sound'} aria-pressed={sound} onClick={()=>void toggleSound()}><OrbIcon kind="sound"/></button></div>
- <div className="immersive-orbs" data-open={reveal} aria-hidden={!reveal} onTouchStart={e=>e.stopPropagation()}>
- <button type="button" data-immersive-action="orbit" data-selected={hoveredAction==='orbit'} disabled={typeof navigator.vibrate!=='function'} aria-label={fa?'لرزش':'Haptics'} aria-pressed={haptic} onClick={()=>performAction('orbit')}><OrbIcon kind="orbit"/></button>
- <button type="button" data-immersive-action="share" data-selected={hoveredAction==='share'} aria-label={fa?'اشتراک اثر':'Share artwork'} onClick={()=>performAction('share')}><OrbIcon kind="share"/></button>
- <button type="button" data-immersive-action="pause" data-selected={hoveredAction==='pause'} aria-label={paused?(fa?'ادامه پخش':'Resume artwork'):(fa?'توقف پخش':'Pause artwork')} onClick={()=>performAction('pause')}>{paused?'▶':'Ⅱ'}</button>
- </div></>}
+ <div className="immersive-sound"><button type="button" aria-label={fa?'صدا؛ نگه‌دار برای منوی هلالی':'Sound; hold for orbit menu'} aria-pressed={sound} onPointerDown={e=>{e.stopPropagation();beginSafeOrbit(e.clientX,e.clientY,e.pointerId);e.currentTarget.setPointerCapture(e.pointerId)}} onPointerMove={onSafeOrbitMove} onPointerUp={e=>{const held=!!pointer.current?.held;onSafeOrbitEnd(e);if(!held&&!pointer.current?.moved)void toggleSound()}} onPointerCancel={closeReveal} onContextMenu={e=>e.preventDefault()}><OrbIcon kind="sound"/></button></div>
+ <div className="immersive-orbs orbit-radial" data-open={reveal} aria-hidden={!reveal} style={{left:0,top:0,right:'auto'}}>{orbitCoords.map(o=><button key={o.id} type="button" className={o.id==='like'?'orbit-like':''} data-immersive-action={o.id} data-selected={hoveredAction===o.id} style={{position:'absolute',left:o.x,top:o.y,transform:'translate(-50%,-50%)'}} aria-label={o.id==='like'?(fa?'لایک':'Like'):o.id==='share'?(fa?'اشتراک اثر':'Share artwork'):(paused?(fa?'ادامه پخش':'Resume artwork'):(fa?'توقف پخش':'Pause artwork'))} onClick={()=>performAction(o.id)}>{o.id==='like'?<OrbIcon kind="heart"/>:o.id==='share'?<OrbIcon kind="share"/>:(paused?'▶':'Ⅱ')}</button>)}</div></>}
  </div>}
  <nav className="explore-dock" aria-label={fa?'ناوبری اکسپلور':'Explore navigation'}><button aria-pressed={!discover} onClick={()=>{setDiscover(false)}}>◎ <span>{fa?'آثار':'Feed'}</span></button><button aria-pressed={discover} onClick={()=>{setDiscover(true)}}>▦ <span>{fa?'کشف':'Discover'}</span></button><button aria-pressed={chaos} onClick={()=>{setChaos(v=>!v);setDiscover(false)}}>⤨ <span>{fa?'آشوب':'Chaos'}</span></button></nav>
  </section>
