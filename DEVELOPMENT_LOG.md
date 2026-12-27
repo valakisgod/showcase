@@ -1645,3 +1645,5 @@ BEYOND REALITY / 08 Death Sells Flowers: interactive procedural flower shop, ros
 BEYOND REALITY / 09 The Sleeping God: procedural sleeping stone titan with miniature settlement, animated breathing, travelers, awakening and reversible sleep transition, bilingual captions, independent scene and synthesized ambient sound. Stylized Canvas2D; CI and visual QA pending. PR98 merged green.
 
 BEYOND REALITY / 10 Broken Time: independent signed simulation clock with reverse, freeze, normal and 3x speed; procedural hourglass, orbital clocks and particles respond to time controls. Four touch/keyboard choices, bilingual labels, original ambient sound (not time-reversed). Reduced-motion step interaction. PR99 merged green. CI and device QA pending.
+
+Explore share links: stable #explore/<id> routes, direct initial artwork selection, hashchange navigation, native share or clipboard with manual URL fallback, localized status. Restore language toggle visibility above fixed Explore shell. PR100 merged green. CI and mobile QA pending.
