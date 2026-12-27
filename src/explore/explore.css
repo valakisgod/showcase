@@ -232,5 +232,7 @@
 @media(max-width:380px){.explore-dual-portal .explore-portal-tab{padding:6px;column-gap:4px;grid-template-columns:26px minmax(0,1fr)}.explore-dual-portal .explore-portal-symbol{width:26px;height:26px}.explore-dual-portal .explore-portal-tab small{font-size:.5rem}}
 @media(prefers-reduced-motion:reduce){.explore-dual-portal .explore-portal-tab,.explore-atlas-grid .explore-atlas-card{transition:none}}
 
-/* Accessible VORTEX hit areas mirror the painted controls without adding visual clutter. */
-.vortex-access-controls{position:absolute;z-index:3;top:79.4%;left:50%;transform:translateX(-50%);width:min(88%,440px);height:7%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.vortex-access-controls button,.vortex-access-guide{background:transparent!important;border:0!important;color:transparent!important;font-size:0!important;padding:0!important;min-height:40px;touch-action:manipulation}.vortex-access-controls button:focus-visible,.vortex-access-guide:focus-visible{outline:3px solid #fff4bb!important;outline-offset:1px;background:#a78bfa55!important}.vortex-access-guide{position:absolute;z-index:3;top:88%;left:25%;width:50%;height:6%}
+/* VORTEX native controls track the actual letterboxed canvas coordinate system. */
+.vortex-access-controls{position:absolute;inset:0;z-index:3;pointer-events:none}
+.vortex-access-controls button{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;background:transparent!important;border:0!important;color:transparent!important;font-size:0!important;padding:0!important;touch-action:manipulation;border-radius:12px}
+.vortex-access-controls button:focus-visible{outline:3px solid #fff4bb!important;outline-offset:1px;background:#a78bfa55!important}
