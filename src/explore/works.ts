@@ -1,4 +1,5 @@
 export const works=[
+{id:'infinitumDoor',name:'INFINITUM: The Door',fa:'اینفینیتوم: در بی‌انتها',genre:'Surreal',genreFa:'سوررئال',seconds:45},
 {id:'hello',name:'Hello, Stranger',fa:'سلام، غریبه',genre:'Fantasy',genreFa:'فانتزی',seconds:12},
 {id:'death',name:'Death Is Waiting',fa:'مرگ منتظر است',genre:'Dark',genreFa:'تاریک',seconds:15},
 {id:'planet',name:'Little God',fa:'خدای کوچک',genre:'Fantasy',genreFa:'فانتزی',seconds:20},
