@@ -1,4 +1,9 @@
 export const works=[
+{id:'chubiNinja',name:'CHUBI: The Clumsy Ninja',fa:'چوبی: نینجای پخمه',genre:'Comedy',genreFa:'طنز',seconds:25},
+{id:'chubiDuel',name:'CHUBI: The Legendary Duel',fa:'چوبی: دوئل افسانه‌ای',genre:'Comedy',genreFa:'طنز',seconds:25},
+{id:'chubiSleep',name:'CHUBI: The Sleepy Guardian',fa:'چوبی: نگهبان خواب‌آلود',genre:'Comedy',genreFa:'طنز',seconds:25},
+{id:'chubiEscape',name:'CHUBI: The Great Escape',fa:'چوبی: فرار بزرگ',genre:'Comedy',genreFa:'طنز',seconds:25},
+{id:'chubiShogun',name:'CHUBI: The Tiny Shogun',fa:'چوبی: شوگان کوچولو',genre:'Comedy',genreFa:'طنز',seconds:25},
 {id:'infinitumImpossible',name:'INFINITUM: The Impossible',fa:'اینفینیتوم: ناممکن',genre:'Surreal',genreFa:'سوررئال',seconds:45},
 {id:'infinitumFracture',name:'INFINITUM: Reality Fracture',fa:'اینفینیتوم: شکست واقعیت',genre:'Surreal',genreFa:'سوررئال',seconds:45},
 {id:'infinitumLabyrinth',name:'INFINITUM: The Labyrinth',fa:'اینفینیتوم: هزارتوی زنده',genre:'Surreal',genreFa:'سوررئال',seconds:45},
