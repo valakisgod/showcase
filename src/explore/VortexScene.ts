@@ -61,8 +61,8 @@ export function vortexScene(kind:VortexKind,fa:boolean):Scene{
   c.strokeStyle='#696d93';c.lineWidth=1;c.strokeRect(20,136,320,320);
   const control=(cx:number,label:string,selected:boolean)=>{c.fillStyle=selected?'#594c92':'#282b4b';c.beginPath();c.roundRect(cx-49,508,98,42,12);c.fill();c.fillStyle='#f8f6ff';c.font='bold 12px sans-serif';c.fillText(label,cx,534)};
   control(70,fa?'توقف':'Stop',!playing);control(180,staticPattern?(fa?'راهنما':'Guide'):playing?(fa?'مکث':'Pause'):(fa?'پخش':'Play'),playing);control(290,staticPattern?(fa?'ساختار':'Reveal'):(fa?'جهت':'Reverse'),false);
-  c.fillStyle='#b5b2ce';c.font='11px sans-serif';c.fillText(fa?guide.fa:guide.en,180,577);
-  c.fillStyle='#b5b2ce';c.font='10px sans-serif';c.fillText(showGuide?(fa?'راهنما روشن است؛ برای بستن دوباره لمس کن':'Guide on; tap again to hide'):(fa?'در صورت ناراحتی فوراً توقف کن':'Stop immediately if uncomfortable'),180,597);
+  c.fillStyle='#b5b2ce';c.font='11px sans-serif';c.fillText(fa?guide.fa:guide.en,180,577,320);
+  c.fillStyle='#b5b2ce';c.font='10px sans-serif';c.fillText(showGuide?(fa?'راهنما روشن است؛ برای بستن دوباره لمس کن':'Guide on; tap again to hide'):(fa?'در صورت ناراحتی فوراً توقف کن':'Stop immediately if uncomfortable'),180,597,320);
   if(!staticPattern){c.fillStyle='#a9c5e8';c.font='10px sans-serif';c.fillText((fa?'سرعت ':'Speed ')+Math.round(speed*100)+'%  '+(direction===1?'↻':'↺'),180,484)}
   if(f.reduced){c.fillStyle='#f5cda9';c.fillText(fa?'حالت کاهش حرکت فعال است':'Reduced motion enabled',180,618)}
   c.restore();
