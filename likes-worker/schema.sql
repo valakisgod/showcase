@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS likes (work TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY(work, visitor));
