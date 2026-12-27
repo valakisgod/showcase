@@ -1649,3 +1649,5 @@ BEYOND REALITY / 10 Broken Time: independent signed simulation clock with revers
 Explore share links: stable #explore/<id> routes, direct initial artwork selection, hashchange navigation, native share or clipboard with manual URL fallback, localized status. Restore language toggle visibility above fixed Explore shell. PR100 merged green. CI and mobile QA pending.
 
 IMPOSSIBLE WORLDS / 011 Gravity Is a Lie: four-sided procedural city, four selectable gravity directions, 24 independently simulated objects with damping and boundary bounce, bilingual controls, keyboard access, reduced-motion repositioning, independent lazy scene and original sound. No building or inter-object collisions. PR101 merged green; CI and device QA pending.
+
+IMPOSSIBLE WORLDS / 012 The Infinite Room: recursive perspective geometry, three selectable doorways, procedural palette derived from path, depth counter and reversible path history. Four nested visual levels per room; no literal infinite rendering. Bilingual controls, keyboard 1–3 doors / 4 back, independent lazy module and original sound. PR102 merged green; CI and mobile QA pending.
