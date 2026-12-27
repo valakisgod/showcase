@@ -25,9 +25,6 @@ export function moonScene(fa:boolean):Scene{
  const sky=c.createLinearGradient(0,0,0,640);sky.addColorStop(0,'#070d22');sky.addColorStop(.58,'rgb('+Math.round(42-27*b)+','+Math.round(49-32*b)+','+Math.round(77-47*b)+')');sky.addColorStop(1,'#0c0b19');c.fillStyle=sky;c.fillRect(0,0,360,640);
  // Stars, lunar halo and drifting cloud silhouettes.
  for(let i=0;i<(f.quality<.8?36:78);i++){const sx=(i*67.37+19)%350+5,sy=(i*41.51+23)%300+12;c.fillStyle='rgba(225,227,255,'+(.18+(i%7)*.09)*(1-.4*b)+')';c.fillRect(sx,sy,i%9===0?2:1,i%9===0?2:1);}
- const halo=c.createRadialGradient(mx,my,mr*.5,mx,my,mr*3.1);halo.addColorStop(0,'rgba(250,229,179,'+(.32-.09*b)+')');halo.addColorStop(1,'rgba(246,205,147,0)');c.fillStyle=halo;c.fillRect(mx-mr*3.1,my-mr*3.1,mr*6.2,mr*6.2);
- const moon=c.createRadialGradient(mx-mr*.27,my-mr*.3,0,mx,my,mr);moon.addColorStop(0,'#fff6d8');moon.addColorStop(.76,'#e3cf9f');moon.addColorStop(1,'#a99a88');c.fillStyle=moon;c.beginPath();c.arc(mx,my,mr,0,Math.PI*2);c.fill();
- c.save();c.beginPath();c.arc(mx,my,mr,0,Math.PI*2);c.clip();for(let i=0;i<9;i++){c.fillStyle='rgba(111,106,119,.14)';c.beginPath();c.ellipse(mx+Math.sin(i*2.4)*mr*.7,my+Math.cos(i*1.7)*mr*.65,mr*(.09+i%3*.045),mr*.10,i,0,Math.PI*2);c.fill();}c.restore();
  for(let i=0;i<4;i++){const xx=((i*103+m*4)%460)-80,yy=190+i*30;c.fillStyle='rgba(116,116,151,'+(.10*(1-b))+')';c.beginPath();c.ellipse(xx,yy,74,10,0,0,Math.PI*2);c.fill();}
  // Three depth layers of procedurally generated gothic buildings.
  for(let layer=0;layer<3;layer++){
@@ -50,6 +47,9 @@ export function moonScene(fa:boolean):Scene{
  c.fillStyle='#513752';c.beginPath();c.moveTo(px-9,py-47);c.quadraticCurveTo(px-30-lean,py-15,px-43-lean,py+10);c.lineTo(px+22,py+5);c.lineTo(px+10,py-45);c.closePath();c.fill();c.strokeStyle='#88617b';c.lineWidth=1;c.stroke();
  c.fillStyle='#251c32';c.beginPath();c.arc(px,py-51,15,0,Math.PI*2);c.fill();c.strokeStyle='#78566d';c.stroke();c.fillStyle='#f8d8a2';c.fillRect(px+3,py-53,4,2);c.fillRect(px+10,py-53,3,2);
  c.strokeStyle='#b59489';c.lineWidth=4;c.beginPath();c.moveTo(px+8,py-34);c.lineTo(px+19,py-40-18*b);c.lineTo(px+27,py-45-18*b);c.stroke();
+ const halo=c.createRadialGradient(mx,my,mr*.5,mx,my,mr*3.1);halo.addColorStop(0,'rgba(250,229,179,'+(.32-.09*b)+')');halo.addColorStop(1,'rgba(246,205,147,0)');c.fillStyle=halo;c.fillRect(mx-mr*3.1,my-mr*3.1,mr*6.2,mr*6.2);
+ const moon=c.createRadialGradient(mx-mr*.27,my-mr*.3,0,mx,my,mr);moon.addColorStop(0,'#fff6d8');moon.addColorStop(.76,'#e3cf9f');moon.addColorStop(1,'#a99a88');c.fillStyle=moon;c.beginPath();c.arc(mx,my,mr,0,Math.PI*2);c.fill();
+ c.save();c.beginPath();c.arc(mx,my,mr,0,Math.PI*2);c.clip();for(let i=0;i<9;i++){c.fillStyle='rgba(111,106,119,.14)';c.beginPath();c.ellipse(mx+Math.sin(i*2.4)*mr*.7,my+Math.cos(i*1.7)*mr*.65,mr*(.09+i%3*.045),mr*.10,i,0,Math.PI*2);c.fill();}c.restore();
  // Captured moon travels into the thief's hands; city reacts by lighting windows.
  if(b>.05){for(let i=0;i<(f.quality<.8?10:22);i++){const a=i*2.4+m*.6,r=mr+8+(i%5)*5;c.fillStyle='rgba(255,215,145,'+(.55*b)+')';c.fillRect(mx+Math.cos(a)*r,my+Math.sin(a)*r,2,2);}}
  c.fillStyle='#eee3ce';c.textAlign='center';c.font='13px sans-serif';c.fillText(state==='stolen'?(fa?'شهر تاریک شد؛ اما چراغ‌ها روشن شدند.':'The sky went dark. The city lit up.'):state==='returned'?(fa?'ماه دوباره به خانه برگشت.':'The moon has found its way home.'):(fa?'امشب، ماه مال من است.':'Tonight, the moon is mine.'),180,479);
