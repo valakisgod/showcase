@@ -247,7 +247,7 @@
 .vortex-studio-shell[data-open=true] .vortex-studio-glyph{transform:rotate(40deg)}
 .vortex-studio-shell[data-open=true] .vortex-studio-chevron{transform:rotate(180deg)}
 .vortex-studio-panel{box-sizing:border-box;position:absolute;top:calc(100% + 7px);inset-inline-end:0;width:100%;max-height:min(214px,46dvh);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;display:grid;gap:7px;padding:10px 10px 8px;border:1px solid #9a7ed3a0;border-radius:15px;background:#17142cf5;color:#f4efff;box-shadow:0 12px 30px #0009;text-align:start;animation:vortex-studio-drop .2s cubic-bezier(.16,.88,.25,1) both;transform-origin:85% top}
-.vortex-studio-panel::before{content:'';position:absolute;top:-5px;inset-inline-end:32px;width:9px;height:9px;background:#17142c;border-top:1px solid #9a7ed3a0;border-inline-start:1px solid #9a7ed3a0;transform:rotate(45deg);pointer-events:none}
+.vortex-studio-shell[data-open=true]::after{content:'';position:absolute;top:calc(100% + 2px);inset-inline-end:32px;z-index:2;width:9px;height:9px;background:#17142c;border-top:1px solid #9a7ed3a0;border-inline-start:1px solid #9a7ed3a0;transform:rotate(45deg);pointer-events:none}
 .vortex-studio-row{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:center;gap:6px;min-height:30px}
 .vortex-studio-row>span{font-size:.64rem;color:#cfc0e7;font-weight:750;white-space:nowrap}
 .vortex-studio-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-width:0}
