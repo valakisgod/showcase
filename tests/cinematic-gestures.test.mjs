@@ -24,7 +24,7 @@ test('native canvas gestures remain unmodified by like and hold menus',()=>{
 test('safe hold on sound reveals semicircular share pause and animated like',()=>{
  const jsx=read('src/explore/Explore.tsx'),css=read('src/explore/explore.css');
  assert.match(jsx,/const beginSafeOrbit=/);
- assert.match(jsx,/setReveal\(true\)\},350\)/);
+ assert.match(jsx,/pointer.current.held=true;showOrbitAt\(x,y\)\},350\)/);
  assert.match(jsx,/onPointerDown=\{e=>\{e.stopPropagation\(\);beginSafeOrbit/);
  for(const action of ['pause','share','like'])assert.match(jsx,new RegExp("'"+action+"'"));
  assert.match(jsx,/orbitCoords\.find\(o=>Math.hypot/);
