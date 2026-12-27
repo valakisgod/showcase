@@ -128,3 +128,61 @@
   .explore .engine-stage > .engine-pause{transition:none}
   .explore .engine-pause .engine-pause-symbol{animation:none}
 }
+
+
+/* Cinematic Dive — all transitions are compositor-only; no scene remount. */
+.explore[data-immersive=true] .explore-stage{animation:cinematic-dive-in .44s cubic-bezier(.16,.78,.26,1) both;transform-origin:center center}
+.explore[data-immersive=true][data-exiting=true] .explore-stage{animation:cinematic-dive-out .36s cubic-bezier(.35,.03,.72,.95) both}
+@keyframes cinematic-dive-in{from{transform:scale(.92);opacity:.7;filter:brightness(.7)}to{transform:scale(1);opacity:1;filter:brightness(1)}}
+@keyframes cinematic-dive-out{from{transform:scale(1);opacity:1;filter:brightness(1)}to{transform:scale(.92);opacity:.7;filter:brightness(.7)}}
+.explore[data-immersive=true] .explore-frame{overflow:hidden}
+.explore[data-immersive=true] .explore-exit{
+ position:absolute;top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));right:auto;
+ z-index:12;display:grid;place-items:center;width:40px;height:40px;padding:0;
+ border:1px solid #e6d9ff26;border-radius:50%;background:#160f2780;color:#e9d8faad;
+ font-size:1.35rem;line-height:1;backdrop-filter:blur(7px);box-shadow:0 3px 14px #0005;
+}
+.explore[data-immersive=true] .explore-exit:hover,.explore[data-immersive=true] .explore-exit:focus-visible{color:#fff;border-color:#d6b8ff88;background:#38224fc9}
+.explore[data-immersive=true] .immersive-sound{
+ position:absolute;z-index:11;top:50%;right:var(--explore-orb-edge,12px);transform:translateY(-50%);
+}
+.explore[data-immersive=true] .immersive-sound button,
+.explore[data-immersive=true] .immersive-orbs button{
+ display:grid;place-items:center;box-sizing:border-box;width:var(--explore-orb-size,46px);height:var(--explore-orb-size,46px);
+ padding:0;border-radius:50%;border:1px solid #655475;
+ background:radial-gradient(circle at 30% 10%,#514060,#251b34 50%,#100c1b);
+ box-shadow:0 5px 12px #0008,inset 0 1px 2px #e5cfff25;color:#e5d9f3;
+}
+.explore[data-immersive=true] .immersive-sound button{opacity:.47;transition:opacity .2s,box-shadow .2s}
+.explore[data-immersive=true] .immersive-sound button:hover,.explore[data-immersive=true] .immersive-sound button:focus-visible,.explore[data-immersive=true] .immersive-sound button[aria-pressed=true]{opacity:.85}
+.immersive-sound svg,.immersive-orbs svg{display:block;width:26px;height:26px}
+.explore[data-immersive=true] .immersive-orbs{
+ position:absolute;z-index:11;top:calc(50% + 56px);right:var(--explore-orb-edge,12px);
+ display:grid;justify-items:center;gap:12px;opacity:0;visibility:hidden;
+ transform:translateX(15px) scale(.93);transition:opacity .18s,transform .18s,visibility .18s;
+ pointer-events:none;
+}
+.explore[data-immersive=true] .immersive-orbs[data-open=true]{
+ opacity:1;visibility:visible;transform:translateX(0) scale(1);pointer-events:auto;
+}
+.explore[data-immersive=true] .immersive-orbs button{transition:scale .16s,box-shadow .16s,background .16s}
+.explore[data-immersive=true] .immersive-orbs button[data-selected=true],
+.explore[data-immersive=true] .immersive-orbs button:focus-visible{
+ scale:1.17;background:#493064;box-shadow:0 0 22px #bb8df88a;border-color:#c7a2f5;
+}
+.explore[data-immersive=true] .immersive-orbs button:disabled{opacity:.42}
+.explore-double-heart{
+ position:absolute;z-index:10;pointer-events:none;transform:translate(-50%,-50%);
+ font-size:clamp(72px,18vw,110px);color:#ff83c0;text-shadow:0 0 22px #ff61ae88;
+ animation:cinematic-heart .65s ease-out both;
+}
+@keyframes cinematic-heart{0%{opacity:0;scale:.35}35%{opacity:1;scale:1.15}100%{opacity:0;scale:1.45;translate:0 -36px}}
+@media(max-height:550px){
+ .explore[data-immersive=true] .immersive-orbs{top:calc(50% + 42px);gap:5px}
+ .immersive-sound svg,.immersive-orbs svg{width:21px;height:21px}
+}
+@media(prefers-reduced-motion:reduce){
+ .explore[data-immersive=true] .explore-stage,.explore[data-immersive=true][data-exiting=true] .explore-stage,
+ .explore-double-heart{animation:none}
+ .explore[data-immersive=true] .immersive-orbs,.explore[data-immersive=true] .immersive-sound button{transition:none}
+}
