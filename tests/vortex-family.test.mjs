@@ -13,7 +13,7 @@ test('opt-in animation, pause and reduced-motion safeguards',()=>{
  assert.match(s,/playing=false/);
  assert.match(s,/playing=!playing/);
  assert.match(s,/playing&&!reduced/);
- assert.match(s,/if\(vortexMotionAllowed\(f\.reduced,playing\)\)/);
+ assert.match(s,/if\(vortexMotionAllowed\(f\.reduced,playing\)\&\&\!staticPattern\)/);
  assert.match(s,/Math\.min\(\.05,f\.time-last\)/);
  assert.match(s,/kind===3/);
 });
