@@ -1,0 +1,77 @@
+import type {Scene} from './engine';
+
+export const CHUBI_MEMBERS=[
+ {id:'chubiNinja',en:'The Clumsy Ninja',fa:'نینجای پخمه',hintEn:'Tap cheeks, hat, or cape',hintFa:'لپ، کلاه یا شنل را لمس کن'},
+ {id:'chubiDuel',en:'The Legendary Duel',fa:'دوئل افسانه‌ای',hintEn:'Tap to attempt a heroic duel',hintFa:'لمس کن تا دوئل افسانه‌ای شروع شود'},
+ {id:'chubiSleep',en:'The Sleepy Guardian',fa:'نگهبان خواب‌آلود',hintEn:'Wake the sleepy guardian',hintFa:'نگهبان خواب‌آلود را بیدار کن'},
+ {id:'chubiEscape',en:'The Great Escape',fa:'فرار بزرگ',hintEn:'Help the ninja escape',hintFa:'به فرار نینجا کمک کن'},
+ {id:'chubiShogun',en:'The Tiny Shogun',fa:'شوگان کوچولو',hintEn:'Tap for a royal command',hintFa:'برای فرمان سلطنتی لمس کن'},
+] as const;
+export type ChubiVariant=0|1|2|3|4;
+export function chubiReaction(variant:ChubiVariant,tap:number){return (tap+(variant*3))%4}
+export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
+ let action=0,started=-100,last=0,held=false,wind=0,hatTilt=0,cheek=0,hop=0;
+ const member=CHUBI_MEMBERS[variant];
+ return {draw(c,f){
+  const dt=Math.max(0,Math.min(.06,f.time-last));last=f.time;
+  const s=Math.min(f.width/360,f.height/640),ox=(f.width-360*s)/2,oy=(f.height-640*s)/2;
+  const x=(f.pointer.x*f.width-ox)/s,y=(f.pointer.y*f.height-oy)/s;
+  const tapped=f.pointer.active&&!held;held=f.pointer.active;
+  if(tapped&&x>35&&x<325&&y>155&&y<525){
+   action++;started=f.time;
+   if(variant===0){cheek=y>300&&y<425?1:0;hatTilt=y<300?1:0;wind=x>210?1:-1}
+   else{cheek=variant===1?1:0;hatTilt=variant===2?1:0;wind=variant===3?-1:1}
+  }
+  const elapsed=f.time-started,react=Math.max(0,1-elapsed/1.5);
+  const wobble=f.reduced?0:Math.sin(elapsed*17)*react;
+  const bob=f.reduced?0:Math.sin(f.time*2.2)*2;
+  const jump=variant===3&&react>0?Math.sin((1-react)*Math.PI)*55:variant===1&&react>0?Math.sin((1-react)*Math.PI*2)*16:0;
+  const slump=variant===2&&react===0?13:0;
+  const command=variant===4&&react>0;
+  c.fillStyle=['#251c46','#38243c','#183348','#29354c','#493044'][variant];c.fillRect(0,0,f.width,f.height);
+  c.save();c.translate(ox,oy);c.scale(s,s);
+  const g=c.createRadialGradient(180,275,10,180,320,290);g.addColorStop(0,['#6d4a9d','#9c536f','#527b9a','#617f9d','#9e6d9d'][variant]+'bb');g.addColorStop(1,'#11142600');c.fillStyle=g;c.fillRect(0,0,360,640);
+  // Sakura and wind lines: fixed-count and cheap to render.
+  for(let i=0;i<12;i++){
+   const px=((i*73+f.time*(f.reduced?0:11))%430)-35,py=110+(i*53)%410;
+   c.fillStyle=i%2?'#ffcadb88':'#d5bbff88';c.beginPath();c.ellipse(px,py,4,2,i*.5,0,Math.PI*2);c.fill();
+  }
+  c.fillStyle='#17132699';c.beginPath();c.ellipse(180,511,113,18,0,0,Math.PI*2);c.fill();
+  c.save();c.translate(180,387+bob-jump+slump);c.rotate(wobble*.11+(variant===1?react*.23:0));
+  // Cape is drawn behind the character and ripples independently.
+  const wave=f.reduced?0:Math.sin(f.time*4)*12;
+  c.fillStyle='#a97ce2';c.strokeStyle='#e3b8ff';c.lineWidth=3;
+  c.beginPath();c.moveTo(-52,-56);c.quadraticCurveTo(-127+wave,-16,-113+wave+wind*react*25,105);c.quadraticCurveTo(-28+wave,124,3,68);c.closePath();c.fill();c.stroke();
+  c.fillStyle='#7d4bb2';c.beginPath();c.moveTo(52,-56);c.quadraticCurveTo(126-wave,3,111-wave+wind*react*26,106);c.quadraticCurveTo(38,121,0,68);c.closePath();c.fill();
+  // Tiny feet and plump body.
+  c.fillStyle='#20253c';c.beginPath();c.ellipse(-43,102,31,16,-.16,0,Math.PI*2);c.ellipse(43,102,31,16,.16,0,Math.PI*2);c.fill();
+  c.fillStyle='#34394f';c.strokeStyle='#14182a';c.lineWidth=4;c.beginPath();c.ellipse(0,18,84,100,0,0,Math.PI*2);c.fill();c.stroke();
+  c.fillStyle='#bca2dc';c.fillRect(-62,38,124,13);
+  c.fillStyle='#f4c9a7';c.strokeStyle='#ad796a';c.lineWidth=2;
+  c.beginPath();c.ellipse(0,-54,87,83,0,0,Math.PI*2);c.fill();c.stroke();
+  // Cheeks are deliberately oversized, dangling and springy.
+  const jiggle=f.reduced?0:Math.sin(elapsed*22)*react*cheek*9;
+  for(const sign of [-1,1]){
+   c.fillStyle='#f0b09d';c.beginPath();c.ellipse(sign*66,-30+jiggle,31,42+cheek*react*5,sign*.15,0,Math.PI*2);c.fill();
+   c.fillStyle='#f58c9b88';c.beginPath();c.ellipse(sign*65,-20+jiggle,19,17,0,0,Math.PI*2);c.fill();
+  }
+  c.fillStyle='#1b1a2b';
+  if(variant===2&&react===0){for(const sign of [-1,1]){c.strokeStyle='#2e2430';c.lineWidth=3;c.beginPath();c.arc(sign*27,-71,9,0,Math.PI);c.stroke()}}
+  else{for(const sign of [-1,1]){c.beginPath();c.ellipse(sign*27,-72,5,7,0,0,Math.PI*2);c.fill()}}
+  c.strokeStyle='#6f4a56';c.lineWidth=2;c.beginPath();c.arc(0,-37,7,0,Math.PI);c.stroke();
+  // Oversized samurai hat with independent wobble.
+  c.save();c.translate(0,-112);c.rotate((f.reduced?0:Math.sin(f.time*2.7)*.035)+hatTilt*react*.3+wobble*.08);
+  c.fillStyle='#b98c52';c.strokeStyle='#e9c891';c.lineWidth=4;
+  c.beginPath();c.moveTo(-122,13);c.quadraticCurveTo(0,-126,122,13);c.quadraticCurveTo(0,43,-122,13);c.closePath();c.fill();c.stroke();
+  c.strokeStyle='#8c603b';c.lineWidth=2;for(let i=-2;i<=2;i++){c.beginPath();c.moveTo(i*19,-36);c.lineTo(i*44,18);c.stroke()}c.restore();
+  // Wooden sword, proudly held despite its enormous size.
+  c.save();c.translate(78,20);c.rotate(variant===1&&react>0?-react*.7:-.2);c.fillStyle='#a7774e';c.fillRect(-6,-123,12,155);c.fillStyle='#e3c18b';c.fillRect(-3,-155,6,40);c.fillStyle='#543b3c';c.fillRect(-16,9,32,8);c.restore();
+  if(variant===3&&react>.35){c.strokeStyle='#f9d5a5';c.lineWidth=3;c.beginPath();c.moveTo(-110,-80);c.lineTo(-110,-175);c.stroke()}
+  c.restore();
+  if(command){c.fillStyle='#f9e4b7';c.font='bold 22px sans-serif';c.textAlign='center';c.fillText(['!','✦','!!','★'][chubiReaction(variant,action)],180,170)}
+  if(variant===2&&react===0){c.fillStyle='#e4d7ff';c.font='bold 25px sans-serif';c.fillText('Z z z',236,227)}
+  c.textAlign='center';c.fillStyle='#fff0fb';c.font='bold 16px sans-serif';c.fillText(fa?member.fa:member.en,180,80);
+  c.fillStyle='#f0d7fa';c.font='12px sans-serif';c.fillText(fa?member.hintFa:member.hintEn,180,565);
+  c.restore();
+ }};
+}
