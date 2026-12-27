@@ -19,6 +19,51 @@ export function vortexRingRadius(index:number,total:number,phase:number){return 
 export function vortexScene(kind:VortexKind,fa:boolean):Scene{
  let playing=false,held=false,phase=0,direction=1,speed=.38,showGuide=false,last=0;
  const name=VORTEX_TITLES[kind],guide=VORTEX_GUIDES[kind],staticPattern=kind===2||kind===3;
+ const tiles=new Map<string,HTMLCanvasElement>();
+ const staticTile=(reveal:boolean)=>{
+  const key=reveal?'geometry':'illusion',cached=tiles.get(key);
+  if(cached)return cached;
+  const tile=document.createElement('canvas');tile.width=320;tile.height=320;
+  const t=tile.getContext('2d');if(!t)return null;
+  t.translate(160,160);
+  if(kind===2){
+   // The contours are strictly concentric; rotated hatch cells fool the eye.
+   for(let ring=3;ring<=13;ring++){
+    const radius=ring*11;
+    t.beginPath();t.arc(0,0,radius,0,Math.PI*2);
+    t.strokeStyle=reveal?'#87cfc8':'#d9b8ed';t.lineWidth=reveal?1.5:6;t.stroke();
+    if(!reveal)for(let k=0;k<ring*6;k++){
+     const a=k*Math.PI*2/(ring*6)+ring*.12;
+     t.save();t.translate(Math.cos(a)*radius,Math.sin(a)*radius);t.rotate(a+.7);
+     t.fillStyle=k%2?'#1a1739':'#f1e4ff';t.fillRect(-5,-3.3,10,6.6);
+     t.restore();
+    }
+   }
+   if(reveal){
+    t.strokeStyle='#a1ffdb77';t.lineWidth=.75;
+    for(let i=0;i<12;i++){const a=i*Math.PI/6;t.beginPath();t.moveTo(0,0);t.lineTo(154*Math.cos(a),154*Math.sin(a));t.stroke()}
+   }
+  }else if(kind===3){
+   // Four stationary "rotating snakes" wheels. No animation at any point.
+   const colors=['#29253e','#f6f1e9','#8d6bcc','#3a4960'];
+   for(const [cx,cy] of [[-75,-75],[75,-75],[-75,75],[75,75]]){
+    t.save();t.translate(cx,cy);
+    for(let ring=1;ring<=6;ring++){
+     const radius=8+ring*7.7;
+     const segments=ring*12;
+     if(reveal){t.beginPath();t.arc(0,0,radius,0,Math.PI*2);t.strokeStyle='#99c8ca';t.lineWidth=1.5;t.stroke();continue}
+     for(let k=0;k<segments;k++){
+      const a=k*Math.PI*2/segments+(ring%2?.08:-.08);
+      t.beginPath();t.arc(0,0,radius,a,a+Math.PI*2/segments+.003);
+      t.strokeStyle=colors[(k+ring)%4];t.lineWidth=7;t.stroke();
+     }
+    }
+    t.restore();
+   }
+   if(reveal){t.strokeStyle='#b8d7e255';t.lineWidth=1;t.beginPath();t.moveTo(-145,0);t.lineTo(145,0);t.moveTo(0,-145);t.lineTo(0,145);t.stroke()}
+  }
+  tiles.set(key,tile);return tile;
+ };
  return {draw(c,f){
   const dt=Math.max(0,Math.min(.05,f.time-last));last=f.time;
   const scale=Math.min(f.width/360,f.height/640),ox=(f.width-360*scale)/2,oy=(f.height-640*scale)/2;
@@ -35,30 +80,69 @@ export function vortexScene(kind:VortexKind,fa:boolean):Scene{
   c.fillStyle='#b9b7d5';c.font='11px sans-serif';c.fillText(staticPattern?(fa?'الگوی ثابت — بدون انیمیشن':'Static pattern — no animation'):(fa?'برای حرکت، پخش را لمس کن':'Tap Play for motion'),180,82);
   c.save();c.translate(180,296);
   c.beginPath();c.arc(0,0,158,0,Math.PI*2);c.clip();
-  c.fillStyle='#12162c';c.fillRect(-160,-160,320,320);
+  // A soft vignette provides depth without strobes or rapid luminance shifts.
+  const background=c.createRadialGradient(0,-18,5,0,0,166);
+  background.addColorStop(0,'#2b2553');background.addColorStop(.64,'#171931');background.addColorStop(1,'#0b1021');
+  c.fillStyle=background;c.fillRect(-160,-160,320,320);
   if(kind===0){
-   // Continuous logarithmic arms: rotating geometry, no flashes.
-   c.rotate(phase);for(let arm=0;arm<4;arm++){c.beginPath();for(let i=0;i<=200;i++){const radius=i*.83,a=arm*Math.PI/2+i*.077;const px=Math.cos(a)*radius,py=Math.sin(a)*radius;if(i===0)c.moveTo(px,py);else c.lineTo(px,py)}c.strokeStyle=arm%2?'#e7e5ff':'#a78bfa';c.lineWidth=13;c.stroke()}
-  }else if(kind===1){
-   const pulse=playing&&!f.reduced?Math.sin(phase*3)*.65:0;
-   for(let i=22;i>=0;i--){const radius=vortexRingRadius(i,23,pulse);c.beginPath();c.arc(0,0,radius,0,Math.PI*2);c.strokeStyle=i%2?'#c4b5fd':'#4c3b88';c.lineWidth=6;c.stroke()}
-  }else if(kind===2){
-   // Fraser-style offset hatching on genuinely concentric circles.
-   for(let ring=3;ring<=13;ring++){const rad=ring*11;c.beginPath();c.arc(0,0,rad,0,Math.PI*2);c.strokeStyle=showGuide?'#b8f5e4':'#e5ddff';c.lineWidth=showGuide?1:6;c.stroke();
-    if(!showGuide)for(let k=0;k<ring*5;k++){const a=k*Math.PI*2/(ring*5)+ring*.12;c.save();c.translate(Math.cos(a)*rad,Math.sin(a)*rad);c.rotate(a+.65);c.fillStyle=k%2?'#18132b':'#9f82d4';c.fillRect(-4,-3,8,6);c.restore()}
+   // Five layered continuous spiral arms; all luminance changes are slow rotations.
+   c.rotate(phase);
+   const colors=['#cbb7fc','#b9dee9','#9277d1','#f0c7e9','#8dc0da'];
+   for(let arm=0;arm<5;arm++){
+    c.beginPath();
+    for(let i=0;i<=185;i++){
+     const radius=i*.9,a=arm*Math.PI*2/5+i*.071;
+     const px=Math.cos(a)*radius,py=Math.sin(a)*radius;
+     if(i===0)c.moveTo(px,py);else c.lineTo(px,py);
+    }
+    c.lineCap='round';c.lineJoin='round';
+    c.strokeStyle='#0a0c21';c.lineWidth=22;c.stroke();
+    c.strokeStyle=colors[arm];c.lineWidth=13;c.stroke();
+    c.strokeStyle='#ffffff3d';c.lineWidth=1.6;c.stroke();
    }
-  }else if(kind===3){
-   // Static peripheral-drift-inspired luminance sequence; never animated.
-   const colors=['#17142c','#f7f0ff','#7d5fc2','#34304e'];
-   for(let ring=2;ring<=11;ring++){const count=ring*10,rad=ring*13;for(let k=0;k<count;k++){const a=k*2*Math.PI/count+ring*.21;c.beginPath();c.arc(0,0,rad,a,a+2*Math.PI/count+.002);c.strokeStyle=showGuide?'#aaa5c9':colors[k%4];c.lineWidth=10;c.stroke()}}
+  }else if(kind===1){
+   // Nested perspective rings with a gentle axial "breathing" offset.
+   const pulse=playing&&!f.reduced?Math.sin(phase*3)*2.8:0;
+   for(let i=23;i>=0;i--){
+    const radius=vortexRingRadius(i,24,pulse);
+    c.beginPath();c.arc(0,0,radius,0,Math.PI*2);
+    c.strokeStyle=i%2?'#8872c6':'#b0d1e6';c.lineWidth=i%2?7:4;c.stroke();
+    c.beginPath();c.arc(0,0,radius+2,-2.5,-.5);
+    c.strokeStyle='#e6edfb55';c.lineWidth=1.3;c.stroke();
+   }
+   c.fillStyle='#111126';c.beginPath();c.arc(0,0,12,0,Math.PI*2);c.fill();
+  }else if(kind===2||kind===3){
+   // Pre-rasterized, strictly static geometry reduces mobile CPU and heat.
+   const tile=staticTile(showGuide);
+   if(tile)c.drawImage(tile,-160,-160);
   }else{
+   // Deformed concentric rings; wave phase remains frozen until Play.
    const turn=vortexMotionAllowed(f.reduced,playing)?phase:0;
-   for(let ring=19;ring>=0;ring--){const radius=vortexRingRadius(ring,20,0);c.beginPath();for(let k=0;k<=80;k++){const a=k*Math.PI*2/80;const distortion=playing&&!f.reduced?Math.sin(a*5+turn*3+ring*.3)*4:Math.sin(a*5+ring*.3)*2;const rr=radius+distortion;const px=Math.cos(a+turn*.12)*rr,py=Math.sin(a+turn*.12)*rr;if(k===0)c.moveTo(px,py);else c.lineTo(px,py)}c.strokeStyle=ring%2?'#9b8cff':'#d7caff';c.lineWidth=3;c.stroke()}
+   for(let ring=20;ring>=0;ring--){
+    const radius=vortexRingRadius(ring,21,0);
+    c.beginPath();
+    for(let k=0;k<=72;k++){
+     const a=k*Math.PI*2/72;
+     const bend=Math.sin(a*5+turn*2.2+ring*.25)*(playing&&!f.reduced?3.5:1.75);
+     const skew=Math.sin(a*3+ring*.18+turn)*1.5;
+     const rr=radius+bend+skew,angle=a+turn*.09;
+     const px=Math.cos(angle)*rr,py=Math.sin(angle)*rr;
+     if(k===0)c.moveTo(px,py);else c.lineTo(px,py);
+    }
+    c.closePath();
+    c.strokeStyle=ring%2?'#a78bee':'#9bd8e0';c.lineWidth=ring%3===0?4:2.4;c.stroke();
+   }
+  }
+  if(showGuide&&!staticPattern){
+   c.strokeStyle='#a5e5d955';c.lineWidth=1;
+   for(let i=1;i<=3;i++){c.beginPath();c.arc(0,0,i*38,0,Math.PI*2);c.stroke()}
+   c.beginPath();c.moveTo(-154,0);c.lineTo(154,0);c.moveTo(0,-154);c.lineTo(0,154);c.stroke();
   }
   c.restore();
   // Fixed focal point. Optional guide reveals true geometry.
   c.beginPath();c.arc(180,296,4,0,Math.PI*2);c.fillStyle='#fff7e2';c.fill();
-  c.strokeStyle='#696d93';c.lineWidth=1;c.strokeRect(20,136,320,320);
+  c.strokeStyle='#777ba5';c.lineWidth=1;c.strokeRect(20,136,320,320);
+  for(const px of [20,340])for(const py of [136,456]){c.strokeStyle='#b7a9e3';c.lineWidth=2;c.beginPath();c.moveTo(px+(px===20?0:-11),py);c.lineTo(px+(px===20?11:0),py);c.moveTo(px,py+(py===136?0:-11));c.lineTo(px,py+(py===136?11:0));c.stroke()}
   const control=(cx:number,label:string,selected:boolean)=>{c.fillStyle=selected?'#594c92':'#282b4b';c.beginPath();c.roundRect(cx-49,508,98,42,12);c.fill();c.fillStyle='#f8f6ff';c.font='bold 12px sans-serif';c.fillText(label,cx,534)};
   control(70,fa?'توقف':'Stop',!playing);control(180,staticPattern?(fa?'راهنما':'Guide'):playing?(fa?'مکث':'Pause'):(fa?'پخش':'Play'),playing);control(290,staticPattern?(fa?'ساختار':'Reveal'):(fa?'جهت':'Reverse'),false);
   c.fillStyle='#b5b2ce';c.font='11px sans-serif';c.fillText(fa?guide.fa:guide.en,180,577,320);
@@ -66,5 +150,5 @@ export function vortexScene(kind:VortexKind,fa:boolean):Scene{
   if(!staticPattern){c.fillStyle='#a9c5e8';c.font='10px sans-serif';c.fillText((fa?'سرعت ':'Speed ')+Math.round(speed*100)+'%  '+(direction===1?'↻':'↺'),180,484)}
   if(f.reduced){c.fillStyle='#f5cda9';c.fillText(fa?'حالت کاهش حرکت فعال است':'Reduced motion enabled',180,618)}
   c.restore();
- }};
+ },dispose(){tiles.clear()}};
 }
