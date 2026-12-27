@@ -10,7 +10,7 @@ export const VORTEX_TITLES=[
 export function vortexMotionAllowed(reduced:boolean,playing:boolean){return playing&&!reduced}
 export function vortexRingRadius(index:number,total:number,phase:number){return 12+(index+phase)*Math.min(190/Math.max(1,total),14)}
 export function vortexScene(kind:VortexKind,fa:boolean):Scene{
- let playing=false,held=false,phase=0,direction=1,speed=.38,contrast=0,showGuide=false,last=0;
+ let playing=false,held=false,phase=0,direction=1,speed=.38,showGuide=false,last=0;
  const name=VORTEX_TITLES[kind];
  return {draw(c,f){
   const dt=Math.max(0,Math.min(.05,f.time-last));last=f.time;
