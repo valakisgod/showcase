@@ -7,7 +7,8 @@ export const works=[
 {id:'chess',name:'Checkmate',fa:'کیش و مات',genre:'Dark',genreFa:'تاریک',seconds:20},
 {id:'door',name:'The Last Door',fa:'آخرین در',genre:'Dark',genreFa:'تاریک',seconds:20},
 {id:'flowers',name:'Death Sells Flowers',fa:'مرگ گل می‌فروشد',genre:'Comedy',genreFa:'طنز',seconds:15},
-{id:'god',name:'The Sleeping God',fa:'خدای خفته',genre:'Fantasy',genreFa:'فانتزی',seconds:25}
+{id:'god',name:'The Sleeping God',fa:'خدای خفته',genre:'Fantasy',genreFa:'فانتزی',seconds:25},
+{id:'time',name:'Broken Time',fa:'زمان شکسته',genre:'Surreal',genreFa:'سوررئال',seconds:20}
 ] as const;
 export type Work=typeof works[number];
 export function nextWork(index:number,count:number,chaos:boolean,random=Math.random){if(count<2)return 0;return chaos?(index+1+Math.min(count-2,Math.floor(random()*(count-1))))%count:(index+1)%count}

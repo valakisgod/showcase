@@ -1643,3 +1643,5 @@ BEYOND REALITY / 07 The Last Door: procedural ocean, doorway, lone traveler and 
 BEYOND REALITY / 08 Death Sells Flowers: interactive procedural flower shop, rose/tulip wilt, cactus comic reversal, three selectable branches, keyboard choices, bilingual dialogue and original sound. Independent lazy scene. PR97 merged green; CI and visual QA pending for 08.
 
 BEYOND REALITY / 09 The Sleeping God: procedural sleeping stone titan with miniature settlement, animated breathing, travelers, awakening and reversible sleep transition, bilingual captions, independent scene and synthesized ambient sound. Stylized Canvas2D; CI and visual QA pending. PR98 merged green.
+
+BEYOND REALITY / 10 Broken Time: independent signed simulation clock with reverse, freeze, normal and 3x speed; procedural hourglass, orbital clocks and particles respond to time controls. Four touch/keyboard choices, bilingual labels, original ambient sound (not time-reversed). Reduced-motion step interaction. PR99 merged green. CI and device QA pending.
