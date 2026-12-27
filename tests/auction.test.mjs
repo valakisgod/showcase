@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const js=ts.transpileModule(read('src/explore/AuctionScene.ts'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+const {auctionAction,auctionScene}=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+test('budget and unique purchases',()=>{const initial={years:60,owned:[]};const a=auctionAction(initial,0);assert.equal(a.years,45);assert.equal(auctionAction(a,0),a);const b=auctionAction(a,2);assert.equal(b.years,5);assert.equal(auctionAction(b,1),b);assert.deepEqual(auctionAction(b,3),initial);assert.equal(initial.years,60)});
+test('all purchase orders preserve nonnegative budget',()=>{for(const a of [0,1,2])for(const b of [0,1,2])for(const d of [0,1,2]){let state={years:60,owned:[]};for(const i of [a,b,d])state=auctionAction(state,i);assert.ok(state.years>=0);assert.equal(new Set(state.owned).size,state.owned.length)}});
+test('scene renders purchases and reset',()=>{const texts=[],gradient={addColorStop(){}};const ctx=new Proxy({}, {get(_,k){if(k==='createLinearGradient'||k==='createRadialGradient')return ()=>gradient;if(k==='fillText')return v=>texts.push(v);return ()=>{}},set(){return true}});for(const reduced of [true,false]){const scene=auctionScene(false);let time=0;for(const x of [60,220,140,300])for(const active of [true,false])scene.draw(ctx,{width:360,height:640,time:time+=.05,progress:0,quality:.65,reduced,pointer:{x:x/360,y:536/640,active}})}assert.ok(texts.includes('YEARS LEFT: 5'));assert.ok(texts.includes('Purchase unavailable.'));assert.ok(texts.includes('YEARS LEFT: 60'))});
+test('integration',()=>{assert.match(read('src/explore/works.ts'),/id:'auction'/);assert.match(read('src/explore/EngineStage.tsx'),/auction:.*import\('\.\/AuctionScene'\)/);assert.match(read('src/explore/sound.ts'),/auction:\{notes:/)});
