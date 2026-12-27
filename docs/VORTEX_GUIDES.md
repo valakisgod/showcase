@@ -30,3 +30,11 @@
 - Physical touch alignment and screen-reader testing on Galaxy A16 and Android 11 low-end hardware.
 - Check low-end frame rate, battery use, color contrast and real optical effect (subjective).
 - Do not interpret automated unit/build checks as a complete device QA pass.
+
+## Studio presets | پیش‌تنظیم‌های استودیو
+
+**FA:** دکمهٔ «◈ استودیو» در هر پنج اثر، یک پنل کوچک با سه تنظیم باز می‌کند: رنگ (آمتیست، شفق، اخگر، تک‌رنگ)، تراکم (خلوت، متعادل، متراکم) و فرم (نرم، کلاسیک، پیچیده). این تغییرها روی شکل واقعی خطوط اثر می‌گذارند و بدون باز کردن دوبارهٔ صفحه اعمال می‌شوند. «بازنشانی تنظیمات» حالت اولیه را برمی‌گرداند. دو اثر هزارتو و حرکت خیالی حتی پس از شخصی‌سازی بدون انیمیشن باقی می‌مانند. با تراکم بیشتر ممکن است مصرف پردازش اندکی افزایش پیدا کند؛ حرکت در ابتدا خاموش است.
+
+**EN:** The “◈ Studio” button opens a compact panel in all five artworks. Choose palette (Amethyst, Aurora, Ember, Monochrome), density (Airy, Balanced, Dense), and form (Soft, Classic, Twisted). Every selection actually changes the artwork; the existing canvas redraws without remounting. Reset restores the defaults. Maze and Phantom Motion remain fully stationary in every configuration. Dense presets can use slightly more compute, and animation is opt-in.
+
+**Device QA:** Physical touch-and-hold stress tests, screen-reader focus order, visual contrast, device temperature, and frame-rate benchmarking on real Android hardware remain to be verified.
