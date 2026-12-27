@@ -40,3 +40,5 @@
 .explore-frame:has([data-world=gravity]) .explore-actions{top:8%;bottom:auto;transform:none}
 
 .explore-poster[data-world=room]{--world:#a991ed}
+
+.explore-poster[data-world=dojutsu]{--world:#ed344d}
