@@ -27,3 +27,6 @@
 .explore{padding-top:calc(max(5px,env(safe-area-inset-top)) + 48px)}.explore-head{justify-content:center}
 
 .explore-poster[data-world=door]{--world:#c5a1ff}
+
+.explore-poster[data-world=flowers]{--world:#ed7695}
+.explore-frame:has([data-world=flowers]) .explore-actions{top:8%;bottom:auto;transform:none}
