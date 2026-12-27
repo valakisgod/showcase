@@ -25,7 +25,7 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
  let cheekSpring=0,cheekVelocity=0,hatSpring=0,hatVelocity=0,capeSpring=0,capeVelocity=0;
  let score=0,streak=0,escapeStep=0,commandIndex=0,duelSide=0,awakeUntil=-100;
  let tumbleAt=-100,starAt=-100,hatPopAt=-100,escapeSnagAt=-100;
- let storyTaps=0,storyAt=-100;
+ let storyTaps=0;
  const spring=(value:number,velocity:number,target:number,dt:number):[number,number]=>{const step=Math.min(.05,dt);const v=(velocity+(target-value)*42*step)*Math.exp(-8*step);return [value+v*step,v]};
  const member=CHUBI_MEMBERS[variant];
  return {draw(c,f){
@@ -34,7 +34,7 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const x=(f.pointer.x*f.width-ox)/s,y=(f.pointer.y*f.height-oy)/s;
   const tapped=f.pointer.active&&!held;held=f.pointer.active;
   if(tapped&&x>35&&x<325&&y>155&&y<525){
-   action++;started=f.time;storyTaps++;storyAt=f.time;
+   action++;started=f.time;storyTaps++;
    if(variant===0){cheekVelocity+=y>300&&y<425?160:0;hatVelocity+=y<300?120:0;capeVelocity+=x>210?100:-100;score++;if(y<300)hatPopAt=f.time}
    if(variant===1){const side=x<180?0:1;if(side!==duelSide){streak++;score+=streak}else{streak=0;tumbleAt=f.time;starAt=f.time}duelSide=side;cheekVelocity+=110}
    if(variant===2){awakeUntil=f.time+3;score++;hatVelocity+=140;starAt=f.time}
