@@ -1,0 +1,4 @@
+name = "showcase-likes"
+main = "index.js"
+compatibility_date = "2026-12-01"
+# Set SITE_ORIGIN and bind DB with the actual D1 database ID before deploying.
