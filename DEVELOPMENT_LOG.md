@@ -1637,3 +1637,5 @@ Explore modular loading phase 1: split engine and scene factories from shell via
 Independent Worlds phase 2: six dynamic scene imports, cancellation guard for rapid navigation, pause state preserved during loading, localized loading/error status. Discovery intentionally requests visible gallery entries (currently all six), each rendered once. No scene changes. CI and device QA pending.
 
 Visible Covers: defer scene import and single-frame drawing until cover intersects viewport plus 160px margin. Disconnect observer after first draw; cancel stale imports on unmount or language change. PR95 merged after both checks passed. CI and mobile QA pending.
+
+BEYOND REALITY / 07 The Last Door: procedural ocean, doorway, lone traveler and three touch-cycled realms (ash, underwater, astral), independent lazy module, bilingual labels and original synthesized sound. Reduced motion static interaction. CI and mobile visual QA pending; artwork is stylized Canvas2D, not a rendered film.
