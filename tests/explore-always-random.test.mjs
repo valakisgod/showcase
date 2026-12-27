@@ -24,7 +24,7 @@ test('both swipe directions and keyboard arrows select random non-current artwor
 test('returning to visible Explore reshuffles, while shared artwork deep links remain stable',()=>{
  assert.match(src,/document.addEventListener\('visibilitychange',onVisibility\)/);
  assert.match(src,/if\(!location.hash\|\|location.hash==='#explore'\)setIndex\(i=>nextWork\(i,works.length,true\)\)/);
- assert.match(src,/className="explore-dock"/);
+ assert.match(src,/className="explore-dock explore-dual-portal"/);
  assert.doesNotMatch(src,/Shuffle to a random artwork/);
  assert.doesNotMatch(src,/setDiscover\(false\);next\(\)/);
  assert.doesNotMatch(src,/setChaos\(/);
