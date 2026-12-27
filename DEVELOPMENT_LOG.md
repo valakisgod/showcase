@@ -1683,3 +1683,5 @@ IMPOSSIBLE WORLDS / 023 The God of Chance: three independently randomized laws w
 027 The Mirror That Lies: four reflection modes, bounded pose history, delayed/rebellious/autonomous motion, progressive cracks and escaping duplicate, bilingual controls and audio. Stylized avatar, no camera. Branch stacked on reconciled PR117; CI and visual QA pending.
 
 PR118 CI green but merge conflict (405). Recreated integration from merged main SHA; fresh CI required.
+
+PR119 green and merged; PR117/118 closed as superseded. 028 Architect of Nightmares: procedural perspective room, breathing geometry, camera inversion, animated portal and pointer-tracking eyes, adaptive detail, bilingual controls, synthesized audio. Visual illusion only, not physical gravity or navigable portal. CI and visual QA pending.
