@@ -1647,3 +1647,5 @@ BEYOND REALITY / 09 The Sleeping God: procedural sleeping stone titan with minia
 BEYOND REALITY / 10 Broken Time: independent signed simulation clock with reverse, freeze, normal and 3x speed; procedural hourglass, orbital clocks and particles respond to time controls. Four touch/keyboard choices, bilingual labels, original ambient sound (not time-reversed). Reduced-motion step interaction. PR99 merged green. CI and device QA pending.
 
 Explore share links: stable #explore/<id> routes, direct initial artwork selection, hashchange navigation, native share or clipboard with manual URL fallback, localized status. Restore language toggle visibility above fixed Explore shell. PR100 merged green. CI and mobile QA pending.
+
+IMPOSSIBLE WORLDS / 011 Gravity Is a Lie: four-sided procedural city, four selectable gravity directions, 24 independently simulated objects with damping and boundary bounce, bilingual controls, keyboard access, reduced-motion repositioning, independent lazy scene and original sound. No building or inter-object collisions. PR101 merged green; CI and device QA pending.

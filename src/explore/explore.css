@@ -35,3 +35,6 @@
 
 .explore-poster[data-world=time]{--world:#d9b477}
 .explore-frame:has([data-world=time]) .explore-actions{top:8%;bottom:auto;transform:none}
+
+.explore-poster[data-world=gravity]{--world:#a7c7ff}
+.explore-frame:has([data-world=gravity]) .explore-actions{top:8%;bottom:auto;transform:none}
