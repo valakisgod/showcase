@@ -42,3 +42,7 @@
 **Mini Studio UI (2026-12-27) | رابط جمع‌وجور:** دکمهٔ ◈ Studio اکنون یک پنل کوچکِ متصل به زیر خود باز می‌کند؛ نمونه‌رنگ‌ها فقط نقطه‌های رنگی‌اند و تراکم/فرم به صورت چیپ‌های باریک نمایش داده می‌شوند. لمس بیرون یا کلید Escape منو را می‌بندد؛ لمس دوبارهٔ دکمه هم آن را جمع می‌کند. افکت بازشدن کوتاه است و در حالت کاهش حرکت دستگاه غیرفعال می‌شود.
 
 **EN:** Studio opens as a compact, connected dropdown below its button, with swatches, narrow density/form chips and a small Reset action. Tap outside, press Escape, or tap Studio again to close. The brief opening motion is disabled when reduced motion is requested.
+
+**Rail placement and interaction fix (2026-12-27) | اصلاح محل و عملکرد:** Studio اکنون به شکل آیکن گرد ◈ در همان ستون آیکن‌های کناری قرار دارد. منو از زیر آن به سمت داخل تصویر باز می‌شود تا جلوی آیکن‌های بعدی را نگیرد. یک اشکال ارتباطی هم رفع شد: تنظیمات رنگ/تراکم/فرم اکنون مستقیماً در شیء مشترک موتور نقاشی تغییر می‌کنند و با همان صحنه فعال فوراً به‌روز می‌شوند.
+
+**EN:** Studio is now a circular ◈ icon aligned with the side action rail. Its attached mini-dropdown opens below and inward, avoiding the icons underneath. The live preview bug is fixed by mutating the settings object captured by the running renderer, rather than replacing its reference. Palette, density, shape and Reset now redraw the existing scene.

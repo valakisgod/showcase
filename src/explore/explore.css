@@ -237,17 +237,16 @@
 .vortex-access-controls button{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;background:transparent!important;border:0!important;color:transparent!important;font-size:0!important;padding:0!important;touch-action:manipulation;border-radius:12px}
 .vortex-access-controls button:focus-visible{outline:3px solid #fff4bb!important;outline-offset:1px;background:#a78bfa55!important}
 
-/* VORTEX mini studio: attached popover, intentionally clear of the right-hand action rail. */
-.vortex-studio-shell{position:absolute;top:13%;inset-inline-end:clamp(68px,16%,92px);z-index:4;width:min(238px,calc(100% - 74px));pointer-events:none;display:flex;align-items:flex-end;flex-direction:column}
+/* VORTEX Studio now occupies one circular slot in the right-hand action rail.
+   Its attached dropdown opens toward the artwork, away from the remaining rail icons. */
+.vortex-studio-shell{position:absolute;top:14%;inset-inline-end:12px;z-index:4;width:44px;height:44px;pointer-events:none;display:flex;align-items:center;justify-content:center}
 .vortex-studio-shell>*{pointer-events:auto}
-.explore .vortex-studio-trigger{height:36px;min-height:36px;min-width:106px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:5px 12px;border:1px solid #c2aaff88;border-radius:999px;background:#201b38f0;color:#f8edff;font-size:.73rem;font-weight:800;letter-spacing:.015em;box-shadow:0 6px 20px #0006;touch-action:manipulation;transform-origin:75% 50%;transition:background .18s ease,box-shadow .18s ease,transform .18s ease}
-.vortex-studio-glyph{display:inline-block;font-size:1.04rem;line-height:1;transition:transform .22s ease}
-.vortex-studio-chevron{display:inline-block;font-size:1.04rem;line-height:1;transition:transform .22s ease}
+.explore .vortex-studio-trigger{width:44px;height:44px;min-width:44px;min-height:44px;display:grid;place-items:center;padding:0;border:1px solid #aa81e47f;border-radius:50%;background:#170d29ee;color:#eee3ff;box-shadow:0 6px 20px #0006;touch-action:manipulation;transform-origin:center;transition:background .18s ease,box-shadow .18s ease,transform .18s ease}
+.vortex-studio-glyph{display:inline-block;font-size:1.55rem;line-height:1;transition:transform .22s ease}
 .vortex-studio-shell[data-open=true] .vortex-studio-trigger{background:#433366;box-shadow:0 0 0 2px #c9abef33,0 6px 20px #0007;animation:vortex-studio-tap .2s ease-out}
 .vortex-studio-shell[data-open=true] .vortex-studio-glyph{transform:rotate(40deg)}
-.vortex-studio-shell[data-open=true] .vortex-studio-chevron{transform:rotate(180deg)}
-.vortex-studio-panel{box-sizing:border-box;position:absolute;top:calc(100% + 7px);inset-inline-end:0;width:100%;max-height:min(214px,46dvh);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;display:grid;gap:7px;padding:10px 10px 8px;border:1px solid #9a7ed3a0;border-radius:15px;background:#17142cf5;color:#f4efff;box-shadow:0 12px 30px #0009;text-align:start;animation:vortex-studio-drop .2s cubic-bezier(.16,.88,.25,1) both;transform-origin:85% top}
-.vortex-studio-shell[data-open=true]::after{content:'';position:absolute;top:calc(100% + 2px);inset-inline-end:32px;z-index:2;width:9px;height:9px;background:#17142c;border-top:1px solid #9a7ed3a0;border-inline-start:1px solid #9a7ed3a0;transform:rotate(45deg);pointer-events:none}
+.vortex-studio-panel{box-sizing:border-box;position:absolute;top:calc(100% + 8px);inset-inline-end:52px;width:min(224px,calc(100vw - 100px));max-height:min(214px,46dvh);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;display:grid;gap:7px;padding:10px 10px 8px;border:1px solid #9a7ed3a0;border-radius:15px;background:#17142cf5;color:#f4efff;box-shadow:0 12px 30px #0009;text-align:start;animation:vortex-studio-drop .2s cubic-bezier(.16,.88,.25,1) both;transform-origin:100% top}
+.vortex-studio-shell[data-open=true]::after{content:'';position:absolute;top:calc(100% + 3px);inset-inline-end:49px;z-index:2;width:9px;height:9px;background:#17142c;border-top:1px solid #9a7ed3a0;border-inline-start:1px solid #9a7ed3a0;transform:rotate(45deg);pointer-events:none}
 .vortex-studio-row{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:center;gap:6px;min-height:30px}
 .vortex-studio-row>span{font-size:.64rem;color:#cfc0e7;font-weight:750;white-space:nowrap}
 .vortex-studio-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-width:0}
@@ -259,6 +258,6 @@
 .explore .vortex-studio-trigger:focus-visible,.explore .vortex-studio-panel button:focus-visible{outline:2px solid #fff5b0;outline-offset:2px}
 @keyframes vortex-studio-tap{0%{transform:scale(1)}45%{transform:scale(.94)}100%{transform:scale(1)}}
 @keyframes vortex-studio-drop{from{opacity:0;transform:translateY(-8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
-@media(max-width:370px){.vortex-studio-shell{inset-inline-end:64px;width:min(228px,calc(100% - 70px))}.vortex-studio-panel{padding:9px 8px;gap:5px}.vortex-studio-row{grid-template-columns:41px minmax(0,1fr);gap:4px}.explore .vortex-studio-choices button{font-size:.55rem}}
-@media(max-height:600px){.vortex-studio-shell{top:10%}.vortex-studio-panel{max-height:42dvh}}
-@media(prefers-reduced-motion:reduce){.vortex-studio-shell[data-open=true] .vortex-studio-trigger,.vortex-studio-panel{animation:none}.vortex-studio-glyph,.vortex-studio-chevron,.explore .vortex-studio-trigger{transition:none}}
+@media(max-width:370px){.vortex-studio-panel{width:min(205px,calc(100vw - 96px));padding:9px 8px;gap:5px}.vortex-studio-row{grid-template-columns:41px minmax(0,1fr);gap:4px}.explore .vortex-studio-choices button{font-size:.55rem}}
+@media(max-height:600px){.vortex-studio-shell{top:12%}.vortex-studio-panel{max-height:42dvh}}
+@media(prefers-reduced-motion:reduce){.vortex-studio-shell[data-open=true] .vortex-studio-trigger,.vortex-studio-panel{animation:none}.vortex-studio-glyph,.explore .vortex-studio-trigger{transition:none}}
