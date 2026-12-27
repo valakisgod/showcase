@@ -1639,3 +1639,5 @@ Independent Worlds phase 2: six dynamic scene imports, cancellation guard for ra
 Visible Covers: defer scene import and single-frame drawing until cover intersects viewport plus 160px margin. Disconnect observer after first draw; cancel stale imports on unmount or language change. PR95 merged after both checks passed. CI and mobile QA pending.
 
 BEYOND REALITY / 07 The Last Door: procedural ocean, doorway, lone traveler and three touch-cycled realms (ash, underwater, astral), independent lazy module, bilingual labels and original synthesized sound. Reduced motion static interaction. CI and mobile visual QA pending; artwork is stylized Canvas2D, not a rendered film.
+
+BEYOND REALITY / 08 Death Sells Flowers: interactive procedural flower shop, rose/tulip wilt, cactus comic reversal, three selectable branches, keyboard choices, bilingual dialogue and original sound. Independent lazy scene. PR97 merged green; CI and visual QA pending for 08.
