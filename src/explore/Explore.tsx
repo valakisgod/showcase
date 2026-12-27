@@ -1,4 +1,4 @@
-import {lazy,Suspense,useEffect,useRef,useState} from 'react';
+import {lazy,Suspense,useEffect,useRef,useState,type PointerEvent} from 'react';
 import {works,nextWork} from './works';
 import './explore.css';
 import {useLikes} from './likes';
@@ -23,15 +23,15 @@ export function Explore({fa}:{fa:boolean}){
  useEffect(()=>{setPaused(false);closeReveal();setHeartBurst(null);lastTap.current=null},[work.id]);
  const doubleLike=(x:number,y:number)=>{if(!likes.state||likes.busy)return;setHeartBurst({x,y,id:Date.now()});if(burstTimer.current!==null)clearTimeout(burstTimer.current);burstTimer.current=setTimeout(()=>setHeartBurst(null),650);if(!likes.state.liked)void likes.toggle()};
  const performAction=(action:string)=>{if(action==='orbit'&&typeof navigator.vibrate==='function')setHaptic(v=>!v);if(action==='share')void share();if(action==='pause'){setPaused(v=>{audio.current?.pause(!v);return !v})}};
- const onStagePointerDown=(e:React.PointerEvent<HTMLDivElement>)=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(!(e.target instanceof HTMLCanvasElement))return;
+ const onStagePointerDown=(e:PointerEvent<HTMLDivElement>)=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(!(e.target instanceof HTMLCanvasElement))return;
  pointer.current={id:e.pointerId,x:e.clientX,y:e.clientY,time:Date.now(),corner:e.clientX<76&&e.clientY<76,held:false,moved:false};
  if(immersive){cancelHold();holdTimer.current=setTimeout(()=>{if(pointer.current?.id===e.pointerId&&!pointer.current.moved&&!pointer.current.corner){pointer.current.held=true;setReveal(true)}},350)}
  };
- const onStagePointerMove=(e:React.PointerEvent<HTMLDivElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;const distance=Math.hypot(e.clientX-p.x,e.clientY-p.y);
+ const onStagePointerMove=(e:PointerEvent<HTMLDivElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;const distance=Math.hypot(e.clientX-p.x,e.clientY-p.y);
  if(distance>14){p.moved=true;if(!p.held)cancelHold()}
  if(p.held){const target=document.elementFromPoint(e.clientX,e.clientY);setHoveredAction(target instanceof Element?(target.closest('[data-immersive-action]')?.getAttribute('data-immersive-action')||''):'')}
  };
- const onStagePointerEnd=(e:React.PointerEvent<HTMLDivElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;cancelHold();pointer.current=null;
+ const onStagePointerEnd=(e:PointerEvent<HTMLDivElement>)=>{const p=pointer.current;if(!p||p.id!==e.pointerId)return;cancelHold();pointer.current=null;
  const dx=e.clientX-p.x,dy=e.clientY-p.y;
  if(immersive&&p.corner&&dx>85&&dy>65){exitImmersive();return}
  if(p.held){const target=document.elementFromPoint(e.clientX,e.clientY);const action=target instanceof Element?target.closest('[data-immersive-action]')?.getAttribute('data-immersive-action'):null;closeReveal();if(action)performAction(action);return}
