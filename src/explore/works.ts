@@ -1,4 +1,5 @@
 export const works=[
+{id:'infinitumLabyrinth',name:'INFINITUM: The Labyrinth',fa:'اینفینیتوم: هزارتوی زنده',genre:'Surreal',genreFa:'سوررئال',seconds:45},
 {id:'infinitumCorridor',name:'INFINITUM: The Corridor',fa:'اینفینیتوم: راهروی ناممکن',genre:'Surreal',genreFa:'سوررئال',seconds:45},
 {id:'infinitumDoor',name:'INFINITUM: The Door',fa:'اینفینیتوم: در بی‌انتها',genre:'Surreal',genreFa:'سوررئال',seconds:45},
 {id:'hello',name:'Hello, Stranger',fa:'سلام، غریبه',genre:'Fantasy',genreFa:'فانتزی',seconds:12},
