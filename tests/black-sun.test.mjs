@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const js=ts.transpileModule(read('src/explore/BlackSunScene.ts'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+const {orbitStep,initialBodies,blackSunScene}=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+test('mass increases acceleration and capture persists',()=>{const b={x:80,y:0,vx:0,vy:0,lost:false};assert.ok(orbitStep(b,9,.01).vx<orbitStep(b,1,.01).vx);const lost=orbitStep({...b,x:5},9,.01);assert.equal(lost.lost,true);assert.equal(orbitStep(lost,1,.01),lost)});
+test('orbits remain finite and high mass captures bodies',()=>{let b=initialBodies();for(let i=0;i<1800;i++)b=b.map(x=>orbitStep(x,9,1/180));assert.ok(b.some(x=>x.lost));assert.ok(b.every(x=>Number.isFinite(x.x)&&Number.isFinite(x.y)));assert.equal(initialBodies().length,12)});
+test('scene renders and resets',()=>{const texts=[],g={addColorStop(){}};const ctx=new Proxy({}, {get(_,k){if(k==='createRadialGradient')return ()=>g;if(k==='fillText')return v=>texts.push(v);return ()=>{}},set(){return true}});for(const reduced of [true,false]){const scene=blackSunScene(false);let time=0;for(const x of [60,140,220,300])for(const active of [true,false])scene.draw(ctx,{width:360,height:640,time:time+=.05,progress:0,quality:.65,reduced,pointer:{x:x/360,y:536/640,active}})}assert.ok(texts.includes('MASS: 9×'));assert.equal(texts.at(-6),'MASS: 1×')});
+test('integration',()=>{assert.match(read('src/explore/works.ts'),/id:'blackSun'/);assert.match(read('src/explore/EngineStage.tsx'),/blackSun:.*import\('\.\/BlackSunScene'\)/);assert.match(read('src/explore/sound.ts'),/blackSun:\{notes:/)});
