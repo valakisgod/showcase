@@ -1685,3 +1685,5 @@ IMPOSSIBLE WORLDS / 023 The God of Chance: three independently randomized laws w
 PR118 CI green but merge conflict (405). Recreated integration from merged main SHA; fresh CI required.
 
 PR119 green and merged; PR117/118 closed as superseded. 028 Architect of Nightmares: procedural perspective room, breathing geometry, camera inversion, animated portal and pointer-tracking eyes, adaptive detail, bilingual controls, synthesized audio. Visual illusion only, not physical gravity or navigable portal. CI and visual QA pending.
+
+PR120 green and merged. 029 Ocean Above: inverted procedural ocean, layered desert, two whale silhouettes, four reversible water states, adaptive particles, bilingual controls and synthesized audio. Stylized waves, not fluid simulation. CI and visual QA pending.
