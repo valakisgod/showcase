@@ -38,3 +38,7 @@
 **EN:** The “◈ Studio” button opens a compact panel in all five artworks. Choose palette (Amethyst, Aurora, Ember, Monochrome), density (Airy, Balanced, Dense), and form (Soft, Classic, Twisted). Every selection actually changes the artwork; the existing canvas redraws without remounting. Reset restores the defaults. Maze and Phantom Motion remain fully stationary in every configuration. Dense presets can use slightly more compute, and animation is opt-in.
 
 **Device QA:** Physical touch-and-hold stress tests, screen-reader focus order, visual contrast, device temperature, and frame-rate benchmarking on real Android hardware remain to be verified.
+
+**Mini Studio UI (2026-12-27) | رابط جمع‌وجور:** دکمهٔ ◈ Studio اکنون یک پنل کوچکِ متصل به زیر خود باز می‌کند؛ نمونه‌رنگ‌ها فقط نقطه‌های رنگی‌اند و تراکم/فرم به صورت چیپ‌های باریک نمایش داده می‌شوند. لمس بیرون یا کلید Escape منو را می‌بندد؛ لمس دوبارهٔ دکمه هم آن را جمع می‌کند. افکت بازشدن کوتاه است و در حالت کاهش حرکت دستگاه غیرفعال می‌شود.
+
+**EN:** Studio opens as a compact, connected dropdown below its button, with swatches, narrow density/form chips and a small Reset action. Tap outside, press Escape, or tap Studio again to close. The brief opening motion is disabled when reduced motion is requested.
