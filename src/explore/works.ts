@@ -13,7 +13,8 @@ export const works=[
 {id:'room',name:'The Infinite Room',fa:'اتاق بی‌نهایت',genre:'Surreal',genreFa:'سوررئال',seconds:25},
 {id:'dojutsu',name:'Dojutsu: Awakening',fa:'دوجوتسو: بیداری',genre:'Fantasy',genreFa:'فانتزی',seconds:18},
 {id:'mangekyo',name:'Mangekyo: The Cursed Eyes',fa:'مانگکیو: چشمان نفرین‌شده',genre:'Fantasy',genreFa:'فانتزی',seconds:25},
-{id:'eraser',name:"God's Eraser",fa:'پاک‌کن خدا',genre:'Surreal',genreFa:'سوررئال',seconds:25}
+{id:'eraser',name:"God's Eraser",fa:'پاک‌کن خدا',genre:'Surreal',genreFa:'سوررئال',seconds:25},
+{id:'shadow',name:'The Shadow Revolt',fa:'شورش سایه',genre:'Comedy',genreFa:'طنز',seconds:20}
 ] as const;
 export type Work=typeof works[number];
 export function nextWork(index:number,count:number,chaos:boolean,random=Math.random){if(count<2)return 0;return chaos?(index+1+Math.min(count-2,Math.floor(random()*(count-1))))%count:(index+1)%count}
