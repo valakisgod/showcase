@@ -10,6 +10,14 @@ export const CHUBI_MEMBERS=[
 export type ChubiVariant=0|1|2|3|4;
 export function chubiReaction(variant:ChubiVariant,tap:number){return (tap+(variant*3))%4}
 export function chubiMood(variant:ChubiVariant,active:boolean,beat:number){return variant===0?(active?'surprised':'proud'):variant===1?(active?'dizzy':'determined'):variant===2?(active?'startled':'sleepy'):variant===3?(active?'panicked':'hopeful'):(beat%4===2?'hungry':active?'bossy':'smug')}
+export const CHUBI_STORIES=[
+ {en:['A fierce ninja appears...','His hat has other plans!','The feared warrior wants a snack.'],fa:['نینجای ترسناک از راه رسید...','کلاهش نقشه‌های دیگری دارد!','جنگجوی مخوف گرسنه شد!']},
+ {en:['The duel begins!','A mighty sword swing!','The belly wins. Again.'],fa:['دوئل شروع شد!','ضربهٔ شمشیر افسانه‌ای!','شکم دوباره برنده شد!']},
+ {en:['Guard the sacred gate.','An intruder approaches!','It was just a butterfly.'],fa:['از دروازهٔ مقدس محافظت کن.','یک مهاجم نزدیک می‌شود!','فقط یک پروانه بود!']},
+ {en:['The rooftop awaits.','One heroic leap!','The cape refuses to leave.'],fa:['پشت‌بام منتظر است.','یک پرش قهرمانانه!','شنل قصد رفتن ندارد!']},
+ {en:['The shogun has a plan.','His subjects await orders.','The royal decree: more tea!'],fa:['شوگان نقشه‌ای دارد.','زیردستان منتظر فرمان‌اند.','فرمان سلطنتی: چای بیشتر!']},
+] as const;
+export function chubiStoryBeat(taps:number){return taps%3}
 export function chubiBeat(t:number){const x=Math.max(0,Math.min(1,t));return x*x*(3-2*x)}
 export function chubiTumble(t:number){const x=Math.max(0,Math.min(1,t));return x<.3?chubiBeat(x/.3)*.2:x<.8?.2+chubiBeat((x-.3)/.5)*Math.PI*1.6:(1-chubiBeat((x-.8)/.2))*(Math.PI*1.6+.2)}
 export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
@@ -17,6 +25,7 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
  let cheekSpring=0,cheekVelocity=0,hatSpring=0,hatVelocity=0,capeSpring=0,capeVelocity=0;
  let score=0,streak=0,escapeStep=0,commandIndex=0,duelSide=0,awakeUntil=-100;
  let tumbleAt=-100,starAt=-100,hatPopAt=-100,escapeSnagAt=-100;
+ let storyTaps=0;
  const spring=(value:number,velocity:number,target:number,dt:number):[number,number]=>{const step=Math.min(.05,dt);const v=(velocity+(target-value)*42*step)*Math.exp(-8*step);return [value+v*step,v]};
  const member=CHUBI_MEMBERS[variant];
  return {draw(c,f){
@@ -25,7 +34,7 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const x=(f.pointer.x*f.width-ox)/s,y=(f.pointer.y*f.height-oy)/s;
   const tapped=f.pointer.active&&!held;held=f.pointer.active;
   if(tapped&&x>35&&x<325&&y>155&&y<525){
-   action++;started=f.time;
+   action++;started=f.time;storyTaps++;
    if(variant===0){cheekVelocity+=y>300&&y<425?160:0;hatVelocity+=y<300?120:0;capeVelocity+=x>210?100:-100;score++;if(y<300)hatPopAt=f.time}
    if(variant===1){const side=x<180?0:1;if(side!==duelSide){streak++;score+=streak}else{streak=0;tumbleAt=f.time;starAt=f.time}duelSide=side;cheekVelocity+=110}
    if(variant===2){awakeUntil=f.time+3;score++;hatVelocity+=140;starAt=f.time}
@@ -47,6 +56,8 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   const snag=variant===3&&f.time-escapeSnagAt>=0&&f.time-escapeSnagAt<1.4;
   const sparkle=f.time-starAt>=0&&f.time-starAt<1.3;
   const mood=chubiMood(variant,variant===2?awake:react>0,commandIndex);
+  const storyBeat=chubiStoryBeat(Math.max(0,storyTaps-1));
+  const storyLine=CHUBI_STORIES[variant][fa?'fa':'en'][storyBeat];
   const armLift=f.reduced?0:react*Math.sin(Math.min(1,elapsed/1.5)*Math.PI)*40;
   c.fillStyle=['#251c46','#38243c','#183348','#29354c','#493044'][variant];c.fillRect(0,0,f.width,f.height);
   c.save();c.translate(ox,oy);c.scale(s,s);
@@ -56,6 +67,12 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
    const px=((i*73+f.time*(f.reduced?0:11))%430)-35,py=110+(i*53)%410;
    c.fillStyle=i%2?'#ffcadb88':'#d5bbff88';c.beginPath();c.ellipse(px,py,4,2,i*.5,0,Math.PI*2);c.fill();
   }
+  // Distinct tiny story props: snack, opponent, butterfly, roof and tea.
+  if(variant===0&&storyBeat===2&&storyTaps>0){c.fillStyle='#ffd2a2';c.beginPath();c.arc(275,462,17,0,Math.PI*2);c.fill();c.fillStyle='#a56751';c.fillRect(264,460,22,4)}
+  if(variant===1&&storyBeat===1){c.strokeStyle='#ffdc8d';c.lineWidth=4;c.beginPath();c.moveTo(46,318);c.lineTo(92,267);c.stroke()}
+  if(variant===2&&storyBeat===2&&storyTaps>0){c.fillStyle='#ffdfb4';c.beginPath();c.ellipse(267,285,12,8,-.4,0,Math.PI*2);c.ellipse(287,285,12,8,.4,0,Math.PI*2);c.fill()}
+  if(variant===3){c.fillStyle='#283047';c.fillRect(0,490,360,24);c.fillStyle='#e7b4a1';for(let i=0;i<8;i++)c.fillRect(i*48,485,28,5)}
+  if(variant===4&&storyBeat===2&&storyTaps>0){c.fillStyle='#f8e9d3';c.fillRect(265,458,33,24);c.strokeStyle='#f8e9d3';c.lineWidth=4;c.strokeRect(293,462,11,14);c.fillStyle='#c88866';c.fillRect(265,478,33,4)}
   c.fillStyle='#17132699';c.beginPath();c.ellipse(180,511,113,18,0,0,Math.PI*2);c.fill();
   c.save();c.translate(180+Math.sin(tumble)*32,387+bob-jump+slump+(tumble?Math.sin(Math.min(1,tumbleElapsed/1.6)*Math.PI)*62:0));c.rotate(wobble*.11+(variant===1?react*.23:0)+tumble);
   // Cape is drawn behind the character and ripples independently.
@@ -113,6 +130,10 @@ export function chubiScene(variant:ChubiVariant,fa:boolean):Scene{
   if(variant===4&&react>0)c.fillText((fa?['ایست!','حمله!','چای بیار!','بخواب!']:['HALT!','ATTACK!','TEA TIME!','NAP!'])[commandIndex],180,205);
   c.textAlign='center';c.fillStyle='#fff0fb';c.font='bold 16px sans-serif';c.fillText(fa?member.fa:member.en,180,80);
   c.fillStyle='#f0d7fa';c.font='12px sans-serif';c.fillText(fa?member.hintFa:member.hintEn,180,565);
+  // Three-beat mini-story repeats, but each tap advances a distinct setup/twist/punchline.
+  c.fillStyle='#18182dbb';c.fillRect(24,580,312,43);
+  c.fillStyle='#fff0c8';c.font='12px sans-serif';c.fillText(storyTaps===0?(fa?'برای شروع داستان لمس کن':'Tap to start the story'):storyLine,180,601);
+  c.fillStyle='#cfa8ff';c.font='10px sans-serif';c.fillText((fa?'صحنه ':'Scene ')+(storyTaps===0?0:storyBeat+1)+'/3',180,615);
   c.restore();
  }};
 }
