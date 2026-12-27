@@ -20,7 +20,7 @@ export function Explore({fa}:{fa:boolean}){
  useEffect(()=>()=>{cancelHold();if(exitTimer.current!==null)clearTimeout(exitTimer.current);if(burstTimer.current!==null)clearTimeout(burstTimer.current)},[]);
  const start=useRef<number|null>(null);const wheelAt=useRef(0);const [search,setSearch]=useState('');useEffect(()=>{const old=document.body.style.overflow;document.body.style.overflow='hidden';return()=>{document.body.style.overflow=old}},[]);
  const work=works[index];const likes=useLikes(work.id);
- useEffect(()=>{setPaused(false);closeReveal();setHeartBurst(null);lastTap.current=null},[work.id]);
+ useEffect(()=>{setPaused(false);audio.current?.pause(false);closeReveal();setHeartBurst(null);lastTap.current=null},[work.id]);
  const doubleLike=(x:number,y:number)=>{if(!likes.state||likes.busy)return;setHeartBurst({x,y,id:Date.now()});if(burstTimer.current!==null)clearTimeout(burstTimer.current);burstTimer.current=setTimeout(()=>setHeartBurst(null),650);if(!likes.state.liked)void likes.toggle()};
  const performAction=(action:string)=>{if(action==='orbit'&&typeof navigator.vibrate==='function')setHaptic(v=>!v);if(action==='share')void share();if(action==='pause'){setPaused(v=>{audio.current?.pause(!v);return !v})}};
  const onStagePointerDown=(e:PointerEvent<HTMLDivElement>)=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(!(e.target instanceof HTMLCanvasElement))return;
