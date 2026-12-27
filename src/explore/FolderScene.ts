@@ -52,7 +52,7 @@ export function folderScene(fa:boolean):Scene{
  face([a,b,B,A],'#50415e','#352d48');face([a,d,D,A],'#665675','#3b304d');face([b,e,E,B],'#77617d','#3b304d');face([d,e,E,D],colors[index%4],'#4a3a58');
  face([A,B,E,D],'#c6aec4','#705d87');
  // Windows are tiny coplanar quads offset outwards to keep them in front.
- for(let k=5;k<h-4;k+=8){for(let j=4;j<17;j+=7){face([p(x+j,k,z+w+.12),p(x+j+3,k,z+w+.12),p(x+j+3,k+4,z+w+.12),p(x+j,k+4,z+w+.12)],index%3?'#f0ca8f':'#9dd2df');}}
+ for(let k=5;k<h-4;k+=f.quality<.8?16:8){for(let j=4;j<17;j+=7){face([p(x+j,k,z+w+.12),p(x+j+3,k,z+w+.12),p(x+j+3,k+4,z+w+.12),p(x+j,k+4,z+w+.12)],index%3?'#f0ca8f':'#9dd2df');}}
  if(h>43){const peak=p(x+w/2,h+12,z+w/2);face([A,B,peak],'#625172');face([B,E,peak],'#9c829e');face([E,D,peak],'#b99bb2');face([D,A,peak],'#78658a');}
  }
  for(const [i,b] of buildings.entries()){
@@ -62,8 +62,8 @@ export function folderScene(fa:boolean):Scene{
  }
  // Depth-sort the projected faces using a fixed orthographic camera.
  const depth=(a:Face)=>a.points.reduce((sum,p)=>sum-.29*p.x+.43*p.y+.77*p.z,0)/a.points.length;
- faces.sort((a,b)=>depth(a)-depth(b));
- for(const a of faces){c.beginPath();a.points.forEach((v,i)=>{const p=project(v);if(i)c.lineTo(p.x,p.y);else c.moveTo(p.x,p.y)});c.closePath();c.fillStyle=a.fill;c.fill();if(a.stroke){c.strokeStyle=a.stroke;c.lineWidth=.65;c.stroke();}}
+ const ordered=faces.map(face=>({face,depth:depth(face)})).sort((a,b)=>a.depth-b.depth);
+ for(const {face:a} of ordered){c.beginPath();a.points.forEach((v,i)=>{const p=project(v);if(i)c.lineTo(p.x,p.y);else c.moveTo(p.x,p.y)});c.closePath();c.fillStyle=a.fill;c.fill();if(a.stroke){c.strokeStyle=a.stroke;c.lineWidth=.65;c.stroke();}}
  const hingeA=project({x:0,y:.5,z:-105}),hingeB=project({x:0,y:.5,z:105});
  c.strokeStyle='#e3bb91';c.lineWidth=1.6;c.beginPath();c.moveTo(hingeA.x,hingeA.y);c.lineTo(hingeB.x,hingeB.y);c.stroke();
  // Readout reports the actual eased fold angle.
